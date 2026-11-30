@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've left the sprayer standing there completely filthy." text_de="Ich hab die Spritze völlig verdreckt stehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="After the last run everything is sticky. What I need is it cleaned and parked at the workshop." text_de="Nach dem letzten Einsatz klebt da alles. Was ich brauche, ist sie sauber und in der Werkstatt abgestellt." />
+  <entry id="3" previousId="2" speaker="player" text_en="Just wash it, or should the technology be looked at too?" text_de="Nur waschen oder soll die Technik auch angeschaut werden?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="First wash it, then to the workshop. Once it's clean you can actually see whether something needs fixing." text_de="Erst waschen, dann ab zur Werkstatt. Wenn sie sauber ist, sieht man auch, ob was zu reparieren ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll clean it and bring it to the workshop." text_de="Ich reinige sie und bring sie zur Werkstatt." startQuest="paul_sprayer_clean_return" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And properly, not just over the bonnet." text_de="Gut. Und richtig, nicht nur über die Haube." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay, then I'll do it myself later." text_de="Okay, dann mach ich es später selbst." />
+</conversation>

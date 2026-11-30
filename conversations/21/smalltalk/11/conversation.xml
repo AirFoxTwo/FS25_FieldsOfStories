@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does all this technology actually make the work easier?" text_de="Macht die ganze Technik die Arbeit wirklich leichter?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Easier to decide, harder to switch off." text_de="Leichter zu entscheiden, schwerer abzuschalten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a fair trade, isn't it?" text_de="Das ist ein fairer Tausch, oder?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like it makes more work than it saves." text_de="Klingt, als mache es mehr Arbeit, als es spart."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's a fair trade. I just don't always take the off switch when I should." text_de="Es ist ein fairer Tausch. Ich nehme den Ausschalter nur nicht immer, wenn ich sollte." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It saves the work. It doesn't save me from thinking about it." text_de="Es spart die Arbeit. Es erspart mir nur nicht das Nachdenken darüber." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So the thinking is the real job." text_de="Das Nachdenken ist also die eigentliche Arbeit."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The thinking was always the job. The technology just made it visible." text_de="Das Nachdenken war immer die Arbeit. Die Technik macht sie nur sichtbar." relationship="plus"/>
+</conversation>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Look, the frame is standing already!" text_de="Schau mal, das Grundgerüst steht schon!" />
+  <entry id="2" previousId="1" speaker="player" text_en="Looks good. Where do the crates go?" text_de="Sieht gut aus. Wo sollen die Kisten hin?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="At the side, where everything gets laid out later. The rest will come together during the setup." text_de="An die Seite, wo später alles ausgelegt wird. Der Rest ergibt sich beim Aufbau." />
+  <entry id="4" previousId="3" speaker="player" text_en="Then I'll fetch the crates from the farm." text_de="Dann hol ich die Kisten vom Hof." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Thank you! Without you this wouldn't happen today." text_de="Danke dir! Ohne dich würde das heute nichts werden." relationship="plus" />
+</conversation>

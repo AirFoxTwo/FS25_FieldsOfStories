@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The car is washed and parked again where it belongs." text_de="Der Wagen ist gewaschen und steht wieder da, wo er hingehört." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'm looking out of the window right now, I can see the windscreen again. That's wonderful." text_de="Ich schau gerade aus dem Fenster, ich seh die Scheibe wieder. Das ist herrlich." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="That dust was stubborn, but it's all off now." text_de="Der Staub war zäh, aber jetzt ist wirklich alles runter." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And you put it back neatly, too. Thank you for thinking of everything." text_de="Und du hast ihn auch noch ordentlich hingestellt. Danke, dass du an alles denkst." />
+  <entry id="5" previousId="4" speaker="player" text_en="That wasn't much work." text_de="Das war doch keine große Arbeit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. Take something from the money over there, I insist." text_de="Für mich schon. Nimm dir was von dem Geld da drüben, ich bestehe darauf." relationship="plus" />
+</conversation>

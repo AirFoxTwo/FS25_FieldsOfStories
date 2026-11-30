@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The plough is washed off and back on its spot at the yard." text_de="Der Pflug ist abgewaschen und steht wieder auf seinem Platz am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="No clay left on it?" text_de="Kein Lehm mehr drauf?" />
+  <entry id="3" previousId="2" speaker="player" text_en="No clay left. Washed down to the metal." text_de="Kein Lehm mehr. Abgewaschen bis aufs Blech." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. Then it's standing right again and I don't have to think about it any more." text_de="Danke. Dann steht er wieder richtig da, und ich muss nicht mehr dran denken." relationship="plus" />
+</conversation>

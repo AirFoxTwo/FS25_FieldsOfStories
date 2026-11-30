@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The combine should go to the workshop with its header trailer; I do not want to rush that move." text_de="Der Mähdrescher soll mit dem Schneidwerkswagen zur Werkstatt. Ich möchte den Transport nicht überstürzen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Take the combine and hitch the header trailer; then bring the convoy to the workshop." text_de="Fahr zum Mähdrescher, nimm ihn und häng den Schneidwerkswagen an. Danach bringst du das Gespann zur Werkstatt." />
+  <entry id="3" previousId="2" speaker="player" text_en="If it helps, I can take on the combine." text_de="Wenn es dir hilft, übernehme ich den Mähdrescher." startQuest="jacob_combine_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, I cannot accept the combine this time." text_de="Es tut mir leid, aber ich kann den Mähdrescher diesmal nicht annehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I am relieved the combine will not be left waiting." text_de="Danke. Es beruhigt mich, dass der Mähdrescher nicht liegen bleibt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand. I will work out another way with the combine." text_de="Verstanden. Ich überlege in Ruhe, wie ich den Mähdrescher anders löse." />
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In June it's nothing but hay for you, right?" text_de="Im Juni fährst du nur noch Heu, oder?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Hay, silage, and all of it at once. The days are long enough, the machines aren't." text_de="Heu, Silage, und alles gleichzeitig. Die Tage sind lang genug, aber die Maschinen sind es nicht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And when one breaks down?" text_de="Und wenn eine ausfällt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then you just work a longer shift." text_de="Dann fährst du eben eine Schicht länger."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then the spare comes out and the rest keep going. I've seen it go wrong too often to do it any other way." text_de="Dann kommt die Reserve raus, und der Rest fährt weiter. Ich habe zu oft erlebt, wie das schiefgeht, um es anders zu machen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Longer shifts aren't a solution, they're a postponement. Eventually everything stops." text_de="Länger fahren ist keine Lösung, das ist eine Verschiebung. Irgendwann steht alles." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then keep your spare together." text_de="Dann halte deine Reserve zusammen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I do. It's the most important thing I own." text_de="Halte ich. Sie ist das Wichtigste, was ich habe." relationship="plus"/>
+</conversation>

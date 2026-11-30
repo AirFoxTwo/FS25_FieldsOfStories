@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I read something interesting here. An old grain variety that is supposed to be drought-resistant. That could work on our drier fields. What do you think?" text_de="Hey Joe, ich habe hier etwas Spannendes gelesen. Eine alte Getreidesorte, die trockenheitsresistent sein soll. Das könnte auf unseren trockeneren Feldern funktionieren. Was meinst du?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="That sounds promising, John. Let's test it in the spring." text_de="Das klingt vielversprechend, John. Lass uns das im Frühjahr testen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Really? I thought you might think I'm crazy. I can't work as much anymore, but maybe I can take care of the test area." text_de="Wirklich? Ich dachte schon, du hältst mich für verrückt. Ich kann ja nicht mehr so viel arbeiten, aber vielleicht kann ich die Pflege der Probefläche übernehmen."/>
+  <entry id="4" previousId="1" speaker="player" text_en="Are you sure that will work under our conditions? We already have enough to do." text_de="Bist du sicher, dass das unter unseren Bedingungen klappt? Wir haben schon genug zu tun."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Well, that's not certain. But a small trial doesn't cost much. And at least I could be a bit useful. But I understand if you're hesitant." text_de="Nun ja, sicher ist das nicht. Aber ein kleiner Versuch kostet nicht viel. Und ich könnte mich wenigstens etwas nützlich machen. Aber ich verstehe, wenn du zögerst."/>
+  <entry id="6" previousId="1" speaker="player" text_en="Maybe later, John. At the moment we have other priorities." text_de="Vielleicht später, John. Im Moment haben wir andere Prioritäten."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Of course, I don't want to push. I just thought it was an opportunity. Maybe we can talk about it another time." text_de="Natürlich, ich will nicht drängen. Ich dachte nur, es wäre eine Chance. Vielleicht reden wir ein andermal darüber."/>
+</conversation>

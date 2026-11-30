@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe, the dust is particularly stubborn today. The last blow was extremely dry." text_de="Na, Joe, heute ist der Staub besonders hartnäckig. Der letzte Schlag war extrem trocken."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Do you need a hand? I could pass you something." text_de="Brauchst du eine Hand? Ich könnte dir was reichen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Help? You really have to know exactly where you're going. The electronics boxes can't handle too much air pressure." text_de="Helfen? Da musst du schon genau wissen, wo du hinkommst. Die Elektronikboxen vertragen keinen zu starken Luftdruck."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I could hold the compressor in position or something." text_de="Ich könnte dir den Kompressor in Position halten oder so."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, let it be. I have my own order, otherwise I'll just get confused." text_de="Nee, lass mal. Ich hab da meine eigene Reihenfolge, sonst komm ich nur durcheinander." relationship="minus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Which corner is the worst with the dirt?" text_de="Welche Ecke ist denn am schlimmsten bei dem Dreck?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="The corner behind the grain tank, the wind always blows the dust in there. But you know that." text_de="Die Ecke hinter dem Korntank, da bläst der Wind den Staub immer rein. Aber das weißt du ja." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I'll leave you alone then, that sounds like delicate work." text_de="Ich lass dich dann mal in Ruhe, das klingt nach Feinarbeit."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, do that. I want to finish here before the next blow is due." text_de="Ja, mach das. Ich will hier fertig werden, bevor der nächste Schlag ansteht." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="The fine dust really gets everywhere, doesn't it?" text_de="Der feine Staub kriecht echt überall rein, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, it's finer than usual. Right around the grain tank, that stuff settles everywhere." text_de="Ja, der ist feiner als sonst. Gerade um den Korntank herum setzt sich das Zeug überall fest."/>
+  <entry id="12" previousId="11" speaker="player" text_en="The grain tank has a lot of edges where the dust collects." text_de="Der Korntank hat ja auch viele Kanten, wo sich der Staub sammelt."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly, and you easily forget the small angles. That's where the dirt likes to settle." text_de="Genau, und die kleinen Winkel vergisst man leicht. Da setzt sich der Dreck am liebsten fest." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Is there a trick to prevent the dust from sticking so well?" text_de="Gibt's da einen Trick, dass der Staub nicht so festklebt?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Trick? Blow it out and hope it stays dry. That's all there is to it." text_de="Trick? Ausblasen und hoffen, dass es trocken bleibt. Mehr gibt's da nicht." relationship="minus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Hopefully the fine dust doesn't get into the electronics." text_de="Hoffentlich fliegt der feine Staub nicht in die Elektronik."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Don't worry, the boxes are sealed. But the dust in front still causes issues with the cooling." text_de="Keine Sorge, die Boxen sind dicht. Aber der Staub davor macht trotzdem Ärger mit der Kühlung." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You look stressed. Is blowing out worse than usual today?" text_de="Du siehst gestresst aus. Ist das Ausblasen heute schlimmer als sonst?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It's always stressful, but at least today it's dry enough to blow out. If it were damp, everything would clump together." text_de="Stressig ist das immer, aber heute ist es wenigstens trocken genug zum Ausblasen. Wenn's feucht wäre, würde alles klumpen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="True, damp dust is worse to remove than dry." text_de="Stimmt, feuchter Staub ist noch schlimmer zu entfernen als trockener."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Oh yes, once it starts to dry, you can hardly get it off. I prefer the dry dirt." text_de="Oh ja, wenn der erst mal antrocknet, kriegst du den kaum noch ab. Da lob ich mir den trockenen Dreck." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="How much longer do you need for the blowing out?" text_de="Wie lange brauchst du denn noch mit dem Ausblasen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No idea, it takes as long as it takes. I'm not the type for schedules." text_de="Keine Ahnung, dauert halt so lange wie's dauert. Ich bin da nicht der Typ für Zeitpläne." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I can tell you really have experience with this misery." text_de="Ich merke, du hast echt Erfahrung mit dem Elend."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Years of practice, Joe. Eventually, you know where the dirt is without thinking too much." text_de="Jahrelange Praxis, Joe. Irgendwann weißt du, wo der Dreck sitzt, ohne groß nachzudenken." relationship="plus"/>
+</conversation>

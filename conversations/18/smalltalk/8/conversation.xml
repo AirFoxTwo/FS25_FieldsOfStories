@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the workshop side pay off at all?" text_de="Zahlt sich die Werkstatt überhaupt aus?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It pays for itself. Slowly. Very slowly." text_de="Sie zahlt sich aus. Langsam. Sehr langsam."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least you don't have to pay a dealer." text_de="Immerhin musst du keinen Händler bezahlen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like a lot of work for little money." text_de="Klingt nach viel Arbeit für wenig Geld."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Every hour on a gearbox is an hour the dealer doesn't bill me." text_de="Jede Stunde am Getriebe ist eine Stunde, die der Händler mir nicht berechnet." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="That's what the bank says too. Funny how they say it." text_de="Das sagt die Bank auch. Komisch, wie die das sagt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="But you'd do it again." text_de="Du würdest es trotzdem wieder machen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Every time. Just not cheerfully." text_de="Jedes Mal. Nur nicht fröhlich." relationship="plus"/>
+</conversation>

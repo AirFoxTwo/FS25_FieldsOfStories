@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grain dealer bought part of my canola harvest. Use the loan truck and semi-trailer to load about 15,000 litres at my silo and unload the whole lot at the official unloading station." text_de="Der Getreidehändler hat einen Teil meiner Rapsernte gekauft. Nimm den Leih-LKW samt Sattelauflieger, lade rund 15.000 Liter an meinem Silo und entlade die ganze Menge an der offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="What do I get for my time?" text_de="Was bekomme ich für meine Zeit?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="I pay you for your time; the sale is handled through my own books." text_de="Ich bezahle dich für deine Zeit; der Verkauf läuft über meine Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="All right, I'll take care of it." text_de="Alles klar, ich kümmere mich darum." startQuest="interval_silo_canola_brian" />
+  <entry id="5" previousId="3" speaker="player" text_en="Not today, that won't work." text_de="Heute nicht, das geht nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="I appreciate you pitching in." text_de="Danke, dass du mit anpackst." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="Then the load stays in the silo for now. I understand." text_de="Dann bleibt die Fuhre erst einmal im Silo. Ich verstehe." />
+</conversation>

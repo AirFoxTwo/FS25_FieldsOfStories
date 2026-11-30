@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My seeder is not clean yet, and I have enough else on my plate." text_de="Meine Sämaschine ist noch nicht sauber, und ich hab gerade genug anderes um die Ohren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Take it in, clean it and bring it back to my yard; unhitch it there at the end." text_de="Nimm sie mit, mach sie sauber und stell sie auf meinem Hof wieder ab; zum Schluss hängst du sie ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the seeder in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme die Sämaschine." startQuest="marcus_seeder_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the seeder as well right now." text_de="Ich kann die Sämaschine gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the seeder." text_de="Danke, das nimmt bei der Sämaschine gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the seeder up again later myself." text_de="Na gut, dann muss ich die Sämaschine später selbst wieder aufgreifen." />
+</conversation>

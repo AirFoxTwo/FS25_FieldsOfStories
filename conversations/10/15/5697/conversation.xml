@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe. I'm just about to head out, wanted to grab a few things." text_de="Joe. Ich bin gerade auf dem Sprung, wollte noch ein paar Sachen holen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No stress, I don't want to hold you up for too long. Do you come here often?" text_de="Kein Stress, ich will dich nicht lange aufhalten. Kommst du oft hierher?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Now and then. It's usually quiet, I appreciate that." text_de="Ab und zu. Es ist meist ruhig, das schätze ich."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Yes, it's more relaxed here than elsewhere." text_de="Ja, hier ist es entspannter als anderswo."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That's true, sometimes less is more." text_de="Stimmt, manchmal ist weniger mehr." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="That sounds good. Do you often take a long time to decide?" text_de="Das klingt doch gut. Brauchst du oft lange, um dich zu entscheiden?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I usually know beforehand what I want. That saves time." text_de="Ich weiß meist schon vorher, was ich will. Das spart Zeit." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I thought you were more the type for big supermarkets?" text_de="Ich dachte, du wärst eher der Typ für große Supermärkte?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I prefer it manageable. I feel more comfortable that way." text_de="Ich bevorzuge es überschaubar. Da fühle ich mich wohler." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Always on the move, huh? Hopefully, it's not a new case that brings you here." text_de="Immer unterwegs, was? Hoffentlich kein neuer Fall, der dich hierher treibt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="My profession doesn't matter here. I'm here privately, Joe." text_de="Mein Beruf spielt hier keine Rolle. Ich bin privat unterwegs, Joe."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I get it, just wanted to make sure. No reason to be serious right away." text_de="Schon klar, wollte nur sichergehen. Kein Grund, gleich so ernst zu werden."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I'm not serious, just direct. But good to have that cleared up." text_de="Ich bin nicht ernst, nur direkt. Aber gut, dass wir das geklärt haben." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I know, I know. But you can never be sure if you're not on duty." text_de="Ich weiß, ich weiß. Aber man kann ja nie sicher sein, ob du nicht doch im Dienst bist."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="If you say so. I've clocked out and that's important to me." text_de="Wenn du meinst. Ich habe Feierabend und das ist mir wichtig." relationship="minus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Okay, another topic. What are you reading at the moment?" text_de="Okay, anderes Thema. Was liest du zurzeit?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Not much, but an exciting mystery keeps me awake right now." text_de="Nicht viel, aber ein spannender Krimi hält mich gerade wach." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Oh, you too? Do you need any help?" text_de="Ach, du auch? Brauchst du vielleicht Hilfe?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Just the usual. But I'm managing, thanks." text_de="Nur das Übliche. Aber ich komme zurecht, danke."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Are you sure? I have room in the trunk if you have something heavy." text_de="Bist du sicher? Ich hätte noch Platz im Kofferraum, falls du was Schweres hast."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Really not necessary, but nice of you. I'm almost done." text_de="Wirklich nicht nötig, aber nett von dir. Ich bin gleich durch." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="No problem, I don't want to impose. How's it going in the garden?" text_de="Kein Problem, ich will mich nicht aufdrängen. Wie läuft's im Garten?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="The garden is doing well, everything is green and healthy. That reassures me." text_de="Der Garten macht sich, alles grün und gesund. Das beruhigt mich." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Always independent, huh? I thought you might need some help sometime." text_de="Immer unabhängig, was? Ich dachte, du könntest mal Hilfe gebrauchen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I'm used to it, Joe. But thanks for the offer." text_de="Ich bin das gewohnt, Joe. Aber danke für das Angebot." relationship="minus"/>
+</conversation>

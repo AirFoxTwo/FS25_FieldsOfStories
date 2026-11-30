@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What breaks most often in the harvest?" text_de="Was geht in der Ernte am häufigsten kaputt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Belts, bearings and whatever part the dealer doesn't have on the shelf." text_de="Riemen, Lager und das Teil, das der Händler nicht im Regal hat."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you end up making it yourself." text_de="Dann baust du es am Ende selbst."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must lose half the harvest to those repairs." text_de="Du verlierst dann ja den halben Drusch an Reparaturen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="An evening with the welder saves a day in the field. That maths works." text_de="Ein Abend mit dem Schweißgerät spart einen Tag im Feld. Die Rechnung geht auf." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I lose hours, not the harvest. There's a difference, and it costs me sleep." text_de="Ich verliere Stunden, nicht die Ernte. Das ist ein Unterschied, und er kostet mich Schlaf." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fetch me if you need a second pair of hands." text_de="Hol mich, wenn du ein zweites Paar Hände brauchst."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I might. Bring gloves and patience." text_de="Vielleicht. Bring Handschuhe und Geduld mit." relationship="plus"/>
+</conversation>

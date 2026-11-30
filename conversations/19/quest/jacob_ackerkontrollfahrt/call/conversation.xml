@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I’m calling to let you know I’m finished." text_de="Ich rufe an, um dir zu sagen, dass ich fertig bin." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thanks for letting me know. I appreciate you taking the time." text_de="Danke für die Rückmeldung. Ich weiß es zu schätzen, dass du dir die Zeit genommen hast." relationship="plus" />
+</conversation>

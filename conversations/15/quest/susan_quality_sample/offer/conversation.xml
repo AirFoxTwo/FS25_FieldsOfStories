@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need a sample from my wheat field, and from the whole field at that." text_de="Ich brauche eine Probe von meinem Weizenfeld, und zwar aus dem ganzen Schlag." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The wheat is ripe. Before I sell the rest, I want to know what's really in it. For that the field has to come off completely." text_de="Der Weizen steht reif. Bevor ich den Rest verkaufe, will ich wissen, was wirklich drin ist. Dafür muss das Feld komplett runter." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the machine for that?" text_de="Und die Maschine dafür?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'll put one at the dealer for you, with the header. You harvest, deliver the grain, and the machine goes back afterwards." text_de="Stell ich dir beim Händler hin, samt Schneidwerk. Du erntest, lieferst das Korn ab, und die Maschine geht danach zurück." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll harvest the field and deliver it." text_de="Ich ernte das Feld und liefere ab." startQuest="susan_quality_sample" />
+  <entry id="6" previousId="4" speaker="player" text_en="With a loaned machine? That's too risky for me." text_de="Mit Leihmaschine? Das ist mir zu heikel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. The sample is what counts, not the quantity." text_de="Danke. Die Probe zählt, nicht die Menge." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to get the sample another way." text_de="Verstehe. Dann muss ich anders an die Probe kommen." />
+</conversation>

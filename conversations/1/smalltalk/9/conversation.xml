@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What would you tell someone who wants to take over a farm?" text_de="Was würdest du jemandem sagen, der einen Hof übernehmen will?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Love the work, not the picture of it. The picture never has mud on it." text_de="Liebe die Arbeit, nicht das Bild davon. Auf dem Bild ist nie Matsch."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the animals?" text_de="Und die Tiere?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a warning." text_de="Das klingt wie eine Warnung."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The animals are honest. They don't care what you promised, only what you did." text_de="Die Tiere sind ehrlich. Die interessiert nicht, was du versprochen hast, nur was du getan hast." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't make it romantic. Nobody thanks you for a clean barn." text_de="Mach es nicht romantisch. Niemand dankt dir für einen sauberen Stall." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So it's hard and right at the same time." text_de="Also ist es hart und trotzdem richtig."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly that. And if you can't say both sentences, don't sign anything." text_de="Genau das. Und wenn du beide Sätze nicht sagen kannst, unterschreib nichts." relationship="plus"/>
+</conversation>

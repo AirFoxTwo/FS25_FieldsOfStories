@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is there a machine you'd never part with?" text_de="Gibt es eine Maschine, die du nie hergeben würdest?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The old tractor. It pulls whatever I hitch up, and it starts when the others don't." text_de="Den alten Schlepper. Er zieht alles, was ich anhänge, und er springt an, wenn die anderen stehen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And if someone offers a lot of money?" text_de="Und wenn jemand viel Geld bietet?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You're not usually sentimental." text_de="Sentimental bist du sonst nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then it gets expensive. But it still stays here." text_de="Dann wird es teurer. Aber er bleibt trotzdem hier." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'm not sentimental. I do the sums: that money doesn't buy me reliability." text_de="Sentimental bin ich nicht. Ich rechne: Für das Geld bekomme ich keine Zuverlässigkeit." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then keep it running." text_de="Dann halte ihn am Laufen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the plan. It gets its oil, and I get my peace." text_de="Das ist der Plan. Er bekommt sein Öl, und ich bekomme meine Ruhe." relationship="plus"/>
+</conversation>

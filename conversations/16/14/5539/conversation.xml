@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well Joe, back at the tap again? My Kodiaq just can't get enough." text_de="Na Joe, auch mal wieder am Zapfhahn? Mein Kodiaq will einfach nicht satt werden."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The prices aren't fun either, are they?" text_de="Die Preise machen einem ja auch keinen Spaß, was?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, you can only shrug your shoulders. But what can you do, somehow the thing has to run." text_de="Ja, da kann man nur mit den Achseln zucken. Aber was willst du machen, irgendwie muss der Kahn ja laufen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="The gas stations are making money hand over fist." text_de="Die Tankstellen verdienen sich dumm und dämlich."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Well, they have their costs too. But sure, the margin is decent." text_de="Na ja, die haben auch ihre Kosten. Aber klar, die Marge ist ordentlich." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Anyway, how's everything else, all good in business?" text_de="Egal, wie schaut's sonst so, alles klar im Geschäft?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Business is going quite well, currently a lot of small stuff with repairs. Nothing wild." text_de="Geschäft läuft ganz gut, im Moment viel Kleinkram mit Reparaturen. Nichts Wildes." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="At least it drives nicely." text_de="Dafür fährt er sich wenigstens ordentlich."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, the Skoda handles well on the road, you've got to give it that." text_de="Ja, der Skoda liegt gut auf der Straße, das muss man ihm lassen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="You're usually out with the big tractor, the Kodiaq is just for personal use?" text_de="Du bist ja sonst eher mit dem großen Schlepper unterwegs, der Kodiaq ist wohl nur fürs Private?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Exactly, the Kodiaq is for everyday use; for client appointments I prefer the demo car. The Skoda is comfortable enough for the normal route." text_de="Genau, der Kodiaq ist für den Alltag, für Kundentermine nehm ich lieber den Vorführwagen. Der Skoda ist bequem genug für die normale Strecke."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Do you have appointments today or are you calling it a day?" text_de="Hast du heute noch Termine oder machst du Feierabend?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I'm on my way back from the field service, heading home soon." text_de="Ich bin auf dem Rückweg vom Außendienst, gleich geht's heim."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Then you don't have much planned for today. Are you coming to the meeting tomorrow?" text_de="Dann hast du ja heute nicht mehr viel vor. Kommst du morgen zur Versammlung?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, I'll be there tomorrow evening. I'll bring the documents." text_de="Ja, morgen Abend bin ich dabei. Ich bringe die Unterlagen mit." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Field service means you were out visiting farms again?" text_de="Außendienst heißt, du warst wieder bei den Höfen unterwegs?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Exactly, visited a few businesses, delivered spare parts in between. The usual routine." text_de="Genau, ein paar Betriebe besucht, zwischendurch Ersatzteile ausgeliefert. Der übliche Alltag." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Then don't let me keep you, see you." text_de="Dann lass dich nicht aufhalten, wir sehen uns."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="No stress, I still need to refuel anyway." text_de="Kein Stress, ich muss eh noch tanken." relationship="plus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="The Kodiaq is also spacious, fits the family." text_de="Der Kodiaq ist ja auch geräumig, passt für die Familie."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's true, we have plenty of room for the family. Just the trunk could be a bit bigger." text_de="Stimmt, mit der Familie haben wir da ordentlich Platz. Nur der Kofferraum könnte etwas größer sein."/>
+  <entry id="22" previousId="21" speaker="player" text_en="For vacations it sometimes gets tight, right?" text_de="Für den Urlaub wird's dann manchmal eng, was?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yeah, when all the kids' stuff has to come along, it gets sporty. But you learn to pack minimally." text_de="Ja, wenn das ganze Kinderzeug mitmuss, wird's sportlich. Aber man lernt, minimalistisch zu packen." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="A roof rack would be a solution." text_de="Ein Dachgepäckträger schafft Abhilfe."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="We've thought about it before, but it's been fine so far." text_de="Haben wir schon mal drüber nachgedacht, aber bisher ging es auch so." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="The Skoda is really a family vehicle." text_de="Der Skoda ist doch eh ein Familienkutscher."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="You can see it that way, it serves its purpose." text_de="So kann man es sehen, er erfüllt seinen Zweck." relationship="plus"/>
+  <entry id="28" previousId="11" speaker="player" text_en="Honestly, I find the Skoda a bit underpowered." text_de="Ich finde den Skoda ehrlich gesagt etwas untermotorisiert."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="For everyday use it's totally fine, but on the highway you can definitely tell it's not a sports car." text_de="Für den Alltag reicht's völlig, aber auf der Autobahn merkt man schon, dass er kein Sportwagen ist."/>
+  <entry id="30" previousId="29" speaker="player" text_en="But the fuel consumption is reasonable then, right?" text_de="Aber der Verbrauch ist dafür human, oder?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="The consumption is manageable, around seven liters on the country road." text_de="Der Verbrauch hält sich im Rahmen, so um die sieben Liter auf der Landstraße." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="It's enough for the country road anyway." text_de="Für die Landstraße reicht es ja eh."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Exactly, most of the time you don't drive faster anyway. It's perfectly fine." text_de="Genau, die meiste Zeit fährt man ja eh nicht schneller. Da ist er voll okay." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="At least the Skoda fills up faster than the tractor from last time." text_de="Immerhin tankt der Skoda schneller als der Trecker von letztens."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="You're right, the old Deutz sometimes takes what feels like an eternity. But the Skoda isn't exactly a racehorse either." text_de="Da hast du recht, der alte Deutz braucht manchmal eine gefühlte Ewigkeit. Aber der Skoda ist halt auch kein Rennpferd."/>
+  <entry id="36" previousId="35" speaker="player" text_en="True, but it's enough for the road." text_de="Stimmt, aber für die Straße reicht's ja."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Exactly, and it's also quiet. The Deutz is a different category." text_de="Eben, und leise ist er auch noch. Der Deutz ist da eine andere Kategorie." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="At least in the tractor, you can enjoy the scenery." text_de="Dafür kannst du im Trecker wenigstens die Landschaft genießen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="That's true, you're just freer out in the field. But today I just wanted to quickly get from A to B." text_de="Das stimmt, auf dem Feld ist man einfach freier. Aber heute wollte ich nur schnell von A nach B." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="And the Skoda is at least quiet." text_de="Und der Skoda ist wenigstens leise."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="That's a real advantage, especially on longer trips." text_de="Das ist ein echter Pluspunkt, vor allem auf längeren Strecken." relationship="plus"/>
+</conversation>

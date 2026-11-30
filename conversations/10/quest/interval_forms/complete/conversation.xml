@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Quick report from me. The forms are handed in at the office, properly bundled." text_de="Kurze Meldung von mir. Die Formulare sind im Amt abgegeben, ordentlich gebündelt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Whitaker. Good that you call. Then I can note it down here right away." text_de="Whitaker. Gut, dass du anrufst. Dann kann ich es hier gleich vermerken." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="All complete, nothing missing." text_de="Alles vollständig, nichts fehlt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="The way it should be. Incomplete forms always cost me days." text_de="So soll es sein. Unvollständige Formulare kosten mich immer Tage." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it was good that it fit first time." text_de="Dann war es ja gut, dass es auf Anhieb gepasst hat." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Well done. Thank you." text_de="Gut gemacht. Danke." relationship="plus" />
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="A little snow and the whole village goes quiet." text_de="Kaum liegt Schnee, wird das Dorf ganz still."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Quiet, yes. But not calm. Four complaints about the snow ploughs this week alone." text_de="Still, ja. Aber nicht ruhig. Vier Beschwerden wegen der Räumdienste allein diese Woche."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the older folks? They can hardly get out in this." text_de="Und die Älteren? Die kommen doch jetzt kaum raus."/>
+  <entry id="4" previousId="2" speaker="player" text_en="So the office is mostly a complaints desk in winter." text_de="Dann ist das Amt im Winter vor allem Beschwerdestelle."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That too. But I look in on the old people nobody asks after anymore. That's not in any job description." text_de="Das auch. Aber ich schaue bei den alten Leuten vorbei, die keiner mehr fragt. Das steht in keiner Stellenbeschreibung." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="The office does more than that. Anyone who only sees complaints has missed the point of the job." text_de="Das Amt macht mehr als das. Wer nur Beschwerden sieht, hat den Beruf verfehlt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then winter can stay a while longer." text_de="Dann darf der Winter ruhig noch etwas dauern."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Don't say that too loud. The plough drivers are listening." text_de="Sag das nicht zu laut. Die Räumdienste hören mit." relationship="plus"/>
+</conversation>

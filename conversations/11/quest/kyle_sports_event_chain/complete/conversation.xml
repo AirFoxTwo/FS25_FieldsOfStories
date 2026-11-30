@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The equipment is on the square, everything arrived." text_de="Die Ausrüstung liegt auf dem Platz, alles angekommen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then the event can run. Without you I'd have been standing here with nothing." text_de="Dann kann das Event laufen. Ohne dich hätte ich hier gestanden und nichts gehabt." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Two days' notice was still tight, you know?" text_de="Zwei Tage Vorlauf waren trotzdem knapp, weißt du?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I know. I decided it the evening before last and then messaged everyone." text_de="Ich weiß. Ich hab es vorgestern Abend beschlossen und dann alle angeschrieben." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then let me know earlier next time. I carry faster when I don't have to run." text_de="Dann sag beim nächsten Mal früher Bescheid. Ich trage schneller, wenn ich nicht rennen muss." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Promise. And the thousand is ready — I'd have paid double, but you're not telling anyone that." text_de="Versprochen. Und die tausend liegen bereit — ich hätte auch das Doppelte gezahlt, aber das sagst du keinem." relationship="plus" />
+</conversation>

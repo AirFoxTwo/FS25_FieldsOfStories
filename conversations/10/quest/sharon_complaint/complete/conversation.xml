@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Mary saw a tarpaulin-covered trailer behind her hedge twice at night." text_de="Mary hat zweimal nachts einen Hänger mit Plane hinter ihrer Hecke gesehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thanks for checking. It gives me another account, but it still doesn't tell me who was responsible." text_de="Danke, dass du nachgefragt hast. Damit gibt es noch eine weitere Erinnerung, aber wer verantwortlich war, steht damit nicht fest." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="She thought someone was shifting a load. She couldn't make out a number plate, so she can't say if it was connected." text_de="Sie dachte, da lädt jemand eine Fuhre um. Ein Kennzeichen konnte sie nicht erkennen, deshalb kann sie keinen Zusammenhang bestätigen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's fair. I won't turn an uncertain memory into an accusation." text_de="Das ist richtig. Aus einer unsicheren Erinnerung mach ich keinen Vorwurf." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then at least you know now you're not standing there alone with it." text_de="Dann weißt du jetzt wenigstens, dass du damit nicht allein dastehst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I do. I'll keep her account separate from what the photos show, and won't claim more than either of us saw." text_de="Weiß ich. Ich halte ihre Erinnerung davon getrennt, was auf den Fotos zu sehen ist, und behaupte nicht mehr, als wir beide gesehen haben." relationship="plus" />
+</conversation>

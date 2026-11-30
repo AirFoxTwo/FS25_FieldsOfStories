@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. The stubble is dry, but the harrow is working smoothly. I'm just tinkering with the depth." text_de="Na, Joe. Die Stoppeln sind trocken, aber die Egge zieht sauber durch. Bin nur am Tüfteln mit der Tiefe."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Looks tidy, though. The crumb is fine." text_de="Sieht aber ordentlich aus. Die Krume liegt fein."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, the roller is doing well. But the depth could be better on the dry piece." text_de="Ja, die Walze macht das gut. Aber auf dem trockenen Stück könnte die Tiefe besser passen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe go half a centimeter higher?" text_de="Vielleicht einen halben Zentimeter höher gehen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Going higher could help. The soil is really drier there, otherwise the crumb tears too roughly." text_de="Höher könnte helfen. Der Boden ist da wirklich trockener, da reißt die Krume sonst zu grob."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Just give it a try." text_de="Probier's doch einfach mal aus."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I suppose I'll do that. But first, I need to finish the round." text_de="Werd ich wohl machen. Aber erst mal die Runde zu Ende fahren." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And if you go over it again with the roller, will it be too firm?" text_de="Und wenn du dann nochmal mit der Walze rübergehst, wird's zu fest?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, that's the danger. The roller presses too hard when the soil is already fine." text_de="Ja, das ist die Gefahr. Die Walze drückt dann zu stark, wenn der Boden schon fein ist." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="But the depth is okay on the wetter part, right?" text_de="Auf dem feuchteren Teil passt die Tiefe aber, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It's still manageable there. But I'm worried about the dry piece." text_de="Da geht es noch. Aber das trockene Stück macht mir Sorgen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="The roller presses down well. Nothing is left open." text_de="Die Walze drückt aber gut an. Da bleibt nichts offen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That's true, the pipe roller is working neatly. Only the discs might face more resistance on the hard piece." text_de="Stimmt, die Rohrstabwalze zieht sauber nach. Nur die Scheiben könnten auf dem harten Stück mehr Widerstand haben."/>
+  <entry id="14" previousId="13" speaker="player" text_en="The discs are also not the newest." text_de="Die Scheiben sind ja auch nicht mehr die neuesten."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Don't say that. They cost a fortune to replace." text_de="Sag das nicht. Die kosten ein Vermögen, wenn man sie ersetzt." relationship="minus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Have you ever thought about sharper discs?" text_de="Hast du schon mal über schärfere Scheiben nachgedacht?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I have, but that's more money that I don't have. The old ones have to last another season." text_de="Hab ich, aber das ist wieder Geld, das ich nicht habe. Die alten müssen noch eine Saison." relationship="minus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="As long as the result is right, that's okay." text_de="Solange das Ergebnis stimmt, ist doch okay."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Overall, yes. But sometimes the fine-tuning is missing." text_de="Im Großen und Ganzen schon. Aber der Feinschliff fehlt halt manchmal." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="What depth are you set at right now?" text_de="Wie tief bist du denn gerade eingestellt?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Around eight centimeters. On the dry part, I'm considering going half higher." text_de="So um die acht Zentimeter. Auf dem trockenen Teil überleg ich, einen halben höher zu gehen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Half a centimeter more or less often makes a big difference." text_de="Ein halber Zentimeter mehr oder weniger macht oft viel aus."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That's true. Especially with the hard ground, that's crucial." text_de="Stimmt. Gerade bei dem harten Boden ist das entscheidend." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="And how does it feel in the soil? Too loose or too firm?" text_de="Und wie fühlt es sich im Boden an? Zu locker oder zu fest?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Hard to say. It's coming out quite well at the back, but it could be finer at the front." text_de="Schwer zu sagen. Hinten kommt es ganz gut raus, aber vorne könnte es feiner sein." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="What's wrong? You seem annoyed." text_de="Was ist los? Du wirkst genervt."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Oh, the usual madness. The technology isn't cooperating with me." text_de="Ach, der übliche Wahnsinn. Die Technik will nicht so wie ich."/>
+  <entry id="28" previousId="27" speaker="player" text_en="What's causing trouble again?" text_de="Was macht denn wieder Ärger?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="The hydraulics of the harrow are acting up again. And the tractor could also use a break soon." text_de="Die Hydraulik von der Egge zickt wieder. Und der Traktor braucht auch bald mal eine Pause."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Can't you just have the hydraulics properly adjusted?" text_de="Kannst du die Hydraulik nicht mal richtig einstellen lassen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That takes time and money. I first need to create the area." text_de="Das kostet Zeit und Geld. Ich muss erst die Fläche schaffen." relationship="minus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="At least the engine is still running smoothly." text_de="Wenigstens läuft der Motor noch rund."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, the engine is not causing any problems. But it's never enough anyway." text_de="Ja, der Motor macht keine Probleme. Aber es reicht trotzdem nie." relationship="plus"/>
+  <entry id="34" previousId="27" speaker="player" text_en="That's nothing new for you." text_de="Ist ja nichts Neues bei dir."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, you know me. But today it's really just annoying." text_de="Ja, du kennst mich. Aber heute ist es echt nur noch nervig." relationship="minus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="Do you need help for a moment?" text_de="Brauchst du kurz Hilfe?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No need. I'll manage. It's better if no one interferes." text_de="Brauchst nicht. Ich komm schon klar. Ist besser, wenn keiner dazwischenfunkt."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Alright, then I'll leave you to it. It still looks good anyway." text_de="Na gut, dann lass ich dich mal. Schaut ja trotzdem gut aus."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Yes, the field looks neat. But there is always something to do." text_de="Ja, das Feld sieht ordentlich aus. Aber es ist immer irgendwas zu tun." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="As you say. But if you need anything, let me know." text_de="Wie du meinst. Aber falls du was brauchst, sag Bescheid."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Thanks. But I don't want to hold anyone up. You surely have enough on your plate." text_de="Danke. Aber ich will keinen aufhalten. Du hast sicher auch genug um die Ohren." relationship="plus"/>
+</conversation>

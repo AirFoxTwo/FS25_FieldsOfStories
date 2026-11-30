@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A piece of fence is done for. The wind pushed it over." text_de="Ein Stück Zaun bei uns ist hinüber. Der Wind hat ihn umgedrückt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to be taken out and set again properly, and it has to be done by tomorrow, or I can't open the pasture." text_de="Er muss raus und ordentlich neu gesetzt werden, und zwar bis morgen, sonst kann ich die Weide nicht aufmachen." />
+  <entry id="3" previousId="2" speaker="player" text_en="What happened to it?" text_de="Was ist damit passiert?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It's hanging crooked and holds nothing any more. With my back I can't manage it, not on my own." text_de="Er hängt schief und hält nichts mehr. Mit meinem Rücken schaffe ich das nicht, nicht allein." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it down and set it back in." text_de="Ich baue ihn ab und setze ihn wieder ein." startQuest="john_fence_repair" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't do that in the near future." text_de="Das schaffe ich in nächster Zeit nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="I thank you. That's more than I had any right to expect." text_de="Ich danke dir. Das ist mehr, als ich erwarten durfte." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. It was a lot to ask." text_de="Ich verstehe das. Es war auch viel verlangt." />
+</conversation>

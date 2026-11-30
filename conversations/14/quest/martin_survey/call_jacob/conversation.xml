@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Martin sent me round with his village survey. Where are you at the moment?" text_de="Martin hat mich mit seiner Dorfumfrage losgeschickt. Wo bist du gerade?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'm at the farm, just come out of the barn. Is something wrong?" text_de="Ich bin am Hof, komm gerade aus dem Stall. Ist was?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing's wrong. He's asking a few people what they think of the village." text_de="Nichts ist. Er fragt ein paar Leute, was sie vom Dorf halten." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And that's all? Then it's fine. Come by, I'll be here for a while yet." text_de="Und das ist alles? Dann ist ja gut. Komm vorbei, ich bin noch eine Weile da." />
+  <entry id="5" previousId="4" speaker="player" text_en="Thanks, I'll be on my way." text_de="Danke, ich mach mich auf den Weg." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Take your time. I don't like being hurried." text_de="Lass dir Zeit. Ich lass mich nicht gern hetzen." />
+</conversation>

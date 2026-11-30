@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I bought a new wheelbarrow and now it's standing in the way." text_de="Ich hab eine neue Schubkarre gekauft, und jetzt steht sie im Weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the selling point. It's light enough to carry." text_de="Sie muss zur Verkaufsstelle. Sie ist leicht genug, um sie zu tragen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it over." text_de="Ich bring sie rüber." startQuest="deliver_wheelbarrow" />
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't work today." text_de="Das geht heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! You can simply carry it." text_de="Danke dir! Du kannst sie einfach tragen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then I'll take it along later." text_de="Alles klar, dann nehme ich sie später mit." />
+</conversation>

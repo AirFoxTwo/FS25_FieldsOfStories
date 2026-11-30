@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Did you always want to work in an office?" text_de="Wolltest du schon immer im Amt arbeiten?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No. I came here for two years and then stayed for the files." text_de="Nein. Ich bin für zwei Jahre hergekommen und dann wegen der Akten geblieben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Just for the files?" text_de="Nur wegen der Akten?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must have had other plans." text_de="Du hattest bestimmt andere Pläne."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I had plans. Then I found a register from 1904 with three mistakes in it, and that was that." text_de="Ich hatte Pläne. Dann fand ich ein Verzeichnis von 1904 mit drei Fehlern darin, und damit war es entschieden." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't look at me like that. It's a reasonable way to spend a life." text_de="Schau mich nicht so an. Das ist eine vernünftige Art, ein Leben zu verbringen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I wasn't judging. I was trying to understand it." text_de="Ich habe nicht geurteilt. Ich habe versucht, es zu verstehen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Understanding it takes a while. Start with the register." text_de="Das Verstehen dauert. Fang mit dem Verzeichnis an." relationship="plus"/>
+</conversation>

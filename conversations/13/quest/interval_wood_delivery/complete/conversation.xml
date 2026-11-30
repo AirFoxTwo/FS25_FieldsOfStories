@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The two logs are taken away." text_de="Die zwei Stämme sind weggebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="So you took them over right away. Good." text_de="Dann hast du sie gleich übernommen. Gut." />
+  <entry id="3" previousId="2" speaker="player" text_en="It wasn't far." text_de="War ja nicht weit." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Still. Without you all of this would just sit here." text_de="Trotzdem. Ohne dich würde das hier alles liegen bleiben." />
+  <entry id="5" previousId="4" speaker="player" text_en="Don't exaggerate." text_de="Übertreib nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. It'd be lovely if you came by more often." text_de="Danke dir. Das wär fein, wenn du öfter mal vorbeikommst." relationship="plus" />
+</conversation>

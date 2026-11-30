@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The sprayer has to go to the workshop for repair." text_de="Die Spritze muss zur Werkstatt; die Reparatur steht an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to the sprayer, collect it, hitch it up and take it to the workshop for repair. Wash it afterwards, return it to my yard, then unhitch and park it in its place." text_de="Fahr zur Spritze, nimm sie mit und kupple sie an. Bring sie zur Werkstatt, lass sie reparieren, wasch sie danach und bring sie auf meinen Hof. Dort kuppelst du sie ab und parkst sie auf ihrem Platz." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the sprayer." text_de="Gut, die Spritze nehme ich mir vor." startQuest="paul_sprayer_repair_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the sprayer today." text_de="Heute schaffe ich die Spritze nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the sprayer is being handled." text_de="Gut. Dann ist die Spritze in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the sprayer will have to wait for now." text_de="Alles klar, dann bleibt die Spritze erst einmal offen." />
+</conversation>

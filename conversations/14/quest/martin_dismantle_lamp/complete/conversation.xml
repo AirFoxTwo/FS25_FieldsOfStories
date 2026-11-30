@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The old lamp is down. The pole is at the container." text_de="Die alte Laterne ist abgebaut. Das Gestänge liegt beim Container." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, thank you. Then the way is clear for the new one." text_de="Ah, danke dir. Dann ist der Weg frei für die neue." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was flickering badly, you could hardly see anything." text_de="Sie hat schon übel geflackert, man hat kaum noch was gesehen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I know. I'm glad it's taken care of now." text_de="Ich weiß. Ich bin froh, dass es jetzt erledigt ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's done." text_de="Dann ist es erledigt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Yes. Thank you for your help." text_de="Ja. Danke dir für deine Hilfe." relationship="plus" />
+</conversation>

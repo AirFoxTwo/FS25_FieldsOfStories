@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, here too? I just wanted to quickly grab a few things for home." text_de="Joe, auch hier? Ich wollte nur schnell ein paar Sachen für zu Hause holen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yeah, me too. How's it going for you?" text_de="Ja, ich auch. Wie läuft's bei dir?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, it's going. I'm currently thinking about the request regarding the school path lighting." text_de="Ach, es läuft. Ich denk gerade über die Anfrage wegen der Schulwegbeleuchtung nach."/>
+  <entry id="4" previousId="3" speaker="player" text_en="There was a request about that. Do you really need two more streetlights?" text_de="Da gab's doch eine Anfrage. Braucht ihr wirklich zwei Laternen mehr?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, exactly two. The path is quite dark at two points in the evening, and that has been reported multiple times." text_de="Ja, genau zwei. Der Weg ist an zwei Stellen abends ziemlich dunkel, das wurde mehrfach gemeldet." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="That sounds expensive. Can the community afford it?" text_de="Das klingt teuer. Kann die Gemeinde sich das leisten?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="It's feasible if we don't jeopardize the playground project. That's exactly what I'm weighing right now." text_de="Es geht, wenn wir das Spielplatzprojekt nicht gefährden. Genau das wäge ich gerade ab."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Maybe you could postpone the playground a bit?" text_de="Vielleicht könnt ihr ja den Spielplatz etwas später verschieben?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That would be an option, but the parents have been waiting a long time for the new playground. It's hard to decide." text_de="Das wäre eine Option, aber die Eltern warten schon lange auf den neuen Spielplatz. Schwer zu entscheiden." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Are there no other funding pots for something like this?" text_de="Gibt's keine anderen Fördertöpfe für sowas?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Possible, but then we would have to submit applications, and that takes time. The budget is fixed for this year." text_de="Möglich, aber dann müssten wir Anträge stellen und das dauert. Für dieses Jahr ist das Budget fest." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="The lighting is more important than a new playground, right?" text_de="Die Beleuchtung ist doch wichtiger als ein neuer Spielplatz, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Some see it that way, but both have their justification. I want to find a balanced solution." text_de="Das sehen manche so, aber beides hat seine Berechtigung. Ich will da eine ausgewogene Lösung." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="At least the path will be safer then." text_de="Wenigstens wird dann der Weg sicherer."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I hope so too. Safety for the kids is my top priority." text_de="Das hoffe ich auch. Sicherheit für die Kinder steht für mich an erster Stelle." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You seem absent-minded. Everything alright at the community?" text_de="Du wirkst abwesend. Alles klar bei der Gemeinde?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, all good. I'm just mentally stuck on something for the council meeting tonight." text_de="Ja, alles gut. Ich häng nur gedanklich an einer Sache für die Ratssitzung heute Abend."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What's on the agenda for tonight?" text_de="Was liegt denn heute Abend an?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Among other things, the lighting on the school path. I need to have a few figures ready." text_de="Unter anderem die Beleuchtung am Schulweg. Da muss ich ein paar Zahlen parat haben."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Do you have to prepare a lot?" text_de="Musst du da viel vorbereiten?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Just go through a few documents and keep an eye on the costs. Nothing more." text_de="Ein paar Unterlagen durchgehen und die Kosten im Blick behalten. Mehr nicht." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Will this be decided in the council today?" text_de="Wird das heute im Rat entschieden?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Maybe. I at least want to set a direction, then we'll see." text_de="Vielleicht. Ich will zumindest eine Richtung vorgeben, dann sehen wir weiter." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I'm curious what will come out of it." text_de="Ich bin gespannt, was rauskommt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Me too. You never know how the mood in the council is." text_de="Ich auch. Man weiß nie, wie die Stimmung im Rat ist." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Sounds like a tough decision." text_de="Klingt nach einer schwierigen Entscheidung."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Oh, that's part of the job. You can't please everyone." text_de="Ach, das gehört dazu. Man kann nicht allen gerecht werden." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Should I help you carry the groceries so you can leave earlier?" text_de="Soll ich dir helfen, den Einkauf zu tragen, damit du früher loskommst?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's nice of you, but I don't have much. Besides, I still need to think about what I need for tonight." text_de="Nett von dir, aber ich hab nicht viel. Außerdem muss ich noch kurz überlegen, was ich für heute Abend brauche." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="The usual. Is there anything new in town?" text_de="Das Übliche. Gibt's was Neues im Ort?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="New? There's always something. But the issue with the lighting on the footpath to school is currently on my mind." text_de="Neu? Es gibt immer was. Aber die Sache mit der Beleuchtung am Fußweg zur Schule beschäftigt mich gerade."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I thought the school route was already lit?" text_de="Ich dachte, der Schulweg ist schon beleuchtet?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Partially, yes. But two sections are dark when the days get shorter." text_de="Teilweise, ja. Aber zwei Abschnitte liegen im Dunkeln, wenn die Tage kürzer werden." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Is there resistance in the council?" text_de="Gibt's da Widerstand im Rat?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="There are differing opinions, as always. Let's see how the discussion goes." text_de="Es gibt unterschiedliche Meinungen, wie immer. Mal sehen, wie die Diskussion läuft."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Who is against it?" text_de="Wer ist denn dagegen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I don't want to name names here, but there are concerns about the costs." text_de="Namen will ich hier nicht nennen, aber es gibt Bedenken wegen der Kosten." relationship="minus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Are you worried that it will be rejected?" text_de="Hast du Sorge, dass das abgelehnt wird?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Not worried directly, but I need to present the arguments well." text_de="Sorge nicht direkt, aber ich muss die Argumente gut vortragen." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="Sometimes it's better to wait first." text_de="Manchmal ist es besser, erst mal abzuwarten."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Waiting doesn't help when the safety of the children is at stake." text_de="Abwarten hilft nicht, wenn die Sicherheit der Kinder auf dem Spiel steht." relationship="plus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="The children will be happy." text_de="Die Kinder werden sich freuen."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="That would be nice. But first, the funding has to be secured." text_de="Das wäre schön. Aber erst muss die Finanzierung stehen."/>
+  <entry id="44" previousId="43" speaker="player" text_en="How expensive will it roughly be?" text_de="Wie teuer wird das denn ungefähr?"/>
+  <entry id="45" previousId="44" speaker="npc" text_en="Two lanterns, installation, electricity connection - it adds up. But I want to give exact numbers tonight." text_de="Zwei Laternen, Montage, Stromanschluss - das summiert sich. Aber genaue Zahlen will ich da heute Abend nennen." relationship="plus"/>
+  <entry id="46" previousId="43" speaker="player" text_en="Couldn't the school contribute something?" text_de="Hätte da nicht die Schule was beisteuern können?"/>
+  <entry id="47" previousId="46" speaker="npc" text_en="The school doesn't have its own budget for this. It goes through the municipal budget." text_de="Die Schule hat kein eigenes Budget für sowas. Das läuft über den Gemeindehaushalt." relationship="plus"/>
+  <entry id="48" previousId="43" speaker="player" text_en="I hope it happens before winter." text_de="Ich hoffe, es klappt noch vor dem Winter."/>
+  <entry id="49" previousId="48" speaker="npc" text_en="That would be ideal. The dark season makes the path particularly dangerous in the mornings and evenings." text_de="Das wäre ideal. Die dunkle Jahreszeit macht den Weg morgens und abends besonders gefährlich." relationship="plus"/>
+</conversation>

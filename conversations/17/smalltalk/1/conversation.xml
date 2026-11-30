@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Good weather. Should keep the schedule on track." text_de="Gutes Wetter. Das hält den Zeitplan im Lot."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Exactly. Dry days mean we can actually get through the jobs." text_de="Genau. Trockene Tage bedeuten, dass wir die Aufträge wirklich schaffen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then the machines can keep rolling." text_de="Dann können die Maschinen durchlaufen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Until something throws the plan off again." text_de="Bis wieder irgendetwas den Plan durcheinanderbringt."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's farming. We deal with it and keep moving." text_de="Das ist Landwirtschaft. Wir regeln das und machen weiter." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I haven't got time to dwell on it. There's work to do." text_de="Ich habe keine Zeit, darüber zu grübeln. Es gibt viel zu tun." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll let you get on with it." text_de="Dann halte ich dich nicht länger auf."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Appreciated. That's the right attitude." text_de="Das schätze ich. Die richtige Einstellung." relationship="plus"/>
+</conversation>

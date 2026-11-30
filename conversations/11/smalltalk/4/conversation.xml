@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the strangest thing you've seen while working on other farms?" text_de="Was ist das Seltsamste, das du beim Arbeiten auf anderen Höfen gesehen hast?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every yard has one shed nobody opens. And every yard has a story about why." text_de="Jeder Hof hat eine Scheune, die keiner aufmacht. Und jeder Hof hat eine Geschichte, warum."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What's yours?" text_de="Und deine?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's bound to be nonsense." text_de="Das ist sicher alles Unsinn."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Mine's full of my brother's motorbike. He'll fix it. He's said that for years." text_de="Meine ist voll mit dem Motorrad von meinem Bruder. Er repariert es. Sagt er seit Jahren." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Nonsense or not, I'm not opening that door. I've seen what falls out." text_de="Unsinn oder nicht, ich mache die Tür nicht auf. Ich habe gesehen, was rausfällt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Wise. I'll keep my shed closed too." text_de="Klug. Ich lasse meine Scheune auch zu."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Wise move. Sheds are mostly promises with a roof." text_de="Gute Entscheidung. Scheunen sind meistens Versprechen mit Dach." relationship="plus"/>
+</conversation>

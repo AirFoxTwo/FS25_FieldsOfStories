@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out and about too? I'm currently putting up the election posters here." text_de="Na Joe, auch unterwegs? Ich häng hier gerade die Wahlplakate auf."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The election? It's coming faster than you think." text_de="Die Wahl? Die kommt ja schneller, als man denkt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, time flies. One has to be present early enough." text_de="Ja, die Zeit vergeht. Man muss früh genug präsent sein."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What are the most important topics this time?" text_de="Was sind denn die wichtigsten Themen diesmal?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Above all, the usual things: infrastructure, finances. And then there's direct marketing, which should help the farm shops." text_de="Vor allem die üblichen Dinge: Infrastruktur, Finanzen. Und dann noch die Direktvermarktung, die den Hofläden helfen soll."/>
+  <entry id="6" previousId="5" speaker="player" text_en="And direct marketing? What exactly do you have in mind?" text_de="Und die Direktvermarktung? Was genau schwebt dir da vor?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="A seal that marks only regional products with certain standards. This way, the shops could visibly demonstrate their quality." text_de="Ein Siegel, das nur regionale Produkte mit bestimmten Standards kennzeichnet. So könnten die Läden ihre Qualität sichtbar machen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="The farm shops have a tough time. The quality seal could really help them." text_de="Die Hofläden haben es nicht leicht. Das Gütesiegel könnte ihnen echt was bringen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I think so too. It would be good for the whole region if people see what is produced here." text_de="Das denke ich auch. Es wäre gut für die ganze Region, wenn die Leute sehen, was hier produziert wird." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Are there already concrete plans?" text_de="Gibt es da schon konkrete Pläne?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Not yet developed. I'm currently collecting the opinions of the operators, and then we'll see." text_de="Noch nicht ausgereift. Ich sammle gerade die Meinungen der Betreiber, dann sehen wir weiter." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I've heard you're planning to do something for the farm shops." text_de="Ich hab gehört, du willst was für die Hofläden machen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly, I'm thinking about a joint quality seal. The farm shops could benefit from it." text_de="Genau, ich denke über ein gemeinsames Gütesiegel nach. Die Hofläden könnten davon profitieren."/>
+  <entry id="14" previousId="13" speaker="player" text_en="A quality seal sounds good. But who checks it?" text_de="Ein Gütesiegel klingt gut. Aber wer prüft das denn?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That would have to be arranged through an independent body, maybe in cooperation with the district. But that's still open." text_de="Das müsste man über eine unabhängige Stelle regeln, vielleicht mit dem Landkreis zusammen. Aber das ist noch offen." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="I think the quality really needs to be right." text_de="Ich finde, die Qualität müsste dann auch wirklich stimmen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Right, without credible control, it won't do any good. I'm completely with you on that." text_de="Richtig, ohne glaubwürdige Kontrolle bringt das nichts. Da bin ich ganz bei dir." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Have you already spoken to the farm shops?" text_de="Hast du schon mit den Hofläden gesprochen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, most of them are behind it. But there are still a few reservations because of the bureaucracy." text_de="Ja, die meisten stehen dahinter. Es gibt aber noch ein paar Vorbehalte wegen der Bürokratie." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="Hopefully, the election campaign stays calm." text_de="Hoffentlich bleibt es ruhig im Wahlkampf."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I hope so too. A little disagreement is part of it, but it should remain fair." text_de="Ich hoffe auch. Ein bisschen Streit gehört dazu, aber es sollte fair bleiben."/>
+  <entry id="22" previousId="21" speaker="player" text_en="As long as you don't stress yourself too much." text_de="Solange du dich nicht zu sehr aufreibst."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Don't worry, I know how much I can handle. But thanks for asking." text_de="Keine Sorge, ich weiß, wie viel ich mir zumuten kann. Aber danke, dass du fragst." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="I think most are glad if you keep going." text_de="Ich denke, die meisten sind froh, wenn du weitermachst."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="It's good to know that you have support. I'm trying to keep everyone's interests in mind." text_de="Es ist gut zu wissen, dass man Unterstützung hat. Ich versuche, die Interessen aller im Blick zu behalten." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="What does the community say about the quality seal?" text_de="Was sagt denn die Gemeinde zu dem Gütesiegel?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Opinions are divided. Some think it's overdue, others fear additional regulations." text_de="Die Meinungen gehen auseinander. Manche finden es überfällig, andere fürchten zusätzliche Auflagen." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="You're quite busy. Is it going well?" text_de="Du bist ja fleißig. Läuft es gut?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It's going quite well. The posters are just part of it; one also has to be present on-site." text_de="Es läuft ganz gut. Die Plakate sind nur ein Teil davon, man muss auch vor Ort sein."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Have you received a lot of feedback already?" text_de="Hast du schon viele Rückmeldungen bekommen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Some, yes. Most are satisfied, but there are always wishes." text_de="Einige, ja. Die meisten sind zufrieden, aber es gibt immer Wünsche." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="A few from the community wish for a regional quality seal, right?" text_de="Ein paar aus der Gemeinde wünschen sich ein regionales Gütesiegel, oder?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That's true, the topic keeps coming up. I'm thinking about how to implement it concretely." text_de="Stimmt, das Thema kommt immer wieder. Ich überlege, wie man das konkret umsetzen könnte." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="You take this quite seriously." text_de="Du nimmst das ja ziemlich ernst."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I do. When you take on responsibility, you should do it right." text_de="Das bin ich. Wenn man Verantwortung übernimmt, sollte man es richtig machen." relationship="plus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="I thought you would do that later. But it's good to see you." text_de="Ich dachte, du machst das später. Aber gut, dass man dich sieht."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="One has to make use of the time when one has it. There's a lot to organize." text_de="Man muss die Zeit nutzen, wenn man sie hat. Es gibt viel zu organisieren."/>
+  <entry id="38" previousId="37" speaker="player" text_en="What's on the agenda right now?" text_de="Was liegt denn gerade an?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Right now the applications for the farm shops that want a quality seal. I'm checking that." text_de="Gerade die Anträge für die Hofläden, die ein Gütesiegel wollen. Ich prüfe das." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Isn't there something new with the farm shops?" text_de="Bei den Hofläden gibt es doch auch was Neues?"/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yes, the idea with the regional quality seal. I want to bring that into the next term." text_de="Ja, die Idee mit dem regionalen Gütesiegel. Ich will das in die nächste Amtszeit einbringen." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="I see you outside more often than in the office." text_de="Ich seh dich öfter draußen als im Büro."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="That's part of it. You have to get out to the people, otherwise you lose touch." text_de="Das gehört dazu. Man muss raus zu den Leuten, sonst verliert man den Bezug." relationship="plus"/>
+</conversation>

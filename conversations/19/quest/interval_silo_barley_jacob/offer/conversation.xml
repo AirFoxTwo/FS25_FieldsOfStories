@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's barley in my silo that needs delivering to the official unloading station. I sold part of the harvest to the grain dealer—about 15,000 litres. Could you take it there using the loan truck and semi-trailer?" text_de="In meinem Silo liegt Gerste, die zur offiziellen Annahmestelle muss. Einen Teil der Ernte habe ich an den Getreidehändler verkauft – rund 15.000 Liter. Könntest du sie mit dem Leih-LKW samt Sattelauflieger hinbringen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Will my time be taken into account?" text_de="Wird mein Zeitaufwand berücksichtigt?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="You have no share in the sale itself; I'll pay you for the time you put in." text_de="Am Verkauf selbst hast du keinen Anteil; für deinen Zeitaufwand bezahle ich dich." />
+  <entry id="4" previousId="3" speaker="player" text_en="All right, I can make room for that." text_de="In Ordnung, dafür kann ich mir Zeit nehmen." startQuest="interval_silo_barley_jacob" />
+  <entry id="5" previousId="3" speaker="player" text_en="That doesn't work right now, sorry." text_de="Das passt gerade nicht, entschuldige." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. I try not to put anyone under pressure." text_de="Danke dir. Ich möchte niemanden unter Druck setzen." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="I'm sorry to have to ask. Then I'll postpone it." text_de="Es tut mir leid, dass ich fragen muss. Dann schiebe ich es auf." />
+</conversation>

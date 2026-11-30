@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The part is handed in at the sale." text_de="Das Teil ist an der Verkaufsstelle abgegeben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already there?" text_de="Schon da?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Was a bit heavy for a small part." text_de="War ein bisschen schwer für ein Kleinteil." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I know, I know. I kept looking at it all the time." text_de="Ich weiß, ich weiß. Ich hab da ständig draufgeschaut." />
+  <entry id="5" previousId="4" speaker="player" text_en="Now it's off your list." text_de="Jetzt ist es von deiner Liste." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank God. Thanks for bringing it." text_de="Gott sei Dank. Danke fürs Bringen." relationship="plus" />
+</conversation>

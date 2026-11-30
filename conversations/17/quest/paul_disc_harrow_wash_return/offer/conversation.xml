@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The disc harrow still needs a wash." text_de="Die Scheibenegge muss noch gewaschen werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick it up, wash it, return it to my yard and unhitch it there." text_de="Hol sie ab, wasch sie und bring sie auf meinen Hof zurück. Dort kuppelst du sie ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the disc harrow." text_de="Gut, die Scheibenegge nehme ich mir vor." startQuest="paul_disc_harrow_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the disc harrow today." text_de="Heute schaffe ich die Scheibenegge nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the disc harrow is being handled." text_de="Gut. Dann ist die Scheibenegge in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the disc harrow will have to wait for now." text_de="Alles klar, dann bleibt die Scheibenegge erst einmal offen." />
+</conversation>

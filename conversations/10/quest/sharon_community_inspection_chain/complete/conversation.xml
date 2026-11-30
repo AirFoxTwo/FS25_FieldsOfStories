@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The documents are at the office, all of them complete." text_de="Die Unterlagen sind im Amt, alle vollständig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good that you call. I was able to prepare the inspection today because of it." text_de="Gut, dass du anrufst. Ich habe die Prüfung deshalb heute vorbereiten können." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It all fit, then." text_de="Hat ja alles gepasst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It fit better than that. I work with people who hand in half things, and that costs me days every time." text_de="Es hat mehr als gepasst. Ich arbeite mit Leuten, die halbe Sachen abgeben, und das kostet mich jedes Mal Tage." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's done now." text_de="Dann ist es jetzt ja erledigt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Done and confirmed. Thank you." text_de="Erledigt und bestätigt. Danke." relationship="plus" />
+</conversation>

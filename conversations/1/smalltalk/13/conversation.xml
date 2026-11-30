@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="How do the animals cope with this cold?" text_de="Wie kommen die Tiere mit der Kälte klar?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Better than I do. They've got each other and a thick coat. I've got a kettle and a bad back." text_de="Besser als ich. Die haben sich gegenseitig und ein dickes Fell. Ich habe einen Wasserkocher und einen kaputten Rücken."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Do you heat the stable?" text_de="Heizt du den Stall?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a lot of extra work." text_de="Das klingt nach einer Menge zusätzlicher Arbeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A bit of warmth in the calf pen, nothing more. Cold calves cost more than warm ones." text_de="Ein bisschen Wärme in der Kälberbox, mehr nicht. Kalte Kälber kosten mehr als warme." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't make a fuss. Farmers have wintered animals for a hundred years without a thermostat." text_de="Mach kein Theater daraus. Landwirte überwintern Tiere seit hundert Jahren ohne Thermostat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll leave the fussing to the kettle." text_de="Dann überlasse ich das Theater dem Wasserkocher."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. And if you pass the stable, look in on the small one." text_de="Gut. Und wenn du am Stall vorbeikommst, schau nach dem Kleinen." relationship="plus"/>
+</conversation>

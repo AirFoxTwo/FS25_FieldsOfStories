@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a slurry tank that needs taking to the workshop, but it's not empty yet." text_de="Ich habe ein Güllefass, das zur Werkstatt muss, aber es ist noch nicht leer." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's about twenty per cent full. Take it to one of my fields, spread what's left until the tank is empty, then bring it to the workshop." text_de="Es ist noch zu etwa zwanzig Prozent gefüllt. Fahr damit auf eines meiner Felder, bring die restliche Gülle aus, bis das Fass leer ist, und bring es danach zur Werkstatt." />
+  <entry id="3" previousId="2" speaker="player" text_en="So I spread the slurry on your field first, then take the empty tank in." text_de="Also bringe ich erst die Gülle auf deinem Feld aus und fahre das leere Fass danach hin." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. The tank is already there; you don't need to collect another vehicle." text_de="Genau. Das Fass steht schon bereit; du musst kein anderes Fahrzeug holen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take care of the spreading and leave the tank uncoupled at the workshop." text_de="Ich bringe die Gülle aus und stelle das Fass abgekoppelt bei der Werkstatt ab." startQuest="character18_slurry_tank_workshop" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today I don't have the time." text_de="Heute hab ich keine Zeit dafür." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Make sure it's empty before you take it in, and leave it uncoupled at the workshop." text_de="Danke. Achte darauf, dass es leer ist, bevor du es hinbringst, und stell es bei der Werkstatt abgekoppelt ab." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right. Then it stays in the yard." text_de="In Ordnung. Dann bleibt es im Hof stehen." />
+</conversation>

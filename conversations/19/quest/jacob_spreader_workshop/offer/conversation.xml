@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The fertiliser spreader throws unevenly, the spreading discs are worn." text_de="Der Düngerstreuer streut ungleichmäßig, die Streuscheiben sind ausgeschlagen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's at the yard. Take it to the workshop, have the discs repaired, wash it and put it back." text_de="Er steht am Hof. Bring ihn zur Werkstatt, lass die Scheiben reparieren, wasch ihn ab und stell ihn wieder hin." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you can't get away?" text_de="Und du kommst nicht weg?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="No. The animals keep me here. But it has to run again before the next spreading." text_de="Nein. Die Tiere halten mich hier. Vor dem nächsten Düngen muss er aber wieder laufen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the spreader to the workshop and wash it." text_de="Ich bring den Streuer in die Werkstatt und wasch ihn ab." startQuest="jacob_spreader_workshop" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't work." text_de="Heute passt es nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And unhitch it back at my yard, on its spot." text_de="Danke. Und kuppel ihn bei mir am Hof wieder ab, an seinen Platz." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right. Then I'll have to do it myself later." text_de="Gut. Dann muss ich es später selbst machen." />
+</conversation>

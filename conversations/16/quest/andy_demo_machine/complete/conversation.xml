@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The demo tractor is standing at Brian's farm." text_de="Der Vorführtraktor steht bei Brian am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That was quick. Is everything still on it?" text_de="Das ging schnell. Ist alles noch dran?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Everything on it, all in one piece." text_de="Alles dran, alles heil." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then Brian can get started with it." text_de="Dann kann Brian direkt loslegen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it fits." text_de="Dann passt's ja." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It fits. Great of you, really." text_de="Passt. Stark von dir, wirklich." relationship="plus" />
+</conversation>

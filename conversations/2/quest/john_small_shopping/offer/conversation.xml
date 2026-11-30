@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I ordered two pallets at the shop, because I reckoned I'd get them onto the trailer myself." text_de="Ich hab zwei Paletten im Laden bestellt, weil ich dachte, ich kriege sie selbst auf den Anhänger." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I can't. Would you fetch them and drive them over?" text_de="Kriege ich nicht. Würdest du sie holen und herfahren?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Did you even try?" text_de="Hast du es denn versucht?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Once. Then I sat down on the pallet and asked myself why I order this stuff at all." text_de="Einmal. Danach hab ich mich auf die Palette gesetzt und mich gefragt, warum ich das überhaupt bestelle." />
+  <entry id="5" previousId="4" speaker="player" text_en="Leave it. I'll get the two and bring them over." text_de="Lass es. Ich hol die zwei und bring sie dir." startQuest="john_small_shopping" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. You're the only one I ask for this." text_de="Danke. Du bist der Einzige, den ich dafür frage." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. Then I'll call the shop and say I'll leave it." text_de="Kein Ding. Dann ruf ich im Laden an und sag, ich lass es." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The four pallets are delivered, on time." text_de="Die vier Paletten sind abgeliefert, rechtzeitig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. On time, you say? Then the deadline is held." text_de="Keller. Rechtzeitig, sagen Sie? Dann ist der Termin gehalten." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was tight, but it worked." text_de="War knapp, aber es hat gepasst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Tight doesn't count. Arrived is arrived." text_de="Knapp zählt nicht. Angekommen ist angekommen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's fine." text_de="Dann ist ja gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. With you I know it works out." text_de="Danke. Bei Ihnen weiß ich, dass es klappt." relationship="plus" />
+</conversation>

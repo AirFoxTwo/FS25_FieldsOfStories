@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Nothing going on for you in winter either, I suppose." text_de="Im Winter ist bei dir ja auch nichts los."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Wrong. In winter I repair what held up over the season. That's half the fleet." text_de="Falsch. Im Winter repariere ich, was die Saison über gehalten hat. Das ist die halbe Flotte."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And your staff?" text_de="Und dein Personal?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="So you have more work in winter than in summer." text_de="Dann hast du also im Winter mehr Arbeit als im Sommer."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They stay, and they spanner. Anyone who isn't there in winter I don't need in summer." text_de="Sie bleiben, und sie schrauben. Wer im Winter nicht dabei ist, den brauche ich im Sommer nicht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Less, but the right work. A gearbox in winter costs time, in summer it costs a job." text_de="Weniger, aber die richtige. Ein Getriebe im Winter kostet nur Zeit, im Sommer kostet es einen Auftrag." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then winter is your workshop season." text_de="Dann ist der Winter deine Werkstattzeit."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. And anyone who shows up then has a machine in summer." text_de="Genau. Und wer dann auftaucht, hat im Sommer eine Maschine." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="All six pallets are delivered." text_de="Alle sechs Paletten sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. All six? That was proper work." text_de="Keller. Alle sechs? Das war ordentlich." />
+  <entry id="3" previousId="2" speaker="player" text_en="It went better than expected." text_de="Ging besser als gedacht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Don't say that too loudly, nobody would believe it." text_de="Sagen Sie das nicht zu laut, sonst glaubt es keiner." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the deadline is held." text_de="Dann ist der Termin ja gehalten." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Held. Thank you, that was important to me." text_de="Gehalten. Danke, das war wichtig für mich." relationship="plus" />
+</conversation>

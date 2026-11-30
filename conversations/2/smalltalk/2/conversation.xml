@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Grey and wet again. Not my favourite weather." text_de="Wieder grau und nass. Nicht gerade mein Lieblingswetter."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="At least I can help in the barn. Sitting around drives me up the wall." text_de="Wenigstens kann ich im Stall helfen. Rumstehen macht mich verrückt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then let's get the barn work done together." text_de="Dann erledigen wir die Stallarbeit zusammen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="On days like this I really feel how little I can still do." text_de="An solchen Tagen merke ich richtig, wie wenig ich noch schaffe."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's not true and you know it. The small things keep this place running." text_de="Das stimmt nicht, und das weißt du. Die kleinen Dinge halten den Betrieb am Laufen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd rather not talk about it right now." text_de="Darüber möchte ich jetzt lieber nicht reden." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Alright. Whenever you want to talk, I'm here." text_de="In Ordnung. Wenn du reden möchtest, bin ich da."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I know. That's what matters." text_de="Ich weiß. Das ist, was zählt." relationship="plus"/>
+</conversation>

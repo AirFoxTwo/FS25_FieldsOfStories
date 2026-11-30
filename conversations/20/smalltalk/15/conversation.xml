@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you get any sleep during the first cut?" text_de="Schläfst du beim ersten Schnitt überhaupt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Enough. The strawberries don't wait and neither do the customers." text_de="Genug. Die Erdbeeren warten nicht und die Kunden auch nicht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Strawberries sound like the better job." text_de="Erdbeeren klingen nach der schöneren Arbeit."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should just do the stall and skip the hay." text_de="Du solltest nur den Stand machen und das Heu weglassen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The hay pays for the stall. Not the other way round, sadly." text_de="Das Heu bezahlt den Stand. Leider nicht umgekehrt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Skip the hay and there's nothing to sell in the cold months." text_de="Ohne Heu gibt es in den kalten Monaten nichts zu verkaufen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll take a punnet off your hands." text_de="Ich nehme dir ein Schälchen ab."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Only if you promise to eat them before they go soft." text_de="Nur wenn du versprichst, sie zu essen, bevor sie weich werden." relationship="plus"/>
+</conversation>

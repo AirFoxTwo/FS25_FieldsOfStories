@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What worries you most in your business?" text_de="Was macht dir am meisten Kopfzerbrechen im Betrieb?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Costs. Fuel, parts, wages. And the rates I can charge rise slower." text_de="Die Kosten. Sprit, Teile, Löhne. Und die Sätze, die ich dafür nehmen kann, steigen langsamer."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then you have to raise your prices." text_de="Dann musst du die Preise erhöhen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's true of everyone working with machines." text_de="Das geht doch jedem so, der mit Maschinen arbeitet."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Raise them, yes. With a reason, not just a number. The customers do the sums, and they should be able to." text_de="Erhöhen, ja. Mit Begründung, nicht mit einer Zahl. Die Kunden rechnen nach, und sie sollen nachrechnen können." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I can't just raise them. Everyone here knows everyone, and everyone knows my rates." text_de="Erhöhen kann ich nicht einfach. Hier kennt jeder jeden, und jeder kennt meine Sätze." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then run the numbers for me." text_de="Dann rechne mir das mal vor."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Sit down with a pen. Afterwards we won't argue about the price." text_de="Setz dich mit einem Stift hin. Danach diskutieren wir nicht mehr über den Preis." relationship="plus"/>
+</conversation>

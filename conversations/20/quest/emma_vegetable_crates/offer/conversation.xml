@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My vegetable crates have to get out." text_de="Meine Gemüsekisten müssen raus." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three crates are standing at my farm and have to go to the selling point. Fresh goods, they shouldn't sit around." text_de="Drei Kisten stehen bei mir am Hof und müssen zur Verkaufsstelle. Frische Ware, die soll nicht rumstehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take the crates over." text_de="Ich bring die Kisten rüber." startQuest="emma_vegetable_crates" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't right now, sorry." text_de="Ich schaff das gerade nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Drive gently, I don't want anything squashed." text_de="Danke dir! Fahr sanft, ich will nichts zerquetscht haben." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's all right, then I'll take them myself later." text_de="Schon gut, dann bringe ich sie später selbst weg." />
+</conversation>

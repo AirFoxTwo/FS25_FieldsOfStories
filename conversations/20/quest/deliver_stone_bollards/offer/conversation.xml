@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two heavy stone bollards have to go to the selling point." text_de="Zwei schwere Steinpoller müssen zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They're standing at my farm." text_de="Die stehen bei mir am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll lift them with a crane and take them over." text_de="Ich heb sie mit dem Kran und bring sie rüber." startQuest="deliver_stone_bollards" />
+  <entry id="4" previousId="2" speaker="player" text_en="That's too much for me today." text_de="Das ist mir heute zu viel." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Don't try to carry them, use a crane or forklift." text_de="Danke dir! Versuch nicht, sie zu tragen, nimm einen Kran oder Gabelstapler." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand, then they stay standing." text_de="Verstehe, dann bleiben sie stehen." />
+</conversation>

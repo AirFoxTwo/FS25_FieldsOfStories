@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out and about too? I'm currently stuck in thought about the new protein premium from the mill." text_de="Na Joe, auch unterwegs? Ich häng gerade gedanklich bei der neuen Proteinprämie der Mühle fest."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Over 14 percent is quite a number." text_de="Über 14 Prozent ist schon eine Hausnummer."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="That's right. Some operations have remained consistently above that in recent years." text_de="Das ist es. Einige Betriebe haben in den letzten Jahren aber stabil drüber gelegen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you think the mill will reliably pay that?" text_de="Meinst du, die Mühle zahlt das auch zuverlässig?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="The mill has become very transparent in this regard. It's contractually defined, so there's little room for negotiation." text_de="Die Mühle ist da inzwischen sehr transparent. Vertraglich festgehalten, da gibt's wenig Spielraum." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I'm considering whether to record my wheat separately." text_de="Ich überleg, ob ich meinen Weizen getrennt erfasse."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="With the current numbers, that could definitely pay off. But you have to document it properly." text_de="Bei den aktuellen Zahlen kann sich das durchaus rechnen. Musst du aber sauber dokumentieren." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Which operation is definitely above that?" text_de="Welcher Betrieb liegt denn sicher drüber?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I'll keep that to myself. Numbers are a matter of trust." text_de="Da halte ich mich bedeckt. Zahlen sind Vertrauenssache." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Which variety can definitely achieve that?" text_de="Welche Sorte schafft das denn überhaupt sicher?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It depends on the variety. E-wheat tends to reach 14 percent more than A-wheat." text_de="Kommt auf die Sorte an. E-Weizen bringt eher die 14 Prozent als A-Weizen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I tried a new variety this year." text_de="Ich hab dieses Jahr eine neue Sorte probiert."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="A new variety means waiting for a bit. The test will show if it's any good." text_de="Neue Sorte heißt erst mal abwarten. Die Probe zeigt, ob's was taugt." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Do you think the premium is worth it at all?" text_de="Was meinst du, lohnt sich die Prämie überhaupt?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="If you exceed 14, that's quickly a few more euros per ton. But that only works with proper separation." text_de="Wenn du über 14 kommst, sind das schnell ein paar Euro mehr pro Tonne. Reicht aber nur bei sauberer Trennung." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="A-wheat with 14 percent would be unusual, right?" text_de="A-Weizen mit 14 Prozent wäre ungewöhnlich, oder?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that would be quite rare. E-wheat is the safe bet." text_de="Ja, das wäre eher selten. E-Weizen ist die sichere Bank." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I have no idea what my wheat will yield this year." text_de="Ich hab noch keine Ahnung, was mein Weizen dieses Jahr bringt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Then it's time for some samples. Without numbers, you can't plan for a premium." text_de="Dann wird's Zeit für Proben. Ohne Zahlen kannst du keine Prämie einplanen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Yes, I wanted to take samples next week." text_de="Ja, ich wollte nächste Woche Proben ziehen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Good, then you'll know more soon. I'm curious about the results." text_de="Gut, dann weißt du bald mehr. Ich bin auf die Ergebnisse gespannt." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="The effort seems almost too much for me." text_de="Mir ist der Aufwand fast zu groß."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I can understand that, but without separate recording, you might be missing out on real money." text_de="Kann ich verstehen, aber ohne getrennte Erfassung verschenkst du im Zweifel bares Geld." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Can you recommend a sampler to me?" text_de="Kannst du mir einen Probenehmer empfehlen?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I work with a few labs. If you want, I can give you their contacts." text_de="Ich arbeite mit ein paar Laboren zusammen. Wenn du willst, kann ich dir Kontakte geben." relationship="plus"/>
+</conversation>

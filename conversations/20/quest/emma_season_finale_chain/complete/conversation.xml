@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="All seven pallets are delivered." text_de="Alle sieben Paletten sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All seven? Then the year really is finished." text_de="Alle sieben? Dann ist das Jahr wirklich abgeschlossen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing is left standing in your yard." text_de="Nichts steht mehr in deinem Hof." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And that feels wonderful." text_de="Und das fühlt sich wunderbar an." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was a long stretch of work." text_de="War ein langes Stück Arbeit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you for the final push!" text_de="Danke für den letzten Schub!" relationship="plus" />
+</conversation>

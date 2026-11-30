@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Done. I only kept going the last stretch because you were talking next to me." text_de="Fertig. Die letzten Meter hab ich nur durchgehalten, weil du neben mir geredet hast." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I talked so you wouldn't start counting." text_de="Geredet hab ich, damit du nicht nachrechnest." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You were doing maths the whole time?" text_de="Du hast die ganze Zeit gerechnet?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Of course. When I run I calculate everything — metres left, headwind, and whether I've earned another biscuit." text_de="Natürlich. Beim Laufen rechne ich alles — verbleibende Meter, Gegenwind und ob ich mir noch einen Keks verdient habe." />
+  <entry id="5" previousId="4" speaker="player" text_en="And? Have you?" text_de="Und? Hast du?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="With interest. The next one's on you." text_de="Mit Zinsen. Der nächste geht auf dich." relationship="plus" />
+</conversation>

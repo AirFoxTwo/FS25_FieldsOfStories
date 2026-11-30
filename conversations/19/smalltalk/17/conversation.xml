@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you count your bales before winter?" text_de="Zählst du deine Ballen vor dem Winter?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Twice. Once in the barn and once in my head." text_de="Zweimal. Einmal im Stall und einmal im Kopf."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And if the number is short?" text_de="Und wenn die Zahl nicht reicht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Counting twice seems like a wasted evening." text_de="Zweimal zählen wirkt wie ein verlorener Abend."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="You can buy in, but the good stuff is gone by then." text_de="Du kannst zukaufen, aber das Gute ist dann weg." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A wasted evening beats a hungry herd." text_de="Ein verlorener Abend ist besser als eine hungrige Herde." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So the barn is your real harvest." text_de="Der Stall ist also deine eigentliche Ernte."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It's the only harvest I can still touch in the cold." text_de="Es ist die einzige Ernte, die ich in der Kälte noch anfassen kann." relationship="plus"/>
+</conversation>

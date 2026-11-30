@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the busiest time in the office?" text_de="Wann ist im Amt am meisten los?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The end of the year. Budgets, reports, and every request that was too complicated for summer." text_de="Zum Jahresende. Haushalte, Berichte, und jede Anfrage, die für den Sommer zu kompliziert war."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the pile gets taller." text_de="Der Stapel wird also höher."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must be glad when it's done." text_de="Du bist bestimmt froh, wenn es geschafft ist."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The pile gets taller, then one day it's a shelf, and then it's a closed file. That's the good part." text_de="Der Stapel wird höher, dann ist er irgendwann ein Regal, und dann ist er eine geschlossene Akte. Das ist das Schöne daran." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Glad is a strong word. Relieved, briefly, and then the next year starts." text_de="Froh ist ein großes Wort. Erleichtert, kurz, und dann beginnt das nächste Jahr." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring my things early and stay out of the pile." text_de="Dann bringe ich meine Sachen früh und bleibe außerhalb des Stapels."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You'll be in the pile anyway. Everyone is. But early is better." text_de="Du landest sowieso im Stapel. Jeder landet dort. Aber früh ist besser." relationship="plus"/>
+</conversation>

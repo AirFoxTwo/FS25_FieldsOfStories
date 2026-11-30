@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In summer you only see your customers with worried faces." text_de="Im Sommer siehst du deine Kunden nur noch mit Sorgenfalten."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="And with a part in their hand that they need before the evening. Then every hour counts." text_de="Und mit einem Teil in der Hand, das sie noch vor dem Abend brauchen. Dann zählt jede Stunde."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you drive the parts out yourself." text_de="Dann fährst du die Teile selbst raus."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And when you can't manage it?" text_de="Und wenn du es nicht schaffst?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="When it gets tight, yes. A part in the car beats a part on the shelf." text_de="Wenn es eng wird, ja. Ein Teil im Auto ist besser als ein Teil im Regal." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then I say so right away. I promise nothing I don't have in my hand." text_de="Dann sage ich es sofort. Ich verspreche nichts, was ich nicht in der Hand habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll get in touch when it catches fire." text_de="Dann melde ich mich, wenn es brennt."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Get in touch before it does. Then I still have it on the shelf." text_de="Melde dich, bevor es brennt. Dann habe ich es noch im Regal." relationship="plus"/>
+</conversation>

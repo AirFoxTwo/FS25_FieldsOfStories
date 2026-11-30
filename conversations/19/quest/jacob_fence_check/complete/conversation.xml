@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I walked the fence. Everything is in order, nothing loose." text_de="Ich bin den Zaun abgelaufen. Ist alles in Ordnung, nichts locker." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Really? The last bit as well?" text_de="Wirklich? Auch das letzte Stück?" />
+  <entry id="3" previousId="2" speaker="player" text_en="That bit too. All solid." text_de="Auch das. Alles fest." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You checking it and calling straight away helped me more than you'd think." text_de="Dass du geprüft hast und gleich angerufen hast, hat mir mehr geholfen, als du denkst." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was done quickly." text_de="War ja schnell gemacht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I can leave it alone for now. Thank you, I owe you one." text_de="Dann kann ich das erst mal ruhen lassen. Danke, ich hab was gut bei dir." relationship="plus" />
+</conversation>

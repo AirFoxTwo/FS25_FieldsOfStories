@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Näytä suhteelliset karttakohteet"/>
+            <text name="input_IAMapNodeFocus" text="Kohdista seuraavaan kohteeseen"/>
+            <text name="input_IAMapNodeFocusBack" text="Kohdista edelliseen kohteeseen"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Kohdista seuraavaan i3d-merkinnän sisältävään kohteeseen"/>
             <text name="gui_dialog_title" text="Keskustelu henkilön kanssa"/>
             <text name="gui_dialog_answerlabel" text="Sinä:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Peruuta"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Keskustelu / Puhelin"/>
+            <text name="input_IAStartConversation" text="Puhu / Avaa puhelin"/>
             <text name="input_IAUsePhone" text="Käytä puhelinta"/>
             <text name="gui_hud_start_conversation" text="Aloita keskustelu"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Äänipaketti"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Naapuri, Viljelijä)"/>
             <text name="fos_char_homebase_desc_21" text="Brian Winterin koti."/>
             <text name="gui_phone_message" text="Saapuva puhelu"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Vastaa"/>
             <text name="gui_phone_decline" text="Hylkää"/>
             <text name="gui_phone_close" text="Sulje"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Tapaamiset ja keskustelut"/>
             <text name="gui_help_conversations_body" text="Naapurit ovat hajallaan kartalla eläen elämäänsä. Heidän tapaamisensa ja heidän kanssaan puhuminen on realististen käytösmallien ohella modin keskeinen osa.&#10;&#10;Näin aloitat keskustelun:&#10;1. Kävele hahmon luo jalan. Kun olet tarpeeksi lähellä (noin 5 metriä), voit suorittaa toiminnon «Aloita keskustelu».&#10;2. Paina Shift+R aloittaaksesi keskustelun.&#10;3. Kuuntele keskustelua tai lue tekstitykset.&#10;4. Kun useita vastauksia ilmestyy, valitse repliikki, jonka haluat sanoa. Valintasi muokkaa keskustelua ja suhteesi muuttumista.&#10;5. Tulevaisuudessa voit keskustella sekä small talkista että todellisista toimista (esim. koneiden lainaamisesta).&#10;&#10;Ihmisten löytäminen: hahmot ilmestyvät ympäri karttaa. Ajoneuvossa oleva viljelijä on yleensä vaikea tavoittaa, mutta jos lähestyt jalan noin 20 metrin päähän, hän pysähtyy, sammuttaa koneen ja astuu ulos hetken kuluttua, jotta voit puhua hänelle.&#10;&#10;Äänitetyt keskustelut toistetaan, kun äänipaketti on asennettu; muuten voit vain lukea tekstin."/>
             <text name="gui_help_controls_title" text="Ohjaimet"/>
-            <text name="gui_help_controls_body" text="Shift+R: Aloita keskustelu lähellä olevan henkilön kanssa. Jos kukaan ei ole lähellä, puhelin avautuu sen sijaan.&#10;Shift+F3: Avaa Fields of Stories -tarina- ja asetusvalikko.&#10;&#10;Rakennusvalikossa (sijoittaessasi Fields of Stories -merkkiä):&#10;Shift+Q: Vaihda paikan kokoa.&#10;Shift+Delete: Poista kaikki valitun tyypin paikat."/>
+            <text name="gui_help_controls_body" text="Shift+R: Aloita keskustelu lähellä olevan henkilön kanssa. Jos kukaan ei ole lähellä, puhelin avautuu sen sijaan.&#10;SHIFT+F3 avaa puhelimen (Puhelin-, Social-, Asetukset- ja Setup-sovellukset).&#10;&#10;Rakennusvalikossa (sijoittaessasi Fields of Stories -merkkiä):&#10;Shift+Q: Vaihda paikan kokoa.&#10;Shift+Delete: Poista kaikki valitun tyypin paikat."/>
             <text name="gui_help_relationships_title" text="Suhteet"/>
             <text name="gui_help_relationships_body" text="Jokainen naapuri muistaa, mitä he tuntevat sinua kohtaan. Hyvät kohtaamiset rakentavat luottamusta ajan myötä; huonot maksavat sinulle.&#10;&#10;Miten se toimii:&#10;- Jokaisella hahmolla on suhteen taso (alkaa 1:stä) ja pisteitä, jotka täyttyvät kohti seuraavaa tasoa.&#10;- Ystävällinen keskustelu antaa pisteitä (ja pienen vastaavan rahapalkkion).&#10;- Kun pistepalkki on täynnä, suhteen taso nousee ja pisteet nollautuvat seuraavaa tasoa varten. Korkeammat tasot vaativat enemmän pisteitä, mutta antavat myös suurempia bonuksia tason saavuttaessa.&#10;- Törkeät tai väheksyvät vastaukset voivat maksaa pisteitä. Joskus jopa näennäisesti ystävällinen vastaus voi laukaista kielteisen tunteen ja huonontaa suhdettasi. Pisteet eivät koskaan laske alle nollan eivätkä koskaan alenna jo saavutettua tasoa.&#10;&#10;Peltosopimuksetkin lasketaan: suoritettu sopimus parantaa suhdettasi kyseiseen viljelijään, kun taas epäonnistuminen, peruuttaminen tai vanhentuminen alentaa sitä saman verran.&#10;&#10;Keskustelun lopussa ilmestyy viestejä kuten «Suhde parantunut» tai «Suhteen taso noussut»."/>
             <text name="gui_help_story_title" text="Tarina-välilehti"/>
             <text name="gui_help_story_body" text="Tarina-välilehti antaa nopean yleiskatsauksen jokaisesta hahmosta ja suhteestasi heihin. Avaa valikko Shift+F3:lla ja valitse Tarina-välilehti.&#10;&#10;Vasemmalla on vieritettävä luettelo kaikista naapureista – napsauta nimeä valitaksesi sen. Oikealla näet valitun hahmon muotokuvan, nykyisen suhteesi (kuten Tuttu, Ystävä tai Perhe), suhteen tason ja edistymispalkin, joka näyttää kuinka monta suhdepistettä olet ansainnut kohti seuraavaa tasoa.&#10;&#10;Käytä sitä nähdäksesi yhdellä silmäyksellä, kenet tunnet jo hyvin ja ketä sinun pitäisi käydä tapaamassa useammin. Katso Suhteet-aihe siitä, miten pisteet ja tasot ansaitaan ja menetetään."/>
-            <text name="gui_help_contracts_title" text="Peltosopimukset ja puhelut"/>
+                        <text name="gui_help_quests_title" text="Tehtävät"/>
+            <text name="gui_help_quests_body" text="Tehtävät ovat naapureiden ja muiden hahmojen antamia henkilökohtaisia tehtäviä. Tarjoukset saapuvat puhelimitse, kun niitä on saatavilla; jotkin tehtävät voivat alkaa myös keskustelun aikana. Hyväksy tai hylkää tehtävä keskustelussa. Tarjouksiin vaikuttavat hahmo, suhteenne ja tehtävän ehdot, joten kaikki tehtävät eivät ole aina saatavilla.&#10;&#10;Hyväksymisen jälkeen löydät tehtävän pelin sopimus-/tehtäväluettelosta. Seuraa nykyistä tavoitetta ja edistymistä luettelosta ja HUDista. Vaiheisiin voi kuulua peltotöitä, toimituksia, tapaamisia tai lainatun kaluston käyttöä/palautusta; tarkat vaatimukset näkyvät tavoitteessa. Joissakin tehtävissä on aikaraja.&#10;&#10;Tehtävän suorittamisesta saat ilmoitetut palkinnot, kuten rahaa, suhdepisteitä, esineitä tai ajoneuvoja. Tehtävän peruuttaminen sopimusluettelosta tai määräajan ylittäminen voi epäonnistuttaa tehtävän ja heikentää suhdettasi sen antajaan. Lainattu tai varattu kalusto palautetaan tai vapautetaan."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 avaa puhelimen (Puhelin-, Social-, Asetukset- ja Setup-sovellukset). Alla olevat vanhemmat ohjeet valikon avaamisesta tarkoittavat perinteistä valikkoa: avaa se valitsemalla Asetukset &gt; Avaa vanha valikko. Social näyttää naapureiden tiedot, suhteet ja päiväohjelmat; Setup avaa rakennusvalikon."/>
+            <text name="gui_help_call_limits_note" text="Voit asettaa puhelimen asetuksissa tai pelin asetuksissa erilliset päivittäiset rajat peltotyöpuheluille ja tehtävätarjouksille."/>
+<text name="gui_help_contracts_title" text="Peltosopimukset ja puhelut"/>
             <text name="gui_help_contracts_body" text="Viljelijöillä on toisinaan enemmän peltotyötä kuin he ehtivät tehdä, ja he soittavat sinulle apua pyytääkseen. Nämä tarjoukset ovat oikeita, maksettuja töitä heidän pelloillaan. He voivat antaa sinulle kokonaisen sarjan peltoja suoritettavaksi.&#10;&#10;Puhelu:&#10;1. Viljelijä voi soittaa sinulle päivän aikana (suunnilleen klo 08:00 ja 15:00 välillä). Kuulet soittoäänen ja näet puheluilmoituksen.&#10;2. Avaa puhelin ja paina Vastaa kuullaksesi tarjouksen, tai Hylkää / Esc hylätäksesi sen.&#10;3. Sama viljelijä voi yrittää myöhemmin uudelleen. Sopimuspuheluille on päiväkohtainen raja (säädettävissä peliasetuksista). Jos et vastaa lainkaan, sinulle soitetaan yhteensä kolme uutta yritystä.&#10;&#10;Työn valitseminen: puhelinkeskustelussa voit yleensä hyväksyä koko peltoalan tai vain ensimmäisen puoliskon, ja voit valita, käytätkö omaa kalustoasi vai lainaat naapurin koneita. Tämä edellyttää, että viljelijä voi luopua koneistaan. Voit tietysti myös yksinkertaisesti hylätä pyynnön.&#10;&#10;Ilman lainaamista: suoritat sopimuksen omilla koneillasi. Työ maksetaan hehtaarilta ja on valmis heti, kun pelto saavuttaa vaaditun tilan. Pelto tarkistetaan mittauspisteillä, ja valmistumiskynnys on säädettävissä peliasetuksista.&#10;&#10;Nämä sopimukset pyydetään aina puhelimitse ja ne näkyvät tavallisessa tehtävävalikossa vasta hyväksymisen jälkeen.&#10;&#10;Palkkio ja maine: suoritettu sopimus maksaa sinulle ja parantaa suhdettasi viljelijään. Epäonnistuminen, peruuttaminen tai vanhentuminen tekee päinvastoin."/>
             <text name="gui_help_contracts_body2" text="Lainaamalla: naapuri lainaa sinulle tarkalleen tarvittavat työkoneet (painoja ja traktoria ei kuitenkaan lainata). Tarvittaessa lainatut koneet alkavat jo täytettyinä siemenellä, ruiskutusaineella, lannoitteella, lannalla tai lietteellä, jota voi täydentää naapurin tilalla tarpeen mukaan.&#10;Lainaaminen tarkoittaa hieman pienempää palkkaa kuin oman kaluston käyttö. Tärkeää: lainatulla kalustolla varustettu sopimus pysyy 99 prosentissa, kunnes ajat jokaisen lainatun koneen takaisin naapurin tilalle ja irrotat sen siellä. Vasta sitten sopimus katsotaan suoritetuksi.&#10;&#10;Jos lainaat kaluston, löydät kartalta merkin, joka näyttää mistä koneet voi noutaa. Siellä voit täydentää kulutusaineet (esim. liete, siemen tai rikkakasvihävite) ja sopimuksen lopussa pysäköidä koneet uudelleen."/>
             <text name="gui_help_contracts_body3" text="Sadonkorjuu- ja toimitussopimukset&#10;&#10;Jotkin peltotyösopimukset edellyttävät myös sadon toimittamista:&#10;&#10;Sadon toimitus: korjaa sato (esim. maissi, vehnä, rapsi) ja toimita vilja viljelijän siiloon. Peli seuraa, mitä leikkuupuimurisi kerää, ja vertaa sitä siihen, mitä toimitat. Sinun on toimitettava vähintään 99 % korjaamastasi.&#10;&#10;Ruohon niiton toimitus: niitä ruoho ja toimita se (paaleina tai irtotavarana) viljelijän siiloon.&#10;&#10;Nouto ja toimitus: korjaa tai niitä sato ja tuo se viljelijän siiloon, joka on merkitty karttaan punaisella ympyrällä. Siilo on väliaikaisesti käytettävissäsi sopimuksen ajan – purkaminen muualle (esim. sadon myyminen) ei lasketa.&#10;&#10;Kulutusainetyöt (kalkki, lannoite, liete, ruiskutus, siemen, lanta): viljelijän siilo on täytetty tarvittavalla kulutusaineella, jotta voit täydentää työkoneesi siellä sen ostamisen sijaan.&#10;&#10;Jos useat toimitussopimukset jakavat saman siilon ja sadon tyypin, toimitukset jaetaan suhteellisesti niiden kesken.&#10;&#10;Tehtävälista: tehtävän tiedot näyttävät Peltotyön, Toimituksen ja (jos lainasit koneita) Kaluston palautuksen erillisinä tehtävinä nykyisen toimituksen edistymisen kanssa.&#10;&#10;Pakota valmiiksi: «Pakota valmiiksi» -painike sopimusvalikossa päättää lähes valmiin sopimuksen (yli 70 %).&#10;&#10;Edistymisen näyttö:&#10;0-80 % kattaa peltotyön, 80-99 % tarkoittaa, että peltotyö on tehty mutta toimitus on vielä odottamassa. 100 %:ssa molemmat ovat valmiita – nouda sopimus tehtävävalikosta saadaksesi maksusi.&#10;&#10;Lisätoimitusbonus:&#10;viljelijä odottaa koko sadon toimittamista – älä pidä mitään itselläsi. Voit jatkaa toimittamista sen jälkeen, kun sopimus on saavuttanut 100 %. Kun noudat sen, kaikki ylijäämä siilon valmistumishetken määrän yli tuottaa +50 suhdebonuksen."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Keskustelut voivat olla täysin äänitettyjä. Puhuttu ääni tulee erillisenä äänipakettina, jotta modi itse pysyy pienenä.&#10;&#10;Äänipaketin asentaminen: lataa äänipaketti (katso tarkka latauspaikka modin GitHub-sivulta: AirFoxTwo/FS25_FieldsOfStories) ja pura se siten, että sen «conversations»-kansio on modin modSettings-kansiossa (modSettings/FS25_FIELDS_OF_STORIES). Jos paketti puuttuu tai on vanhentunut, näkyviin tulee varoitusvalintaikkuna, jossa on painikkeet «Tarkista uudelleen» ja «Ohita». Voit jatkaa pelaamista ilman sitä; keskustelut näyttävät silloin yhä tekstitykset, vain ilman puhuttua ääntä.&#10;&#10;Kielet: modi on kokonaan käännetty englanniksi ja saksaksi. Näytettävä teksti seuraa automaattisesti pelisi kieltä. Äänipaketit tulevat vastaavina englannin- ja saksankielisinä versioina, ja modi toistaa asennettua pakettia vastaavan äänen, muutoin pelin kielen mukaan.&#10;&#10;Keskustelujen luonti (edistynyt): jokaisella hahmolla on omat keskustelutekstinsä kanssasi. Yhteensä tämä on yli 10 000 kirjoitettua ja äänitettyä keskusteluosaa. Jokainen keskustelu on tarkistettu manuaalisesti (ainakin uskottavuuden osalta). Sanamuoto- tai kielioppivirheitä ei kuitenkaan voida sulkea pois.&#10;&#10;Äänen luonti (edistynyt): jokaisella hahmolla on oma äänensä, joka on luotu tekstistä puheeksi -äänisuunnittelusta. Nämä äänet tallennetaan sitten kaikkiin keskusteluteksteihin äänen kloonauksella paikallisella NVIDIA RTX 5080:lla. Suunnitelmana on parantaa laatua lisäoptimoinnilla tai jopa oikeilla ääninäyttelijöillä, mikä kuitenkin vaatii huomattavaa panostusta."/>
             <text name="gui_help_support_title" text="Tuki ja palaute"/>
             <text name="gui_help_support_body" text="Löysitkö bugin tai onko sinulla idea modin parantamiseksi? Palautteesi on erittäin tervetullutta.&#10;&#10;Palaute, bugiraportit ja ominaisuuspyynnöt lähetetään parhaiten modin GitHub-sivun kautta: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Ongelmasta raportoidessa auttaa paljon, jos mukaan liittää:&#10;- lyhyen kuvauksen siitä, mitä tapahtui ja mitä odotit,&#10;- vaiheet sen toistamiseksi,&#10;- kartan, jolla pelaat,&#10;- lokitiedostosi, jos voit liittää sen.&#10;&#10;Selkeät, yksityiskohtaiset raportit nopeuttavat korjauksia valtavasti. Kiitos, että autat parantamaan Fields of Storiesia."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive-ajot"/>
+            <text name="gui_help_autodrive_body" text="Valinnainen: AutoDrive-modin kanssa naapurit ajavat ajoneuvoillaan AutoDrive-verkkoa pitkin toimintojensa välillä sen sijaan, että he vain ilmestyisivät seuraavaan paikkaan.&#10;&#10;Vaatimukset:&#10;- AutoDrive-modi on asennettu ja käytössä.&#10;- Kartalla on vähintään 100 reittipisteen AutoDrive-verkko, joka yhdistää naapurien kotitukikohdat paikkoihin, joissa he käyvät (korjaamo, kauppa, pellot, ...). Luo oma verkko tai lataa AutoDrivessa valmis reittipaketti.&#10;- Asetus 'AutoDrive-ajoja samanaikaisesti enintään' ei ole tilassa 'Pois käytöstä' (oletus). Löydät sen puhelimen Asetukset-sovelluksesta ja pelin asetuksista.&#10;&#10;Tallennuksen latauksen jälkeen 'FoS:'-ilmoitus kertoo, löytyikö AutoDrive ja verkko.&#10;&#10;Näin se toimii:&#10;- Kun naapurin toiminta päättyy ja seuraava tapahtuu muualla, naapuri ajaa sinne AutoDrivella.&#10;- Jos seuraava toiminta vaatii eri koneen tai työkoneen, naapuri ajaa ensin kotiin, vaihtaa kaluston kotitukikohdassa ja ajaa sitten uuteen paikkaan.&#10;- 'AutoDrive-ajoja samanaikaisesti enintään' rajoittaa, kuinka monta naapuria on tiellä yhtä aikaa. Suuremmat arvot tuntuvat eläväisemmiltä, mutta vievät enemmän suorituskykyä.&#10;- Jos reittiä ei löydy tai ajoneuvo jää jumiin, ajo päättyy ja naapuri jatkaa yksinkertaisesti seuraavassa paikassa."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Huom: Tämän jälkeen peli on tallennettava."/>
             <text name="gui_mapinit_remove_mod" text="Poista modin tiedot"/>
             <text name="gui_mapinit_open_construction_menu" text="Avaa rakennusvalikko"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Lainatun kaluston nouto"/>
             <text name="ia_mission_borrow_yard_marker" text="Lainattu kalusto — nouto ja palautus"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Peltotyöpuhelut päivässä"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Päivittäinen peltotyöpuheluiden enimmäismäärä kaikilta naapureilta."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Tehtäväpuhelut päivässä"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Päivittäinen tehtävätarjouspuheluiden enimmäismäärä kaikilta naapureilta."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="AutoDrive-ajoja samanaikaisesti enintään"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Kaikkien NPC-hahmojen samanaikaisten AutoDrive-ajojen enimmäismäärä. Pois käytöstä = ajoja ei käynnistetä. Rajoittamaton = ei rajaa."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Pois käytöstä"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Rajoittamaton"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Sopimuspuhelut päivässä"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Sopimuspuheluiden enimmäismäärä pelipäivää kohden kaikkien naapureiden kesken."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Ei mitään"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Rajoittamaton"/>
             <text name="ia_settings_missionOfferMode_title" text="Tehtävätarjous-tila"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klassinen: vanilla-tehtävät pysyvät kartalla, ei sopimuspuheluita. Realistinen: vain naapurin sopimuspuhelut, vanilla-tehtävät poistettu."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klassinen: tavalliset peltotyösopimukset pysyvät kartalla. Realistinen: naapurit soittavat ja tarjoavat peltotöitä; tavalliset sopimukset poistetaan käytöstä."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klassinen"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realistinen"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Sopimuspellot naapuria kohden"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Ei saatavilla)"/>
             <text name="gui_language" text="fi"/>
+            <text name="gui_phone_settings_advanced" text="Avaa vanha valikko"/>
+            <text name="gui_phone_call_contact" text="Soita henkilölle %s"/>
+            <text name="gui_phone_quest_call_hint" text="Soita henkilölle %s nyt painamalla yhteyshenkilöpainiketta."/>
+            <text name="gui_phone_contacts_heading" text="Yhteystiedot"/>
+            <text name="gui_phone_missed_call" text="Vastaamaton puhelu"/>
+            <text name="gui_phone_idle_greeting" text="Ei puheluita juuri nyt. Naapurisi ovat pelloilla."/>
+            <text name="gui_phone_idle_contacts_empty" text="Ei vielä yhteystietoja. Tutustu ensin naapureihisi kartalla."/>
+            <text name="gui_phone_contact_level" text="Taso %s"/>
+            <text name="gui_phone_list_prev" text="Edellinen"/>
+            <text name="gui_phone_list_next" text="Seuraava"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Yhdistetään puhelua…"/>
+            <text name="gui_phone_no_answer" text="Ei vastausta"/>
+            <text name="gui_phone_hangup" text="Lopeta puhelu"/>
+            <text name="gui_phone_menu_help" text="Kuinka voin auttaa?"/>
+            <text name="gui_phone_decline_offer" text="Ei sovi juuri nyt"/>
+            <text name="gui_phone_decline_offer_reply" text="Totta kai, ei ongelmaa. Ehkä toisella kertaa."/>
+            <text name="gui_phone_missed_callback_greeting" text="Hei, yrititkö soittaa minulle?"/>
+            <text name="gui_phone_app_back" text="Takaisin"/>
+            <text name="gui_phone_app_phone" text="Puhelin"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="Asetukset"/>
+            <text name="gui_phone_app_setup" text="Asennus"/>
+            <text name="gui_phone_app_map" text="Kartta"/>
+            <text name="gui_phone_map_place_size" text="Paikan koko"/>
+            <text name="gui_phone_map_character" text="Hahmo (kotipesä)"/>
+            <text name="gui_phone_map_types_heading" text="Paikkatyypit"/>
+            <text name="gui_phone_map_save" text="Tallenna paikka"/>
+            <text name="gui_phone_map_save_fmt" text="Tallenna paikka: %s"/>
+            <text name="gui_phone_map_generate" text="Luo paikat"/>
+            <text name="gui_phone_map_nudge" text="Siirrä ajoneuvoa vasemmalle"/>
+            <text name="gui_phone_map_generated" text="Paikkamerkit luotu."/>
+            <text name="gui_phone_map_nudged" text="Ajoneuvoa siirrettiin 5 m vasemmalle."/>
+            <text name="gui_phone_map_unavailable" text="Karttatyökalut eivät ole juuri nyt käytettävissä."/>
+            <text name="gui_phone_social_heading" text="Naapurit"/>
+            <text name="gui_phone_social_empty" text="Naapureita ei ole vielä löytynyt."/>
+            <text name="gui_phone_social_relationship" text="Suhde"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Ajoneuvot"/>
+            <text name="gui_phone_social_situation" text="Nykyinen tilanne"/>
+            <text name="gui_phone_social_schedule" text="Peltotyösuunnitelma"/>
+            <text name="ia_quest_started" text="Tehtävä aloitettu: %s"/>
+            <text name="ia_quest_title" text="Tehtävä"/>
+            <text name="ia_quest_exit_vehicle" text="poistu"/>
+            <text name="ia_quest_completed" text="Tehtävä suoritettu: %s"/>
+            <text name="ia_quest_failed" text="Tehtävä epäonnistui: %s"/>
+            <text name="ia_quest_reward" text="Tehtäväpalkinto: %s"/>
+            <text name="ia_quest_mission_title" text="Tehtävä henkilölle %s"/>
+            <text name="ia_quest_character_fallback" text="Hahmo %s"/>
+            <text name="ia_quest_unknown_giver" text="Tuntematon"/>
+            <text name="ia_quest_mission_not_acceptable" text="Tämän sopimuksen voi hyväksyä vain keskusteltaessa naapurin kanssa."/>
+            <text name="ia_quest_loan_vehicle_label" text="Lainattava ajoneuvo"/>
+            <text name="ia_quest_loading_world_objects" text="Etsitään kohteita…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Karttaa tarkistetaan taustalla — peli jatkaa toimintaansa."/>
+            <text name="ia_quest_details_steps" text="Edistyminen"/>
+            <text name="ia_quest_details_task" text="Nykyinen tehtävä"/>
+            <text name="ia_quest_details_relationship" text="Suhde"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrivea ei havaittu. AutoDrive-reittiä/verkkoa ei ole saatavilla."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive havaittiin. Reitti/verkko on saatavilla (%s reittipistettä)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive havaittiin, mutta reittiä/verkkoa ei ole saatavilla."/>
 	</texts>
 </l10n>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well Joe, have you finally gotten out? I'm standing here wondering if the old harrow can still do a fine enough job for the rapeseed." text_de="Na Joe, auch mal rausgekommen? Ich steh hier und grübel, ob die alte Egge das noch fein genug für den Raps hinkriegt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The soil doesn't look too coarse." text_de="Sieht gar nicht so grob aus, der Boden."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Don't be deceived, the clumps are still too big. If the seedbed is too coarse, the seeds won't settle well." text_de="Täusch dich nicht, die Schollen sind noch zu groß. Wenn das Saatbett zu grob ist, liegt das Korn schlecht an."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then just go over it again with the roller, that should fix it." text_de="Dann fahr doch nochmal mit der Walze drüber, dann wird's eben."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="But with the roller, it gets too firm quickly, and then the rapeseed won't germinate well. That's the dilemma." text_de="Mit der Walze wird's dann aber schnell zu fest, und dann läuft der Raps schlecht auf. Das ist ja das Dilemma."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Maybe one pass lengthwise and one crosswise with the harrow will be enough." text_de="Vielleicht reicht einmal längs und einmal quer mit der Egge."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I've thought about that too, but then it takes forever again. And the harrow doesn't make the soil fine enough anyway." text_de="Das hab ich auch schon überlegt, aber dann dauert's wieder ewig. Und die Egge macht den Boden eh nicht fein genug." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="You could also just roll it in patches." text_de="Du könntest auch nur stellenweise walzen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Rolling in patches isn't very effective; either the soil is good or it isn't." text_de="Stellenweise bringt's nicht viel, entweder der Boden ist gut oder nicht." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Then just let it be and see what happens." text_de="Dann lass es halt drauf ankommen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yeah, maybe that's the only solution before I lose even more time." text_de="Ja, vielleicht ist das die einzige Lösung, bevor ich noch mehr Zeit verliere." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="How much more tilling do you think the soil needs?" text_de="Was meinst du, wie viel Umlagerung der Boden noch braucht?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Hard to say, you really can only tell after harrowing. But the soil should actually be finer." text_de="Schwer zu sagen, das sieht man erst nach dem Eggen. Aber eigentlich müsste der Boden feiner sein."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Maybe you can set the harrow deeper?" text_de="Vielleicht kannst du die Egge tiefer einstellen?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="You can't go deeper; then too much straw gets pulled up. That's the misery." text_de="Tiefer geht nicht, dann reißt es zu viel Stroh hoch. Das ist ja das Elend." relationship="minus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Have you ever worked with a different order?" text_de="Hast du schon mal mit einer anderen Reihenfolge gearbeitet?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Changing the order doesn't help, the soil just has its quirks." text_de="Andere Reihenfolge bringt auch nichts, der Boden hat halt seine Macken." relationship="minus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="It'll work out, you do this every year." text_de="Das wird schon, du machst das jedes Jahr."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, somehow it always works, but it annoys me every time anew." text_de="Ja, irgendwie läuft's immer, nur nervt es mich jedes Mal aufs Neue." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="Oh, the rapeseed will come through somehow." text_de="Ach, der Raps kommt schon irgendwie durch."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Hopefully, but the rapeseed is so small, it really needs a good seedbed." text_de="Hoffentlich, aber der Raps ist so klein, der braucht schon ein gutes Saatbett." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="Maybe it's enough not to go over it too much." text_de="Vielleicht reicht es ja, nicht zu viel drüberfahren."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="You say that so easily. If it stays too loose, it will dry out on top." text_de="Das sagst du so einfach. Wenn's zu locker bleibt, trocknet's oben weg."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Maybe you're overthinking things." text_de="Du machst dir vielleicht zu viele Gedanken."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Easier said than done, but if it goes wrong, I'll just be annoyed again." text_de="Leicht gesagt, aber wenn's schiefgeht, ärger ich mich nur wieder." relationship="minus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="What would you prefer to do?" text_de="Was würdest du denn am liebsten machen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I would prefer to not see any of that old stuff anymore, but it has to run." text_de="Ich würde am liebsten gar nichts mehr von dem alten Zeug sehen, aber es muss ja laufen." relationship="minus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="The soil is still wet enough." text_de="Der Boden ist doch noch feucht genug."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It's wet, but not enough to break the clumps." text_de="Feucht ist er, aber nicht so, dass es die Schollen bricht." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Well, it seems like everything is going as usual for you?" text_de="Na, bei dir läuft's wohl wie immer?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="As always? Rather worse. The floor is really stubborn this time." text_de="Wie immer? Eher schlimmer. Der Boden ist diesmal echt widerspenstig."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Why don't you ask someone who has newer technology?" text_de="Warum fragst du nicht mal jemanden, der neuere Technik hat?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Oh, modern technology isn't worth much anymore either. In the end, you only have trouble with electronics." text_de="Ach, die moderne Technik taugt doch auch nicht mehr. Am Ende hat man nur Ärger mit der Elektronik." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I can help you later if it doesn't work out." text_de="Ich kann dir ja später helfen, wenn's nicht klappt."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Thanks, but I'll manage. It's my own misery." text_de="Danke, aber das schaff ich schon. Ist mein eigenes Elend." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Well, you should know what you're doing." text_de="Na, du wirst schon wissen, was du tust."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, hopefully. Otherwise, I'll be standing here again next year cursing." text_de="Ja, hoffentlich. Sonst steh ich nächstes Jahr wieder hier und fluch." relationship="plus"/>
+</conversation>

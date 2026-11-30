@@ -1,0 +1,1071 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="mary_shopping_run">
+    <name>
+      <de>Einkäufe holen</de>
+      <en>Fetch the groceries</en>
+    </name>
+    <description>
+      <de>Mary bittet dich, die Einkäufe im Laden abzuholen und zu ihrem Hof zu bringen.</de>
+      <en>Mary asks you to collect the groceries at the shop and bring them home to her farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_groceries" type="spawn_item">
+        <name>
+          <de>Lade die Einkäufe auf</de>
+          <en>Load the groceries</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>2</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_groceries" type="pickup_item">
+        <name>
+          <de>Nimm die Einkäufe auf</de>
+          <en>Pick up the groceries</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_groceries" type="deliver_item">
+        <name>
+          <de>Bringe die Einkäufe zu Marys Hof</de>
+          <en>Bring the groceries to Mary</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_wash_car">
+    <name>
+      <de>Auto waschen</de>
+      <en>Wash the car</en>
+    </name>
+    <description>
+      <de>Marys Auto ist schmutzig. Wasche es, bis es wieder glänzt.</de>
+      <en>Mary's car is dirty. Wash it until it shines again.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>14</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>1</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="wash_car" type="wash_vehicle">
+        <name>
+          <de>Wasche das Auto</de>
+          <en>Wash the car</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_big_shopping">
+    <name>
+      <de>Großeinkauf</de>
+      <en>Big grocery run</en>
+    </name>
+    <description>
+      <de>Mary braucht einen Großeinkauf: Gemüse, Eier und Kleidung müssen vom Laden zu ihrem Hof.</de>
+      <en>Mary needs a big grocery run: vegetables, eggs and clothes must go from the shop to her farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>10</timeLimitHours>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_vegetables" type="spawn_item">
+        <name>
+          <de>Lade das Gemüse auf</de>
+          <en>Load the vegetables</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>2</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_vegetables" type="pickup_item">
+        <name>
+          <de>Nimm das Gemüse auf</de>
+          <en>Pick up the vegetables</en>
+        </name>
+        <itemStepRef>spawn_vegetables</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_vegetables" type="deliver_item">
+        <name>
+          <de>Bringe das Gemüse zu Marys Hof</de>
+          <en>Bring the vegetables to Mary</en>
+        </name>
+        <itemStepRef>spawn_vegetables</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+      <step id="spawn_eggs" type="spawn_item">
+        <name>
+          <de>Lade die Eier auf</de>
+          <en>Load the eggs</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/eggBoxPallet/eggBoxPallet.xml</palletFilename>
+        <fillType>EGG</fillType>
+        <itemName>eggBoxPallet</itemName>
+        <amount>2</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_eggs" type="pickup_item">
+        <name>
+          <de>Nimm die Eier auf</de>
+          <en>Pick up the eggs</en>
+        </name>
+        <itemStepRef>spawn_eggs</itemStepRef>
+        <itemName>eggBoxPallet</itemName>
+      </step>
+      <step id="deliver_eggs" type="deliver_item">
+        <name>
+          <de>Bringe die Eier zu Marys Hof</de>
+          <en>Bring the eggs to Mary's farm</en>
+        </name>
+        <itemStepRef>spawn_eggs</itemStepRef>
+        <itemName>eggBoxPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+      <step id="spawn_clothes" type="spawn_item">
+        <name>
+          <de>Lade die Kleidung auf</de>
+          <en>Load the clothes</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/clothesBoxPallet/clothesBoxPallet.xml</palletFilename>
+        <fillType>CLOTHES</fillType>
+        <itemName>clothesBoxPallet</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_clothes" type="pickup_item">
+        <name>
+          <de>Nimm die Kleidung auf</de>
+          <en>Pick up the clothes</en>
+        </name>
+        <itemStepRef>spawn_clothes</itemStepRef>
+        <itemName>clothesBoxPallet</itemName>
+      </step>
+      <step id="deliver_clothes" type="deliver_item">
+        <name>
+          <de>Bringe die Kleidung zu Marys Hof</de>
+          <en>Bring the clothes to Mary's farm</en>
+        </name>
+        <itemStepRef>spawn_clothes</itemStepRef>
+        <itemName>clothesBoxPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_car_inspection">
+    <name>
+      <de>Auto zur Inspektion</de>
+      <en>Car inspection</en>
+    </name>
+    <description>
+      <de>Marys Auto muss zur Inspektion. Bring es in die Werkstatt und lass es reparieren.</de>
+      <en>Mary's car needs an inspection. Bring it to the workshop and have it repaired.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>600</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>1</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+      </step>
+      <step id="repair_car" type="repair_vehicle">
+        <name>
+          <de>Lass das Auto reparieren</de>
+          <en>Have the car repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_dinner_together">
+    <name>
+      <de>Gemeinsames Abendessen</de>
+      <en>Dinner together</en>
+    </name>
+    <description>
+      <de>Mary möchte mit dir zu Abend essen. Komm um 18 Uhr zu ihr. Nach dem Essen sprecht ihr über den schönen Abend.</de>
+      <en>Mary wants to have dinner with you. Come to her at 6 pm. After the meal you talk about the lovely evening.</en>
+    </description>
+    <type>social</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <skipCompletionCall>true</skipCompletionCall>
+    <reward>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="wait_evening" type="wait">
+        <name>
+          <de>Komm um 18 Uhr zu Mary</de>
+          <en>Come to Mary at 6 pm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <fromTime>18</fromTime>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="dinner_mary" type="meet_character">
+        <name>
+          <de>Begrüße Mary zum Abendessen</de>
+          <en>Greet Mary for dinner</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <conversation ref="conversations/1/quest/mary_dinner_together/dinner/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_evening</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="dinner_time" type="check">
+        <name>
+          <de>Genießt das Abendessen</de>
+          <en>Enjoy the dinner together</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <checkDurationSeconds>12</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_mary_dinner_1</line>
+          <line>ia_cinematic_mary_dinner_2</line>
+          <line>ia_cinematic_mary_dinner_3</line>
+        </cinematicLines>
+      </step>
+      <step id="farewell_mary" type="meet_character">
+        <name>
+          <de>Redet nach dem Essen zusammen</de>
+          <en>Talk with Mary after dinner</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <conversation ref="conversations/1/quest/mary_dinner_together/farewell/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_winter_preparation">
+    <name>
+      <de>Wintervorbereitung</de>
+      <en>Winter preparation</en>
+    </name>
+    <description>
+      <de>Marys E-Auto steht beim Händler. Mach den Diesel-Leihwagen winterfest: tanken, waschen und eine Reparatur. Nur im November und Dezember verfügbar.</de>
+      <en>Mary's electric car is at the dealer. Winterize the diesel loan car: refuel, wash and repair it. Only available in November and December.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <startFuel>5</startFuel>
+    <timeLimitHours>72</timeLimitHours>
+    <hideCharacterVehicles>
+      <item>car</item>
+    </hideCharacterVehicles>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>11</item>
+          <item>12</item>
+        </months>
+      </condition>
+    </conditions>
+    <reward>
+      <money>900</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol den Leihwagen</de>
+          <en>Get the loan car</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/skoda/kodiaq/kodiaq.xml</xmlFilename>
+      </step>
+      <step id="refuel_car" type="refuel_vehicle">
+        <name>
+          <de>Tanke den Leihwagen</de>
+          <en>Refuel the loan car</en>
+        </name>
+        <minAmount>50</minAmount>
+      </step>
+      <step id="wash_car" type="wash_vehicle">
+        <name>
+          <de>Wasche den Leihwagen</de>
+          <en>Wash the loan car</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+      </step>
+      <step id="repair_car" type="repair_vehicle">
+        <name>
+          <de>Lass den Leihwagen reparieren</de>
+          <en>Have the loan car repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring den Leihwagen zurück</de>
+          <en>Drive the loan car back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle den Leihwagen ab</de>
+          <en>Park the loan car</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_winter_preparation_own_car">
+    <name>
+      <de>Wintervorbereitung (Auto)</de>
+      <en>Winter preparation (own car)</en>
+    </name>
+    <description>
+      <de>Mach Marys eigenes Auto winterfest: waschen, in der Werkstatt reparieren lassen und zurück auf den Hof bringen. Nur im November und Dezember verfügbar.</de>
+      <en>Winterize Mary's own car: wash it, have it repaired at the workshop and bring it back to the farm. Only available in November and December.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>11</item>
+          <item>12</item>
+        </months>
+      </condition>
+    </conditions>
+    <reward>
+      <money>900</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>1</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <!-- R24 D1: this variant works on Mary's OWN car (vehicleSource=character + vehicleType=car),
+           which in the default scenario is the electric SKODA Enyaq:
+           default_scenarios/fields_of_stories_scenario.xml:320 -> data/vehicles/skoda/enyaq/enyaq.xml
+           (consumer fillType="electricCharge" at :221, fillUnit fillTypes="ELECTRICCHARGE" at :267).
+           Such a car is only "refuelled" at a charging station - a PlaceableBuyingStation whose load
+           trigger fills ELECTRICCHARGE:
+           $data/placeables/brandless/chargingStation/chargingStation.xml:74-76.
+           That placeable is preplaced on two of the three shipped map configurations
+           (maps/mapEU/config/placeables.xml:118, maps/mapAS/config/placeables.xml:178), but Riverbend
+           Springs/mapUS preplaces three DIESEL gas stations only (maps/mapUS/config/placeables.xml:196-205)
+           and does not list the charging station in its placeable store list
+           (maps/mapUS/config/storeItems.xml; cf. maps/mapEU/config/storeItems.xml:30), so on mapUS the
+           charge is not obtainable at all. The production audit ran on such a map (station side resolved
+           to diesel only) and flagged refuel_vehicle_unsellable_fill_type, i.e. a "fill it up" step would
+           be dead on at least one shipped map. The task therefore stays
+           wash -> workshop repair -> return -> park (all three are verifiable in-game actions).
+           Do not re-add a refuel step here unless every shipped map configuration exposes a charging
+           station; see IAQuestLint.refuel_vehicle_unsellable_fill_type. -->
+      <step id="wash_car" type="wash_vehicle">
+        <name>
+          <de>Wasche das Auto</de>
+          <en>Wash the car</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+      </step>
+      <step id="repair_car" type="repair_vehicle">
+        <name>
+          <de>Lass das Auto reparieren</de>
+          <en>Have the car repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring das Auto zurück zum Hof</de>
+          <en>Drive the car back to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Auto ab</de>
+          <en>Park the car</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_surprise_for_john">
+    <name>
+      <de>Überraschung für John</de>
+      <en>Surprise for John</en>
+    </name>
+    <description>
+      <de>Mary plant eine Überraschung für John. Triff sie, hole das Paket und bring es zu Johns Hof.</de>
+      <en>Mary is planning a surprise for John. Meet her, pick up the package and bring it to John's farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_package: data/parcel_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Triff Mary</de>
+          <en>Meet Mary</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+      </step>
+      <step id="meet_mary" type="meet_character">
+        <name>
+          <de>Triff Mary</de>
+          <en>Meet Mary</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <conversation ref="conversations/1/quest/mary_surprise_for_john/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_package" type="spawn_item">
+        <name>
+          <de>Hol das Paket</de>
+          <en>Get the package</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/parcel_pickup.i3d</palletFilename>
+        <itemName>parcel</itemName>
+        <amount>1</amount>
+        <mass>10</mass>
+      </step>
+      <step id="pickup_package" type="pickup_item">
+        <name>
+          <de>Nimm das Paket auf</de>
+          <en>Pick up the package</en>
+        </name>
+        <itemStepRef>spawn_package</itemStepRef>
+        <itemName>parcel</itemName>
+      </step>
+      <step id="deliver_package" type="deliver_item">
+        <name>
+          <de>Bringe das Paket zu John</de>
+          <en>Bring the package to John</en>
+        </name>
+        <itemStepRef>spawn_package</itemStepRef>
+        <itemName>parcel</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>2</character>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_farm_paperwork">
+    <name>
+      <de>Hof-Papierkram</de>
+      <en>Farm paperwork</en>
+    </name>
+    <description>
+      <de>Mary braucht Hilfe mit dem Papierkram: Triff sie, hole die Dokumente und bring sie zum Amt.</de>
+      <en>Mary needs help with the paperwork: meet her, get the documents and bring them to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>400</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Triff Mary</de>
+          <en>Meet Mary</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+      </step>
+      <step id="meet_mary" type="meet_character">
+        <name>
+          <de>Triff Mary</de>
+          <en>Meet Mary</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+        </position>
+        <conversation ref="conversations/1/quest/mary_farm_paperwork/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Dokumente</de>
+          <en>Get the documents</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Dokumente auf</de>
+          <en>Pick up the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Bringe die Dokumente zum Amt</de>
+          <en>Bring the papers to the office</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="mary_oat_harvest">
+    <name>
+      <de>Hafer-Ernte für Mary</de>
+      <en>Oat harvest for Mary</en>
+    </name>
+    <description>
+      <de>Mary Carter bittet dich, ihr Haferfeld zu ernten und das Korn zu ihrem Hof zu bringen. Beim Händler steht ein Leih-Mähdrescher samt Mähwerk und Anhänger bereit.</de>
+      <en>Mary Carter asks you to harvest her oat field and deliver the grain to her farm. A loaned combine with header and trailer waits at the dealer.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>1</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Spieler führt den Betrieb, keine Ernte-Missionen dieses Charakters (R23)</disabledReason>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>7</item>
+          <item>8</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol den Leih-Mähdrescher</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Haferfeld</de>
+          <en>Drive to the oat field</en>
+        </name>
+        <position selector="field">
+          <fieldType>OAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>1</character>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="harvest_oat" type="fieldwork">
+        <name>
+          <de>Ernte den Hafer</de>
+          <en>Harvest the oats</en>
+        </name>
+        <position selector="field">
+          <fieldType>OAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>1</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_grocery_run">
+    <name>
+      <de>Einkauf</de>
+      <en>Grocery run</en>
+    </name>
+    <description>
+      <de>Ein wiederkehrender Einkauf: hole die Paletten im Laden ab und bring sie zu Marys Hof.</de>
+      <en>A recurring grocery run: collect the pallets at the shop and bring them home to Mary's farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>1</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>7</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>200</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_groceries" type="spawn_item">
+        <name>
+          <de>Lade die Einkäufe auf</de>
+          <en>Load the groceries</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_groceries" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_groceries" type="deliver_item">
+        <name>
+          <de>Bringe die Einkäufe zu Marys Hof</de>
+          <en>Deliver groceries to Mary</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_car_wash">
+    <name>
+      <de>Auto waschen</de>
+      <en>Wash the car</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Marys Auto waschen.</de>
+      <en>Recurring task: wash Mary's car.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>14</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>Duplikat von mary_wash_car (R23)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>1</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="wash_car" type="wash_vehicle">
+        <name>
+          <de>Wasche das Auto</de>
+          <en>Wash the car</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre das Fahrzeug zurück zum Hof</de>
+          <en>Drive the vehicle back to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_car_refuel">
+    <name>
+      <de>Leihwagen tanken</de>
+      <en>Refuel the loan car</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Marys E-Auto ist beim Händler, tanke den Diesel-Leihwagen.</de>
+      <en>Recurring task: Mary's electric car is at the dealer, refuel the diesel loan car.</en>
+    </description>
+    <type>maintenance</type>
+    <character>1</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>7</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <startFuel>5</startFuel>
+    <hideCharacterVehicles>
+      <item>car</item>
+    </hideCharacterVehicles>
+    <reward>
+      <money>200</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>1</character>
+        <name>
+          <de>Hol den Leihwagen</de>
+          <en>Get the loan car</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/skoda/kodiaq/kodiaq.xml</xmlFilename>
+      </step>
+      <step id="refuel_car" type="refuel_vehicle">
+        <name>
+          <de>Tanke den Leihwagen</de>
+          <en>Refuel the loan car</en>
+        </name>
+        <minAmount>50</minAmount>
+        <requireFuelStation>true</requireFuelStation>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring den Leihwagen zurück</de>
+          <en>Return the loan car</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>1</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle den Leihwagen ab</de>
+          <en>Park the loan car</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+</quests>

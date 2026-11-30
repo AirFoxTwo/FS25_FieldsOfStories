@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The ball is at your farm." text_de="Der Ball liegt bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Brought it straight over?" text_de="Direkt mitgebracht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Brought it straight over, didn't forget anything." text_de="Direkt mitgebracht, nichts vergessen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the game can carry on." text_de="Dann kann es weitergehen." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was only a small delivery." text_de="War ja nur ein kleiner Transport." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still, thank you!" text_de="Trotzdem danke dir!" relationship="plus" />
+</conversation>

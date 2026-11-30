@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Our farm silo is well stocked, but the neighbour is running low on wheat." text_de="Unser Hofsilo ist gut gefüllt, aber beim Nachbarn geht der Weizen zur Neige." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Will you take a load over, like you usually do?" text_de="Fährst du eine Ladung rüber, so wie sonst auch?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Is one load enough?" text_de="Eine Ladung reicht?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="One full load is enough. Load at the farm silo, unload at the neighbour's, then take the tractor and trailer back to the dealer — it's all waiting there for you." text_de="Eine volle reicht. Am Hofsilo aufladen, beim Nachbarn abladen, dann Traktor und Anhänger zurück zum Händler — dort steht alles für dich bereit." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring the load over." text_de="Ich bringe die Ladung rüber." startQuest="interval_silo_supply" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today that doesn't work, sadly." text_de="Heute passt das leider nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you, sweetheart. Then I can get on with the rest of the farm without thinking about the silo all the time." text_de="Danke, Schatz. Dann kann ich mich um den Rest vom Hof kümmern, ohne dauernd ans Silo zu denken." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Oh, never mind. Then it'll just have to wait, the silo isn't going anywhere." text_de="Ach, nicht schlimm. Dann muss es eben noch warten, das Silo läuft uns nicht weg." />
+</conversation>

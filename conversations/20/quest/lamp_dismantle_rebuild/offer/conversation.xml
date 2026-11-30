@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's a barrier standing there that has to go." text_de="Da steht eine Schranke, die weg muss." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to be taken down and thrown into the rubbish container at the selling point. On my own I can't get it off." text_de="Sie muss abgebaut und in den Müllcontainer an der Verkaufsstelle geworfen werden. Allein bekomme ich sie nicht ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Just take it down?" text_de="Einfach abbauen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Down and into the container with it. It's metal, it won't carry itself." text_de="Abbauen und dann in den Container damit. Das Ding ist aus Metall, das trägt sich nicht von selbst." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the barrier down and dispose of it." text_de="Ich bau die Schranke ab und entsorge sie." startQuest="lamp_dismantle_rebuild" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! And really into the container, not next to it." text_de="Danke dir! Und wirklich in den Container, nicht daneben." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right, then it stays standing." text_de="Alles gut, dann bleibt sie stehen." />
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe? What brings you here? No, wait... look at that, hardly any broken grain in the tank." text_de="Joe? Was treibt dich her? Nee, warte... schau dir das an, kaum Bruchkorn im Tank."/>
+  <entry id="2" previousId="1" speaker="player" text_en="It looks almost clean. What did you do differently?" text_de="Sieht ja fast sauber aus. Was hast du anders gemacht?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I adjusted the sieves a bit in winter. At first, I thought it wouldn't help, but now it looks good." text_de="Ich hab im Winter die Siebe etwas verstellt. Dachte erst, das bringt nichts, aber jetzt sieht's gut aus."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then just leave the setting like that. Why change it significantly?" text_de="Dann lass die Einstellung doch so. Warum noch groß ändern?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, actually I want to keep it that way. But you're never really sure." text_de="Ja, eigentlich will ich das auch so lassen. Aber sicher ist man sich nie."/>
+  <entry id="6" previousId="5" speaker="player" text_en="You're never really sure in the field anyway. Just give it a try." text_de="Sicher ist man auf dem Feld sowieso nie. Probier's halt aus."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I guess I'll have to try it. But I don't want to stop constantly." text_de="Ja, ausprobieren muss man's wohl. Aber ich hab keine Lust, ständig anzuhalten." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="What could possibly go wrong? It can't be worse than before." text_de="Was soll schon groß schiefgehen? Schlimmer als vorher wird's nicht."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It can always get worse. But you're right, I can't break much." text_de="Schlimmer geht immer. Aber du hast recht, viel kaputtmachen kann ich nicht." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="You could check occasionally to be safe, see if there's any broken grain." text_de="Du könntest ja zur Sicherheit zwischendurch nochmal nachschauen, ob's Bruchkorn gibt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I'll check anyway. But I don't want to keep staring at the tank." text_de="Nachschauen werde ich eh. Aber ich will nicht dauernd auf den Tank starren." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="And you didn't test that all winter?" text_de="Und das hast du den ganzen Winter nicht getestet?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Test? Over the winter? There was nothing to harvest. Only now can you see it properly." text_de="Testen? Den Winter über? Da war nichts zu ernten. Erst jetzt sieht man's richtig." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Maybe it's just the grain itself." text_de="Vielleicht liegt's auch einfach am Getreide selbst."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Could be, but I want to blame the sieves for now, otherwise all the tinkering was for nothing." text_de="Kann sein, aber ich will's mal auf die Siebe schieben, sonst war die Bastelei umsonst." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Well, let's hope it stays that way. You were just complaining the other day." text_de="Na, wenn das mal so bleibt. Du hattest doch letztens noch gemeckert."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, I can always complain. But this time it's just running smoothly and the grain is better." text_de="Ja, meckern kann ich immer. Aber diesmal läuft's halt ruhig und das Korn ist besser."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Well then, that's good. Hopefully, it stays that way for the remaining fields." text_de="Na dann ist ja gut. Bleibt hoffentlich so für die restlichen Felder."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I hope so too. But I don't fully trust it." text_de="Ich hoffe auch. Aber ich trau dem Braten nicht so ganz." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="So it's running smoothly? That's something new for that old contraption." text_de="Ruhig läuft er also? Das ist ja mal was Neues bei dem alten Hobel."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Old contraption yes. But if it wants to, it works." text_de="Alter Hobel ja. Aber wenn er will, läuft er." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="And what about the broken grain? Was it worse before?" text_de="Und was ist mit dem Bruchkorn? War das früher schlimmer?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Before? There was always too much broken grain. It annoyed me every year." text_de="Früher? Da war immer zu viel Bruch. Hat mich jedes Jahr geärgert." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="And that's supposed to be due to the sieves? I can hardly believe that." text_de="Und das soll an den Sieben liegen? Kann ich kaum glauben."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I thought the same, but something must be different. Maybe it's the setting after all." text_de="Hab ich mir auch gedacht, aber irgendwas muss ja anders sein. Vielleicht doch die Einstellung."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Can't you just keep the setting and see what the next fields bring?" text_de="Kannst du die Einstellung nicht einfach beibehalten und schauen, was die nächsten Felder bringen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I want to keep it. But I'm wondering if it will work the same for the other fields." text_de="Behalten will ich es ja. Aber ich frag mich, ob das auf den anderen Schlägen auch so funktioniert."/>
+  <entry id="28" previousId="27" speaker="player" text_en="The fields are all similar. It should be fine." text_de="Die Schläge sind doch alle ähnlich. Wird schon passen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Similar, yes, but sometimes the grain behaves strangely. Well, it should be alright." text_de="Ähnlich schon, aber manchmal spielt das Getreide verrückt. Naja, wird schon." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="Maybe you need to adjust a bit depending on the field?" text_de="Vielleicht musst du je nach Feld etwas nachjustieren?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Readjust? I don't know if I have the patience for that. We'll see." text_de="Nachjustieren? Weiß nicht, ob ich dazu die Ruhe hab. Mal sehen." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="The main thing is that you don't waste too much time waiting." text_de="Hauptsache, du verlierst nicht zu viel Zeit mit der Warterei."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Wasting time is exactly the problem. But maybe the quality is worth it." text_de="Zeit verlieren ist genau das Problem. Aber die Qualität lohnt sich vielleicht." relationship="plus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="Maybe it was coincidence. Once is no time at all." text_de="Vielleicht war's Zufall. Einmal ist keinmal."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Coincidence? That could be. But somehow it feels different." text_de="Zufall? Kann schon sein. Aber irgendwie fühlt sich's anders an." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="I thought you were against such tinkering. What convinced you?" text_de="Ich dachte, du bist gegen solche Basteleien. Was hat dich da überzeugt?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Nothing convinced me at all. I just tried it because no one else does." text_de="Überzeugt hat mich gar nichts. Ich hab's halt einfach probiert, weil's sonst keiner macht." relationship="plus"/>
+</conversation>

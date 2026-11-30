@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The old lamp by the roadside only flickers now." text_de="Die alte Laterne am Wegrand flackert nur noch." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go so the council can put up a new one." text_de="Die muss weg, damit die Gemeinde eine neue setzen kann." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the old one goes to the container?" text_de="Und die alte kommt zum Container?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Take it down and bring the pole to the container we'll set up for it." text_de="Genau. Bau sie ab und bring das Gestänge zum Container, den wir dafür aufstellen." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Would you take that on for me? I don't want to bother you with it." text_de="Würdest du das für mich übernehmen? Ich will dich damit nicht behelligen." />
+  <entry id="6" previousId="5" speaker="player" text_en="Sure, I'll take it down and bring the pole to the container." text_de="Klar, ich bau sie ab und bring das Gestänge zum Container." startQuest="martin_dismantle_lamp" />
+  <entry id="7" previousId="5" speaker="player" text_en="That doesn't suit me right now, sorry." text_de="Das passt mir gerade nicht, tut mir leid." />
+  <entry id="8" previousId="6" speaker="npc" text_en="Thank you! That is very kind." text_de="Danke dir! Das ist sehr nett." relationship="plus" />
+  <entry id="9" previousId="7" speaker="npc" text_en="No harm done. I'll ask again another time." text_de="Kein Problem. Ich frag ein andermal noch mal." />
+</conversation>

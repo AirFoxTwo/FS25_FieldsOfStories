@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grain dealer has bought part of my barley harvest. About 15,000 litres are still in my farm silo; could you use the loan truck and semi-trailer to load it there and unload the whole load at the official unloading station?" text_de="Der Getreidehändler hat einen Teil meiner Gerstenernte gekauft. Rund 15.000 Liter liegen noch in meinem Hofsilo; könntest du sie mit dem Leih-LKW samt Sattelauflieger dort laden und die ganze Ladung an der offiziellen Annahmestelle abkippen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Even your grain jobs sound like they have a proper plan." text_de="Bei dir klingt sogar die Getreidearbeit nach einem klaren Plan." />
+  <entry id="3" previousId="2" speaker="npc" text_en="A little organization leaves more room for everything else. The sale is on my account; I'll pay you for the time you put in." text_de="Mit ein bisschen Ordnung bleibt mehr Platz für alles andere. Der Verkauf läuft über meine Abrechnung; deine Zeit bezahle ich." />
+  <entry id="4" previousId="3" speaker="player" text_en="Of course, we can sort that out." text_de="Natürlich, das kriegen wir hin." startQuest="interval_silo_barley_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="Rather not today, sorry." text_de="Heute eher nicht, sorry." />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's kind of you. Things really do go easier when we help each other." text_de="Das ist lieb von dir. Zusammen geht's eben leichter." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="All right; it won't run away from me." text_de="Alles gut, der nächste Schritt läuft mir nicht davon." />
+</conversation>

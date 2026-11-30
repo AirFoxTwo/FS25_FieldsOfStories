@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The milking parlour is being refitted and the parts are waiting at the shop." text_de="Der Melkstand wird umgebaut, und die Teile liegen im Laden zur Abholung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Four pallets that have to get to my farm, and I can't manage that on my own." text_de="Vier Paletten, die müssen zu mir auf den Hof, und allein schaffe ich das nicht." />
+  <entry id="3" previousId="2" speaker="player" text_en="Big parts?" text_de="Große Teile?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Four pallets. With a loader you're faster than I am by hand, and the parlour can't stand half finished." text_de="Vier Paletten. Mit einem Frontlader bist du schneller als ich mit der Hand, und der Melkstand kann nicht halb fertig dastehen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll pick up the parts at the shop and bring them to the parlour." text_de="Ich hol die Teile im Laden und bring sie zum Melkstand." startQuest="jacob_milking_parlour_tech" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Put them down where there's space, nothing has to be perfectly placed." text_de="Danke dir. Stell sie ab, wo Platz ist, perfekt ausgerichtet muss nichts sein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then the parts stay at the shop for now." text_de="Verstehe. Dann bleiben die Teile erst mal im Laden." />
+</conversation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Whitaker. I'm calling about something, if it suits." text_de="Whitaker. Ich rufe wegen etwas an, wenn es gerade passt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="It suits. Go ahead." text_de="Es passt. Sprich ruhig."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It concerns you, so I'd rather ask directly." text_de="Es betrifft dich, also frage ich lieber direkt."/>
+</conversation>

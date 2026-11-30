@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A pallet of wool has to get out of my yard." text_de="Eine Palette Wolle muss raus aus meinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and has to go to the selling point. Light enough for the fork." text_de="Sie steht bei mir am Hof und muss zur Verkaufsstelle. Leicht genug für die Gabel." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it over." text_de="Ich bring sie rüber." startQuest="deliver_wool_pallet" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not right now, sorry." text_de="Jetzt gerade nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! With the fork it's one go." text_de="Danke dir! Mit der Gabel geht es in einem Rutsch." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it keeps standing there." text_de="Kein Problem, dann bleibt sie stehen." />
+</conversation>

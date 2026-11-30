@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my wheat to the grain dealer. Please take the loan truck and semi-trailer and haul about 15,000 litres from my silo to the official unloading station." text_de="Ein Teil meines Weizens ist an den Getreidehändler verkauft. Bring bitte rund 15.000 Liter mit dem Leih-LKW samt Sattelauflieger von meinem Silo zur offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="You're getting straight to it today, Marcus." text_de="Du bist heute ziemlich auf den Punkt, Marcus." />
+  <entry id="3" previousId="2" speaker="npc" text_en="With an arrangement like this, I'd rather be clear about what you're taking on. I'll pay for your time; the sale goes through my books." text_de="Bei so einer Absprache ist mir lieber, du weißt genau, woran du bist. Für deine Zeit zahl ich; der Verkauf läuft über meine Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll step in." text_de="Ich spring ein." startQuest="interval_silo_wheat_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="I have to sit this one out today." text_de="Heute muss ich passen." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. If the figures add up, I can cross one thing off my mind." text_de="Danke. Wenn die Zahlen stimmen, kann ich wenigstens einen Gedanken abhaken." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No hard feelings; I know not every day has room for everything." text_de="Schon gut; ich weiß, dass nicht jeder Tag Platz für alles hat." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A small electricity house has to go to the selling point." text_de="Ein kleines Elektrizitätshaus muss zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and it's massive, nobody lifts that by hand." text_de="Das steht bei mir am Hof und ist massiv, das hebt niemand mit der Hand." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll move it with a crane and bring it over." text_de="Ich heb es mit dem Kran und bring es rüber." startQuest="deliver_electricity_house" />
+  <entry id="4" previousId="2" speaker="player" text_en="That's beyond me today." text_de="Das ist heute zu viel für mich." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Only a crane or a heavy loader, anything else won't work." text_de="Danke dir! Nur mit Kran oder schwerem Frontlader, sonst wird das nichts." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand, then it has to stay for now." text_de="Verstehe, dann muss es erst mal bleiben." />
+</conversation>

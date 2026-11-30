@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe... not now, I need to properly position the combine harvester first, otherwise it's in the way." text_de="Joe... nicht jetzt, ich muss den Mähdrescher erst richtig hinstellen, sonst steht er im Weg."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No stress, I'll help you guide it quickly." text_de="Kein Stress, ich helf dir schnell einweisen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Don't need to, I'll be done soon. But if you make sure the way is clear back there... thanks." text_de="Brauchst du nicht, ich hab's gleich. Aber wenn du da hinten sicherstellst, dass der Weg frei ist... danke."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Alright, I'll stay here and keep an eye out." text_de="Alles klar, ich bleib hier stehen und pass auf."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Good. Then I'll move the harvester over now." text_de="Gut. Dann beweg ich den Drescher jetzt mal rüber." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="If you say so. But why are you so stressed?" text_de="Wenn du meinst. Aber warum bist du eigentlich so gestresst?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Oh, don't talk nonsense. I just have a lot on my plate." text_de="Ach, rede nicht so'n Zeug. Ich hab einfach viel um die Ohren." relationship="minus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I could also go get the master if you want." text_de="Ich könnte auch direkt den Meister holen, wenn du willst."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="No need, I'll wait until it's my turn." text_de="Nicht nötig, ich warte, bis ich dran bin." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="What's wrong with the harvester that's making you so annoyed?" text_de="Was ist denn mit dem Drescher los, dass du so genervt bist?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The harvester? It's fine, but I want to clarify some things before the season. The rotor speed for barley... well." text_de="Der Drescher? Der hat nichts, aber ich will vor der Saison ein paar Sachen klären. Die Rotordrehzahl bei der Gerste... naja."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Increase rotor speed? That can really help with barley." text_de="Rotordrehzahl anheben? Bei Gerste kann das schon was bringen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yeah, I think so too. But the wear concerns me, that's why I'm asking." text_de="Ja, denk ich auch. Aber der Verschleiß macht mir Sorgen, deshalb frag ich nach."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Wear also depends on the settings." text_de="Der Verschleiß hängt ja auch von der Einstellung ab."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's true. But I don't want to mess up, or I'll be stuck during harvest." text_de="Das stimmt. Aber ich will nichts falsch machen, sonst steh ich zur Ernte da." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Have you already looked at specific bearings or belts?" text_de="Hast du schon spezielle Lager oder Riemen im Blick?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I have no idea about that. That's exactly why I'm asking the expert." text_de="Ich hab da keine Ahnung. Genau deshalb frag ich ja den Fachmann." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Maybe the master knows a trick to minimize wear." text_de="Vielleicht kennt der Meister einen Trick, den Verschleiß zu minimieren."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Hopefully. Let's see what he says." text_de="Hoffentlich. Mal sehen, was er sagt." relationship="plus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="But doesn't that increase wear? That will be expensive." text_de="Aber steigt da nicht der Verschleiß? Das wird teuer."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly. The spare parts aren't cheap, and I don't want new bearings every two years." text_de="Genau das ist es. Die Ersatzteile sind nicht billig, und ich will nicht alle zwei Jahre neue Lager."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Maybe there are improved parts?" text_de="Vielleicht gibt es da verbesserte Teile?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Could be, but that will surely cost extra. I'll take a look." text_de="Kann sein, aber das kostet sicher extra. Ich schau mal." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Sometimes the standard settings are just too aggressive." text_de="Manchmal ist die Standardeinstellung einfach zu aggressiv."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yeah, I feel that too. That's why I want to make adjustments." text_de="Ja, das Gefühl hab ich auch. Deshalb will ich ja anpassen lassen." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Have you already gotten quotes?" text_de="Hast du schon Angebote eingeholt?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Not yet. I want to first know what's even possible." text_de="Noch nicht. Ich will erst wissen, was überhaupt möglich ist." relationship="plus"/>
+  <entry id="28" previousId="11" speaker="player" text_en="Have you ever tried it yourself, or are you asking the expert?" text_de="Hast du das schon mal selbst probiert, oder fragst du den Fachmann?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="No, I'm too hesitant to tackle that. I'd rather stay away from it." text_de="Nein, ich trau mich da nicht ran. Ich lass lieber die Finger weg." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Sure, I'll look around for now." text_de="Klar, ich schau mich solange um."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, do that. I'll be right there." text_de="Ja, mach das. Ich komm gleich nach."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Everything's fine. But tell me, how is it going on the farm?" text_de="Alles gut. Aber sag mal, läuft's sonst auf dem Hof?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Things are going on the farm, but time is running out." text_de="Auf dem Hof läuft's, aber die Zeit wird knapp." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I'll wait inside, they'll definitely have time soon." text_de="Ich warte drinnen, die haben bestimmt gleich Zeit."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, do that. I'll come later." text_de="Ja, mach das. Ich komm nachher." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="When you're done, will you tell me what the expert says?" text_de="Wenn du fertig bist, erzählst du mir, was der Fachmann sagt?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Let's see what the expert says. I'll let you know then." text_de="Mal sehen, was der Fachmann sagt. Ich geb dir dann Bescheid." relationship="plus"/>
+</conversation>

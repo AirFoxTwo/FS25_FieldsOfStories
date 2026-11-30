@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I have another standing order for you." text_de="Ich hätte wieder einen laufenden Auftrag für dich." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three pallets of wheat are at my yard. They have to go to the selling point, as last time." text_de="Drei Paletten Weizen stehen an meinem Hof. Die müssen zur Verkaufsstelle, wie beim letzten Mal." />
+  <entry id="3" previousId="2" speaker="player" text_en="Same amount as always?" text_de="Gleiche Menge wie immer?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Three pallets, the same measure. I don't need long explanations for it." text_de="Drei Paletten, gleiches Maß. Ich brauche dafür keine langen Erklärungen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive the pallets over." text_de="Ich fahre die Paletten hin." startQuest="interval_special_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not this time, I'm sorry." text_de="Dieses Mal nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Very well. Thank you for taking it on." text_de="In Ordnung. Danke, dass du es übernimmst." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Pity. Then I'll postpone it." text_de="Schade. Dann verschiebe ich es." />
+</conversation>

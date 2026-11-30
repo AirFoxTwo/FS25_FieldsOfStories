@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is at the dealer's, parked properly." text_de="Die Maschine steht beim Händler, ordentlich hingestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And it looks good there. It's standing exactly where it should." text_de="Und sie steht gut da. Genau da, wo sie hin soll." />
+  <entry id="3" previousId="2" speaker="player" text_en="I figured that has to sit for the fair." text_de="Dachte mir, für die Messe muss das sitzen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And it sits." text_de="Und es sitzt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the fair can come." text_de="Dann kann die Messe ja kommen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It can. Great of you, thanks." text_de="Kann sie. Stark von dir, danke." relationship="plus" />
+</conversation>

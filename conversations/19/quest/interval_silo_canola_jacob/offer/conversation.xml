@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The canola sale to the grain dealer covers part of my harvest, but the load is still in my silo. It's about 15,000 litres; could you take it to the official unloading station using the loan truck and semi-trailer?" text_de="Der Verkauf an den Getreidehändler betrifft einen Teil meiner Rapsernte, aber die Fuhre liegt noch in meinem Silo. Es sind etwa 15.000 Liter; könntest du sie mit dem Leih-LKW samt Sattelauflieger zur offiziellen Annahmestelle bringen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Have you set aside payment for my time as well?" text_de="Hast du auch eine Bezahlung für meine Zeit vorgesehen?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes. The sale proceeds go through my own account, and I'll pay you separately for your time." text_de="Ja. Der Verkaufserlös läuft über meine Abrechnung, und deine Zeit bezahle ich extra." />
+  <entry id="4" previousId="3" speaker="player" text_en="Yes, I can take that on." text_de="Ja, das kann ich übernehmen." startQuest="interval_silo_canola_jacob" />
+  <entry id="5" previousId="3" speaker="player" text_en="Unfortunately not, I'm sorry." text_de="Leider nicht, es tut mir leid." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. I value your willingness to help." text_de="Danke. Ich schätze es, dass du dazu bereit bist." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="It's fine. I don't like asking anyone twice." text_de="Schon gut. Ich frag niemanden gern zweimal." />
+</conversation>

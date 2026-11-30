@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What do you do with yourself in winter?" text_de="Was machst du im Winter?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Preserves, seed catalogues, and a very long list for the garden." text_de="Einkochen, Saatgutkataloge und eine sehr lange Liste für den Garten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the work doesn't really stop." text_de="Die Arbeit hört also nicht wirklich auf."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Winter must be boring on a farm." text_de="Im Winter ist es auf einem Hof sicher langweilig."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Not boring. Quiet. There's a difference, and I've come to like it." text_de="Nicht langweilig. Ruhig. Das ist ein Unterschied, und ich mag ihn inzwischen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Boring is for people who don't like planning." text_de="Langweilig ist was für Leute, die nicht gern planen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="What's top of the list?" text_de="Was steht ganz oben auf der Liste?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="A proper cold frame. Then the seedlings get a head start." text_de="Ein richtiger Frühbeetkasten. Dann haben die Setzlinge einen Vorsprung." relationship="plus"/>
+</conversation>

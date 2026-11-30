@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My sprayer needs a repair, and I am juggling enough already." text_de="Meine Spritze braucht eine Reparatur, und ich jongliere gerade schon genug." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Collect it and hitch it up. Have it repaired at the workshop, wash it, bring it to my yard, unhitch it and park it in its place." text_de="Hol sie und häng sie an. In der Werkstatt wird sie repariert; danach wäschst du sie, bringst sie auf meinen Hof, kuppelst sie ab und parkst sie auf ihrem Platz." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the sprayer in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme die Spritze." startQuest="marcus_sprayer_repair_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the sprayer as well right now." text_de="Ich kann die Spritze gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the sprayer." text_de="Danke, das nimmt bei der Spritze gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the sprayer up again later myself." text_de="Na gut, dann muss ich die Spritze später selbst wieder aufgreifen." />
+</conversation>

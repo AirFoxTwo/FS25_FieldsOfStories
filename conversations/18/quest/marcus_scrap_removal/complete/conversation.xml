@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The old carts are gone. All picked up." text_de="Die alten Karren sind weg. Alles abgeholt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And the yard is clear?" text_de="Und der Hof ist frei?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Clear. Looks twice as big all of a sudden." text_de="Frei. Wirkt plötzlich doppelt so groß." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I believe it. I've been walking around them every day." text_de="Das glaub ich sofort. Ich bin da jeden Tag drumrum." />
+  <entry id="5" previousId="4" speaker="player" text_en="Was about time, too." text_de="War auch höchste Zeit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Absolutely. Thanks, that cleared more than just space." text_de="Auf jeden Fall. Danke, das hat mehr geräumt als nur Platz." relationship="plus" />
+</conversation>

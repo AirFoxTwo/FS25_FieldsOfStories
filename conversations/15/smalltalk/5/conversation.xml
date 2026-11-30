@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you still write everything by hand?" text_de="Warum schreibst du alles noch mit der Hand?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because then I keep it. What I type disappears into a field. What I write stands in a line." text_de="Weil ich es dann behalte. Was ich tippe, verschwindet in einem Feld. Was ich schreibe, steht in einer Zeile."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And if the book gets lost?" text_de="Und wenn das Buch verloren geht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="It would be more modern, though." text_de="Moderner wäre es schon."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It won't get lost. It doesn't lie around, and nobody has ever taken it." text_de="Es geht nicht verloren. Es liegt nicht herum, und es hat noch nie jemand mitgenommen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Modern isn't the same as reliable. That's the whole difference." text_de="Modern ist nicht dasselbe wie verlässlich. Das ist der ganze Unterschied." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then the book stays in your pocket." text_de="Dann bleibt das Buch in deiner Tasche."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. One pocket, one book, no excuses." text_de="So ist es. Eine Tasche, ein Buch, keine Ausreden." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Thanks for asking me over at three. What happened?" text_de="Danke, dass du mich um drei gebeten hast. Was ist passiert?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Since spring, someone has dumped green waste and rubble at the edge of my field five times, always at night." text_de="Seit dem Frühjahr hat jemand fünfmal nachts Grünschnitt und Bauschutt an meinem Feldrand abgeladen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Do you know who did it?" text_de="Weißt du, wer das war?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="No. I've left the piles where they are; moving them could disturb what little evidence there is. And I can barely get my trailer through there now." text_de="Nein. Ich habe die Haufen liegen lassen; beim Wegräumen könnten die wenigen Spuren verloren gehen. Und mit dem Anhänger komm ich dort kaum noch durch." />
+  <entry id="5" previousId="4" speaker="player" text_en="Did you keep track of when it happened?" text_de="Hast du festgehalten, wann das passiert ist?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="I have photos sorted by date. I want to look through them with you before I decide what to do next." text_de="Ich habe Fotos nach Datum sortiert. Ich möchte sie mit dir ansehen, bevor ich entscheide, was als Nächstes ansteht." />
+  <entry id="7" previousId="6" speaker="player" text_en="All right. Let's look at them before drawing any conclusions." text_de="Gut. Dann sehen wir sie uns an, bevor wir irgendwelche Schlüsse ziehen." />
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. I don't want to accuse anyone without knowing what the photos actually show." text_de="Genau. Ich will niemanden beschuldigen, ohne zu wissen, was die Fotos wirklich zeigen." relationship="plus" />
+</conversation>

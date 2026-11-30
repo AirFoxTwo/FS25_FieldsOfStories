@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Who actually organises the village festival?" text_de="Wer organisiert eigentlich das Dorffest?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Officially me. In reality three women from the church choir, and I get to give the speech." text_de="Offiziell ich. Tatsächlich drei Frauen aus dem Kirchenchor, und ich darf die Rede halten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The speech is probably the easy part." text_de="Die Rede ist wahrscheinlich der leichte Teil."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And you just decide who brings what?" text_de="Und du bestimmst einfach, wer was mitbringt?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The speech is the only part I get to do alone. That's why I like giving it." text_de="Die Rede ist der einzige Teil, den ich allein machen darf. Deshalb rede ich so gern." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No, I ask everyone. And in the end nobody does it." text_de="Nein, ich frage alle. Und am Ende macht es doch keiner." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring the cake." text_de="Dann bringe ich eben den Kuchen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Done. That's just earned you a seat in the front row." text_de="Abgemacht. Damit hast du gerade einen Platz in der ersten Reihe gewonnen." relationship="plus"/>
+</conversation>

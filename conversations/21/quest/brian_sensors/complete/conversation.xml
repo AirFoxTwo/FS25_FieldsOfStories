@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I read the station at the yard and checked the sensor at the barn." text_de="Ich hab die Station am Hof abgelesen und den Sensor am Stall geprüft." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And? What do the readings say?" text_de="Und? Was sagen die Werte?" />
+  <entry id="3" previousId="2" speaker="player" text_en="At the yard the values ran through cleanly. At the barn the sensor showed the same jumps as on your screen." text_de="Am Hof sind die Werte sauber durchgelaufen. Am Stall hat der Sensor dieselben Sprünge gezeigt wie bei dir am Bildschirm." />
+  <entry id="4" previousId="3" speaker="npc" text_en="So it's not the transmission, then." text_de="Dann liegt es also nicht an der Übertragung." />
+  <entry id="5" previousId="4" speaker="player" text_en="Looks that way. The station at the yard is fine in any case." text_de="Sieht so aus. Die Station am Hof ist jedenfalls in Ordnung." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I know where to keep looking. Thanks for staying put for it." text_de="Dann weiß ich, wo ich weitersuchen muss. Danke, dass du dafür stehen geblieben bist." relationship="plus" />
+</conversation>

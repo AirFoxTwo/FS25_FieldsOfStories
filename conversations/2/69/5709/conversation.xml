@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, do you have a moment? I need to talk to you about the soil samples." text_de="Hey Joe, hast du kurz Zeit? Ich muss mal wegen der Bodenproben mit dir reden."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sure, what did you find out?" text_de="Klar, was kam denn raus?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The pH level is too low for what we want to sow there. I'm considering whether lime would help before planting." text_de="Der pH-Wert ist zu niedrig für das, was wir da reinsäen wollen. Ich überlege, ob Kalk vor der Saat noch was bringt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you already have a specific type of lime in mind?" text_de="Hast du schon eine bestimmte Kalkart im Kopf?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I'm torn between calcium carbonate and quicklime. One works more gently, the other faster." text_de="Ich schwanke zwischen kohlensaurem und Branntkalk. Der eine wirkt schonender, der andere schneller."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Have you had the pH level checked again?" text_de="Hast du den pH-Wert nochmal gegenprüfen lassen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, it was clear. I just don't want to make another wrong decision." text_de="Ja, der war eindeutig. Ich will nur nicht nochmal 'ne falsche Entscheidung treffen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Given the stress you're already under, the gentler lime would be better." text_de="Bei dem Stress, den du eh hast, wäre der schonendere Kalk besser."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="True, but it acts more slowly. I do want to see results at some point." text_de="Schon, aber der wirkt halt langsamer. Ich will ja irgendwann auch mal Ergebnisse sehen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="What does the lab recommend?" text_de="Was sagt denn die Empfehlung vom Labor?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="They mentioned maintenance liming, but that doesn't help me with this specific field." text_de="Die meinten was von Erhaltungskalkung, aber das hilft mir bei dem konkreten Schlag nicht weiter." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="On clay soil, lime works slowly anyway, doesn't it?" text_de="Auf dem lehmigen Boden wirkt Kalk doch eh langsam, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, clay buffers quite a bit. You either need more or the finer variety." text_de="Ja, Lehm puffert ordentlich. Da brauchst du entweder mehr oder die feinere Variante." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Maybe after sowing? Then the germination is not at risk." text_de="Vielleicht erst nach der Aussaat? Dann ist die Keimung nicht gefährdet."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="After sowing is possible too, but then the lime will only reach the roots later. I want to clear this up beforehand." text_de="Nach der Saat geht auch, aber dann ist der Kalk erst später bei den Wurzeln. Ich will das eigentlich vorher klären." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Still the field that was so disappointing last year?" text_de="Immer noch der Schlag, der letztes Jahr so enttäuscht hat?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Exactly that one. The values confirm what I suspected. The soil is simply too acidic." text_de="Genau der. Die Werte bestätigen, was ich schon vermutet hab. Der Boden ist einfach zu sauer."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Maybe it's not just the pH level. Have you checked the nutrients?" text_de="Vielleicht liegts gar nicht nur am pH-Wert. Hast du mal die Nährstoffe gecheckt?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, the other values were all okay. It really is the pH level that is depressing the yield." text_de="Doch, die anderen Werte waren alle okay. Es ist wirklich der pH-Wert, der den Ertrag drückt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Actually, you should have acted on that last year." text_de="Da hätte man eigentlich schon letztes Jahr handeln müssen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="True, but now we have the values in black and white. Better late than never." text_de="Stimmt, aber jetzt haben wir die Werte schwarz auf weiß. Besser spät als gar nicht."/>
+  <entry id="22" previousId="21" speaker="player" text_en="How quickly do you think the lime can take effect?" text_de="Was meinst du, wie schnell der Kalk wirken kann?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="On clay, it takes weeks before anything happens. If we apply it too late, the sowing won't yield anything." text_de="Auf Lehm dauert das Wochen, bis sich was tut. Wenn wir zu spät streuen, bringt die Saat nichts." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Then let's pick a type of lime together." text_de="Dann lass uns doch zusammen eine Kalkart aussuchen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, that would be good. Two heads are better than one." text_de="Ja, das wär gut. Zwei Köpfe sind besser als einer." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Have you spoken to anyone knowledgeable yet?" text_de="Hast du schon mit wem gesprochen, der Ahnung hat?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Not really. I wanted to hear your opinion first before I call somewhere." text_de="Noch nicht richtig. Ich wollte erst deine Meinung hören, bevor ich irgendwo anrufe." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I can help you spread the lime if you can't manage it alone." text_de="Ich kann dir helfen, den Kalk zu streuen, falls du das nicht allein schaffst."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's nice, but spreading isn't the problem. The decision is driving me crazy." text_de="Das ist nett, aber das Streuen ist nicht das Problem. Die Entscheidung macht mich fertig." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I wanted to ask you something too, but go ahead." text_de="Ich wollte dich auch was fragen, aber schieß los."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Then let's first clarify your concern, but this won't let me rest." text_de="Dann lass uns erst dein Anliegen klären, aber das hier lässt mir keine Ruhe."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Alright, what about the field?" text_de="Also gut, was ist mit dem Schlag?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="The pH value is too low. It matters even more on clay than on sand." text_de="Der pH-Wert ist zu niedrig. Auf Lehm fällt das noch mehr ins Gewicht als auf Sand." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I was actually only thinking about the new variety, but that can wait." text_de="Ich hab eigentlich auch nur wegen der neuen Sorte nachgedacht, aber das kann warten."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Then let's first clarify the lime. I can tell you about the variety later." text_de="Dann lass uns erst den Kalk klären. Die Sorte kann ich dir nachher sagen." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Sounds like you've been pondering this for a while." text_de="Klingt, als ob du schon länger drüber grübelst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, since the results came in. I just want to make sure we come out better this year." text_de="Ja, seit die Ergebnisse da sind. Ich will einfach sicher sein, dass wir dieses Jahr besser rauskommen." relationship="plus"/>
+</conversation>

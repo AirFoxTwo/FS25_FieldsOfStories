@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a demo tractor standing at the dealer, and Brian wants to try it for a day. Pick it up there and park it at his farm." text_de="Ich hab einen Vorführtraktor beim Händler stehen, und Brian will ihn einen Tag lang testen. Hol ihn beim Händler ab und stell ihn bei Brian auf den Hof." />
+  <entry id="2" previousId="1" speaker="player" text_en="And I call you once it's parked?" text_de="Und ich ruf dich an, wenn er steht?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, call me. And afterwards pass the hand-over on to Brian, so he knows the machine is with him." text_de="Genau, ruf mich an. Und danach gibst du Brian die Übergabe durch, damit er weiß, dass die Maschine bei ihm steht." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, I'll get the tractor, bring it to Brian and call you." text_de="Okay, ich hol den Traktor, bring ihn zu Brian und ruf dich an." startQuest="andy_demo_machine" />
+  <entry id="5" previousId="3" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt's mir nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Great of you. Brian is waiting for it, and you've got his number anyway." text_de="Stark von dir. Brian wartet schon auf ihn, und seine Nummer hast du ja." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No problem. Then I'll ask someone else." text_de="Kein Ding. Dann frag ich jemand anderen." />
+</conversation>

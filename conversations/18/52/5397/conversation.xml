@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="So if I rely on this app, it better be dry tomorrow morning. But who really knows for sure." text_de="Also wenn ich mich auf diese App verlasse, soll's morgen früh noch trocken sein. Aber wer weiß das schon genau."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Well, those things are quite reliable by now." text_de="Na, die Dinger sind doch inzwischen recht zuverlässig."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Reliable? Don't make me laugh! The last few times it caught me off guard, even though the app said it would stay dry." text_de="Zuverlässig? Dass ich nicht lache! Die letzten Male hat's mich auch erwischt, obwohl die App meinte, es bleibt trocken."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe it was just bad luck. The forecasts are better than their reputation." text_de="Vielleicht war's nur Pech. Die Vorhersagen sind besser als ihr Ruf."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That may be true. But on my farm, it's always better to play it safe." text_de="Mag sein. Aber auf meinem Hof war's bisher immer besser, auf Nummer sicher zu gehen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Then just let it come to that like always." text_de="Dann lass es doch einfach drauf ankommen wie immer."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Let it come to that? If it goes wrong, I'm the one who gets in trouble, not the app." text_de="Drauf ankommen lassen? Wenn's schiefgeht, hab ich den Ärger, nicht die App." relationship="minus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Sounds like you've been through quite a lot." text_de="Klingt, als hättest du da schon so einiges erlebt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I've experienced enough. It's always the same game, and in the end, I pay for it." text_de="Erlebt hab ich genug. Jedes Mal das gleiche Spiel, und am Ende zahl ich drauf." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="But you're always looking at your phone instead of just waiting." text_de="Du schaust aber auch ständig aufs Handy, statt einfach zu warten."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I'm only looking because I need to know. The hay is outside, and I don't have time for games." text_de="Ich schau nur, weil ich's wissen muss. Das Heu liegt draußen, und ich hab keine Zeit für Spielereien."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I understand that you're under pressure." text_de="Ich versteh ja, dass du unter Druck stehst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Pressure is one thing. But if the hay gets wet, the work of days is for nothing." text_de="Druck ist das eine. Aber wenn das Heu nass wird, ist die Arbeit von Tagen umsonst." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Maybe it helps if you take a moment to breathe." text_de="Vielleicht hilft es, wenn du kurz durchatmest."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Breathing doesn't give me dry hay. I need clear conditions." text_de="Durchatmen bringt mir kein trockenes Heu. Ich brauch klare Verhältnisse."/>
+  <entry id="16" previousId="15" speaker="player" text_en="It was just a suggestion. You don't have to freak out like that." text_de="War ja nur ein Vorschlag. Musst ja nicht gleich so an die Decke gehen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I'm not freaking out, I'm just saying it how it is. If you know better, then go ahead." text_de="Ich geh nicht an die Decke, ich sag nur, wie's ist. Wenn du's besser weißt, dann mach du's." relationship="minus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Okay, then let's think about what makes the most sense." text_de="Okay, dann lass uns überlegen, was am sinnvollsten ist."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="What makes sense is for the weather to make a decision. But that's not happening." text_de="Sinnvoll ist, dass das Wetter sich entscheidet. Aber das tut's ja nicht." relationship="plus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="And what if the app is right?" text_de="Und was, wenn die App doch recht hat?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="If the app is right, I can go out tomorrow morning. If not, I'll be caught in the rain." text_de="Wenn die App recht hat, kann ich morgen früh raus. Wenn nicht, steh ich im Regen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Then it's actually clear: if it's dry, go out; if not, wait." text_de="Dann ist es doch eigentlich klar: Wenn's trocken ist, raus, wenn nicht, warten."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Of course, that's clear, but the uncertainty doesn't make it any better." text_de="Klar ist das klar, aber die Ungewissheit macht's halt nicht besser." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Maybe there's another way to protect the hay." text_de="Vielleicht gibt's ja noch eine andere Möglichkeit, das Heu zu schützen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="There's nothing else. The hay is out there, and I can't bring it in until it's dry." text_de="Was anderes gibt's nicht. Das Heu liegt da, und ich kann's nicht reinholen, bis es trocken ist." relationship="minus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="And? What does your gut feeling say about it?" text_de="Und? Was sagt dein Bauchgefühl dazu?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="My gut feeling says it's going to be tight. The sky already looked different this morning than the app claimed." text_de="Mein Bauchgefühl sagt, es wird knapp. Der Himmel sah heute Morgen schon anders aus, als die App behauptet."/>
+  <entry id="28" previousId="27" speaker="player" text_en="The sky rarely lies, that's true." text_de="Der Himmel lügt selten, das stimmt."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Exactly. And that's why I'm still undecided." text_de="Eben. Und deshalb bin ich immer noch unschlüssig." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="Then ted it tomorrow morning before it clouds over." text_de="Dann wend es morgen früh, bevor es zuzieht."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Getting up early is planned. But if it were up to me, I would prefer not to be so rushed at all." text_de="Früh raus ist ja geplant. Aber wenn's nach mir geht, wär's am liebsten gar nicht erst so knapp."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Then you just have to work faster." text_de="Dann musst du eben schneller arbeiten."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Work faster? I'm not a machine, and with the old stuff, it's already hard enough as it is." text_de="Schneller arbeiten? Ich bin keine Maschine, und mit dem alten Zeug ist das so schon mühsam genug." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Maybe there will be enough time after all." text_de="Vielleicht reicht die Zeit ja trotzdem."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Let's hope so. I can't say more right now." text_de="Hoffen wir's. Mehr kann ich grad nicht sagen." relationship="plus"/>
+  <entry id="36" previousId="27" speaker="player" text_en="You trust your gut more than the technology, huh?" text_de="Du vertraust deinem Bauch mehr als der Technik, hm?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="My gut has rarely let me down. The technology has done so more often." text_de="Der Bauch hat mich selten im Stich gelassen. Die Technik schon öfter."/>
+  <entry id="38" previousId="37" speaker="player" text_en="But the app is just a tool. You don't have to follow it blindly." text_de="Aber die App ist auch nur ein Werkzeug. Du musst sie ja nicht blind befolgen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="You're right. I still look at it because you just can't help it." text_de="Da hast du recht. Ich schau halt trotzdem drauf, weil man's ja nicht lassen kann." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Then trust your gut and that's that." text_de="Dann vertrau doch deinem Bauch und gut ist."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yes, but you're never completely sure. I just don't want to work my ass off all day for nothing." text_de="Ja, aber ganz sicher ist man nie. Ich will nur nicht wieder den ganzen Tag umsonst geschuftet haben." relationship="plus"/>
+</conversation>

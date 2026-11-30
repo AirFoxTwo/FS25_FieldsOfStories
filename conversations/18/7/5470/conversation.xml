@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, the acceptance just gave me the receipt. The hectoliter weight is 82 this time, last year it was only 76. I harvested the wheat a bit later, which meant the grains ripened better. Let's see if the buyer pays a premium for that." text_de="Joe, die Annahme hat mir gerade die Quittung gegeben. Das Hektolitergewicht liegt diesmal bei 82, letztes Jahr waren es nur 76. Ich habe den Weizen etwas später gedroschen, dadurch waren die Körner besser ausgereift. Mal sehen, ob der Abnehmer dafür einen Aufpreis zahlt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="That sounds good! Maybe you'll really get a better price." text_de="Das klingt doch gut! Vielleicht bekommst du wirklich einen besseren Preis."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, I don't want to hope too much. These buyers rarely pay more, no matter what the numbers say." text_de="Ach, ich will nicht zu viel hoffen. Diese Abnehmer zahlen selten mehr, egal was die Zahlen sagen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="At least the numbers are better than last year. That's something." text_de="Immerhin sind die Zahlen besser als letztes Jahr. Das ist doch was."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, true. But better doesn't necessarily mean good. I'm still worried." text_de="Ja, schon. Aber besser heißt noch lange nicht gut. Ich mach mir trotzdem Sorgen."/>
+  <entry id="6" previousId="3" speaker="player" text_en="Maybe you should talk to the buyer before you confirm the delivery." text_de="Vielleicht solltest du mit dem Abnehmer reden, bevor du die Lieferung bestätigst."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Talk? They don't have time for that. I have to take what they give me." text_de="Reden? Die haben keine Zeit für sowas. Ich muss nehmen, was sie mir geben."/>
+  <entry id="8" previousId="1" speaker="player" text_en="And if not? Do you have a plan B?" text_de="Und wenn nicht? Hast du einen Plan B?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Plan B? I don't have a plan B. I'm just glad if I can get rid of the harvest at all." text_de="Plan B? Ich habe keinen Plan B. Ich bin froh, wenn ich die Ernte überhaupt loswerde."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Maybe you could harvest earlier next year?" text_de="Vielleicht könntest du nächstes Jahr früher dreschen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Harvest earlier? Then the wheat is too moist, that was the problem last year." text_de="Früher dreschen? Dann ist der Weizen zu feucht, das war doch letztes Jahr das Problem."/>
+  <entry id="12" previousId="9" speaker="player" text_en="I know a trader who pays fair prices." text_de="Ich kenne einen Händler, der faire Preise zahlt."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Another trader? I don't want to go somewhere else again. That just costs time." text_de="Noch ein Händler? Ich will nicht schon wieder woanders hingehen. Das kostet nur Zeit."/>
+  <entry id="14" previousId="1" speaker="player" text_en="So that's why the harvest is late. Wasn't the risk great?" text_de="Deshalb also die späte Ernte. War das Risiko nicht groß?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Risk? Everything is a risk. I had to wait until the wheat was dry enough. What else could I have done?" text_de="Risiko? Alles ist ein Risiko. Ich musste warten, bis der Weizen trocken genug ist. Was hätte ich sonst tun sollen?"/>
+  <entry id="16" previousId="15" speaker="player" text_en="Next time we could combine and share a machine." text_de="Nächstes Mal könnten wir zusammenlegen und eine Maschine teilen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Combine? I don't have time for that. Besides, it never works out." text_de="Zusammenlegen? Ich hab keine Zeit für sowas. Außerdem klappt das nie."/>
+  <entry id="18" previousId="15" speaker="player" text_en="At least it worked out this time." text_de="Wenigstens hat es diesmal geklappt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, this time. But I can't rely on that." text_de="Ja, diesmal. Aber ich kann mich nicht auf sowas verlassen."/>
+</conversation>

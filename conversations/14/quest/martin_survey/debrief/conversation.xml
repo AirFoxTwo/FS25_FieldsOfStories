@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. Come in." text_de="Da bist du ja. Komm rein." />
+  <entry id="2" previousId="1" speaker="player" text_en="Thanks. I've been to Emma and to Jacob, I've got the answers." text_de="Danke. Ich war bei Emma und bei Jakob, ich hab die Antworten." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Good, sit down. I'll go through my notes." text_de="Gut, dann setz dich. Ich geh meine Notizen durch." />
+  <entry id="4" previousId="3" speaker="player" text_en="Short version or all of it?" text_de="Kurzfassung oder alles?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="All of it, if you don't mind. Half answers are no use to me." text_de="Alles, wenn es dir nichts ausmacht. Mit halben Antworten kann ich nichts anfangen." />
+  <entry id="6" previousId="5" speaker="player" text_en="Emma first. She's happy with the village - says people help each other out when it counts." text_de="Emma zuerst. Sie ist zufrieden mit dem Dorf - sagt, die Leute helfen sich, wenn es drauf ankommt." />
+  <entry id="7" previousId="6" speaker="npc" text_en="That's good to hear. I'd have guessed as much, but guessing isn't knowing." text_de="Das hört man gern. Ich hätt es vermutet, aber vermuten ist nicht wissen." />
+  <entry id="8" previousId="7" speaker="player" text_en="What bothers her is the market. She'd like more people from the village to buy there instead of driving off." text_de="Was sie stört, ist der Markt. Sie hätte gern, dass mehr aus dem Dorf dort kaufen, statt wegzufahren." />
+  <entry id="9" previousId="8" speaker="npc" text_en="Hm. Selling direct is a lot of work for the farms. That much I know." text_de="Hm. Direktvermarktung ist viel Arbeit für die Höfe. So viel weiß ich." />
+  <entry id="10" previousId="9" speaker="player" text_en="She doesn't want money for it. She says it's about people knowing about it and it being easy." text_de="Geld will sie dafür nicht. Sie sagt, es geht darum, dass man es weiß und dass es einfach ist." />
+  <entry id="11" previousId="10" speaker="npc" text_en="That I can work with. That's not a subsidy, that's organisation." text_de="Damit kann ich arbeiten. Das ist kein Zuschuss, das ist Organisation." />
+  <entry id="12" previousId="11" speaker="player" text_en="Jacob is more reserved. He says he's got no reason to complain." text_de="Jakob ist zurückhaltender. Er sagt, er hat keinen Grund zu klagen." />
+  <entry id="13" previousId="12" speaker="npc" text_en="That's exactly how he talks." text_de="Genau so redet er." />
+  <entry id="14" previousId="13" speaker="player" text_en="But he doesn't want anything big decided over the farmers' heads. Ask first, then plan." text_de="Aber er will nichts Großes über die Köpfe der Bauern hinweg entschieden haben. Erst fragen, dann planen." />
+  <entry id="15" previousId="14" speaker="npc" text_en="He's not wrong. Big projects get photographed, small ones get used." text_de="Er hat nicht unrecht. Große Projekte werden fotografiert, kleine werden benutzt." />
+  <entry id="16" previousId="15" speaker="player" text_en="That's what Emma said too. She went straight for the small things - the tracks between the farms, for example." text_de="Das hat Emma auch gesagt. Die ging direkt auf die kleinen Sachen los - die Wege zwischen den Höfen zum Beispiel." />
+  <entry id="17" previousId="16" speaker="npc" text_en="Two farmers, two different concerns, and both end up in the same place. I don't get that often." text_de="Zwei Landwirte, zwei verschiedene Sorgen, und beide landen an derselben Stelle. Das hab ich nicht oft." />
+  <entry id="18" previousId="17" speaker="player" text_en="Then you've got something to work with." text_de="Dann hast du was, womit du arbeiten kannst." />
+  <entry id="19" previousId="18" speaker="npc" text_en="I have. Two matching answers are worth more to me than two separate wish lists." text_de="Hab ich. Zwei passende Antworten sind mir mehr wert als zwei getrennte Wunschlisten." />
+  <entry id="20" previousId="19" speaker="player" text_en="And what do you do with it now?" text_de="Und was machst du jetzt damit?" />
+  <entry id="21" previousId="20" speaker="npc" text_en="I take it as it is: two honest voices, not one opinion twice. That's how it goes into my report." text_de="Ich nehm es so, wie es ist: zwei ehrliche Stimmen, nicht eine Meinung doppelt. So kommt es in meinen Bericht." />
+  <entry id="22" previousId="21" speaker="player" text_en="And which of the two do you start with?" text_de="Und bei welchem von beiden fängst du an?" />
+  <entry id="23" previousId="22" speaker="npc" text_en="Both, in the right order. First what people notice every day, then the big things. Not the other way round." text_de="Beiden, in der richtigen Reihenfolge. Erst was die Leute täglich merken, dann das Große. Nicht umgekehrt." />
+  <entry id="24" previousId="23" speaker="player" text_en="Emma would be in on that. Jacob probably too." text_de="Da wäre Emma dabei. Jakob wahrscheinlich auch." />
+  <entry id="25" previousId="24" speaker="npc" text_en="Then I haven't heard wrong. One more thing before I close the file." text_de="Dann hab ich nicht falsch gehört. Eine Sache noch, bevor ich die Akte schließe." />
+  <entry id="26" previousId="25" speaker="npc" text_en="If I tackle the small things first - who do I have to keep on side so it doesn't stall?" text_de="Wenn ich die kleinen Sachen zuerst anpacke - wen muss ich bei der Stange halten, damit es nicht einschläft?" />
+  <entry id="27" previousId="26" speaker="player" text_en="The farms. They notice first when something isn't working." text_de="Die Höfe. Die merken zuerst, wenn was nicht läuft." />
+  <entry id="28" previousId="26" speaker="player" text_en="The village itself. When people see something happening, they join in." text_de="Das Dorf selbst. Wenn die Leute sehen, dass was passiert, sind sie dabei." />
+  <entry id="29" previousId="27" speaker="npc" text_en="Then I'll start with the farms. They're harder to please, and they talk to everybody." text_de="Dann fang ich bei den Höfen an. Die sind schwerer zufriedenzustellen, und sie reden mit allen." />
+  <entry id="30" previousId="29" speaker="player" text_en="That sounds like a plan." text_de="Das klingt nach einem Plan." />
+  <entry id="31" previousId="30" speaker="npc" text_en="It's not a plan yet. But it's the right order, and that's half of it." text_de="Ein Plan ist es noch nicht. Aber es ist die richtige Reihenfolge, und das ist die halbe Miete." />
+  <entry id="32" previousId="31" speaker="player" text_en="Then I'll leave you to it. Good luck with it." text_de="Dann lass ich dich dran. Viel Erfolg damit." />
+  <entry id="33" previousId="32" speaker="npc" text_en="Thank you. You've done me a real service today - I won't forget that." text_de="Danke dir. Du hast mir heute einen echten Dienst erwiesen - das vergess ich nicht." relationship="plus" />
+  <entry id="34" previousId="28" speaker="npc" text_en="Then I'll take the village along from the start. Nothing's worse than work nobody notices." text_de="Dann nehm ich das Dorf von Anfang an mit. Nichts ist schlimmer als Arbeit, die keiner sieht." />
+  <entry id="35" previousId="34" speaker="player" text_en="With the market, that would work straight away." text_de="Beim Markt würde das sofort funktionieren." />
+  <entry id="36" previousId="35" speaker="npc" text_en="That's what I thought too. Good. Then I know what I'll propose." text_de="Das hab ich mir auch gedacht. Gut. Dann weiß ich, was ich vorschlage." />
+  <entry id="37" previousId="36" speaker="player" text_en="Then I'll leave you to it." text_de="Dann lass ich dich dran." />
+  <entry id="38" previousId="37" speaker="npc" text_en="Thank you. That's exactly what I needed to hear." text_de="Danke dir. Genau das musste ich hören." relationship="plus" />
+</conversation>

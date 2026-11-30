@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's new in the village? And I mean the things that don't make the paper." text_de="Was gibt's Neues im Dorf? Und ich meine das, was nicht in der Zeitung steht."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The neighbour has re-roofed his barn. Without planning permission. And everyone knows." text_de="Der Nachbar hat sein Scheunendach neu gedeckt. Ohne Baugenehmigung. Und alle wissen es."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what do you do about it?" text_de="Und was machst du damit?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Well, the roof looked better before, then." text_de="Dann war das Dach halt vorher schöner."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'll go and look at it. He may have done good work, and then silence was cheaper." text_de="Ich schaue es mir an. Womöglich hat er gute Arbeit gemacht, dann war Schweigen billiger." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do nothing until someone complains. And I mean that." text_de="Ich mache gar nichts, bis sich jemand beschwert. Und das ist mein Ernst." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'd better stay out of it too." text_de="Dann halte ich mich besser auch raus."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Wise decision. Half the village is already keeping quiet." text_de="Kluge Entscheidung. Die halbe Gemeinde schweigt schon." relationship="plus"/>
+</conversation>

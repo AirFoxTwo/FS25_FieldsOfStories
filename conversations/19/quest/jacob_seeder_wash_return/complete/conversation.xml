@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I cleaned the seeder and parked it at your yard." text_de="Ich habe die Sämaschine gereinigt und auf deinem Hof abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That is a relief. I did not want to leave the seeder sitting there." text_de="Das erleichtert mich. Ich wollte sie nicht einfach so stehen lassen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="I am glad it worked out." text_de="Ich bin froh, dass es so geklappt hat." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thank you. I can take the next step with the seeder without worrying now." text_de="Danke. Jetzt kann ich den nächsten Schritt mit der Sämaschine in Ruhe angehen." />
+</conversation>

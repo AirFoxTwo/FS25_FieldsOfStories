@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car is still at the dealer, so I'm using the diesel loan car for now." text_de="Mein Auto steht noch beim Händler, deshalb fahr ich erst mal den Diesel-Leihwagen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Before winter sets in, I want the loan car properly prepared: filled up, washed, and checked by the workshop. I need something reliable while my own car is at the dealer." text_de="Bevor der Winter richtig losgeht, will ich den Leihwagen ordentlich vorbereiten lassen: volltanken, waschen und in der Werkstatt prüfen lassen. Solange mein eigenes Auto beim Händler steht, brauche ich etwas Zuverlässiges." />
+  <entry id="3" previousId="2" speaker="player" text_en="And your own car stays at the dealer until then?" text_de="Und dein eigenes Auto bleibt solange beim Händler?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It stays there until it's finished. I just want a car standing here that I can rely on in January." text_de="Das bleibt da, bis es fertig ist. Ich will einfach ein Auto hier stehen haben, auf das ich mich im Januar verlassen kann." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right. I'll get it sorted for you." text_de="Alles klar. Ich kümmere mich drum." startQuest="mary_winter_preparation" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't take that on right now." text_de="Das kann ich gerade nicht übernehmen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you, sweetheart. Then winter can come." text_de="Danke, Schatz. Dann kann der Winter kommen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. I'll make do with the loan car for now." text_de="Verstehe. Dann komme ich vorerst mit dem Leihwagen zurecht." />
+</conversation>

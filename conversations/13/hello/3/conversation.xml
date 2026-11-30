@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Lukas here." text_de="Hallo, Lukas hier."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Hi Lukas, just wanted to check whether now suits you." text_de="Hallo Lukas, ich wollte nur kurz fragen, ob es dir passt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="For you, always. What is it?" text_de="Für dich immer. Was liegt an?" relationship="plus"/>
+</conversation>

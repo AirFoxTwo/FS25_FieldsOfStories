@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="We're doing a small survey in the village." text_de="Wir machen eine kleine Umfrage im Dorf." />
+  <entry id="2" previousId="1" speaker="npc" text_en="We'd have to meet briefly for it. I'll send you the meeting point." text_de="Dafür müssten wir uns kurz treffen. Ich schick dir den Treffpunkt." />
+  <entry id="3" previousId="2" speaker="player" text_en="A survey? About what?" text_de="Eine Umfrage? Worüber?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="What people need, what's missing, what annoys them. Two minutes, no more." text_de="Was die Leute brauchen, was fehlt, was sie ärgert. Zwei Minuten, mehr nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come to the meeting point." text_de="Ich komm zum Treffpunkt." startQuest="interval_survey" />
+  <entry id="6" previousId="4" speaker="player" text_en="No time for that." text_de="Keine Zeit für sowas." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That really helps me." text_de="Danke dir! Das hilft mir wirklich weiter." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Pity. But I understand, everyone has their work." text_de="Schade. Aber ich versteh's, jeder hat seine Arbeit." />
+</conversation>

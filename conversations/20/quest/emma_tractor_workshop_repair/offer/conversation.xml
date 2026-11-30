@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My tractor needs a repair, and I would like to get it sorted in an orderly way." text_de="Bei meinem Traktor ist eine Reparatur fällig; das würde ich gern geordnet erledigen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Collect the tractor, have it repaired at the workshop and park it back at my yard." text_de="Hol den Traktor ab, lass ihn in der Werkstatt reparieren und bring ihn zurück zu meinem Hof, wo du ihn parkst." />
+  <entry id="3" previousId="2" speaker="player" text_en="Of course, I will look after the tractor." text_de="Gern, ich kümmere mich um den Traktor." startQuest="emma_tractor_workshop_repair" />
+  <entry id="4" previousId="2" speaker="player" text_en="I am afraid I cannot get to the tractor today." text_de="Diesmal schaffe ich es leider nicht, den Traktor zu erledigen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="That helps so much; I appreciate you taking on the tractor." text_de="Das hilft mir sehr; mit dem Traktor bist du mir eine Stütze." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem; I will find another way to deal with the tractor later." text_de="Kein Problem; dann finde ich später einen anderen Weg für den Traktor." />
+</conversation>

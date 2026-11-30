@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In autumn you're always to be seen with a calculator." text_de="Im Herbst sieht man dich immer mit dem Taschenrechner."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The year-end accounts. Every volume, every invoice, and in the end a single figure has to be right." text_de="Jahresabschluss. Alle Mengen, alle Rechnungen, und am Ende muss eine einzige Zahl stimmen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And if it isn't?" text_de="Und wenn sie nicht stimmt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then you'll have nothing else on your mind in autumn." text_de="Dann hast du im Herbst nichts anderes im Kopf."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then I hunt the error until I find it. It's always there, you just have to calculate two things at once." text_de="Dann suche ich den Fehler, bis ich ihn habe. Er ist immer da, man muss nur zwei Dinge gleichzeitig rechnen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It will be right. I don't do arithmetic in order to hope." text_de="Sie stimmt. Ich rechne nicht, um zu hoffen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then here's to a quiet year-end for you." text_de="Dann viel Ruhe für deinen Jahresabschluss."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the one day of the year when I'm genuinely satisfied." text_de="Das ist der einzige Tag im Jahr, an dem ich wirklich zufrieden bin." relationship="plus"/>
+</conversation>

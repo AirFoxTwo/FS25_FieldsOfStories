@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What keeps you up about the technology?" text_de="Was lässt dich bei der Technik nicht schlafen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A sensor that's wrong. A dead one I can see. A wrong one I'd believe." text_de="Ein Sensor, der falsch liegt. Einen toten sehe ich. Einem falschen glaube ich."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you check them against each other." text_de="Du prüfst sie also gegeneinander."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You're overthinking it. A sensor is a sensor." text_de="Du denkst zu viel nach. Ein Sensor ist ein Sensor."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Two sensors that disagree tell me more than one that agrees with itself." text_de="Zwei Sensoren, die sich widersprechen, sagen mir mehr als einer, der sich selbst bestätigt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A sensor that lies costs me a whole field. I'll keep overthinking." text_de="Ein Sensor, der lügt, kostet mich ein ganzes Feld. Ich denke weiter nach." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="How often do they disagree?" text_de="Wie oft widersprechen sie sich?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Often enough that I stopped ignoring it." text_de="Oft genug, dass ich aufgehört habe, es zu ignorieren." relationship="plus"/>
+</conversation>

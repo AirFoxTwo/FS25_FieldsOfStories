@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I just spoke with the feed mill. The delivery date for the mineral feed has been postponed." text_de="Hab eben mit der Futtermühle telefoniert. Der Liefertermin fürs Mineralfutter wurde verschoben."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Again? What is the reason this time?" text_de="Schon wieder? Was ist denn diesmal der Grund?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Something with their tour planning, the driver is coming later now. But it might still work before milking." text_de="Irgendwas mit deren Tourenplanung, der Fahrer kommt jetzt später. Aber vor dem Melken könnte es trotzdem klappen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That would be good, then we don't have to wait extra." text_de="Das wäre gut, dann müssen wir nicht extra warten."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, that would be good. I hope they stick to it." text_de="Ja, wäre schon gut. Ich hoffe, sie halten sich dran." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="And if not, what then? Do we have to pick up the mineral feed ourselves?" text_de="Und wenn nicht, was dann? Müssen wir das Mineralfutter selbst holen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That would work in a pinch, but it's always a hassle with the trailer. We'll see." text_de="Das ginge zur Not, aber mit dem Anhänger ist das immer ein Akt. Mal sehen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="I could take the transporter, that would be easier." text_de="Ich könnte den Transporter nehmen, das wäre einfacher."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The transporter would actually be more practical. Then we don't have to maneuver with the trailer." text_de="Der Transporter wäre tatsächlich praktischer. Dann müssen wir nicht mit dem Anhänger rangieren." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Or we could ask the neighbor if he can help us." text_de="Oder wir fragen den Nachbarn, ob er uns hilft."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="We could do that, but I don't want to be a burden to anyone. Maybe it will work out." text_de="Das könnten wir machen, aber ich will niemandem zur Last fallen. Vielleicht geht's auch so." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="Maybe it's enough if they come after milking." text_de="Vielleicht reicht es ja auch, wenn sie erst nach dem Melken kommen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That would be the simplest solution. Then we don't have any stress in the morning." text_de="Das wäre die einfachste Lösung. Dann haben wir morgens keinen Stress." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Should I help unload tomorrow morning?" text_de="Soll ich morgen früh beim Abladen helfen?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That would be nice, then we can definitely do it before milking." text_de="Das wäre lieb, dann schaffen wir das auf jeden Fall vor dem Melken." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Is the appointment being moved later or earlier?" text_de="Verschiebt sich der Termin nach hinten oder nach vor?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Later, unfortunately. They said it will be more like late morning." text_de="Nach hinten, leider. Sie meinten, es wird eher später Vormittag."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Late morning is too late, milking will already be done by then." text_de="Später Vormittag ist zu spät, das Melken ist da schon durch."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="That's true, but we can manage with the old feed for the first milk if necessary. It will work out." text_de="Stimmt, aber die erste Milch können wir notfalls mit dem alten Futter überbrücken. Es wird schon klappen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Can't we pick up the bags today?" text_de="Können wir die Säcke nicht schon heute abholen?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Today won't work, they're already closed. But tomorrow morning before milking would be ideal." text_de="Heute wird das nichts mehr, die haben schon zu. Aber morgen früh vor dem Melken wäre ideal." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Maybe they can bring it on another day when it suits better." text_de="Vielleicht können sie es an einem anderen Tag bringen, wenn es besser passt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, that would be an option. But then we would have to stretch the old feed a bit." text_de="Ja, das wäre eine Option. Dann müssten wir aber das alte Futter noch etwas strecken." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Hopefully that's still enough before milking tomorrow morning." text_de="Hoffentlich passt das noch vor dem Melken morgen früh."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I hope so too. I'll try to clarify again whether they can unload before milking." text_de="Das hoffe ich auch. Ich versuch gleich nochmal zu klären, ob sie vor dem Melken abladen können."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Yes, call again, better safe than sorry." text_de="Ja, ruf nochmal an, sicher ist sicher."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I'll do that right away. If I reach someone, I can finalize the appointment." text_de="Mach ich gleich. Wenn ich jemanden erreiche, kann ich den Termin festzurren." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Should I stop by the feed mill when I'm out?" text_de="Soll ich bei der Futtermühle vorbeifahren, wenn ich unterwegs bin?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That would be great, then you could clarify it directly. I'll give you the number." text_de="Das wäre super, dann könntest du das direkt klären. Ich gebe dir die Nummer mit."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Do you have the number ready?" text_de="Hast du die Nummer parat?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, I have the number in my phone. I'll write it down for you." text_de="Ja, die Nummer hab ich im Handy. Ich schreib sie dir auf." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="I'll call from the road when I have a good connection." text_de="Ich ruf von unterwegs an, wenn ich eine gute Verbindung habe."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Good idea, then you don't have to stop extra. Hopefully, you have a good reception." text_de="Gute Idee, dann musst du nicht extra anhalten. Hoffentlich hast du guten Empfang." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Or we just postpone the milking a bit, then it works out." text_de="Oder wir verschieben das Melken einfach ein bisschen, dann passt es."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Postponing the milking is difficult; the cows are very used to it. We should stick to the original schedule." text_de="Das Melken zu verschieben ist schwierig, die Kühe sind da sehr eingespielt. Wir sollten es bei dem Termin belassen." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="If necessary, we'll just give a bit more of the old feed." text_de="Zur Not geben wir eben etwas mehr vom alten Futter."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, that's fine, but we shouldn't use too much. Otherwise, it won't be enough." text_de="Ja, das geht, aber wir sollten nicht zu viel aufbrauchen. Sonst reicht es nicht." relationship="plus"/>
+</conversation>

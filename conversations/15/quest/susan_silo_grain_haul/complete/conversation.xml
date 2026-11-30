@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wheat is unloaded at the official station, and your truck and semi-trailer are back at your yard." text_de="Der Weizen ist an der offiziellen Annahmestelle abgeladen, und dein LKW samt Auflieger steht wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. That keeps Emma's delivery on track, and I can reconcile it with her account." text_de="Gut. Damit ist Emmas Lieferung auf Kurs, und ich kann sie mit ihrer Abrechnung abgleichen." />
+  <entry id="3" previousId="2" speaker="player" text_en="The trailer's unhitched and both are back at your yard." text_de="Der Auflieger ist abgehängt, beides steht wieder bei dir am Hof." />
+  <entry id="4" previousId="3" speaker="npc" text_en="All right. I'll check the paperwork from here. Thanks for handling the haul and bringing the rig back." text_de="Gut. Um den Papierkram kümmere ich mich. Danke, dass du die Fuhre erledigt und das Gespann zurückgebracht hast." relationship="plus" />
+</conversation>

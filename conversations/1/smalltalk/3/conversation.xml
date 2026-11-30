@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How many decisions on this farm actually get made at your kitchen table?" text_de="Wie viele Entscheidungen auf diesem Hof werden eigentlich an deinem Küchentisch getroffen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="All of them. The bank thinks it's the office. It's the table." text_de="Alle. Die Bank denkt, es ist das Büro. Es ist der Tisch."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the desk is just decoration." text_de="Dann ist der Schreibtisch nur Deko."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And the chairs just have to hold everybody." text_de="Und die Stühle müssen einfach alle tragen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Exactly. You can't settle a season at a desk. You settle it over a plate." text_de="Genau. Eine Saison klärt man nicht am Schreibtisch. Die klärt man über einem Teller." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't make fun of my table. It has heard more sense than any office." text_de="Mach dich nicht über meinen Tisch lustig. Der hat mehr Vernunft gehört als jedes Büro." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring my questions to the table from now on." text_de="Dann bringe ich meine Fragen ab jetzt zum Tisch."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do that. And bring an appetite, or I'll think something's wrong." text_de="Mach das. Und bring Hunger mit, sonst denke ich, was stimmt nicht." relationship="plus"/>
+</conversation>

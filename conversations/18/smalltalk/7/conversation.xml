@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do the other farms look after their machines?" text_de="Kümmern sich die anderen Höfe um ihre Maschinen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Most do. Some wait until something falls off." text_de="Die meisten schon. Manche warten, bis was abfällt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Oil changes get forgotten by everyone." text_de="Ölwechsel vergisst jeder mal."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You sound like you keep a list of who doesn't." text_de="Du klingst, als führtest du eine Liste, wer es nicht tut."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Oil is the cheapest repair there is. Some people don't want to hear that." text_de="Öl ist die billigste Reparatur, die es gibt. Manche wollen das nicht hören." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I keep a list of machines. Not of people." text_de="Ich führe eine Liste über Maschinen. Nicht über Menschen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair enough. I'll check my own oil first." text_de="Gut. Ich schaue zuerst nach meinem eigenen Öl."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do that. And don't tell me about it, just do it." text_de="Mach das. Und erzähl es mir nicht, mach es einfach." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The spare parts are delivered, all complete." text_de="Die Ersatzteile sind abgeliefert, alles vollständig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. Thank you for the report. Then that item is closed for this month." text_de="Keller. Danke für die Rückmeldung. Dann ist die Position für diesen Monat geschlossen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Everything complete, nothing missing." text_de="Alles vollständig, nichts fehlt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. I like to record it that way." text_de="Gut. So halte ich das gern fest." />
+  <entry id="5" previousId="4" speaker="player" text_en="If anything else comes up, let me know." text_de="Wenn noch etwas anliegt, sagen Sie Bescheid." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. You're reliable, I appreciate that." text_de="Danke. Auf Sie ist Verlass, das schätze ich." relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wooden crates are delivered." text_de="Die Holzkisten sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And everything still inside?" text_de="Und ist innen noch alles drin?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Still all in place inside." text_de="Alles noch drin, was drin sein soll." />
+  <entry id="4" previousId="3" speaker="npc" text_en="The yard looks twice as tidy already." text_de="Der Hof sieht schon doppelt so ordentlich aus." />
+  <entry id="5" previousId="4" speaker="player" text_en="I think so too." text_de="Finde ich auch." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

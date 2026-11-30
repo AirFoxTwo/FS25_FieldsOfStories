@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field edges are done, right down to the last strip." text_de="Die Feldränder sind gemacht, bis zum letzten Streifen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you for letting me know. I meant to thank you anyway." text_de="Danke, dass du dich meldest. Ich wollte mich ohnehin bei dir bedanken." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="That was no trouble at all." text_de="War doch kein Aufwand." />
+  <entry id="4" previousId="3" speaker="npc" text_en="For me it was. I stood here and had no idea how to manage it on my own." text_de="Für mich war es einer. Ich stand hier und wusste nicht, wie ich das alleine hinkriegen soll." />
+  <entry id="5" previousId="4" speaker="player" text_en="You can always ask me." text_de="Du kannst mich jederzeit fragen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I'll hold you to that. Thank you." text_de="Das nehme ich dich beim Wort. Danke." relationship="plus" />
+</conversation>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I got the disc harrow cleaned and back at your yard." text_de="Ich habe die Scheibenegge sauber auf deinen Hof zurückgebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Phew, that takes some pressure off me about the disc harrow." text_de="Puh, das nimmt mir bei der Scheibenegge wirklich Druck von den Schultern." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You are welcome. You can cross that off now." text_de="Gern. Jetzt kannst du den Punkt abhaken." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. That is one less worry about the disc harrow on my mind." text_de="Danke dir. Mit der Scheibenegge ist mir eine Sorge weniger im Kopf." />
+</conversation>

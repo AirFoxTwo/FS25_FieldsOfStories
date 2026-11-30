@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The dealer has a demo sprayer for Jacob to try. Pick it up, bring it to his yard and unhitch it there. Then call me and pass the hand-over details on to Jacob." text_de="Beim Händler steht eine Vorführspritze für Jakob. Hol sie ab, bring sie zu seinem Hof und kuppel sie dort ab. Ruf mich danach an und gib Jakob die Übergabe-Infos weiter." />
+  <entry id="2" previousId="1" speaker="player" text_en="All right. I'll take it to Jacob and leave it unhitched." text_de="Alles klar. Ich bring sie zu Jakob und lass sie abgekuppelt stehen." startQuest="andy_demo_sprayer" />
+  <entry id="3" previousId="1" speaker="player" text_en="Today that won't work." text_de="Heute wird das nichts." />
+  <entry id="4" previousId="2" speaker="npc" text_en="Thanks. Leave it unhitched at Jacob's yard; he wants to take over from there." text_de="Danke. Lass sie bei Jakob abgekuppelt stehen; er übernimmt dann von dort aus." relationship="plus" />
+  <entry id="5" previousId="3" speaker="npc" text_en="No problem, then I'll ask around." text_de="Kein Problem, dann frag ich anders." />
+</conversation>

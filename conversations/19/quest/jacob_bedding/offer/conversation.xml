@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need bedding, and there are two straw bales waiting for me at the shop." text_de="Ich brauche Einstreu, und im Laden stehen zwei Strohballen auf meinen Namen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They'd have to get to my farm, and I can't get away from here." text_de="Die müssten zu mir auf den Hof, und ich komm hier nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Are two bales enough?" text_de="Reichen denn zwei Ballen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="For now, yes. I just don't want to be standing there empty-handed in a few days." text_de="Erst mal ja. Ich will nur nicht in ein paar Tagen mit leeren Händen dastehen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine, I'll fetch them from the shop and bring them over." text_de="Gut, ich hol sie im Laden und bring sie rüber." startQuest="jacob_bedding" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And load them properly, I need them whole." text_de="Danke dir. Und lad sie sauber auf, ich brauche sie ganz." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right. Then I'll ask again another time." text_de="Alles gut. Dann frage ich ein anderes Mal." />
+</conversation>

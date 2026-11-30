@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car needs to get to the workshop and then back to me — will you drive it there and back?" text_de="Mein Wagen soll zur Werkstatt und danach wieder zu mir — fährst du ihn hin und zurück?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="I want to know whether it takes that without complaining before I keep it another year." text_de="Ich will wissen, ob er das ohne Zicken aushält, bevor ich ihn noch ein Jahr behalte." />
+  <entry id="3" previousId="2" speaker="player" text_en="What should I watch for?" text_de="Worauf soll ich achten?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="On anything that rattles, and on anything that doesn't. And before you ask: yes, I'm paying you for it — it's my car, not your joyride." text_de="Auf alles, was klappert, und auf alles, was nicht klappert. Und bevor du fragst: ja, ich zahl dir was dafür, es ist mein Wagen und nicht dein Vergnügen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good. I'm no mechanic, but I've got ears." text_de="Gut. Ich bin kein Mechaniker, aber ich hab Ohren." startQuest="kyle_test_drive" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's not happening for me today." text_de="Das geht heute nicht mehr bei mir." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Then come back to me afterwards and tell me everything you noticed." text_de="Gut. Dann komm danach zu mir und erzähl mir alles, was dir aufgefallen ist." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then it stays put until I have time." text_de="Schon gut. Dann bleibt er stehen, bis ich Zeit habe." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My papers for the hunting exam are at the yard." text_de="Meine Unterlagen für die Jagdprüfung liegen beim Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Without them I don't even need to drive over." text_de="Ohne die brauch ich gar nicht erst hinzufahren." />
+  <entry id="3" previousId="2" speaker="player" text_en="Can't you pick them up yourself?" text_de="Kannst du sie nicht selber holen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'm stuck here. Come by the yard, I'll hand them to you, then you take them to the selling point." text_de="Ich sitz hier fest. Komm zum Hof, ich geb sie dir, dann bringst du sie zur Verkaufsstelle." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come by and take them over." text_de="Ich komm vorbei und bring sie weg." startQuest="lukas_hunting_exam_papers" />
+  <entry id="6" previousId="4" speaker="player" text_en="In the middle of the night? No thanks." text_de="Mitten in der Nacht? Nein, danke." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. I'll be waiting for you." text_de="Danke dir. Ich wart auf dich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I get it. Then I'll have to see how I manage." text_de="Versteh ich. Dann muss ich sehen, wie ich's schaffe." />
+</conversation>

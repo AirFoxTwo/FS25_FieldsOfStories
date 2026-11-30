@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The disc harrow is waiting to be cleaned; I would rather have it done carefully." text_de="Die Scheibenegge wartet noch auf die Wäsche. Ich möchte das nicht überstürzen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="After collecting it, give it a proper wash and return it to my yard. It can be unhitched there." text_de="Wasch sie nach dem Abholen gründlich und bring sie zurück zu meinem Hof. Dort kannst du sie abkuppeln." />
+  <entry id="3" previousId="2" speaker="player" text_en="If it helps, I can take on the disc harrow." text_de="Wenn es dir hilft, übernehme ich die Scheibenegge." startQuest="jacob_disc_harrow_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, I cannot accept the disc harrow this time." text_de="Es tut mir leid, aber ich kann die Scheibenegge diesmal nicht annehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I am relieved the disc harrow will not be left waiting." text_de="Danke. Es beruhigt mich, dass die Scheibenegge nicht liegen bleibt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand. I will work out another way with the disc harrow." text_de="Verstanden. Ich überlege in Ruhe, wie ich die Scheibenegge anders löse." />
+</conversation>

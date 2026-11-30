@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Where did you get that scar?" text_de="Woher hast du die Narbe?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Which one? I've got a story for every scar and they're all improving." text_de="Welche? Ich habe zu jeder Narbe eine Geschichte, und alle werden besser."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Improving how?" text_de="Besser inwiefern?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="So they're not true." text_de="Sie stimmen also nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Improving with age. The scar stays the same size, the story grows." text_de="Sie werden mit dem Alter besser. Die Narbe bleibt gleich groß, die Geschichte wächst." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Half of it is true. The other half is better, so I keep it." text_de="Die Hälfte stimmt. Die andere Hälfte ist besser, also behalte ich sie." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Tell me the untrue half." text_de="Erzähl mir die unwahre Hälfte."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Gladly. But you'll have to buy the coffee, the good version takes a while." text_de="Gern. Aber du musst den Kaffee zahlen, die gute Version dauert." relationship="plus"/>
+</conversation>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, take a look at the little ones doing the bear crawl. They don't even realize how they're training their shoulders." text_de="Hey Joe, schau dir die Kleinen beim Bärengang an. Die merken gar nicht, wie sie ihre Schultern trainieren."/>
+  <entry id="2" previousId="1" speaker="player" text_en="That looks really exhausting, but they're laughing while doing it." text_de="Das sieht echt anstrengend aus, aber sie lachen dabei."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, for kids it's just a game. Maybe adults should approach it in a more playful way more often." text_de="Ja, für Kinder ist das einfach ein Spiel. Vielleicht sollten Erwachsene auch öfter so spielerisch rangehen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="You mean, we could incorporate that into your circuit training?" text_de="Du meinst, das könnte man in dein Zirkeltraining einbauen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly, as a station for the core and shoulders. Let's see how people respond to it." text_de="Genau, als Station für Rumpf und Schultern. Mal schauen, wie die Leute das finden." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I would be up for it right away if you try it." text_de="Ich wäre sofort dabei, wenn du das ausprobierst."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Sure, you can be the first test subject. But don't complain when it gets tough." text_de="Klar, du kannst der erste Testkandidat sein. Aber nicht jammern, wenn's anstrengt." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="That's true, adults often think too much, right?" text_de="Stimmt, Erwachsene sind oft zu verkopft, was?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Sometimes, less thinking is better. The kids show us how it's done." text_de="Manchmal ist weniger Denken besser. Die Kinder machen uns vor, wie's geht."/>
+  <entry id="10" previousId="9" speaker="player" text_en="That's right, they are just carefree." text_de="Stimmt, die sind einfach unbekümmert."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Exactly, we should take note of that more often. Movement doesn't always have to be serious." text_de="Genau, das sollten wir uns öfter abschauen. Bewegung muss nicht immer ernst sein." relationship="plus"/>
+  <entry id="12" previousId="1" speaker="player" text_en="Do you think we could incorporate that into your training?" text_de="Denkst du, das könnte man auch bei deinen Trainings einbauen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, the exercise is simple and effective. I'm considering using it as a station in the circuit." text_de="Ja, die Übung ist simpel und effektiv. Ich überlege, sie als Station im Zirkel zu nehmen."/>
+  <entry id="14" previousId="13" speaker="player" text_en="That sounds reasonable, I would test it." text_de="Das klingt sinnvoll, ich würde es testen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="We can definitely try it together. Just not right after the bear crawl with the kids." text_de="Können wir gern mal zusammen ausprobieren. Allerdings nicht direkt nach dem Bärengang mit den Kindern."/>
+  <entry id="16" previousId="15" speaker="player" text_en="Haha, no, that would be too much at once." text_de="Haha, nee, das wär zu viel auf einmal."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Exactly, we need to have some energy left for the rest." text_de="Eben, wir müssen ja noch Luft für den Rest haben." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="I'd love to join in on that." text_de="Ich hätte Bock, das mal mitzumachen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Sure, you can be the first test subject. But don't complain when it gets tough." text_de="Klar, du kannst der erste Testkandidat sein. Aber nicht jammern, wenn's anstrengt."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I never complain, maybe just a little." text_de="Ich jammer nie, höchstens ein bisschen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Agreed, then we'll see how fit you really are." text_de="Abgemacht, dann sehen wir, wie fit du wirklich bist." relationship="plus"/>
+  <entry id="22" previousId="13" speaker="player" text_en="The kids really have endurance." text_de="Die Kinder haben da echt Ausdauer."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That's true, they can do it for much longer than many adults. It shows that it's more about flexibility than strength." text_de="Stimmt, die machen das locker länger als viele Erwachsene. Das zeigt, dass es mehr um Beweglichkeit als um Kraft geht."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Yes, flexibility is often neglected in adults." text_de="Ja, Beweglichkeit wird bei Erwachsenen oft vernachlässigt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Exactly, and a playful exercise addresses that well." text_de="Genau, und so eine spielerische Übung packt das gut an." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="I used to do the bear crawl all the time as a kid. You feel it the next day." text_de="Ich hab früher auch immer Bärengang gemacht. Das spürt man am nächsten Tag."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, the exercise is harder than it looks. Especially for the shoulders." text_de="Ja, die Übung ist härter, als sie aussieht. Besonders für die Schultern."/>
+  <entry id="28" previousId="27" speaker="player" text_en="For the shoulders? I thought it was more for the core." text_de="Für die Schultern? Ich dachte mehr Rumpf."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Both, the bear crawl challenges the whole body. But the shoulders stabilize quite well during it." text_de="Beides, der Bärengang fordert den ganzen Körper. Aber die Schultern stabilisieren dabei ordentlich."/>
+  <entry id="30" previousId="29" speaker="player" text_en="So it's ideal for people who sit a lot." text_de="Also ideal für Leute, die viel sitzen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Exactly, that would be perfect for office people." text_de="Genau, das wäre perfekt für Büromenschen." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="I would love to try that again." text_de="Ich würde das gern mal wieder ausprobieren."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="You can do that right away. The kids will show you." text_de="Kannst du ja gleich machen. Die Kinder zeigen's dir."/>
+  <entry id="34" previousId="33" speaker="player" text_en="Yes, I will wait until they are done." text_de="Ja, ich warte, bis sie fertig sind."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Go ahead, they definitely won't mind." text_de="Mach ruhig mit, die haben bestimmt nichts dagegen." relationship="plus"/>
+  <entry id="36" previousId="27" speaker="player" text_en="The kids are just carefree about it, I like that." text_de="Die Kinder sind da einfach unbekümmert, das gefällt mir."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, they don't worry about it. That's what makes it so effective." text_de="Ja, die machen sich keinen Kopf. Genau das macht's so effektiv."/>
+  <entry id="38" previousId="37" speaker="player" text_en="True, adults often make too much of it." text_de="Stimmt, Erwachsene machen oft zu viel drumherum."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly, we should turn off our heads more often." text_de="Eben, wir sollten öfter mal den Kopf ausschalten." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is in your yard, everything on it." text_de="Die Maschine steht in deinem Hof, alles dran." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And you didn't park it sideways, I appreciate that." text_de="Und du hast sie nicht quer gestellt, das rechne ich dir hoch an." />
+  <entry id="3" previousId="2" speaker="player" text_en="It worked out." text_de="Hat gepasst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It did." text_de="Hat es." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't hard." text_de="War ja nicht schwer." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still. Great of you." text_de="Trotzdem. Stark von dir." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold my old furniture. Could you deliver the four pallets to Susan's home?" text_de="Ich hab meine alten Möbel verkauft. Kannst du die vier Paletten zu Susan nach Hause bringen?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Susan Keller bought them. She lives on the other side, and I can't get away from here right now." text_de="Susan Keller hat sie gekauft. Sie wohnt auf der anderen Seite, und ich komme hier gerade nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you'll owe me then?" text_de="Und du schuldest mir dann was?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="You'll get 600 for this delivery. That's different from my usual helping people move, which I don't charge for." text_de="Für diese Lieferung bekommst du 600. Das ist was anderes als meine übliche Umzugshilfe, für die ich kein Geld nehme." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right. But next time call me before you sell." text_de="In Ordnung. Aber nächstes Mal rufst du an, bevor du verkaufst." startQuest="kyle_move_help" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today. Ask me again tomorrow." text_de="Heute nicht. Frag mich morgen nochmal." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And buy yourself something decent to eat with the money, then it wasn't business." text_de="Gut. Und kauf dir was Anständiges zu essen von dem Geld, dann war das kein Geschäft." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Then I'll have to call Susan and explain that the furniture is still standing at my place." text_de="Dann muss ich Susan anrufen und ihr erklären, dass die Möbel noch bei mir stehen." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's a wall standing in my yard that doesn't belong there." text_de="Bei mir steht eine Wand im Hof, die da nicht hingehört." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A huge prefab wall has to go to the selling point. Very heavy, best done with a crane or a telehandler." text_de="Eine riesige Fertigteilwand muss zur Verkaufsstelle. Sehr schwer, am besten mit Kran oder Teleskoplader." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll lift it and bring it over." text_de="Ich heb sie an und bring sie rüber." startQuest="deliver_prefab_wall" />
+  <entry id="4" previousId="2" speaker="player" text_en="That's too risky for me today." text_de="Das ist mir heute zu heikel." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! And don't put anything underneath, it would tip otherwise." text_de="Danke dir! Und leg nichts drunter, sonst kippt sie." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's all right, then it stays standing." text_de="Schon gut, dann bleibt sie stehen." />
+</conversation>

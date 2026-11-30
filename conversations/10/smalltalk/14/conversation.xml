@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What does spring mean for the office?" text_de="Was bedeutet der Frühling fürs Amt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Permits. Everyone remembers their hedge at the same time and everyone is in a hurry." text_de="Genehmigungen. Alle erinnern sich gleichzeitig an ihre Hecke, und alle haben es eilig."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Hedge cutting is a serious matter?" text_de="Heckenschneiden ist eine ernste Sache?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd have thought that was a small thing." text_de="Ich hätte gedacht, das ist eine Kleinigkeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Small things with neighbours in them are never small. One hedge, two opinions, one deadline." text_de="Kleine Sachen mit Nachbarn darin sind nie klein. Eine Hecke, zwei Meinungen, eine Frist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And no, I can't make an exception because the ground is finally soft again." text_de="Und nein, ich mache keine Ausnahme, nur weil der Boden endlich wieder weich ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll hand mine in before the rush." text_de="Ich reiche meine vor dem Ansturm ein."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You'll be the only one. I'll remember it." text_de="Dann bist du der Einzige. Ich werde es mir merken." relationship="plus"/>
+</conversation>

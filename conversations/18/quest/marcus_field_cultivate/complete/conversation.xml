@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is cultivated. Nice and even, as far as I could see." text_de="Das Feld ist bestellt. Schön gleichmäßig, soweit ich das gesehen hab." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Even? My own work this week looks different." text_de="Gleichmäßig? Bei mir sieht das diese Woche anders aus." />
+  <entry id="3" previousId="2" speaker="player" text_en="Pulled through everywhere, nothing left out." text_de="Alles durchgezogen, nichts ausgelassen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I'll drive over this evening and have a look at it properly. That takes a load off me." text_de="Dann fahr ich heute Abend rüber und schau's mir ordentlich an. Das nimmt mir echt was runter." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't that wild." text_de="So wild war es nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. Thanks, that was a real help." text_de="Für mich schon. Danke, das war eine echte Hilfe." relationship="plus" />
+</conversation>

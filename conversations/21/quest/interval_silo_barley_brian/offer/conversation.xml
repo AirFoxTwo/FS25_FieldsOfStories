@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I sold part of my barley harvest to the grain dealer. Use the loan truck and semi-trailer to load about 15,000 litres at my silo, then unload it all at the official unloading station." text_de="Ich habe einen Teil meiner Gerstenernte an den Getreidehändler verkauft. Nimm den Leih-LKW samt Sattelauflieger, lade rund 15.000 Liter an meinem Silo und entlade alles an der offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="The sale goes through your books, right?" text_de="Der Verkaufserlös läuft über deine Abrechnung, oder?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="That's right. You'll be paid for your time, of course." text_de="Genau. Deine Zeit wird dir natürlich bezahlt." />
+  <entry id="4" previousId="3" speaker="player" text_en="Understood. I'm in." text_de="Verstanden. Ich bin dabei." startQuest="interval_silo_barley_brian" />
+  <entry id="5" previousId="3" speaker="player" text_en="I won't manage that today." text_de="Das schaffe ich heute nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="I knew I could count on you." text_de="Ich wusste, dass ich auf dich zählen kann." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="Understood. Then I'll have to reschedule." text_de="Verstanden. Dann muss ich umplanen." />
+</conversation>

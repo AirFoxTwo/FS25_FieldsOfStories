@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My trailer still has fertilizer leftovers from the last load." text_de="Mein Anhänger hat noch Düngerreste von der letzten Fuhre." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That gets into the next load if I don't wash it out." text_de="Das zieht in die nächste Ladung, wenn ich ihn nicht auswasche." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I should take care of that?" text_de="Und das soll ich übernehmen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Would you? Pick it up at the yard, wash it out thoroughly and put it back. I won't get to it today." text_de="Würdest du? Hol ihn am Hof, wasch ihn gründlich aus und stell ihn wieder ab. Ich schaffe es heute nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="Is there still much in it?" text_de="Ist noch viel drin?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Only leftovers, but they're stuck firm. Those are exactly what has to come out." text_de="Nur Reste, aber die sitzen fest. Genau die müssen raus." />
+  <entry id="7" previousId="6" speaker="player" text_en="Sure, I'll wash the trailer out and put it back at your yard." text_de="Klar, ich wasch den Anhänger aus und stell ihn wieder an deinen Hof." startQuest="emma_fertilizer_trailer_washout" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today, unfortunately." text_de="Heute schaffe ich das leider nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you! That is really sweet." text_de="Danke dir! Das ist wirklich lieb." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="No problem. Then I'll have to do it tomorrow." text_de="Kein Problem. Dann muss ich es morgen machen." />
+</conversation>

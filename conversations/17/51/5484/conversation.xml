@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Yeah, Joe. Just stopped briefly, we'll continue soon." text_de="Jo, Joe. Kurz angehalten, gleich geht's weiter."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like deadline stress. Another customer on the phone?" text_de="Klingt nach Terminstress. Schon wieder ein Kunde am Telefon?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, wanted to finalize the slurry appointment. I just had an idea about how the customer could do better." text_de="Ja, wollte den Gülletermin festzurren. Jetzt hatte ich noch eine Idee, wie der Kunde besser fährt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What kind of idea? Let's hear it." text_de="Was für eine Idee? Lass hören."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Well, the customer still has the old wide spreader in mind. With a trailing hose, more nitrogen stays in the soil, that would be real money." text_de="Na ja, der Kunde hat noch den alten Breitverteiler im Kopf. Mit Schleppschlauch bleibt mehr Stickstoff im Boden, das wäre bares Geld."/>
+  <entry id="6" previousId="5" speaker="player" text_en="True, the wide spreader puts the nitrogen in the air." text_de="Stimmt, der Breitverteiler haut den Stickstoff in die Luft."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly, and the ammonia loss cannot be underestimated. In the end, it pays off." text_de="Genau, und der Ammoniakverlust ist nicht zu unterschätzen. Am Ende rechnet sich das." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Is that such a big difference for the customer?" text_de="Ist das für den Kunden so ein großer Unterschied?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Can make a few dozen kilos of nitrogen per hectare, depending on the weather." text_de="Kann schon ein paar Dutzend Kilo Stickstoff pro Hektar ausmachen, je nach Wetter." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="But the trailing hose also costs extra." text_de="Schleppschlauch kostet aber auch extra."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Sure, but if the customer saves fertilizer with it, it's cheaper in the end." text_de="Klar, aber wenn der Kunde dadurch Dünger spart, ist es am Ende billiger." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="You and ideas? Thought you only apply pressure." text_de="Du und Ideen? Dachte, du machst nur Druck."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Sometimes you need ideas too. But you know me." text_de="Manchmal muss man auch Ideen haben. Aber du kennst mich ja." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Slurry has time, right? The customer will wait." text_de="Gülle hat Zeit, oder? Der Kunde wird schon warten."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="If the customer doesn't wait, another one will. I've got enough to do." text_de="Wenn der Kunde nicht wartet, fährt ein anderer. Ich hab genug zu tun." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You look like someone is about to bother you." text_de="Du siehst aus, als ob dir gleich einer auf den Sack geht."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Depends on who's asking. If you don't want anything, you can keep driving." text_de="Kommt drauf an, wer fragt. Wenn du nichts willst, kannst du weiterfahren."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Always so friendly, Paul." text_de="Immer schön freundlich, Paul."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I am as friendly as time allows." text_de="Ich bin so freundlich, wie es die Zeit zulässt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I don't want anything, just chatting." text_de="Ich will ja nichts, nur quatschen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Then chat, but keep it short." text_de="Dann quatsch, aber fass dich kurz." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="If you're like that, I'd better keep going." text_de="Wenn du so drauf bist, fahr ich besser weiter."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Do what you want." text_de="Mach, wie du willst." relationship="minus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Just wanted to hear if everything is going well with you." text_de="Wollte nur mal hören, ob bei dir alles läuft."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Everything is going well if nothing interferes. Why? Do you need anything?" text_de="Alles läuft, wenn nichts dazwischenkommt. Warum? Brauchst du was?"/>
+  <entry id="26" previousId="25" speaker="player" text_en="Need nothing, but we don't see each other that often." text_de="Brauche nichts, aber man sieht sich auch nicht so oft."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yeah, time is tight. But we know each other." text_de="Ja, die Zeit ist knapp. Aber man kennt sich ja." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Just checking if you have stress with the weather." text_de="Nur hören, ob du Stress mit dem Wetter hast."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Weather is always a topic. But everything is still on track." text_de="Wetter ist immer ein Thema. Aber noch ist alles im Plan." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="Actually, I wanted to ask you something about slurry application." text_de="Eigentlich wollte ich dich was zur Gülleausbringung fragen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Then go ahead. Slurry is currently the topic." text_de="Dann schieß los. Gülle ist gerade Thema."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What do you want to suggest to the customer?" text_de="Was willst du dem Kunden vorschlagen?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I want to tell him that he can get more from the slurry with drag hose. Less losses, more yield." text_de="Ich will ihm sagen, dass er mit Schleppschlauch mehr aus der Gülle holt. Weniger Verluste, mehr Ertrag." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Do you really think the switch is worth it?" text_de="Meinst du, der Umstieg lohnt sich wirklich?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="It depends. If he frequently deals with slurry, definitely. The technology pays off." text_de="Kommt drauf an. Wenn er oft Gülle fährt, auf jeden Fall. Die Technik zahlt sich aus." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="The topic of slurry is also annoying with all the regulations." text_de="Das Thema Gülle ist ja auch nervig mit den ganzen Auflagen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, the regulations don't make it easier. But what can you do?" text_de="Ja, die Auflagen machen es nicht leichter. Aber was willst du machen?" relationship="minus"/>
+</conversation>

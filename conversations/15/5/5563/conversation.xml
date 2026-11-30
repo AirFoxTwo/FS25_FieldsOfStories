@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe? I didn't hear you come in. I was just lost in thought." text_de="Joe? Ich hab dich gar nicht kommen hören. War gerade mit den Gedanken woanders."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is everything okay? You seem a bit distant." text_de="Alles gut? Du wirkst ein bisschen abwesend."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, it's fine. I just have some numbers from a wheat batch in my head that don't quite add up." text_de="Ja, passt schon. Ich hab nur ein paar Zahlen von einer Weizenpartie im Kopf, die noch nicht so richtig zusammenpassen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What kind of numbers? Sounds like trouble." text_de="Was für Zahlen denn? Klingt nach Ärger."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Well, it's about the protein content of a shipment. It was significantly lower than I expected." text_de="Naja, es geht um den Proteingehalt einer Lieferung. Der war deutlich unter dem, was ich erwartet hatte."/>
+  <entry id="6" previousId="5" speaker="player" text_en="And what does that mean for you as a trader? Can you still use the batch?" text_de="Und was bedeutet das für dich als Händlerin? Kannst du die Partie trotzdem brauchen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I could make it work, but then I need to adjust the price. That needs to be carefully considered." text_de="Ich könnte sie schon unterbringen, aber dann muss ich beim Preis nachjustieren. Das will gut überlegt sein." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Do you want to talk about it, or would you rather not?" text_de="Willst du darüber reden, oder lieber nicht?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Talking is good, but that's more for tomorrow. I want to think about a few options." text_de="Reden ist gut, aber es ist eher was für morgen. Ich will mir da noch ein paar Optionen überlegen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Then I won't keep you any longer. But if you need someone to talk to tomorrow, just let me know." text_de="Dann will ich dich nicht weiter aufhalten. Aber wenn du morgen jemanden zum Reden brauchst, sag einfach Bescheid."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Thanks, Joe. I'll let you know if there's something to discuss." text_de="Danke, Joe. Ich meld mich, wenn es was zu bereden gibt." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I know that feeling when you go through work in the evening." text_de="Das kenne ich, wenn man abends noch die Arbeit durchgeht."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yeah, sometimes the work just doesn't let go of you. Especially when it comes to contracts." text_de="Ja, manchmal lässt einen die Arbeit nicht los. Vor allem, wenn es um Verträge geht."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Yeah, contracts can be tricky. You have to be careful." text_de="Ja, Verträge sind so eine Sache. Da muss man aufpassen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Especially when you have to rely on numbers, and they don't match." text_de="Ja, vor allem wenn man sich auf Zahlen verlassen muss und die nicht stimmen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Sorry, didn't mean to startle you. I just thought I'd stop by." text_de="Sorry, wollte dich nicht aufschrecken. Ich dachte, ich schau mal vorbei."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="No problem, I'm still awake anyway. I was just thinking about a shipment that's not quite right." text_de="Kein Ding, ich bin eh noch wach. Ich hab nur über eine Lieferung nachgedacht, die noch nicht ganz rund ist."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Hopefully nothing serious." text_de="Hoffentlich nichts Ernstes."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It's not serious directly. More like something that needs to be clarified before it gets bigger." text_de="Ernst ist es nicht direkt. Eher eine Sache, die man klären muss, bevor sie größer wird."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Sounds like something that shouldn't be put off." text_de="Klingt nach etwas, das man nicht auf die lange Bank schieben sollte."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly. I'll tackle it first thing tomorrow." text_de="Eben. Ich geh das morgen als Erstes an." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Do you need someone to look over it?" text_de="Brauchst du noch wen, der drüber schaut?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Thanks, but that's my own part. I just need to figure out how to approach it." text_de="Danke, aber das ist mein eigener Part. Ich muss mir nur selbst klar werden, wie ich es angehe."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Got it. Then I won't interfere." text_de="Verstehe. Dann will ich dir nicht reinreden."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That wasn't my intention. But I'm particular about it." text_de="So war das nicht gemeint. Aber ich bin da eigen." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Well then, don't let me disturb you further." text_de="Na dann lass dich nicht weiter stören."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Don't worry, you're not disturbing me. But I really should start winding down." text_de="Keine Sorge, du störst nicht. Aber ich sollte langsam wirklich zur Ruhe kommen." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="I saw you through the window and just wanted to say hi." text_de="Ich hab dich durchs Fenster gesehen und wollte nur kurz hallo sagen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Hello Joe. Nice to see you, even though I'm not fully present right now." text_de="Hallo Joe. Schön dich zu sehen, auch wenn ich gerade nicht ganz bei der Sache bin."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Is everything alright with you?" text_de="Alles in Ordnung bei dir?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, all good. Just the usual paperwork after a delivery that's going around in your head." text_de="Ja, alles gut. Nur der übliche Papierkram nach einer Lieferung, der einem im Kopf rumgeht."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Paperwork can really keep you awake." text_de="Papierkram kann einen echt wach halten."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="You can say that again. But it needs to be done." text_de="Das kannst du laut sagen. Aber es muss ja gemacht werden." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="What's holding it up?" text_de="Woran hakt es denn?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="The hold-up is with a quality analysis. I think something is wrong with the value." text_de="Es hakt an einer Qualitätsanalyse. Da stimmt was nicht mit dem Wert, denke ich."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Do you already have an idea of what it could be?" text_de="Hast du da schon eine Idee, woran es liegen könnte?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I have a suspicion, but I don't want to say anything until I'm sure." text_de="Ich habe einen Verdacht, aber ich will nichts sagen, bevor ich sicher bin." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="I just wanted to drop by briefly, not to disturb." text_de="Ich wollte nur kurz vorbeischauen, nicht stören."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="It's fine, Joe. I was just mulling over something, it'll settle down soon." text_de="Passt schon, Joe. Ich hab nur noch ein bisschen über einer Sache gebrütet, das legt sich gleich." relationship="plus"/>
+</conversation>

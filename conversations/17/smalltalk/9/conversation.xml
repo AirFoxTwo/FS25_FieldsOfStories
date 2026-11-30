@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's next for you, if you could do as you liked?" text_de="Was steht bei dir als Nächstes an, wenn du könntest, wie du willst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A second combine. Not for me, for the schedule." text_de="Ein zweiter Drescher. Nicht für mich, für die Termine."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a big decision." text_de="Das ist eine große Entscheidung."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And if the season turns bad?" text_de="Und wenn die Saison schlecht wird?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is big, and it's long overdue. Two combines mean two customers who don't have to wait." text_de="Sie ist groß, und sie ist längst überfällig. Zwei Drescher heißen zwei Kunden, die nicht warten." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then I sell one again. But without the second I lose the customers anyway." text_de="Dann verkaufe ich einen wieder. Aber ohne den Zweiten verliere ich die Kunden schon vorher." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep my fingers crossed." text_de="Dann drücke ich dir die Daumen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then hope for good prices instead. That helps me more." text_de="Dann hoff lieber auf gute Preise. Das hilft mir mehr." relationship="plus"/>
+</conversation>

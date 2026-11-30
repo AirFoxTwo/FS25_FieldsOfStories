@@ -1,0 +1,4433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="emma_field_help">
+    <name>
+      <de>Feldarbeit helfen</de>
+      <en>Help with fieldwork</en>
+    </name>
+    <description>
+      <de>Emma braucht Hilfe auf dem Feld. Ernte ein Getreidefeld und bring den Mähdrescher zurück.</de>
+      <en>Emma needs help in the field. Harvest a grain field and return the combine.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+        </months>
+      </condition>
+      <condition type="fieldState">
+        <fieldStates>
+          <item>READY_TO_HARVEST</item>
+        </fieldStates>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Nimm den Leih-Mähdrescher in Empfang</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>20</character>
+        </position>
+      </step>
+      <step id="harvest_field" type="fieldwork">
+        <name>
+          <de>Ernte das Feld und liefere das Korn ab</de>
+          <en>Harvest the field and deliver the grain</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>20</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_market_stall">
+    <name>
+      <de>Marktstand aufbauen</de>
+      <en>Set up the market stall</en>
+    </name>
+    <description>
+      <de>Emma baut einen Marktstand auf. Triff sie und hole die Kisten.</de>
+      <en>Emma is setting up a market stall. Meet her and collect the crates.</en>
+    </description>
+    <type>social</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Treffpunkt</de>
+          <en>Drive to the meeting place</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+      <step id="meet_emma" type="meet_character">
+        <name>
+          <de>Triff Emma</de>
+          <en>Meet Emma</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/20/quest/emma_market_stall/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_crates" type="spawn_item">
+        <name>
+          <de>Hol die Kisten</de>
+          <en>Collect the crates</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_crates" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_crates" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>public_place</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_big_delivery">
+    <name>
+      <de>Großlieferung</de>
+      <en>Big delivery</en>
+    </name>
+    <description>
+      <de>Emma braucht eine große Lieferung: viele Paletten zur Verkaufsstelle.</de>
+      <en>Emma needs a big delivery: many pallets to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>36</timeLimitHours>
+    <reward>
+      <money>1300</money>
+      <relationship>400</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_goods" type="spawn_item">
+        <name>
+          <de>Lade die Paletten auf</de>
+          <en>Load the pallets</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>8</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_goods" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_goods</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_goods" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_goods</itemStepRef>
+        <itemName>wheat</itemName>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wheat</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_vegetable_crates">
+    <name>
+      <de>Gemüsekisten</de>
+      <en>Vegetable crates</en>
+    </name>
+    <description>
+      <de>Emma bittet dich, die Gemüsekisten zur Verkaufsstelle zu bringen.</de>
+      <en>Emma asks you to bring the vegetable crates to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_crates" type="spawn_item">
+        <name>
+          <de>Lade die Gemüsekisten auf</de>
+          <en>Load the vegetable crates</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_crates" type="pickup_item">
+        <name>
+          <de>Nimm die Gemüsekisten auf</de>
+          <en>Pick up the vegetable crates</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_crates" type="deliver_item">
+        <name>
+          <de>Liefere die Gemüsekisten ab</de>
+          <en>Deliver the vegetable crates</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <position selector="officialUnloading">
+          <fillType>potato</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_harvest_chain">
+    <name>
+      <de>Ernte-Kette</de>
+      <en>Harvest chain</en>
+    </name>
+    <description>
+      <de>Emma braucht eine Ernte-Kette: Ernte ein Getreidefeld und liefere das Korn ab.</de>
+      <en>Emma needs a harvest chain: harvest a grain field and deliver the grain.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>7</item>
+          <item>8</item>
+        </months>
+      </condition>
+      <condition type="fieldState">
+        <fieldStates>
+          <item>READY_TO_HARVEST</item>
+        </fieldStates>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>900</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Nimm den Leih-Mähdrescher in Empfang</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <character>20</character>
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+        </position>
+      </step>
+      <step id="harvest_field" type="fieldwork">
+        <name>
+          <de>Ernte das Feld und liefere das Korn ab</de>
+          <en>Harvest the field and deliver the grain</en>
+        </name>
+        <position selector="field">
+          <character>20</character>
+          <fieldType>WHEAT</fieldType>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_seed_pickup">
+    <name>
+      <de>Emmas Saatgut liefern</de>
+      <en>Deliver Emma's seeds</en>
+    </name>
+    <description>
+      <de>Emmas Saatgutbestellung liegt im Laden bereit. Hole die beiden Paletten ab und bringe sie zu ihrem Hof.</de>
+      <en>Emma's seed order is ready at the shop. Collect the two pallets and deliver them to her farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_seeds" type="spawn_item">
+        <name>
+          <de>Hole das Saatgut im Laden ab</de>
+          <en>Collect the seeds at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/pioneer/pioneerPallet.xml</palletFilename>
+        <fillType>seeds</fillType>
+        <itemName>pioneerPallet</itemName>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_seeds" type="pickup_item">
+        <name>
+          <de>Nimm das Saatgut auf</de>
+          <en>Pick up the seeds</en>
+        </name>
+        <itemStepRef>spawn_seeds</itemStepRef>
+        <itemName>pioneerPallet</itemName>
+      </step>
+      <step id="deliver_seeds" type="deliver_item">
+        <name>
+          <de>Bringe das Saatgut zu Emma</de>
+          <en>Deliver the seeds to Emma</en>
+        </name>
+        <itemStepRef>spawn_seeds</itemStepRef>
+        <itemName>pioneerPallet</itemName>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_season_finale_chain">
+    <name>
+      <de>Saison-Abschluss-Kette</de>
+      <en>Season finale chain</en>
+    </name>
+    <description>
+      <de>Emma braucht eine Saison-Abschluss-Kette mit mehreren Lieferungen.</de>
+      <en>Emma needs a season finale chain with several deliveries.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>380</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_goods" type="spawn_item">
+        <name>
+          <de>Lade die Waren auf</de>
+          <en>Load the goods</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>7</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_goods" type="pickup_item">
+        <name>
+          <de>Nimm die Waren auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_goods</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_goods" type="deliver_item">
+        <name>
+          <de>Liefere die Waren ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_goods</itemStepRef>
+        <itemName>wheat</itemName>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_community_project">
+    <name>
+      <de>Gemeinschaftsprojekt</de>
+      <en>Community project</en>
+    </name>
+    <description>
+      <de>Emma organisiert ein Gemeinschaftsprojekt: Triff sie und bring die Materialien zur Verkaufsstelle.</de>
+      <en>Emma organizes a community project: meet her and bring the materials to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>96</timeLimitHours>
+    <reward>
+      <money>1000</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Treffpunkt</de>
+          <en>Drive to the meeting place</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+      <step id="meet_emma" type="meet_character">
+        <name>
+          <de>Triff Emma</de>
+          <en>Meet Emma</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/20/quest/emma_community_project/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_materials" type="spawn_item">
+        <name>
+          <de>Lade die Materialien auf</de>
+          <en>Load the materials</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cementBricksPallet/cementBricksPallet.xml</palletFilename>
+        <fillType>cementBricks</fillType>
+        <itemName>cementBricksPallet</itemName>
+        <amount>6</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_materials" type="pickup_item">
+        <name>
+          <de>Nimm die Materialien auf</de>
+          <en>Pick up the materials</en>
+        </name>
+        <itemStepRef>spawn_materials</itemStepRef>
+        <itemName>cementBricksPallet</itemName>
+      </step>
+      <step id="deliver_materials" type="deliver_item">
+        <name>
+          <de>Liefere die Materialien ab</de>
+          <en>Deliver the materials</en>
+        </name>
+        <itemStepRef>spawn_materials</itemStepRef>
+        <itemName>cementBricksPallet</itemName>
+        <position selector="officialUnloading">
+          <fillType>cementBricks</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_fertilizer_trailer_washout">
+    <name>
+      <de>Anhänger mit Düngerresten auswaschen</de>
+      <en>Wash out the trailer with fertilizer leftovers</en>
+    </name>
+    <description>
+      <de>Emmas Anhänger hat noch Düngerreste von der letzten Fuhre. Hol ihn, wasche ihn gründlich aus und stell ihn wieder an Emmas Hof ab.</de>
+      <en>Emma's trailer still has fertilizer leftovers from the last load. Collect it, wash it out thoroughly and park it back at Emma's yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>140</relationship>
+    </reward>
+    <steps>
+      <step id="goto_trailer" type="goto">
+        <name>
+          <de>Fahre zu Emmas Anhänger</de>
+          <en>Drive to Emma's trailer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>20</character>
+          <attachmentCategory>Trailer</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Anhänger</de>
+          <en>Get the trailer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>20</character>
+          <attachmentCategory>Trailer</attachmentCategory>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="wash_trailer" type="wash_vehicle">
+        <name>
+          <de>Wasche den Anhänger aus</de>
+          <en>Wash out the trailer</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="detach_trailer_end" type="detach_vehicle">
+        <name>
+          <de>Hänge den Anhänger ab</de>
+          <en>Unhitch the trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="park_trailer" type="park_vehicle">
+        <name>
+          <de>Anhänger zu Emma</de>
+          <en>Return trailer to Emma</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_sprayer_repair_return">
+    <name>
+      <de>Spritze reparieren und zurückbringen</de>
+      <en>Repair and return the sprayer</en>
+    </name>
+    <description>
+      <de>Emmas Pflanzenschutzspritze baut keinen Druck mehr auf — die Pumpe ist verschlissen. Häng sie an, bring sie zur Werkstatt, lass die Pumpe reparieren, wasche die Spritze ab und kuppel sie wieder an ihrem angestammten Platz am Hof ab.</de>
+      <en>Emma's crop sprayer no longer builds up pressure — the pump is worn. Hitch it up, bring it to the workshop, have the pump repaired, wash the sprayer and unhitch it back on its own spot at the yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>36</timeLimitHours>
+    <reward>
+      <money>780</money>
+      <relationship>240</relationship>
+    </reward>
+    <steps>
+      <step id="goto_sprayer" type="goto">
+        <name>
+          <de>Fahre zu Emmas Spritze</de>
+          <en>Drive to Emma's sprayer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>20</character>
+          <attachmentCategory>Sprayer</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="prepare_sprayer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol die Spritze</de>
+          <en>Get the sprayer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>20</character>
+          <attachmentCategory>Sprayer</attachmentCategory>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="attach_sprayer" type="attach_vehicle">
+        <name>
+          <de>Häng die Spritze an</de>
+          <en>Hitch up the sprayer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Bringe die Spritze zur Werkstatt</de>
+          <en>Take the sprayer to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="repair_sprayer" type="repair_vehicle">
+        <name>
+          <de>Lass die Pumpe reparieren</de>
+          <en>Repair the pump</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="wash_sprayer" type="wash_vehicle">
+        <name>
+          <de>Wasche die Spritze ab</de>
+          <en>Wash off the sprayer</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_home" type="goto">
+        <name>
+          <de>Bringe die Spritze zu Emmas Hof</de>
+          <en>Bring the sprayer to Emma's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_sprayer" type="detach_vehicle">
+        <name>
+          <de>Kupple die Spritze ab</de>
+          <en>Unhitch the sprayer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="park_sprayer" type="park_vehicle">
+        <name>
+          <de>Spritze zurück</de>
+          <en>Return sprayer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_market_delivery">
+    <name>
+      <de>Marktlieferung für Emma</de>
+      <en>Market delivery for Emma</en>
+    </name>
+    <description>
+      <de>Emma Kensington bittet dich, sie am öffentlichen Treffpunkt zu treffen. Am nächsten Morgen um sechs holst du sechs Gemüsepaletten von ihrem Hof und lieferst sie an der Verkaufsstelle ab.</de>
+      <en>Emma Kensington asks you to meet her at the designated public meeting area. The next morning at six you pick up six vegetable pallets from her farm and deliver them to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1500</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Treffpunkt</de>
+          <en>Drive to the meeting place</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="meet_emma" type="meet_character">
+        <name>
+          <de>Triff Emma am öffentlichen Treffpunkt</de>
+          <en>Meet Emma at the public meeting area</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/20/quest/emma_market_delivery/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="wait_morning" type="wait">
+        <name>
+          <de>Warte bis zum nächsten Morgen</de>
+          <en>Wait until the next morning</en>
+        </name>
+        <untilTime>6</untilTime>
+      </step>
+      <step id="spawn_bales" type="spawn_item">
+        <name>
+          <de>Hol die Gemüsepaletten ab</de>
+          <en>Collect the vegetable pallets</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>6</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_bales" type="pickup_item">
+        <name>
+          <de>Nimm die Paletten auf</de>
+          <en>Pick up the pallets</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_bales" type="deliver_item">
+        <name>
+          <de>Liefere die Paletten ab</de>
+          <en>Deliver the pallets</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <amount>6</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>potato</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_bench_delivery">
+    <name>
+      <de>Bank und Holzkiste liefern</de>
+      <en>Deliver the bench and crate</en>
+    </name>
+    <description>
+      <de>Emma räumt auf dem Hof auf. Bring die alte Bank und die Holzkiste nacheinander zur Verkaufsstelle — beide sind leicht genug, um sie zu tragen.</de>
+      <en>Emma is clearing out the farm. Bring the old bench and the wooden crate to the selling point one after another — both are light enough to carry.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_bench: data/bench01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21); spawn_crate: data/woodenCratesOpen_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>400</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_bench" type="spawn_item">
+        <name>
+          <de>Hol die Bank ab</de>
+          <en>Collect the bench</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>data/bench01_visual.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <collisionRotation>90</collisionRotation>
+        <mass>5</mass>
+        <spawnSlot>0</spawnSlot>
+        <itemName>bench</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_bench" type="pickup_item">
+        <name>
+          <de>Nimm die Bank auf</de>
+          <en>Pick up the bench</en>
+        </name>
+        <itemStepRef>spawn_bench</itemStepRef>
+        <itemName>bench</itemName>
+      </step>
+      <step id="deliver_bench" type="deliver_item">
+        <name>
+          <de>Liefere die Bank ab</de>
+          <en>Deliver the bench</en>
+        </name>
+        <itemStepRef>spawn_bench</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+      <step id="spawn_crate" type="spawn_item">
+        <name>
+          <de>Hol die Holzkiste ab</de>
+          <en>Collect the wooden crate</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/woodenCratesOpen.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>30</mass>
+        <spawnSlot>1</spawnSlot>
+        <itemName>woodenCrates</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_crate" type="pickup_item">
+        <name>
+          <de>Nimm die Holzkiste auf</de>
+          <en>Pick up the wooden crate</en>
+        </name>
+        <itemStepRef>spawn_crate</itemStepRef>
+        <itemName>woodenCrates</itemName>
+      </step>
+      <step id="deliver_crate" type="deliver_item">
+        <name>
+          <de>Liefere die Holzkiste ab</de>
+          <en>Deliver the wooden crate</en>
+        </name>
+        <itemStepRef>spawn_crate</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_construction_delivery">
+    <name>
+      <de>Baustoffe liefern</de>
+      <en>Deliver construction materials</en>
+    </name>
+    <description>
+      <de>Emma braucht Material für die Baustelle. Hole die Zementstein- und Bretter-Palette im Laden ab und bringe beide zu ihrem Hof.</de>
+      <en>Emma needs materials for the building site. Pick up the cement bricks and planks pallets from the shop and deliver them to her farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_cement" type="spawn_item">
+        <name>
+          <de>Zementpalette aufladen</de>
+          <en>Load cement pallet</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cementBricksPallet/cementBricksPallet.xml</palletFilename>
+        <fillType>cementBricks</fillType>
+        <itemName>cementBricksPallet</itemName>
+        <spawnSlot>0</spawnSlot>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_cement" type="pickup_item">
+        <name>
+          <de>Zementpalette aufnehmen</de>
+          <en>Pick up cement pallet</en>
+        </name>
+        <itemStepRef>spawn_cement</itemStepRef>
+        <itemName>cementBricksPallet</itemName>
+      </step>
+      <step id="deliver_cement" type="deliver_item">
+        <name>
+          <de>Zementpalette zu Emma bringen</de>
+          <en>Deliver cement to Emma</en>
+        </name>
+        <itemStepRef>spawn_cement</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+      <step id="spawn_planks" type="spawn_item">
+        <name>
+          <de>Bretterpalette aufladen</de>
+          <en>Load planks pallet</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/planksPallet/planksPallet.xml</palletFilename>
+        <fillType>planks</fillType>
+        <itemName>planksPallet</itemName>
+        <spawnSlot>1</spawnSlot>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_planks" type="pickup_item">
+        <name>
+          <de>Bretterpalette aufnehmen</de>
+          <en>Pick up the planks pallet</en>
+        </name>
+        <itemStepRef>spawn_planks</itemStepRef>
+        <itemName>planksPallet</itemName>
+      </step>
+      <step id="deliver_planks" type="deliver_item">
+        <name>
+          <de>Liefere die Bretter-Palette ab</de>
+          <en>Deliver the planks pallet</en>
+        </name>
+        <itemStepRef>spawn_planks</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_grain_supply">
+    <name>
+      <de>Getreide und Mineralfutter</de>
+      <en>Deliver grain and mineral feed</en>
+    </name>
+    <description>
+      <de>Emma braucht Nachschub für ihre Vorräte. Hole die Getreide- und die Mineralfutter-Palette im Laden ab und bringe beide zu ihrem Hof.</de>
+      <en>Emma needs to restock her supplies. Pick up the grain and mineral feed pallets from the shop and deliver them both to her farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>160</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_cereals" type="spawn_item">
+        <name>
+          <de>Lade Getreide im Laden auf</de>
+          <en>Load grain at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>cerealsPallet</itemName>
+        <spawnSlot>0</spawnSlot>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_cereals" type="pickup_item">
+        <name>
+          <de>Nimm die Getreide-Palette auf</de>
+          <en>Pick up the cereal pallet</en>
+        </name>
+        <itemStepRef>spawn_cereals</itemStepRef>
+        <itemName>cerealsPallet</itemName>
+      </step>
+      <step id="deliver_cereals" type="deliver_item">
+        <name>
+          <de>Liefere die Getreide-Palette ab</de>
+          <en>Deliver the cereal pallet</en>
+        </name>
+        <itemStepRef>spawn_cereals</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+      <step id="spawn_mineral_feed" type="spawn_item">
+        <name>
+          <de>Lade Mineralfutter im Laden</de>
+          <en>Load mineral feed at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/mineralFeedPallet/mineralFeedPallet.xml</palletFilename>
+        <fillType>MINERAL_FEED</fillType>
+        <itemName>mineralFeedPallet</itemName>
+        <spawnSlot>1</spawnSlot>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_mineral_feed" type="pickup_item">
+        <name>
+          <de>Nimm die Mineralfutter-Palette</de>
+          <en>Pick up the mineral feed pallet</en>
+        </name>
+        <itemStepRef>spawn_mineral_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+      </step>
+      <step id="deliver_mineral_feed" type="deliver_item">
+        <name>
+          <de>Liefere das Mineralfutter</de>
+          <en>Deliver the mineral feed pallet</en>
+        </name>
+        <itemStepRef>spawn_mineral_feed</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_log_delivery">
+    <name>
+      <de>Baumstamm liefern</de>
+      <en>Deliver the log</en>
+    </name>
+    <description>
+      <de>Emma hat einen Baumstamm auf dem Hof liegen. Bring ihn zur Verkaufsstelle.</de>
+      <en>Emma has a log lying around the farm. Bring it to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>350</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_log" type="spawn_item">
+        <name>
+          <de>Hol den Baumstamm ab</de>
+          <en>Collect the log</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>8</logLength>
+        <itemName>log</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_log" type="pickup_item">
+        <name>
+          <de>Nimm den Baumstamm auf</de>
+          <en>Pick up the log</en>
+        </name>
+        <itemStepRef>spawn_log</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_log" type="deliver_item">
+        <name>
+          <de>Liefere den Baumstamm ab</de>
+          <en>Deliver the log</en>
+        </name>
+        <itemStepRef>spawn_log</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wood</fillType>
+          <unloadTriggerType>wood</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_football">
+    <name>
+      <de>Fußball ausliefern</de>
+      <en>Deliver the football</en>
+    </name>
+    <description>
+      <de>Emma hat einen Fußball an der Verkaufsstelle vergessen. Hol ihn ab — der ist leicht genug zum Tragen.</de>
+      <en>Emma left a football at the selling point. Pick it up — it is light enough to carry.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>500</money>
+      <relationship>40</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_football" type="spawn_item">
+        <name>
+          <de>Fußball an der Verkaufsstelle holen</de>
+          <en>Collect the football at the selling point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>$data/maps/mapEU/textures/props/gameplay/football.i3d</palletFilename>
+        <itemName>football</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_football" type="pickup_item">
+        <name>
+          <de>Nimm den Fußball auf</de>
+          <en>Pick up the football</en>
+        </name>
+        <itemStepRef>spawn_football</itemStepRef>
+        <itemName>football</itemName>
+      </step>
+      <step id="deliver_football_step" type="deliver_item">
+        <name>
+          <de>Bring den Fußball zu Emma</de>
+          <en>Return the football to Emma</en>
+        </name>
+        <itemStepRef>spawn_football</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_grass_bale">
+    <name>
+      <de>Grasballen ausliefern</de>
+      <en>Deliver the grass bale</en>
+    </name>
+    <description>
+      <de>Emma hat einen Rundballen Gras für Brians Tiere bereitgestellt. Bringe ihn von ihrem Hof zu Brians Hof. Ein Ballenspieß oder Frontlader hilft.</de>
+      <en>Emma has set aside a round grass bale for Brian's livestock. Take it from her farm to Brian's yard. A bale spike or loader helps.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>50</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_grass_bale" type="spawn_item">
+        <name>
+          <de>Grasballen am Hof holen</de>
+          <en>Collect grass bale at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>bale</itemType>
+        <fillType>grass</fillType>
+        <baleShape>round</baleShape>
+        <itemName>grassBale</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_grass_bale" type="pickup_item">
+        <name>
+          <de>Lade den Grasballen auf</de>
+          <en>Load the grass bale</en>
+        </name>
+        <itemStepRef>spawn_grass_bale</itemStepRef>
+        <itemName>grassBale</itemName>
+      </step>
+      <step id="deliver_grass_bale_step" type="deliver_item">
+        <name>
+          <de>Grasballen ausliefern</de>
+          <en>Deliver the grass bale</en>
+        </name>
+        <itemStepRef>spawn_grass_bale</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_straw_bale">
+    <name>
+      <de>Strohballen ausliefern</de>
+      <en>Deliver the straw bale</en>
+    </name>
+    <description>
+      <de>Ein Quaderballen Stroh muss von Emmas Hof zur Verkaufsstelle.</de>
+      <en>A square straw bale needs to go from Emma's farm to the selling point.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>50</relationship>
+    </reward>
+    <steps>
+      <step id="goto_emma_farm" type="goto">
+        <name>
+          <de>Fahre zu Emmas Hof</de>
+          <en>Drive to Emma's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_straw_bale" type="spawn_item">
+        <name>
+          <de>Strohballen am Hof holen</de>
+          <en>Collect straw bale at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>bale</itemType>
+        <fillType>straw</fillType>
+        <baleShape>square</baleShape>
+        <itemName>strawBale</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_straw_bale" type="pickup_item">
+        <name>
+          <de>Lade den Strohballen auf</de>
+          <en>Load the straw bale</en>
+        </name>
+        <itemStepRef>spawn_straw_bale</itemStepRef>
+        <itemName>strawBale</itemName>
+      </step>
+      <step id="deliver_straw_bale_step" type="deliver_item">
+        <name>
+          <de>Strohballen ausliefern</de>
+          <en>Deliver the straw bale</en>
+        </name>
+        <itemStepRef>spawn_straw_bale</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>straw</fillType>
+          <unloadTriggerType>bale</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_fertilizer_bigbag">
+    <name>
+      <de>Dünger-Bigbag ausliefern</de>
+      <en>Deliver the fertilizer big bag</en>
+    </name>
+    <description>
+      <de>Jacob braucht Festdünger für seine Felder. Bringe den Bigbag von Emmas Hof zu seinem Hof; ein Frontlader oder Teleskoplader ist ideal.</de>
+      <en>Jacob needs solid fertilizer for his fields. Take the big bag from Emma's farm to his yard; a loader or telehandler is ideal.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>800</money>
+      <relationship>50</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_fertilizer_bigbag" type="spawn_item">
+        <name>
+          <de>Bigbag am Hof holen</de>
+          <en>Collect the big bag at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>bigBag</itemType>
+        <palletFilename>$data/objects/bigBag/fertilizer/bigBagHelm_fertilizer.xml</palletFilename>
+        <fillType>fertilizer</fillType>
+        <itemName>fertilizerBigbag</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_fertilizer_bigbag" type="pickup_item">
+        <name>
+          <de>Lade den Bigbag auf</de>
+          <en>Load the big bag</en>
+        </name>
+        <itemStepRef>spawn_fertilizer_bigbag</itemStepRef>
+        <itemName>fertilizerBigbag</itemName>
+      </step>
+      <step id="deliver_fertilizer_bigbag_step" type="deliver_item">
+        <name>
+          <de>Bigbag ausliefern</de>
+          <en>Deliver the big bag</en>
+        </name>
+        <itemStepRef>spawn_fertilizer_bigbag</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_wool_pallet">
+    <name>
+      <de>Wollpalette ausliefern</de>
+      <en>Deliver the wool pallet</en>
+    </name>
+    <description>
+      <de>Eine Palette Wolle muss von Emmas Hof zur Verkaufsstelle. Leicht genug für die Gabel.</de>
+      <en>A wool pallet must go from Emma's farm to the selling point. Light enough for a fork.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>40</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_wool_pallet" type="spawn_item">
+        <name>
+          <de>Wollpalette am Hof holen</de>
+          <en>Collect wool pallet at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/woolPallet/woolPallet.xml</palletFilename>
+        <fillType>wool</fillType>
+        <itemName>woolPallet</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_wool_pallet" type="pickup_item">
+        <name>
+          <de>Lade die Wollpalette auf</de>
+          <en>Load the wool pallet</en>
+        </name>
+        <itemStepRef>spawn_wool_pallet</itemStepRef>
+        <itemName>woolPallet</itemName>
+      </step>
+      <step id="deliver_wool_pallet_step" type="deliver_item">
+        <name>
+          <de>Wollpalette ausliefern</de>
+          <en>Deliver the wool pallet</en>
+        </name>
+        <itemStepRef>spawn_wool_pallet</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wool</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_stone_pallet">
+    <name>
+      <de>Steinsack ausliefern</de>
+      <en>Deliver the stone sack</en>
+    </name>
+    <description>
+      <de>Brian braucht einen Sack mit losen Steinen für Arbeiten auf seinem Hof. Es ist weder ein einzelner großer Stein noch eine Ziegelpalette. Bringe den Sack von Emmas Hof zu ihm; ein Frontlader oder Gabelstapler mit Palettengabel hilft.</de>
+      <en>Brian needs a sack of loose stones for work at his farm. This is not a single large rock or a pallet of bricks. Take the sack from Emma's yard to his; a loader or forklift with a pallet fork helps.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1200</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="goto_emma_farm" type="goto">
+        <name>
+          <de>Fahre zu Emmas Hof</de>
+          <en>Drive to Emma's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_stone_pallet" type="spawn_item">
+        <name>
+          <de>Steinsack am Hof holen</de>
+          <en>Collect stone sack at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/stonePallet/stonePallet.xml</palletFilename>
+        <fillType>stone</fillType>
+        <itemName>stonePallet</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_stone_pallet" type="pickup_item">
+        <name>
+          <de>Lade den Steinsack auf</de>
+          <en>Load the stone sack</en>
+        </name>
+        <itemStepRef>spawn_stone_pallet</itemStepRef>
+        <itemName>stonePallet</itemName>
+      </step>
+      <step id="deliver_stone_pallet_step" type="deliver_item">
+        <name>
+          <de>Bringe den Steinsack zu Brian</de>
+          <en>Take the stone sack to Brian</en>
+        </name>
+        <itemStepRef>spawn_stone_pallet</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_cement_bricks">
+    <name>
+      <de>Zementsteine ausliefern</de>
+      <en>Deliver the cement bricks</en>
+    </name>
+    <description>
+      <de>Eine Palette Zementsteine muss zur Verkaufsstelle. Schwer — heben mit Palettengabel.</de>
+      <en>A pallet of cement bricks must go to the selling point. Heavy — lift it with a pallet fork.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1200</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_cement_bricks" type="spawn_item">
+        <name>
+          <de>Zementsteine am Hof holen</de>
+          <en>Collect cement bricks at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cementBricksPallet/cementBricksPallet.xml</palletFilename>
+        <fillType>cementBricks</fillType>
+        <itemName>cementBricks</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_cement_bricks" type="pickup_item">
+        <name>
+          <de>Lade die Zementsteine auf</de>
+          <en>Load the cement bricks</en>
+        </name>
+        <itemStepRef>spawn_cement_bricks</itemStepRef>
+        <itemName>cementBricks</itemName>
+      </step>
+      <step id="deliver_cement_bricks_step" type="deliver_item">
+        <name>
+          <de>Zementsteine ausliefern</de>
+          <en>Deliver the cement bricks</en>
+        </name>
+        <itemStepRef>spawn_cement_bricks</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>cementBricks</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_wood_beam">
+    <name>
+      <de>Holzträger ausliefern</de>
+      <en>Deliver the wood beams</en>
+    </name>
+    <description>
+      <de>Eine Palette Holzträger muss zur Verkaufsstelle. Mit dem Frontlader transportieren.</de>
+      <en>A pallet of wood beams must go to the selling point. Move it with a loader.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1100</money>
+      <relationship>70</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_wood_beam" type="spawn_item">
+        <name>
+          <de>Holzträger am Hof holen</de>
+          <en>Collect wood beams at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/woodBeamPallet/woodBeamPallet.xml</palletFilename>
+        <fillType>woodBeam</fillType>
+        <itemName>woodBeam</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_wood_beam" type="pickup_item">
+        <name>
+          <de>Lade die Holzträger auf</de>
+          <en>Load the wood beams</en>
+        </name>
+        <itemStepRef>spawn_wood_beam</itemStepRef>
+        <itemName>woodBeam</itemName>
+      </step>
+      <step id="deliver_wood_beam_step" type="deliver_item">
+        <name>
+          <de>Holzträger ausliefern</de>
+          <en>Deliver the wood beams</en>
+        </name>
+        <itemStepRef>spawn_wood_beam</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>woodBeam</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_prefab_wall">
+    <name>
+      <de>Fertigteilwand ausliefern</de>
+      <en>Deliver the prefab wall</en>
+    </name>
+    <description>
+      <de>Eine riesige Fertigteilwand muss zur Verkaufsstelle. Die ist sehr schwer — am besten mit Kran oder Teleskoplader.</de>
+      <en>A huge prefab wall must go to the selling point. Very heavy — best moved with a crane or telehandler.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2000</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_prefab_wall" type="spawn_item">
+        <name>
+          <de>Fertigteilwand am Hof holen</de>
+          <en>Collect prefab wall at farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/prefabWallPallet/prefabWallPallet.xml</palletFilename>
+        <fillType>prefabWall</fillType>
+        <itemName>prefabWall</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_prefab_wall" type="pickup_item">
+        <name>
+          <de>Lade die Fertigteilwand auf</de>
+          <en>Load the prefab wall</en>
+        </name>
+        <itemStepRef>spawn_prefab_wall</itemStepRef>
+        <itemName>prefabWall</itemName>
+      </step>
+      <step id="deliver_prefab_wall_step" type="deliver_item">
+        <name>
+          <de>Fertigteilwand ausliefern</de>
+          <en>Deliver the prefab wall</en>
+        </name>
+        <itemStepRef>spawn_prefab_wall</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>prefabWall</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_oak_log">
+    <name>
+      <de>Eichenstamm ausliefern</de>
+      <en>Deliver the oak log</en>
+    </name>
+    <description>
+      <de>Ein 12 Meter langer Eichenstamm muss zur Verkaufsstelle. Dafür brauchst du einen Kran oder eine Holzzange — der Stamm ist viel zu schwer zum Tragen.</de>
+      <en>A 12-metre oak log must go to the selling point. You need a crane or log grab — the trunk is far too heavy to carry.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled by user request (2026-11-06).</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1800</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_oak_log" type="spawn_item">
+        <name>
+          <de>Eichenstamm am Hof holen</de>
+          <en>Collect the oak log at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>log</itemType>
+        <treeType>oak</treeType>
+        <logLength>12</logLength>
+        <itemName>oakLog</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_oak_log" type="pickup_item">
+        <name>
+          <de>Lade den Eichenstamm auf</de>
+          <en>Load the oak log</en>
+        </name>
+        <itemStepRef>spawn_oak_log</itemStepRef>
+        <itemName>oakLog</itemName>
+      </step>
+      <step id="deliver_oak_log_step" type="deliver_item">
+        <name>
+          <de>Eichenstamm ausliefern</de>
+          <en>Deliver the oak log</en>
+        </name>
+        <itemStepRef>spawn_oak_log</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wood</fillType>
+          <unloadTriggerType>wood</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_scarecrow">
+    <name>
+      <de>Vogelscheuche ausliefern</de>
+      <en>Deliver the scarecrow</en>
+    </name>
+    <description>
+      <de>Emma braucht eine neue Vogelscheuche für ihr Feld. Sie ist leicht — du kannst sie einfach tragen.</de>
+      <en>Emma needs a new scarecrow for her field. It is light — you can just carry it.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_scarecrow: data/scarecrow_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>400</money>
+      <relationship>35</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_scarecrow" type="spawn_item">
+        <name>
+          <de>Vogelscheuche am Hof holen</de>
+          <en>Collect the scarecrow at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/scarecrow.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>10</mass>
+        <itemName>scarecrow</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_scarecrow" type="pickup_item">
+        <name>
+          <de>Nimm die Vogelscheuche auf</de>
+          <en>Pick up the scarecrow</en>
+        </name>
+        <itemStepRef>spawn_scarecrow</itemStepRef>
+        <itemName>scarecrow</itemName>
+      </step>
+      <step id="deliver_scarecrow_step" type="deliver_item">
+        <name>
+          <de>Vogelscheuche ausliefern</de>
+          <en>Deliver the scarecrow</en>
+        </name>
+        <itemStepRef>spawn_scarecrow</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_wheelbarrow">
+    <name>
+      <de>Schubkarre ausliefern</de>
+      <en>Deliver the wheelbarrow</en>
+    </name>
+    <description>
+      <de>Bringe Emma die neue Schubkarre zur Verkaufsstelle. Leicht genug, um sie zu tragen.</de>
+      <en>Take Emma's new wheelbarrow to the selling point. Light enough to carry.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_wheelbarrow: data/wheelBarrow_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>450</money>
+      <relationship>40</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_wheelbarrow" type="spawn_item">
+        <name>
+          <de>Schubkarre am Hof holen</de>
+          <en>Collect the wheelbarrow at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/wheelBarrow.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>15</mass>
+        <itemName>wheelbarrow</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_wheelbarrow" type="pickup_item">
+        <name>
+          <de>Nimm die Schubkarre auf</de>
+          <en>Pick up the wheelbarrow</en>
+        </name>
+        <itemStepRef>spawn_wheelbarrow</itemStepRef>
+        <itemName>wheelbarrow</itemName>
+      </step>
+      <step id="deliver_wheelbarrow_step" type="deliver_item">
+        <name>
+          <de>Schubkarre ausliefern</de>
+          <en>Deliver the wheelbarrow</en>
+        </name>
+        <itemStepRef>spawn_wheelbarrow</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_wooden_crates">
+    <name>
+      <de>Holzkisten ausliefern</de>
+      <en>Deliver the wooden crates</en>
+    </name>
+    <description>
+      <de>Ein Stapel offener Holzkisten muss zur Verkaufsstelle. Mit dem Frontlader oder einem Anhänger transportieren.</de>
+      <en>A stack of open wooden crates must go to the selling point. Move them with a loader or trailer.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_wooden_crates: data/woodenCratesOpen_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>800</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_wooden_crates" type="spawn_item">
+        <name>
+          <de>Holzkisten am Hof holen</de>
+          <en>Collect the wooden crates at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/woodenCratesOpen.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>90</mass>
+        <itemName>woodenCrates</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_wooden_crates" type="pickup_item">
+        <name>
+          <de>Lade die Holzkisten auf</de>
+          <en>Load the wooden crates</en>
+        </name>
+        <itemStepRef>spawn_wooden_crates</itemStepRef>
+        <itemName>woodenCrates</itemName>
+      </step>
+      <step id="deliver_wooden_crates_step" type="deliver_item">
+        <name>
+          <de>Holzkisten ausliefern</de>
+          <en>Deliver the wooden crates</en>
+        </name>
+        <itemStepRef>spawn_wooden_crates</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_stone_bollards">
+    <name>
+      <de>Steinpoller ausliefern</de>
+      <en>Deliver the stone bollards</en>
+    </name>
+    <description>
+      <de>Zwei schwere Steinpoller müssen zur Verkaufsstelle. Die trägst du nicht — nimm einen Kran oder Gabelstapler.</de>
+      <en>Two heavy stone bollards must go to the selling point. You can't carry them — use a crane or forklift.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_stone_bollards: data/stoneBollards_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1500</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_stone_bollards" type="spawn_item">
+        <name>
+          <de>Steinpoller am Hof holen</de>
+          <en>Collect the stone bollards at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/stoneBollards.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>400</mass>
+        <itemName>stoneBollards</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_stone_bollards" type="pickup_item">
+        <name>
+          <de>Lade die Steinpoller auf</de>
+          <en>Load the stone bollards</en>
+        </name>
+        <itemStepRef>spawn_stone_bollards</itemStepRef>
+        <itemName>stoneBollards</itemName>
+      </step>
+      <step id="deliver_stone_bollards_step" type="deliver_item">
+        <name>
+          <de>Steinpoller ausliefern</de>
+          <en>Deliver the stone bollards</en>
+        </name>
+        <itemStepRef>spawn_stone_bollards</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_cement_mixer">
+    <name>
+      <de>Betonmischer ausliefern</de>
+      <en>Deliver the cement mixer</en>
+    </name>
+    <description>
+      <de>Ein alter Betonmischer muss zur Verkaufsstelle. Der ist schwer — verlade ihn mit Frontlader oder Kran.</de>
+      <en>An old cement mixer must go to the selling point. It is heavy — load it with a loader or crane.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_cement_mixer: data/cementMixer01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1400</money>
+      <relationship>85</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_cement_mixer" type="spawn_item">
+        <name>
+          <de>Betonmischer am Hof holen</de>
+          <en>Collect the cement mixer at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/cementMixer01.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>350</mass>
+        <itemName>cementMixer</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_cement_mixer" type="pickup_item">
+        <name>
+          <de>Lade den Betonmischer auf</de>
+          <en>Load the cement mixer</en>
+        </name>
+        <itemStepRef>spawn_cement_mixer</itemStepRef>
+        <itemName>cementMixer</itemName>
+      </step>
+      <step id="deliver_cement_mixer_step" type="deliver_item">
+        <name>
+          <de>Betonmischer ausliefern</de>
+          <en>Deliver the cement mixer</en>
+        </name>
+        <itemStepRef>spawn_cement_mixer</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_sawhorse">
+    <name>
+      <de>Sägebock ausliefern</de>
+      <en>Deliver the sawhorse</en>
+    </name>
+    <description>
+      <de>Ein Sägebock muss zur Verkaufsstelle. Der ist leicht genug zum Tragen.</de>
+      <en>A sawhorse must go to the selling point. It is light enough to carry.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_sawhorse: data/sawhorse_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>450</money>
+      <relationship>35</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_sawhorse" type="spawn_item">
+        <name>
+          <de>Sägebock am Hof holen</de>
+          <en>Collect the sawhorse at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/sawhorse.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>8</mass>
+        <itemName>sawhorse</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_sawhorse" type="pickup_item">
+        <name>
+          <de>Nimm den Sägebock auf</de>
+          <en>Pick up the sawhorse</en>
+        </name>
+        <itemStepRef>spawn_sawhorse</itemStepRef>
+        <itemName>sawhorse</itemName>
+      </step>
+      <step id="deliver_sawhorse_step" type="deliver_item">
+        <name>
+          <de>Sägebock ausliefern</de>
+          <en>Deliver the sawhorse</en>
+        </name>
+        <itemStepRef>spawn_sawhorse</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_hydrant">
+    <name>
+      <de>Hydrant ausliefern</de>
+      <en>Deliver the hydrant</en>
+    </name>
+    <description>
+      <de>Ein alter Hydrant muss zur Verkaufsstelle. Er ist kompakt, aber aus Metall — trag ihn einfach hin.</de>
+      <en>An old hydrant must go to the selling point. It is compact but metal — just carry it there.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_hydrant: data/hydrant01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>550</money>
+      <relationship>45</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_hydrant" type="spawn_item">
+        <name>
+          <de>Hydrant am Hof holen</de>
+          <en>Collect the hydrant at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/hydrant01.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>25</mass>
+        <itemName>hydrant</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_hydrant" type="pickup_item">
+        <name>
+          <de>Nimm den Hydranten auf</de>
+          <en>Pick up the hydrant</en>
+        </name>
+        <itemStepRef>spawn_hydrant</itemStepRef>
+        <itemName>hydrant</itemName>
+      </step>
+      <step id="deliver_hydrant_step" type="deliver_item">
+        <name>
+          <de>Hydrant ausliefern</de>
+          <en>Deliver the hydrant</en>
+        </name>
+        <itemStepRef>spawn_hydrant</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_garden_well">
+    <name>
+      <de>Gartenbrunnen ausliefern</de>
+      <en>Deliver the garden well</en>
+    </name>
+    <description>
+      <de>Ein alter Gartenbrunnen muss zur Verkaufsstelle. Der ist aus Stein und Holz — nimm einen Frontlader.</de>
+      <en>An old garden well must go to the selling point. It is stone and wood — use a loader.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_garden_well: data/gardenWell01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>900</money>
+      <relationship>65</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_garden_well" type="spawn_item">
+        <name>
+          <de>Gartenbrunnen am Hof holen</de>
+          <en>Collect the garden well at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/gardenWell01.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>120</mass>
+        <itemName>gardenWell</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_garden_well" type="pickup_item">
+        <name>
+          <de>Lade den Gartenbrunnen auf</de>
+          <en>Load the garden well</en>
+        </name>
+        <itemStepRef>spawn_garden_well</itemStepRef>
+        <itemName>gardenWell</itemName>
+      </step>
+      <step id="deliver_garden_well_step" type="deliver_item">
+        <name>
+          <de>Gartenbrunnen ausliefern</de>
+          <en>Deliver the garden well</en>
+        </name>
+        <itemStepRef>spawn_garden_well</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_cart_wheel">
+    <name>
+      <de>Wagenräder ausliefern</de>
+      <en>Deliver the cart wheels</en>
+    </name>
+    <description>
+      <de>Drei alte Wagenräder müssen zur Verkaufsstelle. Lade sie mit dem Frontlader auf den Anhänger.</de>
+      <en>Three old cart wheels must go to the selling point. Load them with a loader onto a trailer.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_cart_wheel: data/cartWheel_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>750</money>
+      <relationship>55</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_cart_wheel" type="spawn_item">
+        <name>
+          <de>Wagenräder am Hof holen</de>
+          <en>Collect the cart wheels at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/cartWheel.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>60</mass>
+        <itemName>cartWheels</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_cart_wheel" type="pickup_item">
+        <name>
+          <de>Lade die Wagenräder auf</de>
+          <en>Load the cart wheels</en>
+        </name>
+        <itemStepRef>spawn_cart_wheel</itemStepRef>
+        <itemName>cartWheels</itemName>
+      </step>
+      <step id="deliver_cart_wheel_step" type="deliver_item">
+        <name>
+          <de>Wagenräder ausliefern</de>
+          <en>Deliver the cart wheels</en>
+        </name>
+        <itemStepRef>spawn_cart_wheel</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_firewood">
+    <name>
+      <de>Brennholz ausliefern</de>
+      <en>Deliver the firewood</en>
+    </name>
+    <description>
+      <de>Zwei Stapel Brennholz samt Baumstümpfen müssen zur Verkaufsstelle. Verlade sie mit Frontlader oder Kran.</de>
+      <en>Two firewood stacks with stumps must go to the selling point. Load them with a loader or crane.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_firewood: data/firewood_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>850</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_firewood" type="spawn_item">
+        <name>
+          <de>Brennholz am Hof holen</de>
+          <en>Collect the firewood at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/firewood.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>100</mass>
+        <itemName>firewood</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_firewood" type="pickup_item">
+        <name>
+          <de>Lade das Brennholz auf</de>
+          <en>Load the firewood</en>
+        </name>
+        <itemStepRef>spawn_firewood</itemStepRef>
+        <itemName>firewood</itemName>
+      </step>
+      <step id="deliver_firewood_step" type="deliver_item">
+        <name>
+          <de>Brennholz ausliefern</de>
+          <en>Deliver the firewood</en>
+        </name>
+        <itemStepRef>spawn_firewood</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_old_cart">
+    <name>
+      <de>Alten Karren ausliefern</de>
+      <en>Deliver the old cart</en>
+    </name>
+    <description>
+      <de>Ein alter Holzkarren muss zur Verkaufsstelle. Der ist sperrig und schwer — nimm einen Kran oder Gabelstapler.</de>
+      <en>An old wooden cart must go to the selling point. It is bulky and heavy — use a crane or forklift.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_old_cart: data/oldCart_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1300</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_old_cart" type="spawn_item">
+        <name>
+          <de>Alten Karren am Hof holen</de>
+          <en>Collect the old cart at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/oldCart.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>250</mass>
+        <itemName>oldCart</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_old_cart" type="pickup_item">
+        <name>
+          <de>Lade den alten Karren auf</de>
+          <en>Load the old cart</en>
+        </name>
+        <itemStepRef>spawn_old_cart</itemStepRef>
+        <itemName>oldCart</itemName>
+      </step>
+      <step id="deliver_old_cart_step" type="deliver_item">
+        <name>
+          <de>Alten Karren ausliefern</de>
+          <en>Deliver the old cart</en>
+        </name>
+        <itemStepRef>spawn_old_cart</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_log_stores">
+    <name>
+      <de>Holzunterstand ausliefern</de>
+      <en>Deliver the log stores</en>
+    </name>
+    <description>
+      <de>Ein großer Holzunterstand muss zur Verkaufsstelle. Der ist sehr schwer — verlade ihn mit Kran oder Frontlader.</de>
+      <en>A large log store must go to the selling point. It is very heavy — load it with a crane or loader.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_log_stores: data/logStores_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1600</money>
+      <relationship>95</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_log_stores" type="spawn_item">
+        <name>
+          <de>Holzunterstand am Hof holen</de>
+          <en>Collect the log stores at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/logStores.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>500</mass>
+        <itemName>logStores</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_log_stores" type="pickup_item">
+        <name>
+          <de>Lade den Holzunterstand auf</de>
+          <en>Load the log stores</en>
+        </name>
+        <itemStepRef>spawn_log_stores</itemStepRef>
+        <itemName>logStores</itemName>
+      </step>
+      <step id="deliver_log_stores_step" type="deliver_item">
+        <name>
+          <de>Holzunterstand ausliefern</de>
+          <en>Deliver the log stores</en>
+        </name>
+        <itemStepRef>spawn_log_stores</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_street_lamp">
+    <name>
+      <de>Straßenlaterne ausliefern</de>
+      <en>Deliver the street lamp</en>
+    </name>
+    <description>
+      <de>Eine Straßenlaterne muss zur Verkaufsstelle. Sie ist schmal, aber aus Metall — trag sie vorsichtig hin.</de>
+      <en>A street lamp must go to the selling point. It is slim but metal — carry it there carefully.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_street_lamp: data/residentialLight01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>500</money>
+      <relationship>40</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_street_lamp" type="spawn_item">
+        <name>
+          <de>Straßenlaterne am Hof holen</de>
+          <en>Collect the street lamp at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/residentialLight01.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>40</mass>
+        <itemName>streetLamp</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_street_lamp" type="pickup_item">
+        <name>
+          <de>Nimm die Straßenlaterne auf</de>
+          <en>Pick up the street lamp</en>
+        </name>
+        <itemStepRef>spawn_street_lamp</itemStepRef>
+        <itemName>streetLamp</itemName>
+      </step>
+      <step id="deliver_street_lamp_step" type="deliver_item">
+        <name>
+          <de>Straßenlaterne ausliefern</de>
+          <en>Deliver the street lamp</en>
+        </name>
+        <itemStepRef>spawn_street_lamp</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_industrial_lamp">
+    <name>
+      <de>Industrielampe ausliefern</de>
+      <en>Deliver the industrial lamp</en>
+    </name>
+    <description>
+      <de>Eine Industrielampe muss zur Verkaufsstelle. Sie ist kompakt und tragbar.</de>
+      <en>An industrial lamp must go to the selling point. It is compact and carryable.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_industrial_lamp: data/industrialLight01_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>450</money>
+      <relationship>35</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_industrial_lamp" type="spawn_item">
+        <name>
+          <de>Industrielampe am Hof holen</de>
+          <en>Collect the industrial lamp at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/industrialLight01.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>25</mass>
+        <itemName>industrialLamp</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_industrial_lamp" type="pickup_item">
+        <name>
+          <de>Nimm die Industrielampe auf</de>
+          <en>Pick up the industrial lamp</en>
+        </name>
+        <itemStepRef>spawn_industrial_lamp</itemStepRef>
+        <itemName>industrialLamp</itemName>
+      </step>
+      <step id="deliver_industrial_lamp_step" type="deliver_item">
+        <name>
+          <de>Industrielampe ausliefern</de>
+          <en>Deliver the industrial lamp</en>
+        </name>
+        <itemStepRef>spawn_industrial_lamp</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="deliver_electricity_house">
+    <name>
+      <de>Elektrizitätshaus ausliefern</de>
+      <en>Deliver the electricity house</en>
+    </name>
+    <description>
+      <de>Ein kleines Elektrizitätshaus muss zur Verkaufsstelle. Das ist massiv und schwer — nur mit Kran oder schwerem Frontlader zu heben.</de>
+      <en>A small electricity house must go to the selling point. It is massive and heavy — only a crane or heavy loader can lift it.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_electricity_house: data/electricityHouse_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1800</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_electricity_house" type="spawn_item">
+        <name>
+          <de>Elektrizitätshaus am Hof holen</de>
+          <en>Collect the electricity house at the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/buildings/electricityHouse/electricityHouse.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>800</mass>
+        <itemName>electricityHouse</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_electricity_house" type="pickup_item">
+        <name>
+          <de>Lade das Elektrizitätshaus auf</de>
+          <en>Load the electricity house</en>
+        </name>
+        <itemStepRef>spawn_electricity_house</itemStepRef>
+        <itemName>electricityHouse</itemName>
+      </step>
+      <step id="deliver_electricity_house_step" type="deliver_item">
+        <name>
+          <de>Elektrizitätshaus ausliefern</de>
+          <en>Deliver the electricity house</en>
+        </name>
+        <itemStepRef>spawn_electricity_house</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lamp_dismantle_rebuild">
+    <name>
+      <de>Schranke abbauen &amp; entsorgen</de>
+      <en>Remove &amp; dispose of the crossing barrier</en>
+    </name>
+    <description>
+      <de>Baue eine Bahnschranke ab (SHIFT+B in der Nähe) und wirf sie in den Müllcontainer an der Verkaufsstelle.</de>
+      <en>Dismantle a crossing barrier (SHIFT+B nearby) and throw it into the trash container at the selling point.</en>
+    </description>
+    <type>transport</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_street_lamp: $data/…/crossingBarrier.i3d trägt nur per generierter Collision-Skin (box12, mass 40) — braucht unsere Injection (R21)</disabledReason>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>45</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_street_lamp" type="dismantle_world_object">
+        <name>
+          <de>Schranke abbauen</de>
+          <en>Dismantle the crossing barrier</en>
+        </name>
+        <worldObjectName>crossingbarrier</worldObjectName>
+        <propFilename>$data/maps/mapUS/textures/props/crossingBarrier.i3d</propFilename>
+        <collisionSkin>box12</collisionSkin>
+        <mass>40</mass>
+        <itemName>crossingBarrier</itemName>
+        <amount>1</amount>
+        <goalDistanceThreshold>12</goalDistanceThreshold>
+      </step>
+      <step id="spawn_trash_container" type="spawn_placeable">
+        <name>
+          <de>Müllcontainer an der Verkaufsstelle</de>
+          <en>Trash container at the selling point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <placeableFilename>$data/placeables/brandless/decoration/garbageContainers/garbageContainer01.xml</placeableFilename>
+        <despawnAfterMinutes>5</despawnAfterMinutes>
+      </step>
+      <step id="pickup_street_lamp" type="pickup_item">
+        <name>
+          <de>Nimm die Schranke auf</de>
+          <en>Pick up the crossing barrier</en>
+        </name>
+        <itemStepRef>dismantle_street_lamp</itemStepRef>
+        <itemName>crossingBarrier</itemName>
+      </step>
+      <step id="deliver_street_lamp" type="deliver_item">
+        <name>
+          <de>Wirf die Schranke in den Müllcontainer</de>
+          <en>Throw the crossing barrier into the trash container</en>
+        </name>
+        <itemStepRef>dismantle_street_lamp</itemStepRef>
+        <amount>1</amount>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="emma_cultivator_wash_return">
+    <name><de>Kultivator vom Feld reinigen und zurückbringen</de><en>Wash and return the cultivator from the field</en></name>
+    <description><de>Hol Emmas Kultivator vom Feld, wasche ihn und stelle ihn wieder auf ihrem Hof ab.</de><en>Collect Emma's cultivator from the field, wash it and return it to her yard.</en></description>
+    <type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours>
+    <reward><money>600</money><relationship>200</relationship></reward>
+    <steps>
+      <step id="goto_cultivator" type="goto"><name><de>Fahre zum Kultivator</de><en>Go to the cultivator</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement></position><goalDistanceThreshold>15</goalDistanceThreshold></step>
+      <step id="collect_cultivator" type="spawn_vehicle"><character>20</character><name><de>Hol den Kultivator</de><en>Collect the cultivator</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Cultivator</attachmentCategory></step>
+      <step id="wash_cultivator" type="wash_vehicle"><name><de>Wasche den Kultivator</de><en>Wash the cultivator</en></name><maxAmount>0.05</maxAmount></step>
+      <step id="return_home" type="goto"><name><de>Bring Kultivator zu Emma</de><en>Return cultivator to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step>
+      <step id="detach_cultivator" type="detach_vehicle"><name><de>Kupple den Kultivator ab</de><en>Unhitch the cultivator</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Cultivator</attachmentCategory></step>
+    </steps>
+  </quest>
+  <quest id="emma_tractor_wash_return">
+    <name><de>Traktor waschen und zurückbringen</de><en>Wash and return the tractor</en></name>
+    <description><de>Wasche Emmas Traktor und bringe ihn zu ihrem Hof zurück.</de><en>Wash Emma's tractor and return it to her yard.</en></description>
+    <type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>1</minRelationshipLevel><timeLimitHours>24</timeLimitHours>
+    <reward><money>350</money><relationship>110</relationship></reward>
+    <steps>
+      <step id="collect_tractor" type="spawn_vehicle"><character>20</character><name><de>Hol den Traktor</de><en>Collect the tractor</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>tractor</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>tractor</vehicleType></step>
+      <step id="wash_tractor" type="wash_vehicle"><name><de>Wasche den Traktor</de><en>Wash the tractor</en></name><maxAmount>0.05</maxAmount></step>
+      <step id="return_home" type="goto"><name><de>Fahre mit Traktor zu Emma</de><en>Return tractor to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step>
+      <step id="park_tractor" type="park_vehicle"><name><de>Stelle den Traktor ab</de><en>Park the tractor</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle</minPlaceSize></position></step>
+    </steps>
+  </quest>
+  <quest id="emma_plough_wash_return">
+    <name><de>Pflug reinigen und zurückbringen</de><en>Wash and return the plough</en></name>
+    <description><de>Wasche Emmas Pflug nach dem Feldeinsatz und bringe ihn zu ihrem Hof zurück.</de><en>Wash Emma's plough after fieldwork and return it to her yard.</en></description>
+    <type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>650</money><relationship>210</relationship></reward>
+    <steps><step id="collect_plough" type="spawn_vehicle"><character>20</character><name><de>Hol den Pflug</de><en>Collect the plough</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Plow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Plow</attachmentCategory></step><step id="wash_plough" type="wash_vehicle"><name><de>Wasche den Pflug</de><en>Wash the plough</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Pflug zu Emmas Hof</de><en>Return the plough to Emma's yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_plough" type="detach_vehicle"><name><de>Kupple den Pflug ab</de><en>Unhitch the plough</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Plow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_disc_harrow_wash_return">
+    <name><de>Grubber reinigen und zurückbringen</de><en>Wash and return the disc harrow</en></name><description><de>Reinige Emmas Scheibenegge und bringe sie zu ihrem Hof zurück.</de><en>Wash Emma's disc harrow and return it to her yard.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_disc_harrow" type="spawn_vehicle"><character>20</character><name><de>Hol die Scheibenegge</de><en>Collect the disc harrow</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Disc Harrow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Disc Harrow</attachmentCategory></step><step id="wash_disc_harrow" type="wash_vehicle"><name><de>Wasche die Scheibenegge</de><en>Wash the disc harrow</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Scheibenegge zu Emma</de><en>Return disc harrow to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_disc_harrow" type="detach_vehicle"><name><de>Kupple die Scheibenegge ab</de><en>Unhitch the disc harrow</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Disc Harrow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_seeder_wash_return">
+    <name><de>Sämaschine reinigen und zurückbringen</de><en>Wash and return the seeder</en></name><description><de>Reinige Emmas Sämaschine und bringe sie zu ihrem Hof zurück.</de><en>Wash Emma's seeder and return it to her yard.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_seeder" type="spawn_vehicle"><character>20</character><name><de>Hol die Sämaschine</de><en>Collect the seeder</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Seeder</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Seeder</attachmentCategory></step><step id="wash_seeder" type="wash_vehicle"><name><de>Wasche die Sämaschine</de><en>Wash the seeder</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Sämaschine zu Emma</de><en>Return the seeder to Emma's yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_seeder" type="detach_vehicle"><name><de>Kupple die Sämaschine ab</de><en>Unhitch the seeder</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Seeder</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_fertilizer_spreader_workshop">
+    <name><de>Düngerstreuer zur Werkstatt</de><en>Fertiliser spreader to the workshop</en></name><description><de>Bring Emmas Düngerstreuer zur Reparatur in die Werkstatt und anschließend zurück auf ihren Hof.</de><en>Take Emma's fertiliser spreader to the workshop for repair and return it to her yard.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>750</money><relationship>240</relationship></reward>
+    <steps><step id="goto_spreader" type="goto"><name><de>Fahre zu Emmas Düngerstreuer</de><en>Find Emma's spreader</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="attach_spreader" type="attach_vehicle"><name><de>Häng den Düngerstreuer an</de><en>Hitch up the spreader</en></name><character>20</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Fahre zur Werkstatt</de><en>Drive to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="repair_spreader" type="repair_vehicle"><name><de>Lass den Streuer reparieren</de><en>Have the spreader repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step><step id="wash_spreader" type="wash_vehicle"><name><de>Wasche den Düngerstreuer</de><en>Wash the spreader</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Streuer zu Emmas Hof</de><en>Return spreader to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_spreader" type="detach_vehicle"><name><de>Kupple den Streuer ab</de><en>Unhitch the spreader</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_slurry_tank_wash_return">
+    <name><de>Güllefass auswaschen und zurückbringen</de><en>Wash out and return the slurry tank</en></name><description><de>Wasche Emmas Güllefass aus und bringe es zu ihrem Hof zurück.</de><en>Wash out Emma's slurry tank and return it to her yard.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>650</money><relationship>210</relationship></reward>
+    <steps><step id="collect_slurry_tank" type="spawn_vehicle"><character>20</character><name><de>Hol das Güllefass</de><en>Collect the slurry tank</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Slurry Tank</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Slurry Tank</attachmentCategory></step><step id="wash_slurry_tank" type="wash_vehicle"><name><de>Wasche das Güllefass aus</de><en>Wash out the slurry tank</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring das Güllefass zu Emmas Hof</de><en>Return slurry tank to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_slurry_tank" type="detach_vehicle"><name><de>Kupple das Güllefass ab</de><en>Unhitch the slurry tank</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Slurry Tank</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_slurry_tank_pump_repair">
+    <name><de>Güllefass-Pumpe reparieren</de><en>Repair the slurry tank pump</en></name><description><de>Repariere Emmas Güllefass-Pumpe in der Werkstatt, wasche das Fass und bringe es an seinen Platz auf dem Hof zurück.</de><en>Repair Emma's slurry tank pump at the workshop, wash the tank and return it to its place at the yard.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>820</money><relationship>250</relationship></reward>
+    <steps><step id="goto_slurry_tank" type="goto"><name><de>Fahre zu Emmas Güllefass</de><en>Drive to Emma's slurry tank</en></name><position selector="neighbourVehicle"><character>20</character><attachmentCategory>Slurry Tank</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="attach_slurry_tank" type="attach_vehicle"><name><de>Häng das Güllefass an</de><en>Hitch up the slurry tank</en></name><character>20</character><attachmentCategory>Slurry Tank</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Bringe das Fass zur Werkstatt</de><en>Take the tank to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="repair_slurry_tank" type="repair_vehicle"><name><de>Lass die Pumpe reparieren</de><en>Have the pump repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step><step id="wash_slurry_tank" type="wash_vehicle"><name><de>Wasche das Güllefass ab</de><en>Wash off the slurry tank</en></name><maxAmount>0.05</maxAmount></step><step id="goto_home" type="goto"><name><de>Bring Güllefass zu Emma</de><en>Return slurry tank to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_slurry_tank" type="detach_vehicle"><name><de>Kupple Güllefass ab</de><en>Unhitch the tank on its own spot</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>20</character><attachmentCategory>Slurry Tank</attachmentCategory></step></steps>
+  </quest>
+  <quest id="emma_combine_workshop">
+    <name><de>Mähdrescher zur Werkstatt</de><en>Combine to the workshop</en></name><description><de>Bring Emmas Mähdrescher mit Schneidwerk und Schneidwerkswagen zur Werkstatt.</de><en>Take Emma's combine with its header and header trailer to the workshop.</en></description><type>transport</type><character>20</character><repeatable>true</repeatable><repeatableCooldownMonths>6</repeatableCooldownMonths><timeLimitHours>48</timeLimitHours><reward><money>2000</money><relationship>200</relationship></reward>
+    <steps><step id="goto_combine" type="goto"><name><de>Fahre zum Mähdrescher</de><en>Drive to the combine</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>combine</vehicleType></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="prepare_combine" type="spawn_vehicle"><character>20</character><name><de>Nimm den Mähdrescher</de><en>Take the combine</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>combine</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>combine</vehicleType></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>20</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="bring_convoy_to_workshop" type="vehicles_near_place"><name><de>Bringe den Zug zur Werkstatt</de><en>Bring the convoy to the workshop</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><vehicleType>combine</vehicleType></vehicle><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="emma_header_to_workshop">
+    <name><de>Schneidwerk waschen und zur Werkstatt bringen</de><en>Wash and take the header to the workshop</en></name><description><de>Hol Emmas Schneidwerk ab, wasche es, hänge den Schneidwerkswagen an und bring beides zur Werkstatt.</de><en>Collect Emma's header, wash it, attach the header trailer and take both to the workshop.</en></description><type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>800</money><relationship>260</relationship></reward>
+    <steps><step id="goto_farm" type="goto"><name><de>Fahre zu Emmas Schneidwerk</de><en>Drive to Emma's header</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><goalDistanceThreshold>15</goalDistanceThreshold></step><step id="collect_header" type="spawn_vehicle"><character>20</character><name><de>Hol das Schneidwerk</de><en>Collect the header</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></step><step id="wash_header" type="wash_vehicle"><name><de>Wasche das Schneidwerk</de><en>Wash the header</en></name><maxAmount>0.05</maxAmount></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>20</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Bring beides zur Werkstatt</de><en>Take both to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="deliver_header_convoy" type="vehicles_near_place"><name><de>Bring beide zur Werkstatt</de><en>Bring both to the workshop</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="emma_tractor_workshop_repair">
+    <name><de>Traktor in der Werkstatt reparieren lassen</de><en>Take the tractor for workshop repair</en></name>
+    <description><de>Bring Emmas Traktor zur Werkstatt, lass ihn reparieren und stelle ihn wieder auf ihrem Hof ab.</de><en>Take Emma's tractor to the workshop, have it repaired and park it back at her yard.</en></description>
+    <type>maintenance</type><character>20</character><repeatable>false</repeatable><minRelationshipLevel>1</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>450</money><relationship>140</relationship></reward>
+    <steps>
+      <step id="goto_tractor" type="goto"><name><de>Fahre zu Emmas Traktor</de><en>Drive to Emma's tractor</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>tractor</vehicleType></position><goalDistanceThreshold>10</goalDistanceThreshold></step>
+      <step id="prepare_tractor" type="spawn_vehicle"><character>20</character><name><de>Nimm den Traktor</de><en>Take the tractor</en></name><position selector="neighbourVehicle"><character>20</character><vehicleType>tractor</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>tractor</vehicleType></step>
+      <step id="goto_workshop" type="goto"><name><de>Fahre zur Werkstatt</de><en>Drive to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step>
+      <step id="repair_tractor" type="repair_vehicle"><name><de>Lass den Traktor reparieren</de><en>Have the tractor repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step>
+      <step id="return_home" type="goto"><name><de>Bring den Traktor zu Emmas Hof</de><en>Return tractor to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>20</goalDistanceThreshold></step>
+      <step id="park_tractor" type="park_vehicle"><name><de>Traktor zu Emma</de><en>Return tractor to Emma</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>20</character><minPlaceSize>vehicle</minPlaceSize></position></step>
+    </steps>
+  </quest>
+  <quest id="emma_ackerkontrollfahrt">
+    <name>
+      <de>Feldkontrolle</de>
+      <en>Field check</en>
+    </name>
+    <description>
+      <de>Schau dir drei meiner Felder zu Fuß an und prüfe auf jedem drei Stellen. Ruf mich danach an.</de>
+      <en>Inspect three of my fields on foot, checking three spots in each. Call me afterward.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>20</character>
+    <repeatable>false</repeatable>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>450</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="inspect_fields" type="field_sample">
+        <name>
+          <de>Feldkontrolle</de>
+          <en>Field check</en>
+        </name>
+        <character>20</character>
+        <worldMarkerStyle>downwardArrow</worldMarkerStyle>
+        <fieldSamplePlan growthState="greenMiddle" fieldCount="3" pointsPerField="3"/>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>10</cinematicSeconds>
+        <cinematicTargetTimeScale>10</cinematicTargetTimeScale>
+        <cinematicLines>
+          <line>ia_cinematic_field_check_1</line>
+          <line>ia_cinematic_field_check_2</line>
+          <line>ia_cinematic_field_check_3</line>
+          <line>ia_cinematic_field_check_4</line>
+        </cinematicLines>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <position selector="fieldSamplePoint" stepRef="inspect_fields" />
+      </step>
+      <step id="call_emma" type="phone_call">
+        <name>
+          <de>Emma nach der Kontrolle anrufen</de>
+          <en>Call Emma after the inspection</en>
+        </name>
+        <character>20</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <conversation ref="conversations/20/quest/emma_ackerkontrollfahrt/call/conversation.xml" />
+        <conditions>
+          <condition type="questStepComplete">
+            <stepRef>inspect_fields</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_market_crates">
+    <name>
+      <de>Marktkisten</de>
+      <en>Market crates</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Emmas Marktkisten zur Verkaufsstelle bringen.</de>
+      <en>Recurring task: bring Emma's market crates to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>7</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_crates" type="spawn_item">
+        <name>
+          <de>Lade die Marktkisten auf</de>
+          <en>Load the market crates</en>
+        </name>
+        <position selector="placeType">
+          <character>20</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_crates" type="pickup_item">
+        <name>
+          <de>Nimm die Marktkisten auf</de>
+          <en>Pick up the market crates</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_crates" type="deliver_item">
+        <name>
+          <de>Liefere die Marktkisten ab</de>
+          <en>Deliver the market crates</en>
+        </name>
+        <itemStepRef>spawn_crates</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <position selector="officialUnloading">
+          <fillType>potato</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_weed_control">
+    <name>
+      <de>Unkrautbekämpfung</de>
+      <en>Weed control</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Emmas Getreidefeld spritzen.</de>
+      <en>Recurring task: spray Emma's grain field.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <character>20</character>
+          <fieldType>WHEAT</fieldType>
+        </position>
+      </step>
+      <step id="spray_field" type="fieldwork">
+        <name>
+          <de>Spritze das Getreidefeld</de>
+          <en>Spray the grain field</en>
+        </name>
+        <position selector="field">
+          <character>20</character>
+          <fieldType>WHEAT</fieldType>
+        </position>
+        <fieldworkType>spray</fieldworkType>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_wheat_emma">
+    <name>
+      <de>Weizen von Emmas Silo zum Handelssilo</de>
+      <en>Wheat from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Weizenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Weizen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her wheat harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of wheat at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Weizen</de>
+          <en>Load the trailer with wheat</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Weizen an der Annahme</de>
+          <en>Unload wheat at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_barley_emma">
+    <name>
+      <de>Gerste von Emmas Silo zum Handelssilo</de>
+      <en>Barley from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Gerstenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Gerste und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her barley harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of barley at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2300</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>barley</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Gerste</de>
+          <en>Load the trailer with barley</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>barley</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>barley</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>barley</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Gerste an der Annahme</de>
+          <en>Unload barley at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>barley</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>barley</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_oat_emma">
+    <name>
+      <de>Hafer von Emmas Silo zum Handelssilo</de>
+      <en>Oat from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Haferernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Hafer und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her oat harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of oat at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2200</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>oat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Hafer</de>
+          <en>Load the trailer with oat</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>oat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>oat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>oat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Hafer an der Annahme</de>
+          <en>Unload oat at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>oat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>oat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_canola_emma">
+    <name>
+      <de>Raps von Emmas Silo zum Handelssilo</de>
+      <en>Canola from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Rapsernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Raps und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her canola harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of canola at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2600</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Raps</de>
+          <en>Load the trailer with canola</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Raps an der Annahme</de>
+          <en>Unload canola at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_soybean_emma">
+    <name>
+      <de>Sojabohnen von Emmas Silo zum Handelssilo</de>
+      <en>Soybeans from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Sojaernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Sojabohnen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her soybean harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of soybeans at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2550</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>soybean</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Lade Sojabohnen auf</de>
+          <en>Load the trailer with soybeans</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>soybean</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>soybean</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>soybean</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Sojabohnen</de>
+          <en>Unload soybeans at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>soybean</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>soybean</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_sunflower_emma">
+    <name>
+      <de>Sonnenblumen von Emmas Silo zum Handelssilo</de>
+      <en>Sunflowers from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Sonnenblumenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Sonnenblumen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her sunflower harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of sunflowers at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>sunflower</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Lade Sonnenblumen auf</de>
+          <en>Load the trailer with sunflowers</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>sunflower</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>sunflower</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>sunflower</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Sonnenblumen</de>
+          <en>Unload sunflowers at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>sunflower</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>sunflower</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_maize_emma">
+    <name>
+      <de>Mais von Emmas Silo zum Handelssilo</de>
+      <en>Maize from Emma's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat einen Teil ihrer Maisernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an ihrem Silo rund 15.000 Liter Mais und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Emma Kensington sold part of her maize harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of maize at her silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>20</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2350</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>20</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>20</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Mais</de>
+          <en>Load the trailer with maize</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Mais an der Annahme</de>
+          <en>Unload maize at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>20</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+</quests>

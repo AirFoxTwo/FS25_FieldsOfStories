@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, good to see you. I was just thinking again about the automatic feed pusher." text_de="Hey Joe, gut, dass du da bist. Ich hab gerade nochmal über den automatischen Futterschieber nachgedacht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The one for dairy farmers? What's up with that?" text_de="Der für die Milchviehleute? Was ist damit?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly. I compared the working hours against the costs, and it looks really good." text_de="Genau. Ich hab die Arbeitszeiten gegen die Kosten gestellt, das sieht richtig gut aus."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds good, but is it worth it for every farm?" text_de="Klingt gut, aber lohnt sich das für jeden Betrieb?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Not for every farm, but for many with a similar herd size. You just have to see how much working time is currently being used." text_de="Nicht für jeden, aber für viele mit ähnlicher Herdengröße. Man muss halt schauen, wie viel Arbeitszeit aktuell draufgeht."/>
+  <entry id="6" previousId="5" speaker="player" text_en="We should take a closer look at the farms here." text_de="Da müsste man sich die Betriebe hier mal genauer ansehen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly, that would be the next step. We could compile a list of which farms would benefit the most." text_de="Genau das wäre der nächste Schritt. Man könnte mal zusammenstellen, welche Betriebe am ehesten profitieren." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="I can imagine that even smaller farms would be interested." text_de="Ich könnte mir vorstellen, dass auch kleinere Betriebe Interesse haben."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, smaller farms often have fewer workers, and every hour counts." text_de="Ja, die kleineren haben oft weniger Arbeitskräfte und da zählt jede Stunde." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="And what about maintenance?" text_de="Und was ist mit der Wartung?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Maintenance is manageable, usually just checking lubrication points and sensors. The farms can handle that themselves." text_de="Die Wartung ist überschaubar, meist nur Schmierstellen und Sensoren prüfen. Das können die Betriebe selbst." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="How much time does one really save?" text_de="Wie viel Zeit spart man denn da wirklich?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Throughout the day, it's more than you think. Feeding is repetitive work." text_de="Über den Tag verteilt ist das mehr, als man denkt. Das Füttern ist ja immer wiederkehrende Arbeit." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I'm skeptical about such automatic systems." text_de="Ich bin skeptisch bei solchen Automatiksystemen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sure, there are always reservations. But the technology has matured, and failures are rare." text_de="Klar, es gibt immer Vorbehalte. Aber die Technik ist inzwischen ausgereift und die Ausfälle sind selten." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Still calculating, huh? What did you come up with?" text_de="Jetzt noch am Rechnen, hm? Was ist dabei rausgekommen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I can't shake it off. The amortization is faster than I thought, even with the herd." text_de="Lässt mich nicht los. Die Amortisation ist schneller, als ich dachte, selbst bei der Herde."/>
+  <entry id="18" previousId="17" speaker="player" text_en="That surprises me now." text_de="Das überrascht mich jetzt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It surprised me too. Especially because the time savings are so easily underestimated." text_de="Mich hat es auch überrascht. Gerade weil man die Zeitersparnis so leicht unterschätzt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Have you seen this in action anywhere?" text_de="Hast du das schon mal wo im Einsatz gesehen?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yes, at another farm. They are very satisfied and have almost completely automated feeding." text_de="Ja, bei einem anderen Betrieb. Die sind sehr zufrieden und haben das Füttern fast vollständig automatisiert."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That sounds like a real relief." text_de="Das klingt nach einer echten Erleichterung."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="It is. People save the manual pushing every day, and that really adds up." text_de="Das ist es. Die Leute sparen sich jeden Tag das manuelle Schieben, das summiert sich enorm." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="How complicated is the installation?" text_de="Wie aufwendig ist die Installation?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="The installation requires some planning, but most can set it up in a day." text_de="Die Installation braucht etwas Planung, aber die meisten können das in einem Tag einrichten." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="I would be interested in the reliability." text_de="Da würde mich die Zuverlässigkeit interessieren."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Manufacturers now offer long warranties, and the failure rates are low. I wouldn't worry about that." text_de="Die Hersteller geben inzwischen lange Garantien und die Ausfallraten sind gering. Da würde ich mir keine Sorgen machen." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Sounds almost too good to be true." text_de="Klingt fast zu schön, um wahr zu sein."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Believe me, I was cautious at first too. But the math works out when the herd is big enough." text_de="Glaub mir, ich war auch erst vorsichtig. Aber die Rechnung geht auf, wenn die Herde groß genug ist." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I thought you wanted to shut down today." text_de="Ich dachte, du wolltest heute abschalten."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="You know me. But the numbers really convinced me, it could fit for several businesses." text_de="Du kennst mich ja. Aber die Zahlen haben mich echt überzeugt, das könnte für mehrere Betriebe passen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Who else would find that interesting?" text_de="Für wen wäre das denn noch interessant?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="For everyone who spends a lot of time moving feed. That's usually businesses with twenty cows or more." text_de="Für alle, die viel Zeit mit dem Futterschieben verbringen. Das sind meist Betriebe ab zwanzig Kühen aufwärts." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I thought that was only for very large businesses." text_de="Ich dachte, das wäre nur was für ganz große Betriebe."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I used to think that too, but the smaller systems have become more affordable." text_de="Das dachte ich früher auch, aber die kleineren Anlagen sind erschwinglicher geworden." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="And what does such a device roughly cost?" text_de="Und was kostet so ein Teil ungefähr?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="It depends on the model, but compared to the labor time, it's manageable." text_de="Das kommt auf die Ausführung an, aber im Vergleich zur Arbeitszeit ist es überschaubar." relationship="plus"/>
+</conversation>

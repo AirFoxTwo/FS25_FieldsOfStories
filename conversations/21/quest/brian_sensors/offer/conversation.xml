@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sorry, I'm stuck on the readings." text_de="Sorry, ich häng gerade an den Werten fest." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My weather station at the yard has been showing odd numbers since this morning. I need to know whether it's the station or the sensor at the barn." text_de="Meine Wetterstation am Hof zeigt seit heute Morgen komische Zahlen. Ich muss wissen, ob es an der Station liegt oder am Sensor am Stall." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you need me to take a look?" text_de="Und ich soll mir das ansehen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Would you stop at the station up at the yard and read the values off it? And then check the sensor at the barn." text_de="Würdest du an der Station am Hof halten und die Werte ablesen? Und danach den Sensor am Stall prüfen?" />
+  <entry id="5" previousId="4" speaker="player" text_en="Just drive there and read them?" text_de="Einfach hinfahren und ablesen?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Almost. You have to stay put for a moment until the values have run through. That takes a few seconds. Same at the barn." text_de="Fast. Du musst kurz stehen bleiben, bis die Werte durchgelaufen sind. Das dauert ein paar Sekunden. Am Stall dann dasselbe." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll read the station at the yard and then check the sensor at the barn." text_de="Okay, ich lese die Station am Hof ab und prüfe danach den Sensor am Stall." startQuest="brian_sensors" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't fit that in today." text_de="Das passt heute nicht rein." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. Call me when you have both readings." text_de="Danke. Ruf mich an, wenn du beide Werte hast." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="Okay, then I'll keep guessing at the data." text_de="Okay, dann rate ich weiter an den Daten rum." />
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Oh, Joe. I'm just thinking about how we can best manage the impact over there in the wet piece." text_de="Ach, Joe. Ich bin grad am Überlegen, wie wir den Einschlag drüben im feuchten Stück am besten hinkriegen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like a tricky thing." text_de="Klingt nach einer kniffligen Sache."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It is. The ground is quite wet there, the harvester might cause more damage than it helps." text_de="Das ist es. Der Boden ist da ziemlich nass, da macht der Harvester womöglich mehr kaputt, als er nutzt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Why not go for a motor-manual approach right away?" text_de="Warum nicht gleich motormanuell?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That's exactly what I'm considering. It's gentler with horses, but takes longer." text_de="Genau das überlege ich. Mit Pferd schonender, aber dauert länger."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Have you ever worked with horses?" text_de="Hast du schon mal mit Pferd gearbeitet?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, occasionally. It's definitely quieter, and you can pay better attention to the stock." text_de="Ja, ab und zu. Es ist deutlich ruhiger, man kann besser auf den Bestand achten." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Then you need to give the contractor clear guidelines." text_de="Dann musst du dem Unternehmer klare Vorgaben geben."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That's exactly the plan. Then he knows what's up, and there are no excuses." text_de="Genau das ist der Plan. Dann weiß er, was Sache ist, und es gibt keine Ausreden." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="How much time do you roughly lose there?" text_de="Wie viel Zeit verlierst du da ungefähr?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Maybe a week longer, but the ground stays intact. That's usually worth it." text_de="Vielleicht eine Woche länger, aber dafür bleibt der Boden intakt. Das ist es meistens wert." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="The harvester is faster, right?" text_de="Der Harvester ist doch schneller, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Sure, but if the ground gives way, you have deep tracks, and I want to avoid that." text_de="Schon, aber wenn der Boden nachgibt, hast du tiefe Fahrspuren, und das will ich vermeiden." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Do you already have experience with the contractor?" text_de="Hast du da schon Erfahrung mit dem Unternehmer?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Not specifically yet. I want to have clear guidelines myself first, then there will be less discussion." text_de="Noch nicht konkret. Ich will erst selbst klare Vorgaben haben, dann gibt es weniger Diskussion." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Am I bothering you right now?" text_de="Stör ich dich gerade?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="No, that's fine. I need to think this through anyway, a second head helps." text_de="Nee, passt schon. Ich muss das eh mal durchdenken, da hilft ein zweiter Kopf."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What speaks against the harvester?" text_de="Was spricht denn gegen den Harvester?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The weight advantage of the horse is just enormous in that wet area. The harvester sinks in deep." text_de="Der Gewichtsvorteil vom Pferd ist in dem feuchten Stück einfach enorm. Der Harvester drückt sich tief ein."/>
+  <entry id="20" previousId="19" speaker="player" text_en="The contractor won't be thrilled." text_de="Der Unternehmer wird nicht begeistert sein."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Maybe so, but he knows the regulations. And in the end, the forest has to cope with it." text_de="Mag sein, aber er kennt die Auflagen. Und am Ende muss der Wald damit klarkommen." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe we can just use the horse for the difficult areas." text_de="Vielleicht kann man das Pferd nur für die schwierigen Bereiche nehmen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That's a good idea. This way we can utilize the advantages of both without ruining the ground." text_de="Das ist eine gute Idee. So kann man die Vorteile von beiden nutzen, ohne den Boden zu ruinieren." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="And what about the spacing of the logging paths? Do you already have that in mind?" text_de="Und was ist mit dem Abstand der Rückegassen? Hast du den schon im Kopf?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I'm thinking about forty to fifty meters, depending on the stock. But I still need to check that in the field." text_de="Ich denke an vierzig bis fünfzig Meter, je nach Bestand. Aber das muss ich noch im Gelände prüfen." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Using horses would be gentler, but it takes longer." text_de="Pferd wäre schonender, aber dauert länger."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="True, that's the classic conflict of objectives. We have to weigh time against soil protection." text_de="Stimmt, das ist der klassische Zielkonflikt. Wir müssen abwägen zwischen Zeit und Bodenschutz." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Have you checked the slope yet?" text_de="Hast du die Hangneigung schon geprüft?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, the slope isn't extreme, but together with the moisture, it gets tricky." text_de="Ja, die Neigung ist nicht extrem, aber zusammen mit der Nässe wird es heikel." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="What is there to think about?" text_de="Was gibt's da zu überlegen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Above all, the question is whether we should send the harvester in there or prefer to work manually with a logging horse." text_de="Vor allem die Frage, ob wir den Harvester da reinschicken oder lieber motormanuell mit Rückepferd arbeiten."/>
+  <entry id="32" previousId="31" speaker="player" text_en="How steep is it there?" text_de="Wie steil ist es denn da?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Not dramatically steep, but it's enough for water to collect. That makes things difficult." text_de="Nicht dramatisch steil, aber es reicht, dass Wasser stehen bleibt. Das macht die Sache schwierig." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The spacing of the logging paths is also important, right?" text_de="Abstand der Rückegassen ist auch wichtig, oder?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Definitely. If the paths are too far apart, the return journey will be long, and the horse will have to travel more often." text_de="Auf jeden Fall. Wenn die Gassen zu weit auseinanderliegen, wird der Rückeweg lang, und das Pferd muss öfter fahren." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="What do you think the contractor prefers?" text_de="Was meinst du, was der Unternehmer bevorzugt?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="He probably prefers the harvester because it's faster. But soil protection is my responsibility." text_de="Der nimmt wahrscheinlich lieber den Harvester, weil's schneller geht. Aber der Bodenschutz liegt in meiner Verantwortung." relationship="plus"/>
+</conversation>

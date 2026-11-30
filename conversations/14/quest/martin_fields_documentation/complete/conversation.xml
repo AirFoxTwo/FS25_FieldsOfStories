@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The documentation for both fields is handed in and entered." text_de="Die Dokumentation für beide Felder ist abgegeben und eingetragen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. Both fields are in it?" text_de="Ah, wunderbar. Beide Felder stehen drin?" />
+  <entry id="3" previousId="2" speaker="player" text_en="It was just a bit of driving." text_de="War ja nur ein bisschen Fahren." />
+  <entry id="4" previousId="3" speaker="npc" text_en="A bit of driving that I wouldn't have managed. That's how it is." text_de="Ein bisschen Fahren, das ich nicht geschafft hätte. So sieht's aus." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it worked out." text_de="Dann hat's ja gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! Next time I know who to ask." text_de="Danke dir! Beim nächsten Mal weiß ich, wen ich frage." relationship="plus" />
+</conversation>

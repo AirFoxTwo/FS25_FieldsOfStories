@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The old tractor is at the workshop." text_de="Der alte Traktor steht in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="He made it there?" text_de="Er ist angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Started up on the way, yes." text_de="Auf dem Weg ist er noch angesprungen, ja." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then you got him there just in time." text_de="Dann hast du ihn gerade noch rechtzeitig weggebracht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I guess I was lucky." text_de="Da hatte ich wohl Glück." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I can breathe again. Thanks, I really mean it." text_de="Ich kann wieder durchatmen. Danke, wirklich." relationship="plus" />
+</conversation>

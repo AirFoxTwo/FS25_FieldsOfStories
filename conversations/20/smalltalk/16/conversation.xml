@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the harvest your busiest stretch?" text_de="Ist die Ernte deine stressigste Zeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Crates out, crates in, watering twice a day. And the stall has to look full." text_de="Kisten raus, Kisten rein, zweimal am Tag gießen. Und der Stand muss voll aussehen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Sounds like you could use another pair of hands." text_de="Klingt, als könntest du ein zweites Paar Hände brauchen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could close the stall for a few weeks." text_de="Du könntest den Stand ein paar Wochen zumachen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I could. People would go elsewhere and not come back." text_de="Könnte ich. Dann gehen die Leute woanders hin und kommen nicht wieder." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Close it and the regulars think I've given up." text_de="Mach ich zu, denken die Stammkunden, ich hätte aufgegeben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll help with the crates if I'm passing." text_de="Ich helfe mit den Kisten, wenn ich vorbeikomme."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Careful, I'll hold you to that." text_de="Vorsicht, ich nehme dich beim Wort." relationship="plus"/>
+</conversation>

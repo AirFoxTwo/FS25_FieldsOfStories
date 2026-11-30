@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Good weather for the harvest." text_de="Gutes Wetter für die Ernte."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Ideal. Dry grain means better prices for everyone." text_de="Ideal. Trockenes Getreide bedeutet bessere Preise für alle."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then the numbers should look good this year." text_de="Dann sollten die Zahlen dieses Jahr gut aussehen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sun alone doesn't guarantee a good harvest, though." text_de="Sonne allein garantiert aber noch keine gute Ernte."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="True, the weather is only one factor. But I'll take every dry day." text_de="Stimmt, das Wetter ist nur ein Faktor. Aber jeden trockenen Tag nehme ich gern." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I prefer to look at the facts before making assumptions." text_de="Ich schaue mir lieber die Fakten an, bevor ich Annahmen treffe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair enough. Facts first." text_de="In Ordnung. Fakten zuerst."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's how I like to do business." text_de="So mache ich Geschäfte am liebsten." relationship="plus"/>
+</conversation>

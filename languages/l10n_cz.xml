@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Zobrazit relativní cíle na mapě"/>
+            <text name="input_IAMapNodeFocus" text="Zaměřit další cíl"/>
+            <text name="input_IAMapNodeFocusBack" text="Zaměřit předchozí cíl"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Zaměřit další cíl s položkou i3d"/>
             <text name="gui_dialog_title" text="Rozhovor s"/>
             <text name="gui_dialog_answerlabel" text="Ty:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Zrušit"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Rozhovor / Telefon"/>
+            <text name="input_IAStartConversation" text="Promluvit / Otevřít telefon"/>
             <text name="input_IAUsePhone" text="Použít mobil"/>
             <text name="gui_hud_start_conversation" text="Zahájit rozhovor"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Hlasový balíček"/>
@@ -68,6 +72,7 @@ to všechno je možné, ale vyžaduje to čas a tvou podporu."/>
             <text name="fos_char_homebase_name_21" text="Brian Winter (Soused, Zemědělec)"/>
             <text name="fos_char_homebase_desc_21" text="Domov pro Brian Winter."/>
             <text name="gui_phone_message" text="Příchozí hovor"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Přijmout"/>
             <text name="gui_phone_decline" text="Odmítnout"/>
             <text name="gui_phone_close" text="Zavřít"/>
@@ -276,7 +281,7 @@ Jak najít lidi: Postavy se objevují na různých místech mapy. Zemědělec j
 Pokud je nainstalován hlasový balíček, rozhovory budou plně namluvené. V opačném případě si můžeš jednoduše číst texty."/>
 			<text name="gui_help_controls_title" text="Ovládání"/>
             <text name="gui_help_controls_body" text="SHIFT+R: Zahájit rozhovor s postavou v blízkosti. Pokud nikdo v okolí není, otevře se místo toho tvůj mobilní telefon.
-SHIFT+F3: Otevřít příběhové menu a nabídku nastavení pro Fields of Stories."/>
+SHIFT+F3 otevře telefon (aplikace Telefon, Sociální, Nastavení a Setup)."/>
             <text name="gui_help_relationships_title" text="Vztahy"/>
             <text name="gui_help_relationships_body" text="Každý soused si pamatuje, jaký k tobě má vztah. Dobrá setkání budují postupem času důvěru, ta špatná tě naopak něco stojí.
 
@@ -295,7 +300,11 @@ Na konci rozhovoru se zobrazí oznámení jako „Vztah se zlepšil“ nebo „�
 Vlevo najdeš rolovatelný seznam všech sousedů – kliknutím na jméno postavu vybereš. Vpravo uvidíš portrét vybrané postavy, váš aktuální vztah (např. Známý, Přítel nebo Rodina), úroveň vztahu a také ukazatel průběhu, který znázorňuje, kolik bodů vztahu jsi už nasbíral na cestě k další úrovni.
 
 Hned tak vidíš, koho už dobře znáš a koho bys měl navštěvovat častěji. Jak se body a úrovně získávají či ztrácejí, se dozvíš v tématu Vztahy."/>
-            <text name="gui_help_contracts_title" text="Zakázky na polích a hovory"/>
+                        <text name="gui_help_quests_title" text="Úkoly"/>
+            <text name="gui_help_quests_body" text="Úkoly jsou osobní úkoly od sousedů a dalších postav. Nabídky dostáváte telefonicky, pokud jsou k dispozici; některé úkoly lze zahájit také během rozhovoru. V rozhovoru úkol přijměte, nebo odmítněte. Nabídky závisí na postavě, vašem vztahu a podmínkách úkolu, takže ne každý úkol je dostupný vždy.&#10;&#10;Po přijetí najdete úkol v seznamu zakázek/misí ve hře. Aktuální cíl a postup sledujte tam a na HUD. Kroky mohou zahrnovat práci na poli, doručení, schůzku nebo použití/vrácení zapůjčeného vybavení; přesné požadavky vždy ukazuje aktuální cíl. Některé úkoly mají časový limit.&#10;&#10;Za splnění získáte uvedené odměny, například peníze, body vztahu, předměty nebo vozidla. Zrušení v seznamu zakázek nebo zmeškání termínu může způsobit neúspěch a snížit vztah se zadavatelem. Zapůjčené nebo rezervované vybavení se vrátí nebo uvolní."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 otevře telefon (aplikace Telefon, Sociální, Nastavení a Setup). Starší pokyny níže k otevření nabídky označují klasickou nabídku: otevřete ji přes Nastavení &gt; Otevřít starou nabídku. Aplikace Sociální zobrazuje informace o sousedech, vztahy a denní plány; Setup otevře nabídku stavby."/>
+            <text name="gui_help_call_limits_note" text="V Nastavení telefonu i v nastavení hry lze samostatně nastavit denní limit hovorů s nabídkou polních prací a nabídek úkolů."/>
+<text name="gui_help_contracts_title" text="Zakázky na polích a hovory"/>
             <text name="gui_help_contracts_body" text="Zemědělci mají občas více práce na poli, než sami zvládají, a tak ti zavolají s prosbou o pomoc. Tyto nabídky představují skutečnou placenou práci na jejich polích. Někdy ti mohou zadat i celou řadu polí najednou, která máš obhospodařit.
 
 Telefonát:
@@ -404,6 +413,8 @@ Při hlášení problému velmi pomůže, když uvedeš následující:
 - tvůj soubor log (log.txt), pokud ho můžeš přiložit.
 
 Jasná a podrobná hlášení nesmírně urychlují opravy. Děkujeme, že pomáháš Fields of Stories vylepšovat."/>
+            <text name="gui_help_autodrive_title" text="Jízdy s AutoDrive"/>
+            <text name="gui_help_autodrive_body" text="Volitelné: s modem AutoDrive jezdí sousedé se svými vozidly po síti AutoDrive mezi svými činnostmi, místo aby se jen objevili na dalším místě.&#10;&#10;Požadavky:&#10;- Mod AutoDrive je nainstalovaný a aktivní.&#10;- Mapa má síť AutoDrive s alespoň 100 průjezdními body, která propojuje domovské základny sousedů s místy, která navštěvují (dílna, obchod, pole, ...). Vytvoř si vlastní síť nebo v AutoDrive načti hotový balíček tras.&#10;- Nastavení „Max. souběžných jízd AutoDrive“ není nastaveno na „Vypnuto“ (výchozí). Najdeš ho v aplikaci Nastavení v telefonu a v nastavení hry.&#10;&#10;Po načtení uložené hry ti oznámení „FoS:“ řekne, zda byl rozpoznán AutoDrive a síť.&#10;&#10;Jak to funguje:&#10;- Když činnost souseda skončí a další se koná jinde, soused tam dojede s AutoDrive.&#10;- Pokud další činnost vyžaduje jiný stroj nebo nářadí, soused nejdřív zajede domů, na základně vymění vybavení a pak jede na nové místo.&#10;- „Max. souběžných jízd AutoDrive“ omezuje, kolik sousedů je najednou na cestě. Vyšší hodnoty působí živěji, ale stojí více výkonu.&#10;- Pokud se nenajde trasa nebo vozidlo uvízne, jízda skončí a soused jednoduše pokračuje na dalším místě."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Upozornění: Poté je nutné uložit herní pozici."/>
             <text name="gui_mapinit_remove_mod" text="Odstranit data modu"/>
             <text name="gui_mapinit_place_size_label" text="Velikost místa:"/>
@@ -513,6 +524,24 @@ Jasná a podrobná hlášení nesmírně urychlují opravy. Děkujeme, že pomá
             <text name="ia_mission_borrow_pickup_marker" text="Vyzvednout půjčené nářadí"/>
             <text name="ia_mission_borrow_yard_marker" text="Půjčené nářadí — Vyzvednutí a vrácení"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Hovory k polním pracím za den"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Denní limit hovorů k polním pracím od všech sousedů."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Hovory s nabídkou úkolů za den"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Denní limit hovorů s nabídkou úkolů od všech sousedů."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Max. souběžných jízd AutoDrive"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Maximální počet současně probíhajících jízd AutoDrive všech NPC. Vypnuto = nespustí se žádné jízdy. Neomezeně = bez omezení."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Vypnuto"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Neomezeně"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Hovory se zakázkami za den"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Maximální počet hovorů se zakázkami za jeden herní den od všech sousedů dohromady."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Žádné"/>
@@ -522,7 +551,7 @@ Jasná a podrobná hlášení nesmírně urychlují opravy. Děkujeme, že pomá
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Neomezeně"/>
             <text name="ia_settings_missionOfferMode_title" text="Režim nabídky zakázek"/>
-            <text name="ia_settings_missionOfferMode_info" text="Classic: standardní mise zůstávají na mapě, žádné telefonáty se zakázkami. Realistic: pouze zakázky od sousedů telefonem, standardní mise odstraněny."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klasický: standardní polní zakázky zůstávají na mapě. Realistický: sousedé volají s nabídkami práce na poli; standardní zakázky jsou vypnuté."/>
             <text name="ia_settings_missionOfferMode_classic" text="Classic"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realistic"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Polí na zakázku na souseda"/>
@@ -631,5 +660,65 @@ Jasná a podrobná hlášení nesmírně urychlují opravy. Děkujeme, že pomá
             <text name="ia_fieldwork_label_stone_picking" text="Sběr kamenů"/>
             <text name="input_IAPlaceSizeSelect" text="Výběr velikosti místa (Fields of Stories)"/>
             <text name="input_IAPlaceBulkRemove" text="Hromadné odstranění míst (Fields of Stories)"/>
+            <text name="gui_phone_settings_advanced" text="Otevřít původní nabídku"/>
+            <text name="ia_quest_started" text="Úkol zahájen: %s"/>
+            <text name="ia_quest_title" text="Úkol"/>
+            <text name="ia_quest_exit_vehicle" text="vystoupit"/>
+            <text name="ia_quest_completed" text="Úkol dokončen: %s"/>
+            <text name="ia_quest_failed" text="Úkol selhal: %s"/>
+            <text name="ia_quest_reward" text="Odměna za úkol: %s"/>
+            <text name="ia_quest_mission_title" text="Úkol pro %s"/>
+            <text name="ia_quest_character_fallback" text="Postava %s"/>
+            <text name="ia_quest_unknown_giver" text="Neznámý"/>
+            <text name="ia_quest_mission_not_acceptable" text="Tuto zakázku lze přijmout pouze při rozhovoru se sousedem."/>
+            <text name="ia_quest_loan_vehicle_label" text="Zapůjčené vozidlo"/>
+            <text name="ia_quest_loading_world_objects" text="Vyhledávání objektů…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Mapa se prohledává na pozadí — hra mezitím běží dál."/>
+            <text name="ia_quest_details_steps" text="Postup"/>
+            <text name="ia_quest_details_task" text="Aktuální úkol"/>
+            <text name="ia_quest_details_relationship" text="Vztah"/>
+            <text name="gui_phone_call_contact" text="Zavolat %s"/>
+            <text name="gui_phone_quest_call_hint" text="Stisknutím tlačítka kontaktu nyní zavoláš osobě %s."/>
+            <text name="gui_phone_contacts_heading" text="Kontakty"/>
+            <text name="gui_phone_missed_call" text="Zmeškaný hovor"/>
+            <text name="gui_phone_idle_greeting" text="Teď nikdo nevolá. Tví sousedé pracují na polích."/>
+            <text name="gui_phone_idle_contacts_empty" text="Zatím nemáš žádné kontakty. Nejdřív se seznam se sousedy na mapě."/>
+            <text name="gui_phone_contact_level" text="Úroveň %s"/>
+            <text name="gui_phone_list_prev" text="Předchozí"/>
+            <text name="gui_phone_list_next" text="Další"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Spojování hovoru…"/>
+            <text name="gui_phone_no_answer" text="Bez odpovědi"/>
+            <text name="gui_phone_hangup" text="Zavěsit"/>
+            <text name="gui_phone_menu_help" text="Jak ti mohu pomoci?"/>
+            <text name="gui_phone_decline_offer" text="Teď se mi to nehodí"/>
+            <text name="gui_phone_decline_offer_reply" text="Jasně, žádný problém. Třeba někdy příště."/>
+            <text name="gui_phone_missed_callback_greeting" text="Ahoj, volal jsi mi?"/>
+            <text name="gui_phone_app_back" text="Zpět"/>
+            <text name="gui_phone_app_phone" text="Telefon"/>
+            <text name="gui_phone_app_social" text="Sociální"/>
+            <text name="gui_phone_app_settings" text="Nastavení"/>
+            <text name="gui_phone_app_setup" text="Stavba"/>
+            <text name="gui_phone_app_map" text="Mapa"/>
+            <text name="gui_phone_map_place_size" text="Velikost místa"/>
+            <text name="gui_phone_map_character" text="Postava (základna)"/>
+            <text name="gui_phone_map_types_heading" text="Typy míst"/>
+            <text name="gui_phone_map_save" text="Uložit místo"/>
+            <text name="gui_phone_map_save_fmt" text="Uložit místo: %s"/>
+            <text name="gui_phone_map_generate" text="Vytvořit místa"/>
+            <text name="gui_phone_map_nudge" text="Posunout vozidlo doleva"/>
+            <text name="gui_phone_map_generated" text="Značky míst byly vytvořeny."/>
+            <text name="gui_phone_map_nudged" text="Vozidlo posunuto o 5 m doleva."/>
+            <text name="gui_phone_map_unavailable" text="Nástroje mapy teď nejsou dostupné."/>
+            <text name="gui_phone_social_heading" text="Sousedé"/>
+            <text name="gui_phone_social_empty" text="Zatím nebyli nalezeni žádní sousedé."/>
+            <text name="gui_phone_social_relationship" text="Vztah"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Vozidla"/>
+            <text name="gui_phone_social_situation" text="Aktuální situace"/>
+            <text name="gui_phone_social_schedule" text="Plán práce na poli"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive nebyl rozpoznán. Není k dispozici žádná trasa/síť AutoDrive."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive byl rozpoznán. Trasa/síť je k dispozici (%s průjezdních bodů)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive byl rozpoznán, ale žádná trasa/síť není k dispozici."/>
 </texts>
 </l10n>

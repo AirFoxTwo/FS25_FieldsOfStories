@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="One of our fence sections is falling apart." text_de="Eines unserer Zaunsegmente ist baufällig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It barely holds any more, and I don't want it coming down on someone." text_de="Es hält kaum noch, und ich möchte nicht, dass es jemandem auf den Kopf fällt." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I take a look at it?" text_de="Soll ich mir das ansehen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="If you would. Take it down and bring the pieces to a container — the council will put one there for it." text_de="Wenn du magst, ja. Bau es ab und bring die Teile zu einem Container — die Gemeinde stellt extra einen hin." />
+  <entry id="5" previousId="4" speaker="npc" text_en="I really wouldn't know whom else to ask." text_de="Ich wüsste sonst wirklich nicht, wen ich fragen soll." />
+  <entry id="6" previousId="5" speaker="player" text_en="I'll do it. I'll take the section apart and bring it to the container." text_de="Ich mach das. Ich bau das Stück ab und bring es zum Container." startQuest="martin_dismantle_fence" />
+  <entry id="7" previousId="5" speaker="player" text_en="I can't manage that today, unfortunately." text_de="Heute schaffe ich das leider nicht." />
+  <entry id="8" previousId="6" speaker="npc" text_en="Thank you! That puts my mind at ease." text_de="Danke dir! Das beruhigt mich sehr." relationship="plus" />
+  <entry id="9" previousId="7" speaker="npc" text_en="That's all right. I'll ask you again another time." text_de="Schon gut. Ich frag dich bei Gelegenheit noch mal." />
+</conversation>

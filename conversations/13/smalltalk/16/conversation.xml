@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is summer bad for the forest?" text_de="Ist der Sommer schlecht für den Wald?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Dry. One spark, and the beetle does the rest of the damage quietly." text_de="Trocken. Ein Funke, und der Käfer macht den Rest des Schadens still."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What do you do about it?" text_de="Was machst du dagegen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't control the heat." text_de="Die Hitze kannst du nicht steuern."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I take the dead trees out early and keep the tracks clear. The rest is the forest's business." text_de="Ich hole die toten Bäume früh raus und halte die Wege frei. Der Rest ist Sache des Waldes." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No, I can't. That's why I don't light anything, and I don't like people who do." text_de="Nein, kann ich nicht. Deshalb zünde ich nichts an, und ich mag Leute nicht, die es tun." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll leave the matches at home." text_de="Dann lasse ich die Streichhölzer zu Hause."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Leave them at home and bring water instead. That's the sensible order." text_de="Lass sie zu Hause und bring Wasser mit. Das ist die vernünftige Reihenfolge." relationship="plus"/>
+</conversation>

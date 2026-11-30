@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The bench is up at the new spot, everything finished." text_de="Die Bank steht am neuen Platz, alles fertig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. I had a look at the spot, it stands as if it had always been there." text_de="Ah, wunderbar. Ich hab mir die Stelle angesehen, sie steht, als wär sie immer da gewesen." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was a bit of work." text_de="War auch ein Stück Arbeit." />
+  <entry id="4" previousId="3" speaker="npc" text_en="But done properly. People notice that, and they talk about it." text_de="Aber sauber gemacht. So was sieht man, und die Leute reden darüber." />
+  <entry id="5" previousId="4" speaker="player" text_en="Main thing is it stands." text_de="Hauptsache, es steht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! The project is one step further now." text_de="Danke dir! Das Projekt ist damit einen Schritt weiter." relationship="plus" />
+</conversation>

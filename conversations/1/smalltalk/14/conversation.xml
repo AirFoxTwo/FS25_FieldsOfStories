@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the first sign of spring for you?" text_de="Was ist für dich das erste Zeichen vom Frühling?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The first grass between the stones by the gate. Then I know it's starting." text_de="Das erste Gras zwischen den Steinen am Tor. Dann weiß ich, es geht los."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Do you still get excited about it?" text_de="Freust du dich noch darüber?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd have thought you were past that." text_de="Ich hätte gedacht, du bist darüber hinaus."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Every year. It's the one thing on this farm that never gets old." text_de="Jedes Jahr. Es ist das Einzige auf diesem Hof, das nie alt wird." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Past it? Spring isn't something you get past, sweetheart." text_de="Darüber hinaus? Der Frühling ist nichts, worüber man hinauskommt, Schatz." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep an eye out for green between the stones." text_de="Dann halte ich nach Grün zwischen den Steinen Ausschau."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You do that. And tell me, so we can both be silly about it." text_de="Mach das. Und sag es mir, dann können wir beide albern sein." relationship="plus"/>
+</conversation>

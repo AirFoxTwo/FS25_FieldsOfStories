@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The demo sprayer is standing at Jacob's yard." text_de="Die Vorführspritze steht bei Jakob auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. Is it unhitched? It has to stand on its own, not on the tractor any more." text_de="Gut. Ist sie abgekuppelt? Sie muss allein auf dem Hof stehen, nicht mehr am Schlepper." />
+  <entry id="3" previousId="2" speaker="player" text_en="Unhitched. It's standing free, I've driven the tractor off." text_de="Abgekuppelt. Sie steht frei, ich bin mit dem Traktor weg." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Very good. That's the point that matters, Jacob hitches it up himself." text_de="Sehr gut. Das ist der Punkt, auf den es ankommt, Jakob hängt sie sich selbst an." />
+  <entry id="5" previousId="4" speaker="player" text_en="Understood. And what do I tell him?" text_de="Verstanden. Und was sage ich ihm?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Tell him it's the demo sprayer and that it's standing unhitched in his yard. Thanks!" text_de="Sag ihm, es ist die Vorführspritze und sie steht abgekuppelt auf seinem Hof. Danke dir!" relationship="plus" />
+</conversation>

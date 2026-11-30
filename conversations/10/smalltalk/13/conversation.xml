@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the office get quieter in winter?" text_de="Wird es im Amt im Winter ruhiger?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The street does. The counter doesn't. Winter brings in everyone who has put something off." text_de="Die Straße ja. Der Schalter nicht. Im Winter kommen alle, die etwas aufgeschoben haben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What kind of things?" text_de="Was für Sachen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds bleak." text_de="Das klingt trostlos."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Leases, subsidies, small disputes that were too cold to settle outside. It's the season for paperwork." text_de="Pachtverträge, Zuschüsse, kleine Streitigkeiten, die draußen zu kalt zu klären waren. Es ist die Saison für Papier." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Bleak is a matter of interpretation. I'd call it thorough." text_de="Trostlos ist Auslegungssache. Ich würde es gründlich nennen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring my papers along before they get too old." text_de="Dann bringe ich meine Unterlagen mit, bevor sie zu alt werden."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do. Old papers develop opinions of their own." text_de="Tu das. Alte Unterlagen entwickeln eigene Meinungen." relationship="plus"/>
+</conversation>

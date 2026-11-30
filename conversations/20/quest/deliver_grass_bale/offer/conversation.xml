@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A round grass bale has to go over to Brian." text_de="Ein Rundballen Gras muss zu Brian rüber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm, and it won't roll the whole way by itself." text_de="Er steht bei mir am Hof, und allein rollt der nicht den ganzen Weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take the bale over." text_de="Ich bring den Ballen rüber." startQuest="deliver_grass_bale" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today doesn't suit me." text_de="Heute passt es mir nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! A bale spike or a loader helps with that." text_de="Danke dir! Ein Ballenspieß oder ein Frontlader hilft dir dabei." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it stays lying there." text_de="Kein Problem, dann bleibt er liegen." />
+</conversation>

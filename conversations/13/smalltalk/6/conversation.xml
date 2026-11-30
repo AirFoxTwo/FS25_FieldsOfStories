@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you keep all these old tools?" text_de="Warum hebst du all das alte Werkzeug auf?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because someone made them properly. A good handle outlives three machines." text_de="Weil jemand sie ordentlich gemacht hat. Ein guter Stiel überlebt drei Maschinen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the broken ones?" text_de="Und die kaputten?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's just clutter." text_de="Das ist doch nur Gerümpel."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The broken ones teach you how they were built. Then you can fix the next one." text_de="Die kaputten zeigen dir, wie sie gebaut wurden. Dann kannst du den nächsten reparieren." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Clutter is a word for things you don't understand yet." text_de="Gerümpel sagt man zu Dingen, die man noch nicht versteht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then explain one of them to me." text_de="Dann erklär mir eins davon."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Pick the axe. It's the oldest and the simplest." text_de="Nimm die Axt. Sie ist die älteste und die einfachste." relationship="plus"/>
+</conversation>

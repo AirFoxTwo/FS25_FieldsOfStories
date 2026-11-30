@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Hi, you tried to call me?" text_de="Hallo, du hast versucht, mich zu erreichen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Yes, sorry - I tried to reach you earlier." text_de="Ja, sorry - ich hab dich vorhin zu erreichen versucht."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Here's what I wanted:" text_de="Es ging um Folgendes:"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Where do you even train?" text_de="Wo trainierst du eigentlich?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="In the barn. Two oil drums, a bar, and a bench I welded myself." text_de="In der Scheune. Zwei Ölfässer, eine Stange und eine Bank, die ich selbst geschweißt habe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And that actually works?" text_de="Und das funktioniert wirklich?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could just join a gym." text_de="Du könntest einfach in ein Studio gehen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It works better than a gym. Nobody there to watch me, nobody to impress." text_de="Es funktioniert besser als ein Studio. Keiner schaut zu, keiner muss beeindruckt werden." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A gym? And pay for the privilege of waiting in line for a bench?" text_de="Ein Studio? Und dafür zahlen, dass ich in der Schlange vor der Bank stehe?" relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair point. I'll bring the oil drums." text_de="Gutes Argument. Ich bringe die Ölfässer mit."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Bring gloves. Those drums have opinions too." text_de="Bring Handschuhe mit. Die Fässer haben auch Meinungen." relationship="plus"/>
+</conversation>

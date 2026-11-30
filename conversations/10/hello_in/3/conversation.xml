@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Sharon Whitaker. Is this a convenient time?" text_de="Hallo, Sharon Whitaker. Ist es gerade gelegen?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, tell me." text_de="Ja, sag an."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I have a short matter to discuss with you." text_de="Ich habe eine kurze Angelegenheit mit dir zu besprechen." relationship="plus"/>
+</conversation>

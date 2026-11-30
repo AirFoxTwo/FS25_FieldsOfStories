@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, I'm currently looking at the front axle, something's rattling." text_de="Joe, ich schau mir gerade die Vorderachse an, irgendwas klappert."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Doesn't sound good. Found anything yet?" text_de="Klingt nicht gut. Schon was gefunden?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Nothing definitive yet. Could be a loose mudguard or a stone in the tread." text_de="Noch nichts Eindeutiges. Könnte ein loses Schutzblech sein oder ein Stein im Profil."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Should I take a look? I have time." text_de="Soll ich mal mit reinschauen? Ich hab Zeit."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Don't bother, I've got this. But thanks." text_de="Bemüh dich nicht, ich mach das schon. Aber danke." relationship="minus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Maybe it's something serious. Don't you want to go to the workshop?" text_de="Vielleicht ist es ja was Ernstes. Willst du nicht in die Werkstatt?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="First, I want to see if it's something simple. The workshop just costs unnecessary money." text_de="Erst will ich selbst sehen, ob es was Einfaches ist. Die Werkstatt kostet nur unnötig Geld."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Sure, checking yourself is always better." text_de="Klar, selber nachsehen ist immer besser."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="If you know where to look. Not everyone has an eye for that." text_de="Wenn man weiß, wo man hinschauen muss. Nicht jeder hat das Auge dafür." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="And if you don't find anything? Will you just keep driving?" text_de="Und wenn du nichts findest? Dann fährst du so weiter?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Then I'll monitor it for now. If it gets worse, I'll have to go to the workshop after all." text_de="Dann beobachte ich das erstmal. Wenn's schlimmer wird, muss ich wohl doch in die Werkstatt."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Hopefully, it stays harmless. You have the pickup tomorrow, right?" text_de="Hoffentlich bleibt's harmlos. Morgen hast du doch die Abholung, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, the brewing barley. I hope the moisture is still within limits. After the rain, I'm not sure." text_de="Ja, die Braugerste. Ich hoffe, die Feuchtigkeit ist noch im Rahmen. Nach dem Regen bin ich da nicht sicher." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Sounds like an annoying story, such a rattling in the morning." text_de="Klingt nach einer nervigen Geschichte, so ein Klappern am Morgen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Annoying, but manageable. There are worse things." text_de="Nervig, aber beherrschbar. Es gibt Schlimmeres."/>
+  <entry id="16" previousId="15" speaker="player" text_en="That's true. The main thing is, you leave on time tomorrow." text_de="Stimmt. Hauptsache, du kommst morgen pünktlich los."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I'm always on time. The malting plant doesn't wait." text_de="Pünktlich bin ich immer. Die Mälzerei wartet nicht." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Does it rattle only on uneven roads or all the time?" text_de="Klappert es nur auf unebener Strecke oder immer?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Especially on bad ground. It's noticeable here on the gravel." text_de="Vor allem auf schlechtem Untergrund. Hier auf dem Schotter ist es deutlich."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Then it's probably really something loose." text_de="Dann ist es wahrscheinlich wirklich was Loses."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Looks that way. I'm going under again shortly." text_de="Sieht so aus. Ich geh gleich nochmal drunter." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe the wheel arches have come loose." text_de="Vielleicht haben sich die Radlaufschalen gelockert."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I thought that too. The plastic parts like to cause trouble." text_de="Hab ich auch gedacht. Die Kunststoffteile machen gern mal Ärger." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="If you want, I can listen while driving. Then you'll know if it comes from the left or right." text_de="Wenn du willst, kann ich beim Fahren zuhören. Dann weißt du, ob es von links oder rechts kommt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That wouldn't be necessary, but I can narrow it down myself while rolling slowly." text_de="Das wäre nicht nötig, aber ich kann's selbst eingrenzen, wenn ich langsam rolle."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Okay, if you say so." text_de="Okay, wenn du meinst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I can handle it." text_de="Ich komm schon klar." relationship="minus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="You do it thoroughly for sure. With your job, you're dependent on the vehicle." text_de="Du machst das sicher gründlich. Bei deinem Job bist du ja auf das Fahrzeug angewiesen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Exactly, it doesn't work without a pickup. So I'll take care of it." text_de="Genau, ohne Pickup geht's nicht. Also kümmer ich mich drum." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="And otherwise? Is the business running?" text_de="Und sonst? Läuft das Geschäft?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="It's okay. The prices are mixed, but the demand is there." text_de="Es geht. Die Preise sind durchwachsen, aber die Nachfrage ist da."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Do you have a lot to transport tomorrow?" text_de="Hast du morgen viel zu transportieren?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Only that one batch of malt barley. Everything needs to be right." text_de="Nur die eine Partie Braugerste. Da muss halt alles stimmen." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The rainfall has definitely messed things up." text_de="Die Regenfälle haben sicher einiges durcheinandergebracht."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, the moisture is the problem. The malting plant won't accept anything like that." text_de="Ja, die Feuchtigkeit ist das Problem. Die Mälzerei akzeptiert da nichts."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Have you already taken a sample?" text_de="Hast du schon eine Probe genommen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="This morning, but the result was borderline. I hope it dries a bit more." text_de="Heute früh, aber das Ergebnis war grenzwertig. Ich hoffe, es trocknet noch etwas." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Borderline means you have to lower the price?" text_de="Grenzwertig heißt, du musst den Preis drücken?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="That for sure. If the value is too high, I have to rearrange the batch." text_de="Das sowieso. Wenn der Wert zu hoch ist, muss ich die Partie umplanen." relationship="plus"/>
+</conversation>

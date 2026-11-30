@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Three spots along the roads need a visual check." text_de="Drei Stellen an den Wegen brauchen eine Sichtprüfung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The signage along the roads has to be checked. I don't get to it myself, and without a check I can't authorise anything." text_de="Die Beschilderung an den Wegen muss kontrolliert werden. Ich komme selbst nicht dazu, und ohne Kontrolle kann ich nichts veranlassen." />
+  <entry id="3" previousId="2" speaker="player" text_en="What should I look for?" text_de="Wonach soll ich schauen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Look at whether everything stands where it should and is still legible. Drive to the three spots and call me afterwards." text_de="Schau, ob alles steht, wo es stehen soll, und noch lesbar ist. Fahr die drei Stellen ab und ruf mich anschließend an." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive to all three spots." text_de="Ich fahre alle drei Stellen ab." startQuest="sharon_signage_check" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll wait for your call." text_de="Danke. Ich warte auf deinen Anruf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then it stays unchecked for now." text_de="Verstanden. Dann bleibt es vorerst ungeprüft." />
+</conversation>

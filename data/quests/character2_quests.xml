@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="john_mailbox">
+    <name>
+      <de>Briefkasten leeren</de>
+      <en>Empty the mailbox</en>
+    </name>
+    <description>
+      <de>John bittet dich, die Post vom Hof zu holen und zur Verkaufsstelle zu bringen.</de>
+      <en>John asks you to collect the mail from the farm and bring it to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>2</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>3</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_mail: data/parcel_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>150</money>
+      <relationship>70</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>2</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_mail" type="spawn_item">
+        <name>
+          <de>Hol die Post</de>
+          <en>Collect the mail</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>2</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/parcel_pickup.i3d</palletFilename>
+        <itemName>parcel</itemName>
+        <amount>1</amount>
+        <mass>10</mass>
+      </step>
+      <step id="pickup_mail" type="pickup_item">
+        <name>
+          <de>Nimm die Post auf</de>
+          <en>Pick up the mail</en>
+        </name>
+        <itemStepRef>spawn_mail</itemStepRef>
+        <itemName>parcel</itemName>
+      </step>
+      <step id="deliver_mail" type="deliver_item">
+        <name>
+          <de>Liefere die Post ab</de>
+          <en>Deliver the mail</en>
+        </name>
+        <itemStepRef>spawn_mail</itemStepRef>
+        <itemName>parcel</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_field_edges">
+    <name>
+      <de>Feldränder kontrollieren</de>
+      <en>Check the field edges</en>
+    </name>
+    <description>
+      <de>John möchte, dass du die Feldränder kontrollierst. Fahre die markierten Stellen ab.</de>
+      <en>John wants you to check the field edges. Visit the marked spots.</en>
+    </description>
+    <type>transport</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>160</relationship>
+    </reward>
+    <steps>
+      <step id="goto_edge_1" type="goto">
+        <name>
+          <de>Fahre zur ersten Kontrollstelle</de>
+          <en>Drive to the first checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside</placeType>
+        </position>
+      </step>
+      <step id="goto_edge_2" type="goto">
+        <name>
+          <de>Fahre zur zweiten Kontrollstelle</de>
+          <en>Drive to the second checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_harvest_documentation">
+    <name>
+      <de>Ernte-Dokumentation</de>
+      <en>Harvest documentation</en>
+    </name>
+    <description>
+      <de>John braucht die Ernte-Dokumentation: Ernte ein Getreidefeld und bring den Mähdrescher zurück. Nur im Juli und August verfügbar.</de>
+      <en>John needs the harvest documentation: harvest a grain field and return the combine. Only available in July and August.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Spieler führt den Betrieb, keine Ernte-Missionen dieses Charakters (R23)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>7</item>
+          <item>8</item>
+        </months>
+      </condition>
+      <condition type="fieldState">
+        <fieldStates>
+          <item>READY_TO_HARVEST</item>
+        </fieldStates>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>2</character>
+        <name>
+          <de>Hol den Leih-Mähdrescher</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>2</character>
+        </position>
+      </step>
+      <step id="harvest_field" type="fieldwork">
+        <name>
+          <de>Ernte das Feld</de>
+          <en>Harvest the field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>2</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_small_shopping">
+    <name>
+      <de>Kleinen Einkauf holen</de>
+      <en>Fetch a small shopping run</en>
+    </name>
+    <description>
+      <de>John bittet dich, im Laden einzukaufen und die Einkäufe zu seinem Hof zu bringen.</de>
+      <en>John asks you to buy the groceries at the shop and bring them home to his farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>200</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_groceries" type="spawn_item">
+        <name>
+          <de>Lade die Einkäufe auf</de>
+          <en>Load the groceries</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/vegetablesPallet/vegetablesPallet.xml</palletFilename>
+        <fillType>potato</fillType>
+        <itemName>vegetablesPallet</itemName>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_groceries" type="pickup_item">
+        <name>
+          <de>Nimm die Einkäufe auf</de>
+          <en>Pick up the groceries</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+      </step>
+      <step id="deliver_groceries" type="deliver_item">
+        <name>
+          <de>Bringe die Einkäufe zu Johns Hof</de>
+          <en>Bring the groceries to John</en>
+        </name>
+        <itemStepRef>spawn_groceries</itemStepRef>
+        <itemName>vegetablesPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>2</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_refuel_car">
+    <name>
+      <de>Auto tanken</de>
+      <en>Refuel the car</en>
+    </name>
+    <description>
+      <de>Johns Auto braucht Sprit. Tanke es voll.</de>
+      <en>John's car needs fuel. Fill it up.</en>
+    </description>
+    <type>maintenance</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <startFuel>5</startFuel>
+    <reward>
+      <money>150</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>2</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>2</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="refuel_car" type="refuel_vehicle">
+        <name>
+          <de>Tanke das Auto</de>
+          <en>Refuel the car</en>
+        </name>
+        <minAmount>50</minAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>2</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_machine_to_dealer">
+    <name>
+      <de>Maschine zum Händler</de>
+      <en>Machine to the dealer</en>
+    </name>
+    <description>
+      <de>John bittet dich, seinen Traktor zum Händler zu bringen.</de>
+      <en>John asks you to bring his tractor to the dealer.</en>
+    </description>
+    <type>transport</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>John ist Teil des Spieler-Betriebs, hat keinen eigenen Traktor (R23)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>450</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="goto_collect" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <character>2</character>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="bring_tractor" type="vehicles_near_place">
+        <name>
+          <de>Bringe den Traktor zum Händler</de>
+          <en>Bring the tractor to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>30</goalDistanceThreshold>
+        <vehicles>
+          <vehicle>
+            <vehicleType>tractor</vehicleType>
+          </vehicle>
+        </vehicles>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_fence_repair">
+    <name>
+      <de>Zaun reparieren</de>
+      <en>Repair the fence</en>
+    </name>
+    <description>
+      <de>Ein Zaun ist beschädigt. Baue ihn ab und setze ihn wieder instand.</de>
+      <en>A fence is damaged. Dismantle it and repair it.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_fence (dismantle_world_object): world object 'fence' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>500</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_fence" type="dismantle_world_object">
+        <name>
+          <de>Baue den Zaun ab</de>
+          <en>Dismantle the fence</en>
+        </name>
+        <worldObjectName>fence</worldObjectName>
+      </step>
+      <step id="install_fence" type="install_world_object">
+        <name>
+          <de>Setze den Zaun wieder ein</de>
+          <en>Reinstall the fence</en>
+        </name>
+        <worldObjectName>fence</worldObjectName>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_transport_chain">
+    <name>
+      <de>Transport-Kette</de>
+      <en>Transport chain</en>
+    </name>
+    <description>
+      <de>John braucht eine Transport-Kette: Hol den Traktor, fahre zum Händler und bring ihn anschließend zurück zum Hof.</de>
+      <en>John needs a transport chain: get the tractor, drive to the dealer and then bring it back to the farm.</en>
+    </description>
+    <type>transport</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>John ist Teil des Spieler-Betriebs, hat keinen eigenen Traktor (R23)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>600</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_collect" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <character>2</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zurück zum Hof</de>
+          <en>Drive back to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>2</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor ab</de>
+          <en>Park the tractor</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="john_day_trip">
+    <name>
+      <de>Ausflug mit John</de>
+      <en>Day trip with John</en>
+    </name>
+    <description>
+      <de>Hol John zu Hause ab und macht gemeinsam einen Tagesausflug: zuerst zu einem ruhigen Plätzchen, dann Getränke kaufen, weiter zu einem zweiten Plätzchen und zum Schluss wieder nach Hause. Nur bei sonnigem Wetter und tagsüber.</de>
+      <en>Pick John up at home and spend the day together: first to a quiet spot, then buy some drinks, on to a second quiet spot and finally back home. Only in sunny weather and during the day.</en>
+    </description>
+    <type>social</type>
+    <character>2</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Auf Nutzerwunsch vorerst deaktiviert; das mehrstufige Treffen muss vor einer erneuten Aktivierung im Spiel verifiziert werden.</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <skipCompletionCall>true</skipCompletionCall>
+    <conditions>
+      <condition type="weather">
+        <weather>sunny</weather>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="pickup_john" type="meet_character">
+        <name>
+          <de>Hol John zu Hause ab</de>
+          <en>Pick John up from home</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>2</character>
+        </position>
+        <conversation ref="conversations/2/quest/john_day_trip/stop1_pickup/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="goto_relax_1" type="goto">
+        <name>
+          <de>Fahre zu einem ruhigen Plätzchen</de>
+          <en>Drive to a quiet spot</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_relax_place</placeType>
+        </position>
+      </step>
+      <step id="relax_1" type="meet_character">
+        <name>
+          <de>Sprich mit John über Privates</de>
+          <en>Talk to John in private</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_relax_place</placeType>
+        </position>
+        <conversation ref="conversations/2/quest/john_day_trip/stop2_relax/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Laden für Getränke</de>
+          <en>Drive to the shop to buy drinks</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="shop_drinks" type="meet_character">
+        <name>
+          <de>Wählt zusammen die Getränke</de>
+          <en>Talk about which drinks to buy</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <conversation ref="conversations/2/quest/john_day_trip/stop3_shop/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="goto_relax_2" type="goto">
+        <name>
+          <de>Fahre zu einem ruhigen Plätzchen</de>
+          <en>Drive to another quiet spot</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+      <step id="relax_2" type="meet_character">
+        <name>
+          <de>Genießt die Zeit am Plätzchen</de>
+          <en>Enjoy your time together</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/2/quest/john_day_trip/stop4_relax/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="goto_home" type="goto">
+        <name>
+          <de>Bringe John nach Hause</de>
+          <en>Bring John home</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>2</character>
+        </position>
+      </step>
+      <step id="goodbye_john" type="meet_character">
+        <name>
+          <de>Verabschiedet euch von John</de>
+          <en>Say goodbye to John</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>2</character>
+        </position>
+        <conversation ref="conversations/2/quest/john_day_trip/stop5_home/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_mail_run">
+    <name>
+      <de>Briefkasten leeren</de>
+      <en>Empty the mailbox</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Johns Post abholen und zur Verkaufsstelle bringen.</de>
+      <en>Recurring task: collect John's mail and bring it to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>2</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>3</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_mail: data/parcel_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>150</money>
+      <relationship>70</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>2</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_mail" type="spawn_item">
+        <name>
+          <de>Hol die Post</de>
+          <en>Collect the mail</en>
+        </name>
+        <position selector="placeType">
+          <character>2</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/parcel_pickup.i3d</palletFilename>
+        <itemName>parcel</itemName>
+        <amount>1</amount>
+        <mass>10</mass>
+      </step>
+      <step id="pickup_mail" type="pickup_item">
+        <name>
+          <de>Nimm die Post auf</de>
+          <en>Pick up the mail</en>
+        </name>
+        <itemStepRef>spawn_mail</itemStepRef>
+        <itemName>parcel</itemName>
+      </step>
+      <step id="deliver_mail" type="deliver_item">
+        <name>
+          <de>Liefere die Post ab</de>
+          <en>Deliver the mail</en>
+        </name>
+        <itemStepRef>spawn_mail</itemStepRef>
+        <itemName>parcel</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+</quests>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Susan Keller here." text_de="Hallo, Susan Keller hier."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Good evening, just a quick call." text_de="Guten Abend, nur ein kurzer Anruf."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The evening suits me. What's up?" text_de="Der Abend passt mir. Was gibt's?" relationship="plus"/>
+</conversation>

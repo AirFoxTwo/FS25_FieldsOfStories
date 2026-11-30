@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you service everything before the season ends?" text_de="Machst du zum Saisonende alles noch einmal?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every machine gets washed, greased and put away properly. Otherwise spring is a nightmare." text_de="Jede Maschine wird gewaschen, abgeschmiert und richtig weggelegt. Sonst wird der Frühling ein Albtraum."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That must take weeks." text_de="Das dauert doch Wochen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Couldn't you do it in spring instead?" text_de="Könntest du das nicht im Frühling machen?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Spring is for working. Autumn is for repairing. That's the only rule I keep." text_de="Im Frühling wird gearbeitet. Im Herbst wird repariert. Das ist die einzige Regel, die ich einhalte." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Do it in spring and spring is gone before it starts." text_de="Machst du es im Frühling, ist der Frühling weg, bevor er anfängt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll start with the tractor then." text_de="Dann fange ich mit dem Schlepper an."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Start with the one you'll need first. Learned that the hard way." text_de="Fang mit der an, die du zuerst brauchst. Das habe ich teuer gelernt." relationship="plus"/>
+</conversation>

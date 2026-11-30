@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The equipment is at the meeting point, in one piece and standing straight." text_de="Das Gerät steht am Treffpunkt, heil und gerade." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Strong. I'm just heading over there, then I can start right away." text_de="Stark. Ich bin schon auf dem Weg, dann kann ich gleich loslegen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It's standing exactly where you need it." text_de="Es steht genau da, wo du es brauchst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You saved me the session, you know that?" text_de="Du hast mir die Einheit gerettet, weißt du das?" />
+  <entry id="5" previousId="4" speaker="player" text_en="Then train properly now." text_de="Dann trainier jetzt ordentlich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. Thanks, buddy!" text_de="Mach ich. Danke, Kumpel!" relationship="plus" />
+</conversation>

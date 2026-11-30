@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm currently at the straw chopper from the MF, thinking about the cutting length." text_de="Hey Joe. Bin grad am Strohhäcksler vom MF, überleg wegen der Schnittlänge."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What are you thinking about? Cutting length?" text_de="Was überlegst denn? Schnittlänge?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, last year it was too long and didn't really chop well. This time I'm trying medium, hopefully it won't create so much dust." text_de="Ja, letztes Jahr war's zu lang und hat nicht richtig gehäckselt. Diesmal probier ich mittel, dann staubt's hoffentlich nicht so."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Medium setting? Sounds reasonable, then it shouldn't create so much dust." text_de="Mittlere Einstellung? Klingt vernünftig, dann staubt's nicht so."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I hope so too. The dust last year was really bad, the filters were constantly clogged, so now I'm going shorter." text_de="Hoff ich auch. Der Staub letztes Jahr war echt übel, die Filter waren ständig dicht, deshalb jetzt kürzer."/>
+  <entry id="6" previousId="5" speaker="player" text_en="If you cut too short, you'll have more dust, right?" text_de="Wenn du zu kurz schneidest, hast du mehr Staub, oder?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yeah, but if it's too long, it doesn't chop well. I'm trying the medium setting, that should be the compromise." text_de="Ja, aber zu lang häckselt nicht richtig. Ich versuch's mit der mittleren Stufe, das sollte der Kompromiss sein." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Have you ever tried a different screen size?" text_de="Hast du schon mal eine andere Siebgröße probiert?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Screen size? I only have the one, and I don't change it easily, that just costs more again." text_de="Siebgröße? Ich hab nur die eine, und die tausch ich nicht so schnell, das kostet nur wieder." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Hopefully it works this time." text_de="Hoffentlich klappt's diesmal."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It will. If not, I know what to do differently next year." text_de="Wird schon. Wenn nicht, weiß ich, was ich nächstes Jahr anders mach." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Have you ever considered preparing the straw differently?" text_de="Hast du schon mal überlegt, das Stroh anders aufzubereiten?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Preparing differently? I need the straw as bedding, the chopper has to deliver, I can't do much differently." text_de="Anders aufbereiten? Ich brauch das Stroh als Einstreu, da muss der Häcksler liefern, viel anders machen kann ich nicht." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Too long? That has always caused me problems." text_de="Zu lang? Das hat bei mir auch immer Probleme gemacht."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, then it doesn't stick properly. It was the same for you, right?" text_de="Ja, das hält dann nicht richtig zusammen. Bei dir war's doch auch so, oder?" relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="The old combine harvester is giving work again, huh?" text_de="Der alte Mähdrescher macht wieder Arbeit, was?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Oh, the MF is old, but it's still running. The chopper is just one of those things that you have to adjust every year." text_de="Ach, der MF ist alt, aber er läuft noch. Der Häcksler ist halt noch so ein Ding, das man jedes Jahr wieder einstellen muss."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Can't you just use last year's settings?" text_de="Kannst du nicht einfach die Einstellung vom letzten Jahr übernehmen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I just said that, last year it was too long. Why would I make the same mistake again?" text_de="Hab ich doch gerade gesagt, letztes Jahr war's zu lang. Warum sollte ich denselben Fehler nochmal machen?" relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="What went wrong last year?" text_de="Was ist denn letztes Jahr schiefgelaufen?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="The straw was too long, didn't chop properly, and then it was everywhere. The barns got dirty faster." text_de="Das Stroh war zu lang, hat nicht richtig gehäckselt, und dann lag's überall rum. Die Ställe waren schneller dreckig."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Then the medium setting is probably the right compromise." text_de="Dann ist mittlere Einstellung wahrscheinlich der richtige Kompromiss."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Exactly, not too long, not too short. Let's see how it looks." text_de="Genau, nicht zu lang, nicht zu kurz. Mal sehen, wie's aussieht." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Maybe you also need to adjust the speed of the chopper." text_de="Vielleicht musst du auch die Drehzahl vom Häcksler anpassen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="The speed? I've thought about that too, but that's another topic, first the length." text_de="Die Drehzahl? Hab ich auch schon überlegt, aber das ist nochmal ein anderes Thema, erstmal die Länge." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="That sounds like a lot of mess." text_de="Das klingt nach viel Sauerei."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yeah, the barns weren't clean for a week. That's why I want to do it differently." text_de="Ja, die Ställe waren eine Woche lang nicht sauber zu kriegen. Deshalb will ich's ja anders." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Old technology has its own mind." text_de="Die alte Technik hat halt ihren eigenen Kopf."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Tell me something new. But as long as it works, I have to deal with it." text_de="Erzähl mir was Neues. Aber solange sie läuft, muss ich damit klarkommen." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I thought you would be done with the preparations by now." text_de="Ich dachte, du wärst längst fertig mit der Vorbereitung."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Ready? I'm just glad if I can get everything together by harvest time. There's always something." text_de="Fertig? Ich bin froh, wenn ich bis zur Ernte überhaupt alles zusammenhab. Es gibt immer irgendwas."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What else do you need?" text_de="Was fehlt dir denn noch?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Oh, this and that. The chipper is just one part, there's always something to fix." text_de="Ach, dies und das. Der Häcksler ist nur ein Teil, es gibt immer was zu richten." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The harvest is still coming, right?" text_de="Die Ernte kommt doch erst noch, oder?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="It comes faster than you think. And then everything wants to be ready at the same time." text_de="Sie kommt schneller, als man denkt. Und dann will alles gleichzeitig fertig sein." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Sounds like a lot of stress." text_de="Klingt nach viel Stress."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Stress? That's everyday life, you know how it is." text_de="Stress? Das ist Alltag, du weißt doch, wie das ist." relationship="plus"/>
+</conversation>

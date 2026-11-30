@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a log that's longer than my yard is wide." text_de="Ich hab einen Stamm, der ist länger als mein Hof breit ist." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A twelve metre oak log has to go to the selling point. Far too heavy to carry, that one." text_de="Ein zwölf Meter langer Eichenstamm muss zur Verkaufsstelle. Viel zu schwer, um ihn zu tragen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll bring it over with a crane." text_de="Ich bring ihn mit dem Kran rüber." startQuest="deliver_oak_log" />
+  <entry id="4" previousId="2" speaker="player" text_en="That's not possible for me today." text_de="Das ist heute nicht möglich für mich." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! You'll need a crane or a log grab for that." text_de="Danke dir! Dafür brauchst du einen Kran oder eine Holzzange." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then it stays lying there." text_de="Alles gut, dann bleibt er liegen." />
+</conversation>

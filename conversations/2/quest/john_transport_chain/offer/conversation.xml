@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The dealer wants the tractor back, and I need it here again afterwards." text_de="Der Händler will den Traktor sehen, und danach brauche ich ihn wieder hier." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Take it over, hand it in, and then bring the loan rig back to our farm. It's the whole round trip, and it has to be driven today." text_de="Hinfahren, dort abgeben, und dann das Leihgespann wieder zu uns auf den Hof. Es ist die ganze Runde, und sie muss heute noch gefahren werden." />
+  <entry id="3" previousId="2" speaker="player" text_en="To the dealer and back again?" text_de="Also zum Händler und wieder zurück?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. First to him, then back to us, and parked properly at the end. I have nobody here who could drive it for me." text_de="Genau. Erst zu ihm, dann wieder zu uns, und am Ende ordentlich abstellen. Ich hab hier niemanden, der das für mich fährt." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do the round for you." text_de="Ich fahre die Runde für dich." startQuest="john_transport_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that." text_de="Das schaffe ich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="I thank you. That's really a lot you're doing for me." text_de="Ich danke dir. Das ist wirklich viel, was du da für mich machst." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. It was too much to ask." text_de="Ich verstehe. Es war zu viel verlangt." />
+</conversation>

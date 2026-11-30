@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The dog has sniffed something in the ground. Look how he is scratching." text_de="Der Hund hat da was im Boden gewittert. Schau, wie er scharrt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="He's really eager. Has he found a mouse?" text_de="Der ist ja richtig eifrig. Hat er eine Maus aufgespürt?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Looks like it. Fresh digging track. He has a better nose than I have eyes." text_de="Sieht so aus. Frische Wühlspur. Der hat 'ne bessere Nase als ich Augen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe we should get a dog like that for field mice." text_de="Vielleicht sollten wir uns so einen Hund für die Feldmäuse zulegen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Dogs against field mice? I've heard that before. It should work quite well if the dog is trained for it." text_de="Hunde gegen Feldmäuse? Hab ich auch schon mal gehört. Soll ganz gut funktionieren, wenn der Hund dafür ausgebildet ist."/>
+  <entry id="6" previousId="5" speaker="player" text_en="What kind of dog would you need for that? Definitely a terrier or something." text_de="Was müsste man denn da für einen Hund haben? Bestimmt einen Terrier oder so."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, small terriers are good for that. But the training is the key; otherwise, they'll chase everything that moves." text_de="Ja, so kleine Terrier sind da gut. Aber die Ausbildung ist das A und O, sonst jagen die alles, was sich bewegt." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="That's true, the dog needs to learn to only point out or catch mice and not scare up the pheasants." text_de="Das stimmt, der Hund muss lernen, nur Mäuse anzuzeigen oder zu fangen, und nicht die Fasane hochzujagen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly, that's the risk. Without training, it does more harm than good." text_de="Genau, das ist das Risiko. Ohne Ausbildung richtet der mehr Schaden an als Nutzen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Is it worth it? We don't have that many mice, do we?" text_de="Ob sich das lohnt? Wir haben doch nicht so viele Mäuse, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="There are a few, but whether it's enough to make a dog worthwhile? Hard to say." text_de="Ein paar gibt's schon, aber ob es reicht, damit sich ein Hund rentiert? Schwer zu sagen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Do you think he'll really find something?" text_de="Meinst du, der findet da wirklich was?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="No idea, but he's digging for a reason. His nose rarely deceives him." text_de="Keine Ahnung, aber der gräbt nicht ohne Grund. Die Nase trügt ihn selten."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Maybe it's just a mole or something." text_de="Vielleicht ist es nur ein Maulwurf oder so."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Could be, but the digging track looked more like a mouse. Anyway, something is down there." text_de="Kann sein, aber die Wühlspur sah eher nach Maus aus. Egal, irgendwas ist da unten." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="He's been digging the whole time, but he has never caught anything." text_de="Der gräbt schon die ganze Zeit, aber gefangen hat er noch nie was."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, that's the problem. A lot of effort, little return." text_de="Ja, das ist das Problem. Viel Aufwand, kaum Ertrag." relationship="minus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="It would be nice if he could bring us the mice from the field." text_de="Wäre schön, wenn er uns die Mäuse vom Feld holt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="That would be great. Then we wouldn't have to lay out poison anymore." text_de="Das wär's. Dann müssten wir kein Gift mehr auslegen." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="At least he is occupied, that's good." text_de="Der ist wenigstens beschäftigt, das ist doch gut."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Occupied, yes, but I will have to close the hole later. He gives me more work than he helps." text_de="Beschäftigt ja, aber ich muss nachher das Loch zumachen. Der macht mir mehr Arbeit, als er hilft." relationship="minus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="Let him be, maybe he will find something." text_de="Lass ihn doch, vielleicht findet er was."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, but he is digging too deep for me. Later I will have to fill the hole again." text_de="Ja, aber er buddelt mir zu tief. Nachher muss ich das Loch wieder zuschütten."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Oh, that little bit of dirt doesn't matter." text_de="Ach, das bisschen Erde ist doch egal."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Well, if he catches a mouse, I don't care. But most of the time he just digs and catches nothing." text_de="Na ja, wenn er eine Maus fängt, ist es mir egal. Aber meistens buddelt er nur und fängt nichts."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Maybe a trained dog would really be something for the fields." text_de="Vielleicht wäre so ein ausgebildeter Hund wirklich was für die Felder."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Maybe. But such a dog costs time and money. And who trains it?" text_de="Vielleicht. Aber so ein Hund kostet Zeit und Geld. Und wer bildet den aus?" relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="The dog is just like that; there's nothing you can do about it." text_de="Der Hund ist halt so, da kann man nichts machen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's true, he is just an animal. You can't change him." text_de="Stimmt, der ist halt ein Tier. Man kann ihn nicht ändern." relationship="minus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="Then let him dig, as long as he doesn't break anything." text_de="Dann lass ihn doch graben, solange er nichts kaputt macht."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="As long as he doesn't tear up the path, I'm fine with it. But I really don't have the energy for extras today." text_de="Solange er nicht den Weg aufreißt, soll's mir recht sein. Aber ich hab heute echt keinen Nerv für Extrawürste." relationship="minus"/>
+  <entry id="32" previousId="23" speaker="player" text_en="Maybe it's a mole." text_de="Vielleicht ist es ja ein Maulwurf."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="A mole wouldn't be any better. The hills are everywhere." text_de="Maulwurf wäre auch nicht besser. Die Hügel sind überall." relationship="plus"/>
+  <entry id="34" previousId="23" speaker="player" text_en="The dog needs exercise." text_de="Der Hund braucht die Bewegung."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="He gets enough exercise, but he's just a hunting dog. He can't help it." text_de="Bewegung hat er genug, aber er ist halt ein Jagdhund. Der kann nicht anders."/>
+  <entry id="36" previousId="35" speaker="player" text_en="A hunting dog isn't meant to catch field mice." text_de="Ein Jagdhund ist ja auch nicht fürs Feldmäuse fangen gedacht."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Not really. He's bred for hunting, not pest control." text_de="Eigentlich nicht. Der ist für die Jagd gezüchtet, nicht für die Schädlingsbekämpfung." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Maybe he could be retrained." text_de="Vielleicht könnte man ihn ja umtrainieren."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Retrained? That would be a project. I don't know if he can learn that anymore." text_de="Umtrainieren? Das wäre ein Projekt. Ich weiß nicht, ob der das noch lernt." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="The main thing is, he is happy." text_de="Hauptsache, er ist glücklich."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="You're right. As long as he's content, he can dig." text_de="Da hast du recht. Solange er zufrieden ist, soll er buddeln." relationship="plus"/>
+  <entry id="42" previousId="1" speaker="player" text_en="He'll dig up the whole path for you." text_de="Der gräbt dir noch den ganzen Weg um."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Wouldn't be the first time. He's obsessed when he has a trail." text_de="Wär nicht das erste Mal. Der ist wie besessen, wenn er so 'ne Spur hat."/>
+  <entry id="44" previousId="43" speaker="player" text_en="Maybe we should call him back." text_de="Vielleicht sollten wir ihn mal abrufen."/>
+  <entry id="45" previousId="44" speaker="npc" text_en="Call him back? He won't listen when he's in such excitement. You can whistle as much as you want." text_de="Abrufen? Der hört doch nicht, wenn er so im Eifer ist. Da kannst du pfeifen, so viel du willst."/>
+  <entry id="46" previousId="45" speaker="player" text_en="Then let him be, maybe he'll actually find a mouse." text_de="Dann lass ihn, vielleicht findet er ja wirklich eine Maus."/>
+  <entry id="47" previousId="46" speaker="npc" text_en="Yeah, maybe. It wouldn't be bad if he caught something." text_de="Ja, vielleicht. Wär ja nicht schlecht, wenn er mal was fängt." relationship="plus"/>
+  <entry id="48" previousId="45" speaker="player" text_en="He only listens when he wants to. That's the problem." text_de="Der hört nur, wenn er will. Das ist das Problem."/>
+  <entry id="49" previousId="48" speaker="npc" text_en="Tell me about it. Obedience has never been his strong suit." text_de="Erzähl mir was. Gehorsam war noch nie seine Stärke." relationship="minus"/>
+  <entry id="50" previousId="43" speaker="player" text_en="He has a hunting instinct." text_de="Der hat halt Jagdtrieb."/>
+  <entry id="51" previousId="50" speaker="npc" text_en="Yes, the hunting instinct is strong. But if he just digs and doesn't catch anything, it doesn't help." text_de="Ja, der Jagdtrieb ist stark. Aber wenn er nur buddelt und nichts fängt, bringt's auch nichts."/>
+  <entry id="52" previousId="51" speaker="player" text_en="If he catches one, he'll probably bring it to you proudly." text_de="Wenn er eine fängt, bringt er sie dir wahrscheinlich stolz."/>
+  <entry id="53" previousId="52" speaker="npc" text_en="Oh god, that would be typical. Then I'll have the mouse in my face." text_de="Oh Gott, das wär typisch. Dann hab ich die Maus im Gesicht." relationship="plus"/>
+  <entry id="54" previousId="51" speaker="player" text_en="Maybe he's just not such a good hunter." text_de="Vielleicht ist er einfach kein so guter Jäger."/>
+  <entry id="55" previousId="54" speaker="npc" text_en="Could be. Then digging is just a pastime." text_de="Kann gut sein. Dann ist das Buddeln nur Zeitvertreib." relationship="plus"/>
+  <entry id="56" previousId="51" speaker="player" text_en="You could teach him to indicate the mice instead of digging." text_de="Man könnte ihm ja beibringen, dass er die Mäuse anzeigt, statt zu graben."/>
+  <entry id="57" previousId="56" speaker="npc" text_en="Indicate? That would be even better than digging. But that requires training." text_de="Anzeigen? Das wäre noch besser als Buddeln. Aber das braucht Training." relationship="plus"/>
+  <entry id="58" previousId="43" speaker="player" text_en="Hopefully, he doesn't find a mouse; you don't want that in the house." text_de="Hoffentlich findet er keine Maus, die willst du nicht im Haus."/>
+  <entry id="59" previousId="58" speaker="npc" text_en="That's true, it would be even worse if he brings me such a creature. Then I'll have the mouse in the house." text_de="Stimmt, das wär ja noch schöner, wenn er mir so ein Vieh anschleppt. Dann hab ich die Maus im Haus." relationship="minus"/>
+</conversation>

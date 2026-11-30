@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you actually prefer the old machines?" text_de="Ziehst du die alten Maschinen eigentlich vor?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Old ones you can hear. You know something's wrong before it stops." text_de="Alte hörst du. Du weißt, dass was nicht stimmt, bevor sie stehen bleibt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the new ones just go quiet and die." text_de="Und die neuen werden einfach still und sterben."/>
+  <entry id="4" previousId="2" speaker="player" text_en="New ones are more comfortable, though." text_de="Die neuen sind aber bequemer."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then the screen says everything's fine. Right up to the bang." text_de="Dann sagt der Bildschirm, alles ist gut. Bis zum Knall." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Comfort. Sure. Until one sensor fails and the tractor thinks it's a lawnmower." text_de="Bequem. Klar. Bis ein Sensor streikt und der Schlepper denkt, er sei ein Rasenmäher." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="You'd still take a new cab if someone gave you one." text_de="Einen neuen Führerstand würdest du trotzdem nehmen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The cab, yes. My own spanners stay." text_de="Den Führerstand, ja. Meine Schraubenschlüssel bleiben." relationship="plus"/>
+</conversation>

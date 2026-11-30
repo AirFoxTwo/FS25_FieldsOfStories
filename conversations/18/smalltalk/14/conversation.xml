@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the start of fieldwork break everything at once?" text_de="Geht zum Start der Feldarbeit alles gleichzeitig kaputt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every year. Machines that stood still all winter suddenly have opinions." text_de="Jedes Jahr. Maschinen, die den ganzen Winter standen, haben plötzlich eine Meinung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The ones that stood longest break first." text_de="Die am längsten standen, brechen zuerst."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You'd think people check them beforehand." text_de="Man sollte meinen, die Leute schauen vorher nach."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They know. They just don't want to hear it before the last frost is gone." text_de="Sie wissen es. Sie wollen es nur nicht hören, solange der letzte Frost nicht weg ist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Everyone's a mechanic until the first breakdown." text_de="Jeder ist Mechaniker bis zum ersten Ausfall." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll check mine before the first pass." text_de="Ich prüfe meine vor dem ersten Durchgang."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do it properly. A loose bolt costs more than an afternoon." text_de="Mach es richtig. Eine lose Schraube kostet mehr als ein Nachmittag." relationship="plus"/>
+</conversation>

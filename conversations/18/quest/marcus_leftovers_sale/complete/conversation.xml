@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The pallets are gone. You've got space in the yard again." text_de="Die Paletten sind weg. Du hast wieder Platz im Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six of them, all gone?" text_de="Sechs Stück, alle weg?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All six, I didn't leave any standing." text_de="Alle sechs, ich hab keine stehen lassen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Mad, how much room six pallets take." text_de="Wahnsinn, wie viel Platz sechs Paletten machen." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was more than I thought." text_de="Das war mehr, als ich dachte." />
+  <entry id="6" previousId="5" speaker="npc" text_en="You have no idea. Thank you, that was one of those things that quietly drives you mad." text_de="Du hast keine Ahnung. Danke, das war so eine Sache, die einen leise verrückt macht." relationship="plus" />
+</conversation>

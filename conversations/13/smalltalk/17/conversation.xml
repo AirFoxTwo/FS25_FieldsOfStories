@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is autumn your season?" text_de="Ist der Herbst deine Jahreszeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. Hunting season, and the wood has to be in before the ground gets soft." text_de="Ja. Jagdzeit, und das Holz muss drin sein, bevor der Boden weich wird."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you're outside all the time." text_de="Du bist also ständig draußen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must be exhausted." text_de="Du musst erschöpft sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Tired in a good way. Cold hands, quiet woods, and a full shed behind the house." text_de="Müde auf die gute Art. Kalte Hände, stille Wälder und ein voller Schuppen hinterm Haus." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Exhausted is for people who fight the season. I go along with it." text_de="Erschöpft ist man, wenn man gegen die Jahreszeit arbeitet. Ich gehe mit ihr." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll help stack and stay for the stories." text_de="Dann helfe ich beim Stapeln und bleibe für die Geschichten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Stack first. The stories are better when the wood is under cover." text_de="Erst stapeln. Die Geschichten sind besser, wenn das Holz unter Dach ist." relationship="plus"/>
+</conversation>

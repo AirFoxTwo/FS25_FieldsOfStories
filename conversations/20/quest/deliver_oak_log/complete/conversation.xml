@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The oak log is delivered, in one piece." text_de="Der Eichenstamm ist abgeliefert, in einem Stück." />
+  <entry id="2" previousId="1" speaker="npc" text_en="In one piece?" text_de="In einem Stück?" />
+  <entry id="3" previousId="2" speaker="player" text_en="In one piece. That was quite a load." text_de="In einem Stück. Das war eine ordentliche Fuhre." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And now it's where it belongs." text_de="Und jetzt liegt er, wo er soll." />
+  <entry id="5" previousId="4" speaker="player" text_en="Exactly there." text_de="Genau da." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

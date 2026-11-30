@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's next for you? And I don't mean the small stuff." text_de="Was hast du als Nächstes vor? Und ich meine nicht das Kleine."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A second shed. No bigger than necessary, but built so that it pays for itself." text_de="Eine zweite Halle. Nicht größer als nötig, aber so gebaut, dass sie sich rechnet."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Does that even pay off?" text_de="Rechnet sich das überhaupt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="And if it doesn't work?" text_de="Und wenn es nicht klappt?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="At my volumes, yes. And I'm not building on speculation, but on contracts." text_de="Bei meinen Mengen ja. Und ich baue sie nicht auf Verdacht, sondern auf Verträge." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't build what doesn't work. That's not a gamble, that's arithmetic." text_de="Ich baue nicht, was nicht klappt. Das ist kein Wagnis, das ist eine Rechnung." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then good luck with your contracts." text_de="Dann viel Erfolg mit deinen Verträgen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you. For me, success is a question of order." text_de="Danke. Erfolg ist bei mir eine Frage der Ordnung." relationship="plus"/>
+</conversation>

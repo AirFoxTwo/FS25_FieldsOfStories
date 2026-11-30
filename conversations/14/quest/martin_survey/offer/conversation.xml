@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="For my village survey I need a few more voices." text_de="Für meine Dorfumfrage brauche ich noch ein paar Stimmen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've got a few questions I'd give you to take along." text_de="Ich hätte da ein paar Fragen, die ich dir mitgeben würde." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Would you go round and ask the people for me?" text_de="Würdest du für mich herumfahren und die Leute fragen?" />
+  <entry id="4" previousId="3" speaker="player" text_en="What sort of questions are they?" text_de="Um was für Fragen geht es?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Just about the village. How happy people are, what they're missing, what the council should tackle next." text_de="Nur ums Dorf. Wie zufrieden die Leute sind, was ihnen fehlt, was die Gemeinde als Nächstes anpacken soll." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Take your phone and call Emma and Jacob - ask where they are right now, then drive over. And bring me their answers afterwards." text_de="Nimm dein Handy und ruf Emma und Jakob an - frag, wo sie gerade stecken, und fahr dann hin. Und bring mir danach ihre Antworten mit." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll call the two of them and drive over." text_de="Ich ruf die beiden an und fahr hin." startQuest="martin_survey" />
+  <entry id="8" previousId="6" speaker="player" text_en="Surveys aren't really my thing, sorry." text_de="Umfragen sind nicht so mein Ding, sorry." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you! That helps me more than you know." text_de="Danke dir! Das hilft mir mehr, als du denkst." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="I understand. If you change your mind, just let me know." text_de="Das verstehe ich. Wenn du es dir anders überlegst, sag einfach Bescheid." />
+</conversation>

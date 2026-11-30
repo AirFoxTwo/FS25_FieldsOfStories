@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The grain and the mineral feed are standing at your farm." text_de="Das Getreide und das Mineralfutter stehen bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Don't tell me the list is actually done?" text_de="Sag bloß, die Liste ist wirklich erledigt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Both pallets from the shop, the list is done." text_de="Beide Paletten aus dem Laden, die Liste ist erledigt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Wonderful. Then I can tick it off and see to the rest. Thank you!" text_de="Wunderbar. Dann kann ich das abhaken und mich um den Rest kümmern. Danke dir!" relationship="plus" />
+</conversation>

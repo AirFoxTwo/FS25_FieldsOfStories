@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The red stuff in the seed box... My father would have said, without treatment, you'll get mildew in the field." text_de="Das rote Zeug im Saatkasten... Mein Vater hätte gesagt, ohne Beizung holst du dir den Brand ins Feld."/>
+  <entry id="2" previousId="1" speaker="player" text_en="It looks decent. But was the mildew really that bad back then?" text_de="Sieht doch ordentlich aus. Aber war das mit dem Brand wirklich so schlimm früher?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The old man drilled that into me. Without treatment, the wheat was often full of mildew ears." text_de="Der Alte hat mir das eingebläut. Ohne Beize, da war der Weizen oft voller Brandähren."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Your father surely had his experiences." text_de="Dein Vater hatte sicher seine Erfahrungen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, and I've seen it often enough too. But the varieties were just different back then." text_de="Ja, und ich hab's auch oft genug gesehen. Aber die Sorten waren damals halt anders."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Maybe the new variety is really more robust." text_de="Vielleicht ist die neue Sorte wirklich robuster."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That may be, but I'd rather stick to what I know. The memory runs deep." text_de="Mag sein, aber ich bleib lieber bei dem, was ich kenn. Die Erinnerung sitzt tief." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Nowadays there are resistant varieties, right?" text_de="Heutzutage gibt's doch resistente Sorten, oder?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="They talk a lot when the day is long. Resistance isn't everything." text_de="Die erzählen viel, wenn der Tag lang ist. Resistenz ist auch nicht alles."/>
+  <entry id="10" previousId="9" speaker="player" text_en="At least you don't have to spray as much anymore." text_de="Immerhin muss man nicht mehr so viel spritzen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Less spraying would be nice, but only if the yield is right. I don't know." text_de="Weniger spritzen wär schön, aber nur wenn der Ertrag stimmt. Ich weiß nicht." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe the treatment was different back then." text_de="Vielleicht war die Beize früher anders."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Could be. The old agents were often harsher, but also simpler." text_de="Kann gut sein. Die alten Mittel waren oft schärfer, aber auch einfacher."/>
+  <entry id="14" previousId="13" speaker="player" text_en="The new treatment is definitely better tolerated." text_de="Die neue Beize ist sicher besser verträglich."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Tolerance or not, the main thing is that it works. I don't want to be the first to try it." text_de="Verträglich hin oder her, Hauptsache, es wirkt. Ich will nicht der erste sein, der's ausprobiert." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Doesn't the treatment cost quite a bit?" text_de="Kostet die Beizung nicht ordentlich was?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Expensive, yes. But if you skip it and mildew shows up, the damage is even more expensive." text_de="Teuer, ja. Aber wenn man's weglässt und der Brand kommt, ist der Schaden noch teurer."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What does the treatment actually cost?" text_de="Was kostet die Beize denn überhaupt?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="A few euros per hectare, but for the small area, that adds up." text_de="Ein paar Euro pro Hektar, aber bei der kleinen Fläche läppert sich das."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Maybe it will be worth it after all." text_de="Vielleicht rechnet es sich ja doch."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Maybe. But I always picture it: red grains, empty wallet." text_de="Vielleicht. Aber ich seh's immer vor mir: rote Körner, leerer Geldbeutel." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="You could also invest in better varieties." text_de="Man könnte auch auf bessere Sorten setzen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Better varieties also cost more, and you still need the treatment. That's how the business works." text_de="Bessere Sorten kosten auch mehr, und die Beize brauchst du trotzdem. So läuft das Geschäft."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then it's just going to stay expensive." text_de="Dann bleibt's halt teuer."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Exactly, everything is getting more expensive, just not the wheat price." text_de="Genau, alles wird teurer, nur der Weizenpreis nicht." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="The bank certainly sees it that way too." text_de="Die Bank sieht das bestimmt auch so."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="The bank only sees its installments. And the trade only sees its quota." text_de="Die Bank sieht nur ihre Raten. Und der Handel sieht nur seine Quote."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Sounds like a lot of pressure from all sides." text_de="Klingt nach viel Druck von allen Seiten."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It is. And then you're standing there with your red treatment, wondering if it does any good at all." text_de="Ist auch so. Und dann stehst du da mit deiner roten Beize und fragst dich, ob's überhaupt was bringt." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Maybe the new variety is resistant enough." text_de="Vielleicht ist die neue Sorte resistent genug."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Maybe. But I don't trust the new variety all that much." text_de="Kann sein. Aber ich trau der neuen Sorte nicht so ganz."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Why are you so skeptical?" text_de="Warum bist du so skeptisch?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I've experienced often enough how the new doesn't deliver what it promises." text_de="Ich hab schon oft genug erlebt, wie das Neue nicht hält, was es verspricht."/>
+  <entry id="34" previousId="33" speaker="player" text_en="Maybe it was different back then." text_de="Vielleicht war das damals anders."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Could be, but I don't have time for experiments. The farm is too small for that." text_de="Kann sein, aber ich hab keine Zeit für Experimente. Dafür ist der Hof zu klein." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Have you ever tried something without a stain?" text_de="Hast du schon mal was ohne Beize ausprobiert?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Once, years ago. It nearly cost me half the harvest." text_de="Einmal, vor Jahren. Da hat's mich fast die halbe Ernte gekostet."/>
+  <entry id="38" previousId="37" speaker="player" text_en="That sounds like an expensive experiment." text_de="Das klingt nach einem teuren Versuch."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Yes, the fright still lingers in my bones. Ever since then, I've stuck to the stain." text_de="Ja, der Schreck sitzt noch in den Knochen. Seitdem kleb ich an der Beize." relationship="plus"/>
+</conversation>

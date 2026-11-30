@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The barn refit is getting serious now." text_de="Der Stallumbau wird jetzt ernst." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Eight pallets of parts are waiting for me at the shop and have to get to the installation site. That's the load I can't move on my own." text_de="Acht Paletten Teile stehen im Laden für mich bereit und müssen zur Montage. Das ist die Ladung, die ich allein nicht bewegt bekomme." />
+  <entry id="3" previousId="2" speaker="player" text_en="Eight? That's a lot." text_de="Acht? Das ist eine Menge." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It's the whole retrofit in one go. If the parts are there, the installation can run straight through." text_de="Das ist der ganze Umbau in einem Rutsch. Wenn die Teile da sind, kann die Montage durchlaufen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll pick up the parts and bring them to the site." text_de="Ich hol die Teile und bring sie zur Montage." startQuest="brian_modernization_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. All eight, then the schedule actually holds." text_de="Danke. Alle acht, dann hält der Zeitplan wirklich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then the refit stalls." text_de="Verstanden. Dann stockt der Umbau." />
+</conversation>

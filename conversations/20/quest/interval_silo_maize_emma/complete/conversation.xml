@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The maize is unloaded at the official station, and the loan truck and semi-trailer are back at your yard." text_de="Der Mais ist an der offiziellen Annahmestelle abgeladen, und Leih-LKW und Sattelauflieger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And nothing happened?" text_de="Und ist nichts passiert?" />
+  <entry id="3" previousId="2" speaker="player" text_en="No trouble on the way; the load and rig arrived in one piece." text_de="Unterwegs gab's keine Probleme; Ladung und Gespann sind heil angekommen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That pleases me very much." text_de="Das freut mich sehr." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was a quiet run." text_de="War eine ruhige Fuhre." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I can look after the rest now." text_de="Dann kann ich mich jetzt um den Rest kümmern." />
+  <entry id="7" previousId="6" speaker="player" text_en="Exactly, go ahead." text_de="Genau, mach das." />
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you, you've helped me a lot!" text_de="Danke dir, du hast mir sehr geholfen!" relationship="plus" />
+</conversation>

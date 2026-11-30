@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="susan_special_delivery">
+    <name>
+      <de>Kleine Sonderlieferung</de>
+      <en>Small special delivery</en>
+    </name>
+    <description>
+      <de>Susan braucht eine Sonderlieferung Getreide an der Verkaufsstelle.</de>
+      <en>Susan needs a special grain delivery at the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>character 15 has no assigned homebase; pickup and pallet spawn positions cannot resolve (R26)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <!-- R24 M2: Susan's goods spawn on her vehicle+attachment yard slot (minPlaceSize ladder:
+           character < vehicle < vehicle_attachment < oversize_vehicle), never on an on-foot or a
+           generic large_area slot — she may live at a different home than the player. -->
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_grain" type="spawn_item">
+        <name>
+          <de>Lade das Getreide auf</de>
+          <en>Load the grain</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>pallet</itemType>
+        <!-- R24 M2: the base-game cerealsPallet is the registered pallet of the CEREAL *product*
+             (fillTypes="CEREAL"), so it rejects the wheat fill and spawns empty. The authored pair
+             stays (the catalogue documents a cereals pallet); IAQuestItemProvisioning now resolves
+             a pallet that can hold the requested <fillType> (bulk pallet for bulk goods) and logs
+             the substitution via IAprintDebug. -->
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_grain" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_grain" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wheat</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_quality_sample">
+    <name>
+      <de>Qualitätsprobe</de>
+      <en>Quality sample</en>
+    </name>
+    <description>
+      <de>Susan braucht eine Qualitätsprobe: Ernte ein Getreidefeld und liefere das Korn ab.</de>
+      <en>Susan needs a quality sample: harvest a grain field and deliver the grain.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>7</item>
+          <item>8</item>
+        </months>
+      </condition>
+      <condition type="fieldState">
+        <fieldStates>
+          <item>READY_TO_HARVEST</item>
+        </fieldStates>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>15</character>
+        <name>
+          <de>Hol den Leih-Mähdrescher</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>15</character>
+        </position>
+      </step>
+      <step id="harvest_field" type="fieldwork">
+        <name>
+          <de>Ernte das Feld</de>
+          <en>Harvest the field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>15</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_urgent_delivery">
+    <name>
+      <de>Zeitkritische Lieferung</de>
+      <en>Time-critical delivery</en>
+    </name>
+    <description>
+      <de>Eine besonders eilige Lieferung: Bringe die Paletten schnell zur Verkaufsstelle.</de>
+      <en>An especially urgent delivery: bring the pallets to the selling point quickly.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>character 15 has no assigned homebase; pickup and pallet spawn positions cannot resolve (R26)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>8</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>400</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_grain" type="spawn_item">
+        <name>
+          <de>Lade das Getreide auf</de>
+          <en>Load the grain</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>pallet</itemType>
+        <!-- R24 M2: the cerealsPallet only holds the CEREAL product, so the provisioning module
+             resolves a pallet that can take the requested wheat (see IAQuestItemProvisioning). -->
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>4</amount>
+      </step>
+      <step id="pickup_grain" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_grain" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wheat</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_documents_pickup">
+    <name>
+      <de>Unterlagen abholen</de>
+      <en>Collect documents</en>
+    </name>
+    <description>
+      <de>Susan bittet dich, Unterlagen vom Hof abzuholen und zur Verkaufsstelle zu bringen.</de>
+      <en>Susan asks you to collect documents from the farm and bring them to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Unterlagen</de>
+          <en>Collect the documents</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Unterlagen auf</de>
+          <en>Pick up the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Liefere die Unterlagen ab</de>
+          <en>Deliver the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_market_prices">
+    <name>
+      <de>Marktpreise notieren</de>
+      <en>Note market prices</en>
+    </name>
+    <description>
+      <de>Susan bittet dich, die Marktpreise an zwei Verkaufsstellen zu notieren.</de>
+      <en>Susan asks you to note the market prices at two selling points.</en>
+    </description>
+    <type>transport</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_sell_1" type="goto">
+        <name>
+          <de>Fahre zur ersten Verkaufsstelle</de>
+          <en>Drive to the first selling point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+      <step id="goto_sell_2" type="goto">
+        <name>
+          <de>Fahre zur zweiten Verkaufsstelle</de>
+          <en>Drive to the 2nd selling point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_large_special_delivery">
+    <name>
+      <de>Große Sonderlieferung</de>
+      <en>Large special delivery</en>
+    </name>
+    <description>
+      <de>Susan braucht eine große Sonderlieferung: mehrere Paletten zur Verkaufsstelle.</de>
+      <en>Susan needs a large special delivery: several pallets to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>character 15 has no assigned homebase; pickup and pallet spawn positions cannot resolve (R26)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>900</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_grain" type="spawn_item">
+        <name>
+          <de>Lade das Getreide auf</de>
+          <en>Load the grain</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>pallet</itemType>
+        <!-- R24 M2: the cerealsPallet only holds the CEREAL product, so the provisioning module
+             resolves a pallet that can take the requested wheat (see IAQuestItemProvisioning). -->
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>6</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_grain" type="pickup_item">
+        <name>
+          <de>Nimm das Getreide auf</de>
+          <en>Pick up the grain</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_grain" type="deliver_item">
+        <name>
+          <de>Liefere das Getreide ab</de>
+          <en>Deliver the grain</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wheat</fillType>
+          <unloadTriggerType>pallet</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_contract_talk">
+    <name>
+      <de>Vertragsgespräch</de>
+      <en>Contract talk</en>
+    </name>
+    <description>
+      <de>Susan will einen Liefervertrag mit dir durchgehen und schickt dir den Treffpunkt: ihr Zuhause. Sei um 10 Uhr bei ihr, lass dir den Vertrag persönlich erklären und prüfe die Konditionen am Tisch.</de>
+      <en>Susan wants to go over a delivery contract with you and sends you the meeting place: her home. Be there at 10 a.m., have the contract explained to you in person and check the terms at her table.</en>
+    </description>
+    <type>social</type>
+    <character>15</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <skipCompletionCall>true</skipCompletionCall>
+    <reward>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <!-- R24 M3: the contract talk happens at Susan's own farm (character_homebase, on-foot slot),
+           never at a public meeting place. Susan arranges the meeting in the offer call ("I'll send
+           you the meeting location"), the wait step pins it to 10 a.m. with a real presence check. -->
+      <step id="wait_meet" type="wait">
+        <name>
+          <de>Sei um 10 Uhr bei Susan zu Hause</de>
+          <en>Be at Susan's home at 10 a.m.</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>15</character>
+        </position>
+        <fromTime>10</fromTime>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="meet_susan" type="meet_character">
+        <name>
+          <de>Lass dir den Vertrag erklären</de>
+          <en>Have Susan explain the contract</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>15</character>
+        </position>
+        <character>15</character>
+        <conversation ref="conversations/15/quest/susan_contract_talk/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="attend_talk" type="check">
+        <name>
+          <de>Geh den Vertrag mit Susan durch</de>
+          <en>Go over the contract with Susan</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>15</character>
+        </position>
+        <checkDurationSeconds>12</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_susan_contract_1</line>
+          <line>ia_cinematic_susan_contract_2</line>
+          <line>ia_cinematic_susan_contract_3</line>
+        </cinematicLines>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>meet_susan</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_chain_sample_delivery_meet">
+    <name>
+      <de>Kette Probe→Lieferung→Treffen</de>
+      <en>Chain: sample, delivery, meeting</en>
+    </name>
+    <description>
+      <de>Susan plant eine Kette aus Qualitätsprobe und Lieferung.</de>
+      <en>Susan plans a chain of quality sample and delivery.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>1000</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Getreidefeld</de>
+          <en>Drive to the grain field</en>
+        </name>
+        <position selector="field">
+          <character>15</character>
+          <fieldType>WHEAT</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+        </position>
+      </step>
+      <step id="harvest_sample" type="fieldwork">
+        <name>
+          <de>Ernte die Qualitätsprobe</de>
+          <en>Harvest the quality sample</en>
+        </name>
+        <position selector="field">
+          <character>15</character>
+          <fieldType>WHEAT</fieldType>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_grain" type="spawn_item">
+        <name>
+          <de>Lade das Getreide auf</de>
+          <en>Load the grain</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>pallet</itemType>
+        <!-- R24 M2: the cerealsPallet only holds the CEREAL product, so the provisioning module
+             resolves a pallet that can take the requested wheat (see IAQuestItemProvisioning). -->
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>4</amount>
+      </step>
+      <step id="pickup_grain" type="pickup_item">
+        <name>
+          <de>Nimm das Getreide auf</de>
+          <en>Pick up the grain</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_grain" type="deliver_item">
+        <name>
+          <de>Liefere das Getreide ab</de>
+          <en>Deliver the grain</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_discreet_route">
+    <name>
+      <de>Diskrete Sonderroute</de>
+      <en>Discreet special route</en>
+    </name>
+    <description>
+      <de>Susan bittet dich um eine diskrete Sonderroute: Triff sie nachts und bring die Lieferung zur Verkaufsstelle.</de>
+      <en>Susan asks for a discreet special route: meet her at night and bring the delivery to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_delivery: data/parcel_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>10</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1500</money>
+      <relationship>420</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Treffpunkt</de>
+          <en>Drive to the meeting point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+      <step id="meet_susan" type="meet_character">
+        <name>
+          <de>Triff Susan</de>
+          <en>Meet Susan</en>
+        </name>
+        <position selector="placeType">
+          <character>15</character>
+          <placeType>public_infrastructure</placeType>
+        </position>
+        <conversation ref="conversations/15/quest/susan_discreet_route/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_delivery" type="spawn_item">
+        <name>
+          <de>Hol die Lieferung</de>
+          <en>Get the delivery</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/parcel_pickup.i3d</palletFilename>
+        <itemName>parcel</itemName>
+        <amount>2</amount>
+        <mass>10</mass>
+      </step>
+      <step id="pickup_delivery" type="pickup_item">
+        <name>
+          <de>Nimm die Lieferung auf</de>
+          <en>Pick up the delivery</en>
+        </name>
+        <itemStepRef>spawn_delivery</itemStepRef>
+        <itemName>parcel</itemName>
+      </step>
+      <step id="deliver_delivery" type="deliver_item">
+        <name>
+          <de>Lieferung zur Verkaufsstelle</de>
+          <en>Delivery to the selling point</en>
+        </name>
+        <itemStepRef>spawn_delivery</itemStepRef>
+        <itemName>parcel</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="susan_silo_grain_haul">
+    <name>
+      <de>Emmas Weizen zum Handelssilo bringen</de>
+      <en>Bring Emma's wheat to the trade silo</en>
+    </name>
+    <description>
+      <de>Emma Kensington hat 12 Tonnen Weizen an den Getreidehändler verkauft. Hol Susannes LKW samt Sattelauflieger, belade ihn an Emmas Silo (ca. 15.000 Liter) und entlade den Weizen vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über ihre Abrechnung, deine Zeit wird dir aber bezahlt.</de>
+      <en>Emma Kensington sold 12 tonnes of wheat to the grain dealer. Collect Susan's truck and semi-trailer, load about 15,000 litres at Emma's silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Hol den LKW bei Susanne</de>
+          <en>Get the truck from Susan</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>15</character>
+          <vehicleType>truck</vehicleType>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_truck" type="spawn_vehicle">
+        <name>
+          <de>Übernimm Susannes LKW</de>
+          <en>Take Susan's truck</en>
+        </name>
+        <character>15</character>
+        <position selector="neighbourVehicle">
+          <character>15</character>
+          <vehicleType>truck</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>15</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Emmas Silo</de>
+          <en>Drive to Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Lade Weizen bei Emma auf</de>
+          <en>Load wheat at Emma's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>20</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_truck</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zum Handelssilo</de>
+          <en>Drive to the trade silo</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Weizen am Handelssilo</de>
+          <en>Unload wheat at trade silo</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_truck</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bringe LKW und Auflieger zurück</de>
+          <en>Bring the truck and trailer back</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Auflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>15</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_truck" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_special_delivery">
+    <name>
+      <de>Sonderlieferung</de>
+      <en>Special delivery</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Sonderlieferung: Paletten zur Verkaufsstelle bringen.</de>
+      <en>Recurring special delivery: bring pallets to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_grain" type="spawn_item">
+        <name>
+          <de>Lade das Getreide auf</de>
+          <en>Load the grain</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>15</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cerealsPallet/cerealsPallet.xml</palletFilename>
+        <fillType>wheat</fillType>
+        <itemName>wheat</itemName>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_grain" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+      </step>
+      <step id="deliver_grain" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_grain</itemStepRef>
+        <itemName>wheat</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_spare_parts">
+    <name>
+      <de>Ersatzteile</de>
+      <en>Spare parts</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Susans Ersatzteile zur Verkaufsstelle bringen.</de>
+      <en>Recurring task: bring Susan's spare parts to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>15</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_parts: data/cartWheel_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>15</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_parts" type="spawn_item">
+        <name>
+          <de>Hol die Ersatzteile</de>
+          <en>Get the spare parts</en>
+        </name>
+        <position selector="placeType">
+          <character>15</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/cartWheel.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>60</mass>
+        <itemName>cartWheel</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_parts" type="pickup_item">
+        <name>
+          <de>Nimm die Ersatzteile auf</de>
+          <en>Pick up the spare parts</en>
+        </name>
+        <itemStepRef>spawn_parts</itemStepRef>
+        <itemName>cartWheel</itemName>
+      </step>
+      <step id="deliver_parts" type="deliver_item">
+        <name>
+          <de>Liefere die Ersatzteile ab</de>
+          <en>Deliver the spare parts</en>
+        </name>
+        <itemStepRef>spawn_parts</itemStepRef>
+        <itemName>cartWheel</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+</quests>

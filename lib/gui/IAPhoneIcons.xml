@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--
+  R19 / M5: phone icon atlas (gui/phone_icons_v2.dds, 512 x 512, DXT5 + mips, 4 x 2 cells of 128 px).
+  Cell order: accept, decline, back, contact / chat, help_quest, keypad, reserved.
+  The coloured circles of "accept"/"decline" are part of the art (104 of 128 px); at 68 px display
+  size the circle is ~55 px, so a 68 px slice already looks like a round iOS call button.
+  Registered with g_overlayManager as prefix "iaPhoneIcons" (IANeighbours.ensurePhoneArtV2Registered).
+-->
+<texture>
+    <meta>
+        <filename>phone_icons_v2.dds</filename>
+        <size width="512" height="512"/>
+    </meta>
+    <slices>
+        <slice id="accept_call" uvs="0px 0px 128px 128px"/>
+        <slice id="decline_call" uvs="128px 0px 128px 128px"/>
+        <slice id="back" uvs="256px 0px 128px 128px"/>
+        <slice id="contact" uvs="384px 0px 128px 128px"/>
+        <slice id="chat" uvs="0px 128px 128px 128px"/>
+        <slice id="help_quest" uvs="128px 128px 128px 128px"/>
+        <slice id="keypad" uvs="256px 128px 128px 128px"/>
+        <slice id="reserved" uvs="384px 128px 128px 128px"/>
+    </slices>
+</texture>

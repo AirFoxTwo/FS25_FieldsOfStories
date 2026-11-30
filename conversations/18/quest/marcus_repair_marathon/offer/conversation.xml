@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two machines need repairing, and the second one has to go to the workshop as well." text_de="Zwei Maschinen müssen repariert werden, und die zweite muss auch noch in die Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't have a single free day this week." text_de="Ich hab diese Woche keinen einzigen freien Tag." />
+  <entry id="3" previousId="2" speaker="player" text_en="Two machines at the same time?" text_de="Zwei Maschinen gleichzeitig?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="One after the other. Repair the first and take it over, then the second. Any other way and I lose track completely." text_de="Nacheinander. Erst die eine reparieren und hinbringen, dann die zweite. Anders verlier ich völlig den Überblick." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll work through both of them." text_de="In Ordnung, ich arbeite beide durch." startQuest="marcus_repair_marathon" />
+  <entry id="6" previousId="4" speaker="player" text_en="Two machines is too much for me right now." text_de="Zwei Maschinen sind mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. And bring the last one back to my yard, I need it there." text_de="Danke. Und bring die letzte wieder auf meinen Hof, ich brauche sie dort." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then one of them has to wait." text_de="Verstehe. Dann muss eine davon warten." />
+</conversation>

@@ -1,0 +1,835 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="kyle_water">
+    <name>
+      <de>Wasser holen</de>
+      <en>Fetch water</en>
+    </name>
+    <description>
+      <de>Kyle bittet dich, Wasser zu holen: Bring die Kanister vom Hof zur Verkaufsstelle.</de>
+      <en>Kyle asks you to fetch water: bring the canisters from the farm to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_water: data/waterCanister_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>150</money>
+      <relationship>70</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_water" type="spawn_item">
+        <name>
+          <de>Lade die Wasserkanister auf</de>
+          <en>Load the water canisters</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/waterCanister_pickup.i3d</palletFilename>
+        <itemName>waterCanister</itemName>
+        <amount>2</amount>
+        <mass>20</mass>
+      </step>
+      <step id="pickup_water" type="pickup_item">
+        <name>
+          <de>Nimm die Kanister auf</de>
+          <en>Pick up the canisters</en>
+        </name>
+        <itemStepRef>spawn_water</itemStepRef>
+        <itemName>waterCanister</itemName>
+      </step>
+      <step id="deliver_water" type="deliver_item">
+        <name>
+          <de>Liefere die Kanister ab</de>
+          <en>Deliver the canisters</en>
+        </name>
+        <itemStepRef>spawn_water</itemStepRef>
+        <itemName>waterCanister</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_workout">
+    <name>
+      <de>Lauf mit Kyle</de>
+      <en>Run with Kyle</en>
+    </name>
+    <description>
+      <de>Kyle will mit dir laufen. Sprich an seinem Zuhause über die Strecke, lauf die 2 km und komm zum Abschlussgespräch zurück.</de>
+      <en>Kyle wants to run with you. Talk about the route at his home, run the 2 km and come back for the debrief.</en>
+    </description>
+    <type>social</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Auf Nutzerwunsch vorerst deaktiviert (2026-11-08): erneut aktivieren, wenn die Lauf-/Folge-Kette spielbereit ist.</disabledReason>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="weather">
+        <weather>sunny</weather>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="start_kyle" type="meet_character">
+        <name>
+          <de>Triff Kyle zu Hause</de>
+          <en>Meet Kyle at his home</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <conversation ref="conversations/11/quest/kyle_workout/meet/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="run_distance" type="run_distance">
+        <name>
+          <de>Lauf 2 km</de>
+          <en>Run 2 km</en>
+        </name>
+        <distanceMeters>2000</distanceMeters>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Lauf zurück zu Kyle</de>
+          <en>Run back to Kyle</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <goalDistanceThreshold>12</goalDistanceThreshold>
+      </step>
+      <step id="finish_kyle" type="meet_character">
+        <name>
+          <de>Sprich mit Kyle über den Lauf</de>
+          <en>Talk to Kyle about the run</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <conversation ref="conversations/11/quest/kyle_workout/complete/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>return_home</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_test_drive">
+    <name>
+      <de>Probe fahren</de>
+      <en>Test drive</en>
+    </name>
+    <description>
+      <de>Kyle möchte sein Auto Probe fahren. Hol es ab, fahr zur Werkstatt und stell es danach wieder auf seinem Hof ab.</de>
+      <en>Kyle wants to test drive his car. Pick it up, drive to the workshop and park it back on his yard afterwards.</en>
+    </description>
+    <type>transport</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>800</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>11</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>11</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre zurück zu Kyles Hof</de>
+          <en>Drive back to Kyle's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="return_car" type="park_vehicle">
+        <name>
+          <de>Stelle das Auto ab</de>
+          <en>Park the car</en>
+        </name>
+      </step>
+      <step id="meet_kyle" type="meet_character">
+        <name>
+          <de>Sprich mit Kyle über die Fahrt</de>
+          <en>Talk to Kyle about the drive</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <minPlaceSize>character</minPlaceSize>
+        </position>
+        <conversation ref="conversations/11/quest/kyle_test_drive/complete/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>return_car</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_car_pickup_refuel">
+    <name>
+      <de>Auto abholen &amp; tanken</de>
+      <en>Pick up and refuel the car</en>
+    </name>
+    <description>
+      <de>Kyle bittet dich, sein Auto abzuholen und vollzutanken.</de>
+      <en>Kyle asks you to pick up his car and fill it up.</en>
+    </description>
+    <type>maintenance</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <startFuel>5</startFuel>
+    <reward>
+      <money>200</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>11</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>11</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="refuel_car" type="refuel_vehicle">
+        <name>
+          <de>Tanke das Auto</de>
+          <en>Refuel the car</en>
+        </name>
+        <minAmount>50</minAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_car_wash_polish">
+    <name>
+      <de>Auto waschen &amp; polieren</de>
+      <en>Wash and polish the car</en>
+    </name>
+    <description>
+      <de>Kyle möchte sein Auto waschen und polieren lassen.</de>
+      <en>Kyle wants his car washed and polished.</en>
+    </description>
+    <type>maintenance</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>6</timeLimitHours>
+    <reward>
+      <money>350</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>11</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>11</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="wash_car" type="wash_vehicle">
+        <name>
+          <de>Wasche das Auto</de>
+          <en>Wash the car</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>11</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_training_equipment">
+    <name>
+      <de>Trainingsgerät transportieren</de>
+      <en>Transport training equipment</en>
+    </name>
+    <description>
+      <de>Kyle bittet dich, sein Trainingsgerät zum Treffpunkt zu bringen.</de>
+      <en>Kyle asks you to bring his training equipment to the meeting point.</en>
+    </description>
+    <type>delivery</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_equipment: data/sawhorse_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>500</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_equipment" type="spawn_item">
+        <name>
+          <de>Lade das Trainingsgerät auf</de>
+          <en>Load the training equipment</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/sawhorse.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_equipment" type="pickup_item">
+        <name>
+          <de>Nimm das Trainingsgerät auf</de>
+          <en>Pick up the training equipment</en>
+        </name>
+        <itemStepRef>spawn_equipment</itemStepRef>
+        <itemName>prop</itemName>
+      </step>
+      <step id="deliver_equipment" type="deliver_item">
+        <name>
+          <de>Bring das Trainingsgerät</de>
+          <en>Bring the training equipment</en>
+        </name>
+        <itemStepRef>spawn_equipment</itemStepRef>
+        <itemName>prop</itemName>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_move_help">
+    <name>
+      <de>Möbelverkauf</de>
+      <en>Furniture sale</en>
+    </name>
+    <description>
+      <de>Kyle hat gut gepflegte Möbel verkauft, die im Laden bereitstehen. Bring die vier Paletten zu Susan Kellers Zuhause.</de>
+      <en>Kyle has sold some well-maintained furniture, which is waiting at the shop. Bring the four pallets to Susan Keller's home.</en>
+    </description>
+    <type>delivery</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Susan has no assigned homebase; the furniture delivery destination cannot resolve (R26)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>16</timeLimitHours>
+    <reward>
+      <money>600</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_furniture" type="spawn_item">
+        <name>
+          <de>Hole die Möbel im Laden ab</de>
+          <en>Collect the furniture at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/furnitureStackPallet/furnitureStackPallet.xml</palletFilename>
+        <itemName>furnitureStackPallet</itemName>
+        <amount>4</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_furniture" type="pickup_item">
+        <name>
+          <de>Nimm die Möbel auf</de>
+          <en>Pick up the furniture</en>
+        </name>
+        <itemStepRef>spawn_furniture</itemStepRef>
+        <itemName>furnitureStackPallet</itemName>
+      </step>
+      <step id="deliver_furniture" type="deliver_item">
+        <name>
+          <de>Bring die Möbel zu Susan</de>
+          <en>Bring the furniture to Susan</en>
+        </name>
+        <itemStepRef>spawn_furniture</itemStepRef>
+        <itemName>furnitureStackPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <character>15</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_sports_event_chain">
+    <name>
+      <de>Sport-Event-Kette</de>
+      <en>Sports event chain</en>
+    </name>
+    <description>
+      <de>Kyle organisiert ein Sport-Event: Triff ihn an seinem Zuhause, hol die Fußbälle und bring sie zum Treffpunkt.</de>
+      <en>Kyle is organizing a sports event: meet him at his home, collect the footballs and bring them to the meeting point.</en>
+    </description>
+    <type>delivery</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Auf Nutzerwunsch vorerst deaktiviert (2026-11-08).</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>1000</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="meet_kyle" type="meet_character">
+        <name>
+          <de>Triff Kyle an seinem Zuhause</de>
+          <en>Meet Kyle at his home</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>character</minPlaceSize>
+        </position>
+        <character>11</character>
+        <conversation ref="conversations/11/quest/kyle_sports_event_chain/meet/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Hol die Fußbälle am Hof</de>
+          <en>Collect the footballs</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_equipment" type="spawn_item">
+        <name>
+          <de>Lade die Fußbälle auf</de>
+          <en>Load the footballs</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>$data/maps/mapEU/textures/props/gameplay/football.i3d</palletFilename>
+        <itemName>football</itemName>
+        <amount>5</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_equipment" type="pickup_item">
+        <name>
+          <de>Nimm die Fußbälle auf</de>
+          <en>Pick up the footballs</en>
+        </name>
+        <itemStepRef>spawn_equipment</itemStepRef>
+        <itemName>football</itemName>
+      </step>
+      <step id="deliver_equipment" type="deliver_item">
+        <name>
+          <de>Bring die Fußbälle zum Treff</de>
+          <en>Bring the footballs along</en>
+        </name>
+        <itemStepRef>spawn_equipment</itemStepRef>
+        <itemName>football</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>public_relax_place</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="kyle_long_distance_tour">
+    <name>
+      <de>Langstrecken-Tour</de>
+      <en>Long-distance tour</en>
+    </name>
+    <description>
+      <de>Kyle plant eine Langstrecken-Tour: Hol das Auto und fahre zum Händler und zurück.</de>
+      <en>Kyle plans a long-distance tour: get the car and drive to the dealer and back.</en>
+    </description>
+    <type>transport</type>
+    <character>11</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Duplikat von kyle_test_drive (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>8</timeLimitHours>
+    <reward>
+      <money>700</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_car" type="spawn_vehicle">
+        <character>11</character>
+        <name>
+          <de>Hol das Auto</de>
+          <en>Get the car</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>11</character>
+          <vehicleType>car</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>car</vehicleType>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zurück zum Hof</de>
+          <en>Drive back to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_car" type="park_vehicle">
+        <name>
+          <de>Stelle das Auto ab</de>
+          <en>Park the car</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_workout">
+    <name>
+      <de>Workout</de>
+      <en>Workout</en>
+    </name>
+    <description>
+      <de>Kyle läuft wieder: Gespräch an seinem Zuhause, aufwärmen, 1 km laufen, zurück zum Hof, abkühlen und Abschlussgespräch.</de>
+      <en>Kyle runs again: talk at his home, warm up, run 1 km, return to the yard, cool down and debrief.</en>
+    </description>
+    <type>social</type>
+    <character>11</character>
+    <repeatable>true</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Auf Nutzerwunsch vorerst deaktiviert; die wiederkehrende Workout-Variante wird später überarbeitet.</disabledReason>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="start_kyle" type="meet_character">
+        <name>
+          <de>Triff Kyle zu Hause</de>
+          <en>Meet Kyle at his home</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <conversation ref="conversations/11/quest/kyle_workout/meet/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="warm_up" type="check">
+        <name>
+          <de>Aufwärmen</de>
+          <en>Warm up</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <checkDurationSeconds>12</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_interval_workout_1</line>
+          <line>ia_cinematic_interval_workout_2</line>
+          <line>ia_cinematic_interval_workout_3</line>
+        </cinematicLines>
+      </step>
+      <step id="run_distance" type="run_distance">
+        <name>
+          <de>Lauf 1 km</de>
+          <en>Run 1 km</en>
+        </name>
+        <distanceMeters>1000</distanceMeters>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Lauf zurück zu Kyle</de>
+          <en>Run back to Kyle</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <goalDistanceThreshold>12</goalDistanceThreshold>
+      </step>
+      <step id="cool_down" type="check">
+        <name>
+          <de>Abkühlen und Pause machen</de>
+          <en>Cool down and take a break</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <checkDurationSeconds>10</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>return_home</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="finish_kyle" type="meet_character">
+        <name>
+          <de>Sprich mit Kyle über den Lauf</de>
+          <en>Talk to Kyle about the run</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>11</character>
+        </position>
+        <!-- R24: the recurring variant reuses Kyle's workout intro (cross-quest ref, same scene as
+             the previous interval_workout -> kyle_workout/meet reference) and its own former
+             completion call conversation, now spoken in person at his yard. -->
+        <conversation ref="conversations/11/quest/interval_workout/complete/conversation.xml" />
+        <meetMode>spawn_at_place</meetMode>
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>cool_down</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_water_run">
+    <name>
+      <de>Wasser holen</de>
+      <en>Fetch water</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Wasser für Kyles Training holen.</de>
+      <en>Recurring task: fetch water for Kyle's training.</en>
+    </description>
+    <type>delivery</type>
+    <character>11</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>7</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_water: data/waterCanister_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>150</money>
+      <relationship>70</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_water" type="spawn_item">
+        <name>
+          <de>Lade das Wasser auf</de>
+          <en>Load the water</en>
+        </name>
+        <position selector="placeType">
+          <character>11</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/waterCanister_pickup.i3d</palletFilename>
+        <itemName>waterCanister</itemName>
+        <amount>2</amount>
+        <mass>20</mass>
+      </step>
+      <step id="pickup_water" type="pickup_item">
+        <name>
+          <de>Nimm das Wasser auf</de>
+          <en>Pick up the water</en>
+        </name>
+        <itemStepRef>spawn_water</itemStepRef>
+        <itemName>waterCanister</itemName>
+      </step>
+      <step id="deliver_water" type="deliver_item">
+        <name>
+          <de>Liefere das Wasser ab</de>
+          <en>Deliver the water</en>
+        </name>
+        <itemStepRef>spawn_water</itemStepRef>
+        <itemName>waterCanister</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+</quests>

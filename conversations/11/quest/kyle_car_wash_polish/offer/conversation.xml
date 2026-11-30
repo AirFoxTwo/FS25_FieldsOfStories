@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car is filthy and needs to shine again. Will you wash it for me? It's standing at my yard." text_de="Mein Auto ist dreckig und soll wieder glänzen. Wäschst du es mir? Es steht bei mir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="By tonight it should be back — I need it again tomorrow morning." text_de="Bis heute Abend sollte es wieder stehen, ich brauche ihn morgen früh." />
+  <entry id="3" previousId="2" speaker="player" text_en="And why don't you wash it yourself?" text_de="Und warum wäschst du es nicht selbst?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because I hate it. And because I know you'll do it properly — I'll do the waxing myself afterwards." text_de="Weil ich es hasse. Und weil ich weiß, dass du es ordentlich machst — das Wachs mach ich hinterher selbst." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine. But I want to see that waxing." text_de="Gut. Aber das Wachs will ich sehen." startQuest="kyle_car_wash_polish" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't fit that in today." text_de="Heute kriege ich das nicht unter." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And I'm not having this for free — I've left something for you, grab it before you head off." text_de="Gut. Und ich lass das nicht umsonst sein — ich hab dir was hingelegt, hol es dir, bevor du losfährst." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then it stays dirty, it doesn't complain." text_de="Na gut. Dann bleibt er eben dreckig, er beschwert sich nicht." />
+</conversation>

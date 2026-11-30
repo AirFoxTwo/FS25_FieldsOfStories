@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The header is washed and standing at the workshop." text_de="Das Schneidwerk ist gewaschen und steht bei der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Washed and arrived in one piece?" text_de="Gewaschen und heil angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Washed and in one piece. It's on the lot by the workshop." text_de="Gewaschen und heil. Es steht auf dem Platz bei der Werkstatt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the workshop can get started on it. Thank you." text_de="Dann kann die Werkstatt ran. Danke dir." />
+  <entry id="5" previousId="4" speaker="player" text_en="Wasn't a problem." text_de="War kein Problem." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. That saved my day." text_de="Für mich schon. Das hat mir den Tag gerettet." relationship="plus" />
+</conversation>

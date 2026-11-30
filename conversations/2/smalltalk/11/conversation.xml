@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Would you rather be in the office or up on the machine?" text_de="Bist du lieber im Büro oder oben auf der Maschine?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="On the machine. Paperwork makes my hands itch." text_de="Auf der Maschine. Von Papierkram jucken mir die Hände."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Even when the cab leaks and the seat is broken?" text_de="Auch wenn die Kabine undicht ist und der Sitz kaputt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Someone has to do the paperwork." text_de="Irgendwer muss den Papierkram ja machen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Even then. A broken seat still moves forward. A form just sits there." text_de="Auch dann. Ein kaputter Sitz kommt trotzdem vorwärts. Ein Formular sitzt nur da." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And that someone is usually Mary, yes. I know how that sounds." text_de="Und das ist meistens Mary, ja. Ich weiß, wie das klingt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="At least you know it." text_de="Immerhin weißt du es."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I do, and I tell her. Sometimes with flowers, usually with a repaired door." text_de="Ich weiß es, und ich sage es ihr. Manchmal mit Blumen, meistens mit einer reparierten Tür." relationship="plus"/>
+</conversation>

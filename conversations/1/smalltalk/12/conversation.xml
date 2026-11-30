@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you never ask anyone for help?" text_de="Warum bittest du eigentlich nie jemanden um Hilfe?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because explaining it takes longer than doing it. I've measured it." text_de="Weil Erklären länger dauert als Machen. Ich habe es gemessen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's not a real measurement." text_de="Das ist keine richtige Messung."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could just let people help." text_de="Du könntest die Leute einfach helfen lassen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe. But when I do ask, I ask properly, and that's rare." text_de="Vielleicht. Aber wenn ich frage, dann richtig, und das kommt selten vor." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Please don't turn this into a lesson about teamwork." text_de="Mach daraus bitte keine Lektion über Teamarbeit." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="No lesson. Just an offer. It stands." text_de="Keine Lektion. Nur ein Angebot, das steht."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Noted. And thank you. I'll take it when it's something I can't lift." text_de="Notiert. Und danke. Ich nehme es an, wenn es etwas ist, das ich nicht heben kann." relationship="plus"/>
+</conversation>

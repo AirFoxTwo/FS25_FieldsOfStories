@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation characterId="20">
+  <entry id="1" previousId="0" speaker="player" text_en="Alright, see you around." text_de="Alles klar, bis später mal."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="See you soon!" text_de="Bis bald!"/>
+</conversation>

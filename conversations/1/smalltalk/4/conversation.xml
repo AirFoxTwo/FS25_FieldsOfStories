@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you still cook for the whole family?" text_de="Kochst du noch für die ganze Familie?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Whenever they turn up. I've stopped counting plates, I just cook one more than planned." text_de="Immer wenn sie auftauchen. Ich zähle keine Teller mehr, ich koche einfach einen mehr als geplant."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And somebody always brings someone along." text_de="Und irgendwer bringt immer noch jemanden mit."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That must be a lot of work for you." text_de="Das ist bestimmt eine Menge Arbeit für dich."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's the whole point of it, sweetheart. A full table isn't work, it's the reward." text_de="Das ist doch der Sinn der Sache, Schatz. Ein voller Tisch ist keine Arbeit, das ist der Lohn." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And don't turn it into a duty. Nobody's forcing you to come." text_de="Und mach daraus bitte keine Pflicht. Es zwingt dich niemand zu kommen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll come by and eat my share." text_de="Dann komme ich vorbei und esse meinen Teil."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. But with an empty stomach, not a salad." text_de="Gut. Aber mit leerem Magen, nicht mit einem Salat." relationship="plus"/>
+</conversation>

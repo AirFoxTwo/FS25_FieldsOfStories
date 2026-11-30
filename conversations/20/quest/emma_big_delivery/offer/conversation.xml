@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Eight pallets of grain are standing in my yard and all of them have to go to the selling point." text_de="Acht Paletten Getreide stehen bei mir im Hof, und alle müssen zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd need someone with a proper trailer for that." text_de="Ich bräuchte dafür jemanden mit einem ordentlichen Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="Eight pallets, that's a proper load." text_de="Acht Paletten, das ist eine ordentliche Ladung." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It is. I'd need three trips with the small trailer, and I don't have that time today." text_de="Das ist es. Mit dem kleinen Anhänger bräuchte ich drei Fahrten, und die Zeit hab ich heute nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll take all eight over." text_de="In Ordnung, ich bring alle acht rüber." startQuest="emma_big_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's beyond me today." text_de="Das ist heute zu viel für mich." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! Take your time, the pallets aren't running away." text_de="Danke dir! Lass dir Zeit, die Paletten laufen nicht weg." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand, then I'll have to split it up." text_de="Verstehe, dann muss ich es aufteilen." />
+</conversation>

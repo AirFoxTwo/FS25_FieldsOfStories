@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is harvested and the loaned machine is back with the dealer." text_de="Das Feld ist geerntet und die Leihmaschine steht wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The field is done?" text_de="Das Feld ist durch?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Done, everything off it." text_de="Durch, alles runter." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then one of the nails is out of my head." text_de="Dann ist einer der Nägel aus meinem Kopf." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't that bad." text_de="Schlimm war es nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. Thank you, really." text_de="Für mich schon. Danke, wirklich." relationship="plus" />
+</conversation>

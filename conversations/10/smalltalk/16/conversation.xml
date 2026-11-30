@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the harvest cause trouble for the office?" text_de="Macht die Ernte dem Amt Ärger?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It causes mud on the road and letters that arrive too late. Farmers are busy being farmers." text_de="Sie macht Schlamm auf der Straße und Briefe, die zu spät kommen. Landwirte sind damit beschäftigt, Landwirte zu sein."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the paperwork waits." text_de="Und der Papierkram wartet."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could just extend the deadlines." text_de="Du könntest die Fristen einfach verlängern."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It waits, and then it arrives in one heap with the smell of diesel on it." text_de="Er wartet, und dann kommt er als ein Haufen an, mit Dieselgeruch daran." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do extend them. Then I write down why, so the next person doesn't have to guess." text_de="Ich verlängere sie sogar. Dann schreibe ich auf, warum, damit der Nächste nicht raten muss." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll bring mine before the heap." text_de="Ich bringe meine vor dem Haufen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You say that every year. This year I believe you." text_de="Das sagst du jedes Jahr. Dieses Jahr glaube ich dir." relationship="plus"/>
+</conversation>

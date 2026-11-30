@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've left something lying around again." text_de="Ich hab schon wieder was liegenlassen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The football is still lying at the selling point. It's missed there already, and I can't get away today." text_de="Der Fußball liegt noch an der Verkaufsstelle. Dort fehlt er schon, und ich komm heute nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll fetch the ball and bring it to you." text_de="Ich hol den Ball und bring ihn dir." startQuest="deliver_football" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't right now, sorry." text_de="Ich schaff das gerade nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! It's light, you can just carry it." text_de="Danke dir! Der ist leicht, den kannst du einfach tragen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's fine, then I'll fetch it later." text_de="Schon gut, dann hol ich ihn später." />
+</conversation>

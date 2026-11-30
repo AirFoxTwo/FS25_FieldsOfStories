@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The fertiliser spreader is repaired and washed, it's back at your yard." text_de="Der Düngerstreuer ist repariert und gewaschen, er steht wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The discs are done?" text_de="Die Scheiben sind gemacht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Repaired and washed, it's on its spot." text_de="Repariert und gewaschen, steht an seinem Platz." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then it spreads evenly again. Thank you." text_de="Gut. Dann streut er wieder gleichmäßig. Danke dir." relationship="plus" />
+</conversation>

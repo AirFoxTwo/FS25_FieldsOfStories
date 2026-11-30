@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Great weather for being outside." text_de="Perfektes Wetter, um draußen zu sein."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Exactly my kind of day. Nothing beats training in the fresh air." text_de="Genau mein Tag. Nichts geht über Training an der frischen Luft."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You'd have me doing laps if I let you." text_de="Du würdest mich glatt Runden laufen lassen, wenn ich dich ließe."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'm just not built for all that fitness stuff." text_de="Ich bin für den ganzen Fitnesskram einfach nicht gebaut."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Everyone starts somewhere. A short walk counts too." text_de="Jeder fängt mal an. Ein kurzer Spaziergang zählt auch." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No pressure. I just like to give people a little nudge." text_de="Kein Druck. Ich stupse die Leute nur gern ein bisschen an." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Maybe a walk, then. Not a marathon." text_de="Vielleicht ein Spaziergang. Aber kein Marathon."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the spirit. Small steps win." text_de="So gefällt mir das. Kleine Schritte gewinnen." relationship="plus"/>
+</conversation>

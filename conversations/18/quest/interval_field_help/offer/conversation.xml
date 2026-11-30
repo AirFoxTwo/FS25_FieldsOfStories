@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The fieldwork is running away from me." text_de="Die Feldarbeit läuft mir gerade weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A grain field is ripe and my combine is still in the workshop. There's a loaned machine at the dealer, and it has to go back afterwards." text_de="Ein Getreidefeld ist reif und mein Drescher steht noch in der Werkstatt. Beim Händler steht eine Leihmaschine, die nach der Ernte wieder zurück muss." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the field is yours?" text_de="Und das Feld gehört dir?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It's mine, and it won't wait for me. I'm not getting to anything this week." text_de="Das ist meins, und es wartet nicht auf mich. Ich komm diese Woche zu nichts." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the loaned machine and harvest the field." text_de="Ich hol die Leihmaschine und ernte das Feld." startQuest="interval_field_help" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not right now, sorry." text_de="Jetzt gerade nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. And take the machine back afterwards, they're strict about that." text_de="Danke. Und bring die Maschine hinterher zurück, da sind sie streng." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay. Then the grain keeps standing." text_de="Okay. Dann bleibt das Korn stehen." />
+</conversation>

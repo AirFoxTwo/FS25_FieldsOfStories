@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A demo tractor is waiting at the dealer, and Jacob wants to see it at his farm. Could you collect it and park it in his yard?" text_de="Beim Händler steht ein Vorführtraktor, und Jakob möchte ihn auf seinem Hof sehen. Kannst du ihn abholen und dort abstellen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="And who sorts out the rest?" text_de="Und wer kümmert sich um den Rest?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="You call me once it's parked. Then you give Jacob the hand-over: machine is there, key is in it. The dealer picks it up again later." text_de="Du rufst mich an, wenn er steht. Dann gibst du Jakob die Übergabe durch: Maschine ist da, Schlüssel steckt. Der Händler holt sie später wieder ab." />
+  <entry id="4" previousId="3" speaker="player" text_en="Good, I'll get the tractor at the dealer and bring it to Jacob." text_de="Gut, ich hol den Traktor beim Händler und bring ihn zu Jakob." startQuest="andy_demo_machine_jacob" />
+  <entry id="5" previousId="3" speaker="player" text_en="I won't manage that today." text_de="Das schaffe ich heute nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. Jacob is careful with things like this, so do call him." text_de="Danke dir. Jakob ist bei solchen Sachen vorsichtig, ruf ihn also wirklich an." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="All good, then I'll drive out there myself." text_de="Alles gut, dann fahr ich selbst raus." />
+  <entry id="8" previousId="6" speaker="player" text_en="I'll get going." text_de="Ich mach mich dann los." />
+</conversation>

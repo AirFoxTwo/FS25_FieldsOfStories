@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The demo machine has to go back to the dealer lot before the day is over." text_de="Die Vorführmaschine muss zum Händlerplatz zurück, bevor der Tag rum ist." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've had it here too long." text_de="Ich hab sie zu lang hier stehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="How much time have I got?" text_de="Wie viel Zeit hab ich?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Less than you'd like. Get it, drive it over, park it." text_de="Weniger, als dir lieb ist. Hol sie, fahr sie hin, stell sie ab." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it over right away." text_de="Ich fahr sie gleich hin." startQuest="andy_timed_return" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage it in the time." text_de="Das schaffe ich in der Zeit nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. And don't dawdle on the way." text_de="Stark. Und nicht trödeln unterwegs." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then it'll get tight for me." text_de="Verstehe. Dann wird's eng für mich." />
+</conversation>

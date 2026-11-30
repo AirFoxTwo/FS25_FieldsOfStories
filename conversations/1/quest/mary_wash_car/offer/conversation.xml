@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I spent half an hour this morning with the hose on my car, and it looks exactly like before." text_de="Ich hab heute Morgen eine halbe Stunde mit dem Schlauch an meinem Auto gestanden, und es sieht aus wie vorher." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you wash it through properly and put it back in its spot for me? The dirt is in every single crack." text_de="Würdest du ihn richtig durchwaschen und mir wieder auf seinen Platz stellen? Der Dreck sitzt in jeder Ritze." />
+  <entry id="3" previousId="2" speaker="player" text_en="Half an hour with the hose and nothing happened?" text_de="Eine halbe Stunde mit dem Schlauch und nichts passiert?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Field tracks every day for two weeks. I've hosed down the tow hitch at the back, the rest looks like a ploughed field." text_de="Zwei Wochen lang jeden Tag Feldwege. Die Anhängerkupplung hinten hab ich abgespritzt, der Rest sieht aus wie ein Acker." />
+  <entry id="5" previousId="4" speaker="player" text_en="Sure. I'll take it on." text_de="Klar. Ich nehm ihn mir vor." startQuest="mary_wash_car" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't manage that today." text_de="Heute schaff ich das nicht mehr." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Tell me honestly afterwards how long you took — I had a half-hour head start." text_de="Danke dir. Sag mir hinterher ehrlich, wie lange du gebraucht hast — ich hatte eine halbe Stunde Vorsprung." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. Then it stays dirty, it won't hold it against me." text_de="Kein Problem. Dann bleibt er dreckig, er nimmt es mir nicht übel." />
+</conversation>

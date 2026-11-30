@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good evening. Good that you're here." text_de="Guten Abend. Gut, dass Sie da sind." />
+  <entry id="2" previousId="1" speaker="player" text_en="Where are the goods?" text_de="Wo ist die Ware?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="At the yard, two parcels. Collect them and bring them to the selling point." text_de="Beim Hof, zwei Pakete. Holen Sie sie ab und bringen Sie sie zur Verkaufsstelle." />
+  <entry id="4" previousId="3" speaker="player" text_en="And afterwards?" text_de="Und danach?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Afterwards I hear nothing more about it. Thank you." text_de="Danach höre ich nichts mehr davon. Danke." relationship="plus" />
+</conversation>

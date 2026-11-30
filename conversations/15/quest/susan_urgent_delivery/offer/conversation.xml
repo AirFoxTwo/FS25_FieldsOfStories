@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Four pallets are at the yard and have to be at the selling point within a few hours." text_de="Vier Paletten stehen am Hof, die müssen in wenigen Stunden an der Verkaufsstelle sein." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The deadline can't be moved." text_de="Der Termin lässt sich nicht verschieben." />
+  <entry id="3" previousId="2" speaker="player" text_en="That short notice?" text_de="So kurzfristig?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="That short notice. That's why I'm asking you and nobody else." text_de="So kurzfristig. Deshalb frage ich Sie und niemanden sonst." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll set off straight away." text_de="Ich fahre sofort los." startQuest="susan_urgent_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage it in that time." text_de="In der Zeit schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll keep your back free." text_de="Danke. Ich halte Ihnen den Rücken frei." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to call it off." text_de="Verstehe. Dann muss ich den Termin absagen." />
+</conversation>

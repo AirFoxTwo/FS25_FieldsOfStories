@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What do you do once the season winds down?" text_de="Was machst du, wenn die Saison zu Ende geht?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Firewood, small jobs, and the gym moves into the barn full time." text_de="Brennholz, kleine Aufträge, und das Training zieht ganz in die Scheune."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Firewood for yourself?" text_de="Brennholz für dich selbst?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a lot of wood." text_de="Das ist eine Menge Holz."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="For myself, for my mother, and for whoever's roof I'll be fixing in spring." text_de="Für mich, für meine Mutter und für das Dach, das ich im Frühling repariere." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And before you ask, yes, I split it by hand. It's cheaper than the gym." text_de="Und bevor du fragst: Ja, ich spalte es per Hand. Das ist billiger als das Studio." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll come and swing an axe." text_de="Dann komme ich und schwinge die Axt."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Show up and swing carefully. The axe doesn't care how strong you are." text_de="Tauch auf und schwing vorsichtig. Die Axt interessiert nicht, wie stark du bist." relationship="plus"/>
+</conversation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The bench in the village has been in the way for years." text_de="Die Bank im Ort steht seit Jahren im Weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd like it a little further along, where there's more room." text_de="Ich hätte sie gern ein Stück weiter, wo mehr Platz ist." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the spot is already picked out?" text_de="Und die Stelle ist schon ausgesucht?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, I had a spot marked. You'd take the bench down and put it back up at the marked spot." text_de="Ja, ich hab eine Stelle markieren lassen. Du würdest die Bank abbauen und an der markierten Stelle wieder einsetzen." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Would you do that for me? I'll send you the exact point, it would really be a help." text_de="Würdest du das für mich übernehmen? Ich schick dir den genauen Punkt, es wäre wirklich eine Hilfe." />
+  <entry id="6" previousId="5" speaker="player" text_en="I'll do it. I'll take it down and put it back up at the marked spot." text_de="Mach ich. Ich bau sie ab und setz sie an der markierten Stelle wieder ein." startQuest="martin_bank_sign_install" />
+  <entry id="7" previousId="5" speaker="player" text_en="I'll have to pass on that, sorry." text_de="Da muss ich passen, sorry." />
+  <entry id="8" previousId="6" speaker="npc" text_en="Thank you! The bench will be pleased." text_de="Danke dir! Die Bank wird sich freuen." relationship="plus" />
+  <entry id="9" previousId="7" speaker="npc" text_en="I understand. I'll ask again later." text_de="Das verstehe ich. Ich frag später noch mal." />
+</conversation>

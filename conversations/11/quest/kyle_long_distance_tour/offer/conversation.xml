@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I want my car driven properly over distance." text_de="Ich will meinen Wagen mal richtig über Strecke fahren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All the way to the dealer and back, in one go." text_de="Bis zum Händler und wieder zurück, alles auf einmal." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why don't you drive it yourself?" text_de="Warum fährst du nicht selbst?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because I want to know how it feels when someone drives it who isn't sitting in it every day. You drive, I trust your gut." text_de="Weil ich wissen will, wie er sich anfühlt, wenn ihn jemand fährt, der nicht jeden Tag drin sitzt. Du fährst, ich verlass mich auf dein Gefühl." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do the round for you." text_de="Ich fahre die Runde für dich." startQuest="kyle_long_distance_tour" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much distance for today." text_de="Heute ist die Strecke zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Strong. And tell me honestly afterwards how it ran." text_de="Stark. Sag mir danach ehrlich, wie er lief." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem, then I'll drive it myself at some point." text_de="Kein Ding, dann fahr ich eben selbst irgendwann." />
+</conversation>

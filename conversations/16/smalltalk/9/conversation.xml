@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you have plans nobody knows about yet?" text_de="Hast du eigentlich Pläne, die noch keiner kennt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A demo day. Two machines, one field, and everyone gets a go." text_de="Einen Vorführtag. Zwei Maschinen, ein Acker, und jeder darf einmal fahren."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And who gets to drive?" text_de="Und wer darf fahren?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like a lot of work for few sales." text_de="Das klingt nach viel Arbeit für wenig Verkauf."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Anyone who dares. Someone who's driven it talks differently than someone who's only looked." text_de="Jeder, der sich traut. Wer gefahren ist, redet anders über die Maschine als einer, der sie nur gesehen hat." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Few sales come out of it. But people talk about it for a long time." text_de="Verkauft wird dabei wenig. Aber geredet wird darüber lange." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then put me on the list." text_de="Dann setz mich auf die Liste."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You're already on it. I know my customers." text_de="Du stehst schon drauf. Ich kenne meine Kunden." relationship="plus"/>
+</conversation>

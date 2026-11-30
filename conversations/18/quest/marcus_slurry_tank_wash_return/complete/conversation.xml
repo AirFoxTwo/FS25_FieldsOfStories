@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I got the slurry tank cleaned and back at your yard." text_de="Ich habe das Güllefass sauber auf deinen Hof zurückgebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Phew, that takes some pressure off me about the slurry tank." text_de="Puh, das nimmt mir bei dem Güllefass wirklich Druck von den Schultern." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You are welcome. You can cross that off now." text_de="Gern. Jetzt kannst du den Punkt abhaken." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. That is one less worry about the slurry tank on my mind." text_de="Danke dir. Mit dem Güllefass ist mir eine Sorge weniger im Kopf." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Do you have a loader handy?" text_de="Hast du einen Frontlader zur Hand?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="A pallet of stones has to go to Brian. It's standing at my farm and it's far too heavy to carry." text_de="Eine Palette Steine muss zu Brian. Sie steht bei mir am Hof und ist viel zu schwer zum Tragen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take the pallet over." text_de="Ich bring die Palette rüber." startQuest="deliver_stone_pallet" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, I'm afraid." text_de="Heute leider nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Pallet fork or loader, otherwise nothing moves there." text_de="Danke dir! Palettengabel oder Frontlader, sonst bewegt sich da nichts." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it stays standing." text_de="Kein Problem, dann bleibt sie stehen." />
+</conversation>

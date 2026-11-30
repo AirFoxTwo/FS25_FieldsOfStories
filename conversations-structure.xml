@@ -4,118 +4,192 @@
   <character id="6" index="1">
     <situation id="4">
       <variant id="3098"/>
+      <variant id="5767"/>
+      <variant id="5768"/>
     </situation>
     <situation id="5">
       <variant id="3094"/>
+      <variant id="5764"/>
+      <variant id="5766"/>
     </situation>
     <situation id="6">
       <variant id="3089"/>
+      <variant id="5762"/>
+      <variant id="5763"/>
     </situation>
     <situation id="8">
       <variant id="3085"/>
+      <variant id="5760"/>
+      <variant id="5761"/>
     </situation>
     <situation id="14">
       <variant id="3316"/>
+      <variant id="5758"/>
+      <variant id="5759"/>
     </situation>
     <situation id="15">
       <variant id="3072"/>
+      <variant id="5756"/>
+      <variant id="5757"/>
     </situation>
     <situation id="40">
       <variant id="3066"/>
+      <variant id="5754"/>
+      <variant id="5755"/>
     </situation>
     <situation id="44">
       <variant id="3065"/>
+      <variant id="5752"/>
+      <variant id="5753"/>
     </situation>
     <situation id="45">
       <variant id="3056"/>
+      <variant id="5750"/>
+      <variant id="5751"/>
     </situation>
     <situation id="46">
       <variant id="3051"/>
+      <variant id="5748"/>
+      <variant id="5749"/>
     </situation>
     <situation id="47">
       <variant id="3046"/>
+      <variant id="5746"/>
+      <variant id="5747"/>
     </situation>
     <situation id="51">
       <variant id="3043"/>
+      <variant id="5744"/>
+      <variant id="5745"/>
     </situation>
     <situation id="52">
       <variant id="3039"/>
+      <variant id="5742"/>
+      <variant id="5743"/>
     </situation>
     <situation id="68">
       <variant id="3032"/>
+      <variant id="5740"/>
+      <variant id="5741"/>
     </situation>
     <situation id="69">
       <variant id="3348"/>
+      <variant id="5738"/>
+      <variant id="5739"/>
     </situation>
   </character>
   <character id="7" index="2">
     <situation id="4">
       <variant id="3016"/>
+      <variant id="5736"/>
+      <variant id="5737"/>
     </situation>
     <situation id="5">
       <variant id="3010"/>
+      <variant id="5734"/>
+      <variant id="5735"/>
     </situation>
     <situation id="6">
       <variant id="3005"/>
+      <variant id="5732"/>
+      <variant id="5733"/>
     </situation>
     <situation id="8">
       <variant id="3000"/>
+      <variant id="5730"/>
+      <variant id="5731"/>
     </situation>
     <situation id="14">
       <variant id="3314"/>
+      <variant id="5728"/>
+      <variant id="5729"/>
     </situation>
     <situation id="15">
       <variant id="2991"/>
+      <variant id="5726"/>
+      <variant id="5727"/>
     </situation>
     <situation id="40">
       <variant id="2985"/>
+      <variant id="5724"/>
+      <variant id="5725"/>
     </situation>
     <situation id="44">
       <variant id="2984"/>
+      <variant id="5722"/>
+      <variant id="5723"/>
     </situation>
     <situation id="45">
       <variant id="2975"/>
+      <variant id="5720"/>
+      <variant id="5721"/>
     </situation>
     <situation id="46">
       <variant id="2973"/>
+      <variant id="5718"/>
+      <variant id="5719"/>
     </situation>
     <situation id="47">
       <variant id="2966"/>
+      <variant id="5716"/>
+      <variant id="5717"/>
     </situation>
     <situation id="51">
       <variant id="2960"/>
+      <variant id="5714"/>
+      <variant id="5715"/>
     </situation>
     <situation id="52">
       <variant id="2956"/>
+      <variant id="5712"/>
+      <variant id="5713"/>
     </situation>
     <situation id="68">
       <variant id="2951"/>
+      <variant id="5710"/>
+      <variant id="5711"/>
     </situation>
     <situation id="69">
       <variant id="3347"/>
+      <variant id="5708"/>
+      <variant id="5709"/>
     </situation>
   </character>
   <character id="15" index="10">
     <situation id="4">
       <variant id="3308"/>
+      <variant id="5706"/>
+      <variant id="5707"/>
     </situation>
     <situation id="5">
       <variant id="3307"/>
+      <variant id="5704"/>
+      <variant id="5705"/>
     </situation>
     <situation id="6">
       <variant id="3306"/>
+      <variant id="5702"/>
+      <variant id="5703"/>
     </situation>
     <situation id="8">
       <variant id="3305"/>
+      <variant id="5700"/>
+      <variant id="5701"/>
     </situation>
     <situation id="14">
       <variant id="3304"/>
+      <variant id="5698"/>
+      <variant id="5699"/>
     </situation>
     <situation id="15">
       <variant id="3303"/>
+      <variant id="5696"/>
+      <variant id="5697"/>
     </situation>
     <situation id="40">
       <variant id="3302"/>
+      <variant id="5694"/>
+      <variant id="5695"/>
     </situation>
     <situation id="44">
       <variant id="3301"/>
@@ -125,9 +199,13 @@
     </situation>
     <situation id="46">
       <variant id="3218"/>
+      <variant id="5692"/>
+      <variant id="5693"/>
     </situation>
     <situation id="47">
       <variant id="3217"/>
+      <variant id="5690"/>
+      <variant id="5691"/>
     </situation>
     <situation id="48">
       <variant id="3214"/>
@@ -137,127 +215,102 @@
     </situation>
     <situation id="51">
       <variant id="3211"/>
+      <variant id="5676"/>
+      <variant id="5689"/>
     </situation>
     <situation id="52">
       <variant id="3210"/>
+      <variant id="5674"/>
+      <variant id="5675"/>
     </situation>
     <situation id="68">
       <variant id="3300"/>
+      <variant id="5644"/>
+      <variant id="5646"/>
     </situation>
   </character>
   <character id="16" index="11">
     <situation id="4">
       <variant id="2206"/>
+      <variant id="5672"/>
+      <variant id="5673"/>
     </situation>
     <situation id="5">
       <variant id="2201"/>
+      <variant id="5670"/>
+      <variant id="5671"/>
     </situation>
     <situation id="6">
       <variant id="2196"/>
+      <variant id="5668"/>
+      <variant id="5669"/>
     </situation>
     <situation id="8">
       <variant id="2191"/>
+      <variant id="5666"/>
+      <variant id="5667"/>
     </situation>
     <situation id="14">
       <variant id="3208"/>
+      <variant id="5664"/>
+      <variant id="5665"/>
     </situation>
     <situation id="15">
       <variant id="2181"/>
+      <variant id="5662"/>
+      <variant id="5663"/>
     </situation>
     <situation id="40">
       <variant id="2176"/>
+      <variant id="5660"/>
+      <variant id="5661"/>
     </situation>
     <situation id="44">
       <variant id="2171"/>
+      <variant id="5658"/>
+      <variant id="5659"/>
     </situation>
     <situation id="45">
       <variant id="2166"/>
+      <variant id="5656"/>
+      <variant id="5657"/>
     </situation>
     <situation id="46">
       <variant id="2161"/>
+      <variant id="5654"/>
+      <variant id="5655"/>
     </situation>
     <situation id="47">
       <variant id="2156"/>
+      <variant id="5652"/>
+      <variant id="5653"/>
     </situation>
     <situation id="48">
       <variant id="2151"/>
+      <variant id="5650"/>
+      <variant id="5651"/>
     </situation>
     <situation id="49">
       <variant id="2146"/>
+      <variant id="5648"/>
+      <variant id="5649"/>
     </situation>
     <situation id="51">
       <variant id="2141"/>
+      <variant id="5642"/>
+      <variant id="5647"/>
     </situation>
     <situation id="52">
       <variant id="2136"/>
+      <variant id="5640"/>
+      <variant id="5641"/>
     </situation>
     <situation id="68">
       <variant id="2131"/>
+      <variant id="5620"/>
     </situation>
   </character>
-  <character id="18" index="13">
-    <situation id="4">
-      <variant id="2040"/>
-    </situation>
-    <situation id="5">
-      <variant id="2035"/>
-    </situation>
-    <situation id="6">
-      <variant id="2030"/>
-    </situation>
-    <situation id="8">
-      <variant id="2025"/>
-    </situation>
-    <situation id="14">
-      <variant id="3206"/>
-    </situation>
-    <situation id="15">
-      <variant id="2015"/>
-    </situation>
-    <situation id="40">
-      <variant id="2010"/>
-    </situation>
-    <situation id="46">
-      <variant id="2005"/>
-    </situation>
-    <situation id="47">
-      <variant id="2000"/>
-    </situation>
-    <situation id="51">
-      <variant id="1995"/>
-    </situation>
-    <situation id="52">
-      <variant id="1968"/>
-    </situation>
-    <situation id="54">
-      <variant id="1946"/>
-    </situation>
-    <situation id="55">
-      <variant id="1941"/>
-    </situation>
-    <situation id="56">
-      <variant id="1932"/>
-    </situation>
-    <situation id="57">
-      <variant id="1927"/>
-    </situation>
-    <situation id="58">
-      <variant id="1926"/>
-    </situation>
-    <situation id="59">
-      <variant id="1917"/>
-    </situation>
-    <situation id="60">
-      <variant id="1912"/>
-    </situation>
-    <situation id="61">
-      <variant id="1907"/>
-    </situation>
-    <situation id="68">
-      <variant id="1902"/>
-    </situation>
-  </character>
-  <character id="19" index="14">
+  <character id="14" index="12">
     <situation id="4">
       <variant id="1886"/>
     </situation>
@@ -307,36 +360,238 @@
       <variant id="1806"/>
     </situation>
   </character>
+  <character id="18" index="13">
+    <situation id="4">
+      <variant id="2040"/>
+      <variant id="5638"/>
+      <variant id="5639"/>
+    </situation>
+    <situation id="5">
+      <variant id="2035"/>
+      <variant id="5636"/>
+      <variant id="5637"/>
+    </situation>
+    <situation id="6">
+      <variant id="2030"/>
+      <variant id="5634"/>
+      <variant id="5635"/>
+    </situation>
+    <situation id="8">
+      <variant id="2025"/>
+      <variant id="5632"/>
+      <variant id="5633"/>
+    </situation>
+    <situation id="14">
+      <variant id="3206"/>
+      <variant id="5630"/>
+      <variant id="5631"/>
+    </situation>
+    <situation id="15">
+      <variant id="2015"/>
+      <variant id="5628"/>
+      <variant id="5629"/>
+    </situation>
+    <situation id="40">
+      <variant id="2010"/>
+      <variant id="5626"/>
+      <variant id="5627"/>
+    </situation>
+    <situation id="46">
+      <variant id="2005"/>
+      <variant id="5624"/>
+      <variant id="5625"/>
+    </situation>
+    <situation id="47">
+      <variant id="2000"/>
+      <variant id="5622"/>
+      <variant id="5623"/>
+    </situation>
+    <situation id="51">
+      <variant id="1995"/>
+      <variant id="5618"/>
+      <variant id="5621"/>
+    </situation>
+    <situation id="52">
+      <variant id="1968"/>
+      <variant id="5616"/>
+      <variant id="5617"/>
+    </situation>
+    <situation id="54">
+      <variant id="1946"/>
+      <variant id="5614"/>
+      <variant id="5615"/>
+    </situation>
+    <situation id="55">
+      <variant id="1941"/>
+      <variant id="5612"/>
+      <variant id="5613"/>
+    </situation>
+    <situation id="56">
+      <variant id="1932"/>
+      <variant id="5610"/>
+      <variant id="5611"/>
+    </situation>
+    <situation id="57">
+      <variant id="1927"/>
+      <variant id="5608"/>
+      <variant id="5609"/>
+    </situation>
+    <situation id="58">
+      <variant id="1926"/>
+      <variant id="5606"/>
+      <variant id="5607"/>
+    </situation>
+    <situation id="59">
+      <variant id="1917"/>
+      <variant id="5604"/>
+      <variant id="5605"/>
+    </situation>
+    <situation id="60">
+      <variant id="1912"/>
+      <variant id="5602"/>
+      <variant id="5603"/>
+    </situation>
+    <situation id="61">
+      <variant id="1907"/>
+      <variant id="5600"/>
+      <variant id="5601"/>
+    </situation>
+    <situation id="68">
+      <variant id="1902"/>
+      <variant id="5598"/>
+      <variant id="5599"/>
+    </situation>
+  </character>
+  <character id="19" index="14">
+    <situation id="4">
+      <variant id="1886"/>
+      <variant id="5596"/>
+      <variant id="5597"/>
+    </situation>
+    <situation id="5">
+      <variant id="1881"/>
+      <variant id="5594"/>
+      <variant id="5595"/>
+    </situation>
+    <situation id="6">
+      <variant id="1876"/>
+      <variant id="5592"/>
+      <variant id="5593"/>
+    </situation>
+    <situation id="8">
+      <variant id="1871"/>
+      <variant id="5590"/>
+      <variant id="5591"/>
+    </situation>
+    <situation id="14">
+      <variant id="3205"/>
+      <variant id="5588"/>
+      <variant id="5589"/>
+    </situation>
+    <situation id="15">
+      <variant id="1861"/>
+      <variant id="5586"/>
+      <variant id="5587"/>
+    </situation>
+    <situation id="40">
+      <variant id="1851"/>
+      <variant id="5584"/>
+      <variant id="5585"/>
+    </situation>
+    <situation id="46">
+      <variant id="1846"/>
+      <variant id="5582"/>
+      <variant id="5583"/>
+    </situation>
+    <situation id="47">
+      <variant id="1841"/>
+      <variant id="5580"/>
+      <variant id="5581"/>
+    </situation>
+    <situation id="50">
+      <variant id="1836"/>
+      <variant id="5578"/>
+      <variant id="5579"/>
+    </situation>
+    <situation id="51">
+      <variant id="1831"/>
+      <variant id="5576"/>
+      <variant id="5577"/>
+    </situation>
+    <situation id="52">
+      <variant id="1830"/>
+      <variant id="5574"/>
+      <variant id="5575"/>
+    </situation>
+    <situation id="63">
+      <variant id="1821"/>
+      <variant id="5572"/>
+      <variant id="5573"/>
+    </situation>
+    <situation id="64">
+      <variant id="1816"/>
+      <variant id="5570"/>
+      <variant id="5571"/>
+    </situation>
+    <situation id="65">
+      <variant id="1811"/>
+      <variant id="5568"/>
+      <variant id="5569"/>
+    </situation>
+    <situation id="68">
+      <variant id="1806"/>
+      <variant id="5567"/>
+    </situation>
+  </character>
   <character id="20" index="15">
     <situation id="4">
       <variant id="1790"/>
+      <variant id="5565"/>
+      <variant id="5566"/>
     </situation>
     <situation id="5">
       <variant id="1785"/>
+      <variant id="5563"/>
+      <variant id="5564"/>
     </situation>
     <situation id="6">
       <variant id="1780"/>
+      <variant id="5561"/>
+      <variant id="5562"/>
     </situation>
     <situation id="8">
       <variant id="1775"/>
+      <variant id="5559"/>
+      <variant id="5560"/>
     </situation>
     <situation id="14">
       <variant id="3204"/>
+      <variant id="5557"/>
+      <variant id="5558"/>
     </situation>
     <situation id="15">
       <variant id="1768"/>
+      <variant id="5555"/>
+      <variant id="5556"/>
     </situation>
     <situation id="40">
       <variant id="1755"/>
+      <variant id="5553"/>
+      <variant id="5554"/>
     </situation>
     <situation id="46">
       <variant id="1750"/>
+      <variant id="5551"/>
+      <variant id="5552"/>
     </situation>
     <situation id="47">
       <variant id="1745"/>
+      <variant id="5549"/>
+      <variant id="5550"/>
     </situation>
     <situation id="51">
       <variant id="1740"/>
+      <variant id="5548"/>
     </situation>
     <situation id="52">
       <variant id="1735"/>
@@ -348,36 +603,57 @@
   <character id="21" index="16">
     <situation id="4">
       <variant id="1714"/>
+      <variant id="5546"/>
+      <variant id="5547"/>
     </situation>
     <situation id="5">
       <variant id="1709"/>
+      <variant id="5544"/>
+      <variant id="5545"/>
     </situation>
     <situation id="6">
       <variant id="1672"/>
+      <variant id="5542"/>
+      <variant id="5543"/>
     </situation>
     <situation id="8">
       <variant id="1668"/>
+      <variant id="5540"/>
+      <variant id="5541"/>
     </situation>
     <situation id="14">
       <variant id="3203"/>
+      <variant id="5538"/>
+      <variant id="5539"/>
     </situation>
     <situation id="15">
       <variant id="1654"/>
+      <variant id="5536"/>
+      <variant id="5537"/>
     </situation>
     <situation id="40">
       <variant id="1647"/>
+      <variant id="5534"/>
+      <variant id="5535"/>
     </situation>
     <situation id="46">
       <variant id="1631"/>
+      <variant id="5532"/>
+      <variant id="5533"/>
     </situation>
     <situation id="47">
       <variant id="1623"/>
+      <variant id="5530"/>
+      <variant id="5531"/>
     </situation>
     <situation id="51">
       <variant id="1621"/>
+      <variant id="5528"/>
+      <variant id="5529"/>
     </situation>
     <situation id="52">
       <variant id="1609"/>
+      <variant id="5527"/>
     </situation>
     <situation id="62">
       <variant id="1603"/>
@@ -389,81 +665,132 @@
   <character id="22" index="17">
     <situation id="4">
       <variant id="1589"/>
+      <variant id="5525"/>
+      <variant id="5526"/>
     </situation>
     <situation id="5">
       <variant id="3368"/>
+      <variant id="5523"/>
+      <variant id="5524"/>
     </situation>
     <situation id="6">
       <variant id="1573"/>
+      <variant id="5521"/>
+      <variant id="5522"/>
     </situation>
     <situation id="8">
       <variant id="1569"/>
+      <variant id="5519"/>
+      <variant id="5520"/>
     </situation>
     <situation id="13">
       <variant id="3363"/>
+      <variant id="5517"/>
+      <variant id="5518"/>
     </situation>
     <situation id="14">
       <variant id="3202"/>
+      <variant id="5515"/>
+      <variant id="5516"/>
     </situation>
     <situation id="15">
       <variant id="3106"/>
+      <variant id="5513"/>
+      <variant id="5514"/>
     </situation>
     <situation id="31">
       <variant id="3362"/>
+      <variant id="5511"/>
+      <variant id="5512"/>
     </situation>
     <situation id="32">
       <variant id="3361"/>
+      <variant id="5509"/>
+      <variant id="5510"/>
     </situation>
     <situation id="33">
       <variant id="3360"/>
+      <variant id="5507"/>
+      <variant id="5508"/>
     </situation>
     <situation id="34">
       <variant id="3359"/>
+      <variant id="5505"/>
+      <variant id="5506"/>
     </situation>
     <situation id="35">
       <variant id="3358"/>
+      <variant id="5503"/>
+      <variant id="5504"/>
     </situation>
     <situation id="36">
       <variant id="3357"/>
+      <variant id="5501"/>
+      <variant id="5502"/>
     </situation>
     <situation id="37">
       <variant id="3356"/>
+      <variant id="5499"/>
+      <variant id="5500"/>
     </situation>
     <situation id="38">
       <variant id="3355"/>
+      <variant id="5497"/>
+      <variant id="5498"/>
     </situation>
     <situation id="39">
       <variant id="3354"/>
+      <variant id="5495"/>
+      <variant id="5496"/>
     </situation>
     <situation id="40">
       <variant id="1469"/>
+      <variant id="5493"/>
+      <variant id="5494"/>
     </situation>
     <situation id="41">
       <variant id="3353"/>
+      <variant id="5491"/>
+      <variant id="5492"/>
     </situation>
     <situation id="42">
       <variant id="3349"/>
+      <variant id="5489"/>
+      <variant id="5490"/>
     </situation>
     <situation id="46">
       <variant id="1461"/>
+      <variant id="5487"/>
+      <variant id="5488"/>
     </situation>
     <situation id="47">
       <variant id="1458"/>
+      <variant id="5485"/>
+      <variant id="5486"/>
     </situation>
     <situation id="51">
       <variant id="1451"/>
+      <variant id="5483"/>
+      <variant id="5484"/>
     </situation>
     <situation id="52">
       <variant id="1448"/>
+      <variant id="5481"/>
+      <variant id="5482"/>
     </situation>
     <situation id="68">
       <variant id="1699"/>
+      <variant id="5479"/>
+      <variant id="5480"/>
     </situation>
     <situation id="71">
       <variant id="3352"/>
+      <variant id="5477"/>
+      <variant id="5478"/>
     </situation>
     <situation id="73">
       <variant id="3351"/>
+      <variant id="5446"/>
     </situation>
     <situation id="74">
       <variant id="3350"/>
@@ -472,135 +799,193 @@
   <character id="23" index="18">
     <situation id="4">
       <variant id="1382"/>
+      <variant id="5475"/>
+      <variant id="5476"/>
     </situation>
     <situation id="5">
       <variant id="1363"/>
+      <variant id="5473"/>
+      <variant id="5474"/>
     </situation>
     <situation id="6">
       <variant id="3318"/>
+      <variant id="5471"/>
+      <variant id="5472"/>
     </situation>
     <situation id="7">
       <variant id="1351"/>
+      <variant id="5469"/>
+      <variant id="5470"/>
     </situation>
     <situation id="8">
       <variant id="1348"/>
+      <variant id="5467"/>
+      <variant id="5468"/>
     </situation>
     <situation id="13">
       <variant id="1342"/>
+      <variant id="5465"/>
+      <variant id="5466"/>
     </situation>
     <situation id="14">
       <variant id="3201"/>
+      <variant id="5463"/>
+      <variant id="5464"/>
     </situation>
     <situation id="15">
       <variant id="1330"/>
+      <variant id="5461"/>
+      <variant id="5462"/>
     </situation>
     <situation id="17">
       <variant id="3299"/>
+      <variant id="5459"/>
+      <variant id="5460"/>
     </situation>
     <situation id="18">
       <variant id="3298"/>
+      <variant id="5457"/>
+      <variant id="5458"/>
     </situation>
     <situation id="19">
       <variant id="3297"/>
+      <variant id="5455"/>
+      <variant id="5456"/>
     </situation>
     <situation id="20">
       <variant id="3296"/>
+      <variant id="5453"/>
+      <variant id="5454"/>
     </situation>
     <situation id="21">
       <variant id="3295"/>
+      <variant id="5451"/>
+      <variant id="5452"/>
     </situation>
     <situation id="22">
       <variant id="3294"/>
+      <variant id="5449"/>
+      <variant id="5450"/>
     </situation>
     <situation id="23">
       <variant id="3293"/>
+      <variant id="5447"/>
     </situation>
     <situation id="24">
       <variant id="3292"/>
+      <variant id="5443"/>
     </situation>
     <situation id="25">
       <variant id="3291"/>
+      <variant id="5442"/>
     </situation>
     <situation id="26">
       <variant id="3290"/>
+      <variant id="5439"/>
+      <variant id="5440"/>
     </situation>
     <situation id="27">
       <variant id="3289"/>
+      <variant id="5437"/>
     </situation>
     <situation id="28">
       <variant id="1312"/>
     </situation>
     <situation id="29">
       <variant id="1309"/>
+      <variant id="5433"/>
+      <variant id="5434"/>
     </situation>
     <situation id="30">
       <variant id="1301"/>
+      <variant id="5431"/>
     </situation>
     <situation id="31">
       <variant id="1298"/>
     </situation>
     <situation id="32">
       <variant id="1291"/>
+      <variant id="5428"/>
     </situation>
     <situation id="33">
       <variant id="1283"/>
+      <variant id="5425"/>
     </situation>
     <situation id="34">
       <variant id="1280"/>
     </situation>
     <situation id="35">
       <variant id="1273"/>
+      <variant id="5421"/>
     </situation>
     <situation id="36">
       <variant id="1269"/>
+      <variant id="5419"/>
     </situation>
     <situation id="37">
       <variant id="1262"/>
+      <variant id="5418"/>
     </situation>
     <situation id="38">
       <variant id="1253"/>
+      <variant id="5415"/>
     </situation>
     <situation id="39">
       <variant id="1250"/>
     </situation>
     <situation id="40">
       <variant id="1247"/>
+      <variant id="5412"/>
     </situation>
     <situation id="41">
       <variant id="1243"/>
+      <variant id="5410"/>
     </situation>
     <situation id="42">
       <variant id="1233"/>
+      <variant id="5408"/>
     </situation>
     <situation id="43">
       <variant id="1230"/>
     </situation>
     <situation id="46">
       <variant id="1227"/>
+      <variant id="5403"/>
+      <variant id="5404"/>
     </situation>
     <situation id="47">
       <variant id="1223"/>
+      <variant id="5401"/>
     </situation>
     <situation id="51">
       <variant id="1212"/>
+      <variant id="5400"/>
     </situation>
     <situation id="52">
       <variant id="1209"/>
+      <variant id="5397"/>
+      <variant id="5398"/>
     </situation>
     <situation id="53">
       <variant id="1206"/>
+      <variant id="5395"/>
     </situation>
     <situation id="66">
       <variant id="3288"/>
+      <variant id="5394"/>
     </situation>
     <situation id="67">
       <variant id="3287"/>
+      <variant id="5392"/>
     </situation>
     <situation id="68">
       <variant id="1692"/>
+      <variant id="5389"/>
     </situation>
     <situation id="69">
       <variant id="3346"/>
+      <variant id="5387"/>
+      <variant id="5388"/>
     </situation>
     <situation id="70">
       <variant id="3345"/>
@@ -624,15 +1009,19 @@
   <character id="24" index="19">
     <situation id="4">
       <variant id="1192"/>
+      <variant id="5385"/>
     </situation>
     <situation id="5">
       <variant id="1189"/>
     </situation>
     <situation id="6">
       <variant id="1182"/>
+      <variant id="5382"/>
     </situation>
     <situation id="7">
       <variant id="1178"/>
+      <variant id="5379"/>
+      <variant id="5380"/>
     </situation>
     <situation id="8">
       <variant id="3344"/>
@@ -642,42 +1031,55 @@
     </situation>
     <situation id="14">
       <variant id="3200"/>
+      <variant id="5374"/>
     </situation>
     <situation id="15">
       <variant id="1159"/>
+      <variant id="5371"/>
     </situation>
     <situation id="17">
       <variant id="3284"/>
+      <variant id="5370"/>
     </situation>
     <situation id="18">
       <variant id="3283"/>
+      <variant id="5367"/>
+      <variant id="5368"/>
     </situation>
     <situation id="19">
       <variant id="3282"/>
     </situation>
     <situation id="20">
       <variant id="3281"/>
+      <variant id="5364"/>
     </situation>
     <situation id="21">
       <variant id="3280"/>
+      <variant id="5362"/>
     </situation>
     <situation id="22">
       <variant id="3279"/>
     </situation>
     <situation id="23">
       <variant id="3278"/>
+      <variant id="5358"/>
     </situation>
     <situation id="24">
       <variant id="3277"/>
+      <variant id="5355"/>
     </situation>
     <situation id="25">
       <variant id="3276"/>
+      <variant id="5353"/>
     </situation>
     <situation id="26">
       <variant id="3275"/>
+      <variant id="5352"/>
     </situation>
     <situation id="27">
       <variant id="3274"/>
+      <variant id="5349"/>
+      <variant id="5350"/>
     </situation>
     <situation id="28">
       <variant id="1102"/>
@@ -851,6 +1253,7 @@
     </situation>
     <situation id="34">
       <variant id="872"/>
+      <variant id="5253"/>
     </situation>
     <situation id="35">
       <variant id="863"/>
@@ -1082,33 +1485,57 @@
   <character id="18" index="1">
     <topic id="field_mission_offer">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
     <topic id="field_mission_offer_single">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
   </character>
   <character id="19" index="2">
     <topic id="field_mission_offer">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
     <topic id="field_mission_offer_single">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
   </character>
   <character id="20" index="3">
     <topic id="field_mission_offer">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
     <topic id="field_mission_offer_single">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
   </character>
   <character id="21" index="4">
     <topic id="field_mission_offer">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
     <topic id="field_mission_offer_single">
       <variant id="1"/>
+      <variant id="2"/>
+      <variant id="3"/>
+      <variant id="4"/>
     </topic>
   </character>
 </dynamicConversationsData>

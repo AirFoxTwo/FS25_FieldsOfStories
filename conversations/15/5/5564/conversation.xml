@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good day, Joe. Sorry, I was just lost in thought." text_de="Guten Tag, Joe. Entschuldige, ich war gerade in Gedanken."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is there something specific occupying your mind?" text_de="Gibt es etwas Bestimmtes, das Sie beschäftigt?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Well, I had a restless night. An offer from a local feed mill won't leave my mind." text_de="Nun, ich hatte eine unruhige Nacht. Ein Angebot einer regionalen Futtermühle geht mir nicht aus dem Kopf."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What kind of offer is it?" text_de="Um was für ein Angebot handelt es sich denn?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="The mill wants to take additional oats starting from the next harvest. I'm currently checking if it could be worth it for one of my contact farms." text_de="Die Mühle will ab der nächsten Ernte zusätzlich Hafer abnehmen. Ich prüfe gerade, ob sich das für einen meiner Kontaktbetriebe lohnen könnte."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Do you already have a farm in mind that has available land?" text_de="Haben Sie schon einen Betrieb im Auge, der freie Flächen hätte?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'm thinking of two or three farms that might be able to provide land for a test crop with an early maturing oat variety. But I need to check the numbers carefully." text_de="Ich denke an zwei oder drei Höfe, die eventuell Flächen für einen Testanbau mit einer früh reifenden Hafersorte bereitstellen könnten. Aber ich muss die Zahlen genau prüfen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="What is the current price premium for oats compared to wheat?" text_de="Wie hoch ist denn aktuell der Preisaufschlag für Hafer im Vergleich zu Weizen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Roughly, the premium is about eight to ten percent, but I need to calculate it individually for each farm. Sorry, I should get back to work." text_de="Überschlägig liegt der Aufschlag bei etwa acht bis zehn Prozent, aber das muss ich für jeden Betrieb einzeln durchrechnen. Entschuldige, ich sollte mich an die Arbeit machen."/>
+</conversation>

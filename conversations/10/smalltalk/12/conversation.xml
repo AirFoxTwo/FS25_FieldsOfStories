@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the one thing you wish people would do before they sign?" text_de="Was wünschst du dir von den Leuten, bevor sie unterschreiben?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Read it. All of it, including the part at the bottom in small print." text_de="Lesen. Alles, auch den Teil unten in kleiner Schrift."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Nobody does that." text_de="Das macht keiner."/>
+  <entry id="4" previousId="2" speaker="player" text_en="But you always check it anyway." text_de="Du prüfst es trotzdem immer."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Nobody does, and that's why I still have a job. I check every page twice." text_de="Keiner macht das, und deshalb habe ich noch Arbeit. Ich prüfe jede Seite zweimal." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't sign anything I haven't seen. That's not distrust, that's procedure." text_de="Unterschreib nichts, was ich nicht gesehen habe. Das ist kein Misstrauen, das ist Verfahren." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring everything to you first." text_de="Dann bringe ich dir alles zuerst."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Bring it complete and we'll both be done faster." text_de="Gut. Bring es vollständig, dann sind wir beide schneller fertig." relationship="plus"/>
+</conversation>

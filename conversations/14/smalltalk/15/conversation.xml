@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In June the village is hardly recognisable." text_de="Im Juni ist das Dorf kaum wiederzuerkennen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The village festival. Three weeks of preparation and a speech I rewrite five times." text_de="Das Dorffest. Drei Wochen Vorbereitung und eine Rede, die ich fünfmal umschreibe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Five times? Nobody listens anyway." text_de="Fünfmal? Es hört doch eh keiner zu."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And who puts it all up?" text_de="Und wer baut alles auf?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Precisely because nobody listens, it has to be good. The three who do listen sit in the front row." text_de="Eben weil keiner zuhört, muss sie gut sein. Die drei, die zuhören, sitzen in der ersten Reihe." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Enough people listen. And I'm not rewriting it for you." text_de="Es hören genug zu. Und ich schreibe sie nicht für dich um." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll sit in the front row this time." text_de="Dann komme ich diesmal in die erste Reihe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then nod in the right places. I'll be watching." text_de="Dann nicke an der richtigen Stelle. Ich schaue extra hin." relationship="plus"/>
+</conversation>

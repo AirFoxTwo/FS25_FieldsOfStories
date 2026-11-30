@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Rain again. This will cost us days." text_de="Wieder Regen. Das kostet uns Tage."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It will. And I'll have to reshuffle everything." text_de="Das wird es. Und ich muss alles neu umplanen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Better a delay than a ruined field." text_de="Lieber eine Verzögerung als ein ruiniertes Feld."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Clients won't like hearing it either way." text_de="Die Kunden hören es so oder so nicht gern."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They know the weather. We do what we can, when we can." text_de="Sie kennen das Wetter. Wir tun, was wir können, wann wir können." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I really don't have time for this conversation now." text_de="Für dieses Gespräch habe ich jetzt wirklich keine Zeit." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Understood. Call me when the fields dry out." text_de="Verstanden. Ruf mich an, wenn die Felder abgetrocknet sind."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You'll be the first to know." text_de="Du erfährst es als Erster." relationship="plus"/>
+</conversation>

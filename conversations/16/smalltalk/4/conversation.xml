@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What costs you the most time in the shop?" text_de="Was kostet dich im Laden am meisten Zeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The customer who just wants a look. He stays three hours and buys a can of oil at the end." text_de="Der Kunde, der nur mal schauen will. Der bleibt drei Stunden und kauft am Ende einen Kanister Öl."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you let him look." text_de="Und du lässt ihn schauen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like wasted time." text_de="Das klingt nach verlorener Zeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Always. He comes back when it's serious. And then he doesn't buy the can." text_de="Immer. Er kommt wieder, wenn es ernst wird. Und dann kauft er nicht den Kanister." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's only wasted if he doesn't come back. And you never know that in advance." text_de="Verloren ist sie nur, wenn er nicht wiederkommt. Und das weiß man vorher nie." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll look for three hours too." text_de="Dann schaue ich auch mal drei Stunden."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="With you that's free. At least you bring questions." text_de="Bei dir kostet das nichts. Du bringst wenigstens Fragen mit." relationship="plus"/>
+</conversation>

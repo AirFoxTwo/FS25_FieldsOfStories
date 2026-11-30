@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you hear much of what goes on in the village?" text_de="Bekommst du viel mit, was im Dorf passiert?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="More than people think. Nobody watches a quiet man." text_de="Mehr, als die Leute denken. Nach einem stillen Mann schaut keiner."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you keep it to yourself." text_de="Und du behältst es für dich."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like eavesdropping." text_de="Das klingt nach Lauschen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I keep it to myself. That's why people still talk in front of me." text_de="Ich behalte es für mich. Deshalb reden die Leute vor mir weiter." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't listen at doors. I just don't interrupt." text_de="Ich höre nicht an Türen. Ich unterbreche nur nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll watch what I say." text_de="Dann passe ich auf, was ich sage."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Watch it, or be honest. Honest is easier to keep track of." text_de="Pass auf oder sei ehrlich. Ehrlich ist leichter zu merken." relationship="plus"/>
+</conversation>

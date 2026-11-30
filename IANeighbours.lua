@@ -9,10 +9,20 @@
 IANeighbours = {}
 IANeighbours.dir = g_currentModDirectory
 IANeighbours.modName = g_currentModName
+--- Master debug switch. R17: defaults to false — the per-frame debug logging (and the structured
+--- test-log bridge inside IAprintDebug) was flooding the log and triggering emergency GCs during
+--- normal play. Flip it at runtime with the `iaToggleDebug` console command.
 IANeighbours.debug = false
+--- Enables equipment-presence and reconcile diagnostics independently of the master debug switch.
+IANeighbours.debugPresence = false
+--- Debug toggle, off by default: when true, AI workers (vehicles/attachments) are forced onto the
+--- farm ID in IANeighbours.DebugAiFarmId. When false, each vehicle keeps its own farmId.
+IANeighbours.debugAIWorkers = false
 --- When true, the frame/function profiling (inline IANeighbours:update timer + wrapped "main" functions)
 --- is active. When false, none of it is installed: no getTimeSec calls, no function wrapping, no logging.
 IANeighbours.debugPerformance = false
+IANeighbours._missionFramePerformanceHook = nil
+IANeighbours._missionFramePerformanceCapture = nil
 IANeighbours.inboundXML = nil
 IANeighbours.neighbours = {}
 IANeighbours.places = {}
@@ -20,6 +30,17 @@ IANeighbours.situationConfigs = {}
 IANeighbours.autoDrive = nil
 IANeighbours.activeDialog = nil
 IANeighbours.activeDialogText = ""
+--- R21 (user request 2026-10-27): the world-object keybind — InputAction.IAWorldObjectAction on
+--- Shift+B, which dismantles/installs the static map object referenced by a dismantle_world_object /
+--- install_world_object quest step — is deactivated. While this is false the action event is never
+--- registered, so no key fires it (also not a binding the player saved earlier), no HUD prompt is
+--- shown and the Controls menu lists no binding (modDesc.xml carries no <actionBinding> either).
+--- The handler below and IAWorldObjectTransport stay in place: flipping this to true (and restoring
+--- the modDesc <actionBinding>) re-enables the feature without further changes.
+IANeighbours.ENABLE_WORLD_OBJECT_KEYBIND = false
+--- Action-event id of the world-object keybind; nil while the keybind is deactivated (or before the
+--- player action events are set up). See IANeighbours.ENABLE_WORLD_OBJECT_KEYBIND.
+IANeighbours.worldObjectKeybind = nil
 --- Combined on-foot SHIFT+R action event (InputAction.IAStartConversation). The displayed HUD label is
 --- refreshed between "Start Conversation" and "Use Phone"; the Controls/keybind menu label stays combined.
 IANeighbours.conversationKeybind = nil
@@ -52,7 +73,7 @@ IANeighbours.pendingMapPlacesBootstrap = false  -- No map config: wait for user 
 IANeighbours.mapPlacesBootstrapDialogShown = false  -- true after showDialog queued successfully (retry if show failed)
 IANeighbours.firstLoadTutorialDialogShown = false -- true after showDialog queued successfully
 -- Voice pack: expected version in modSettings/.../conversations/voice_pack_version.xml (see loadData check in IAXMLHelper)
-IANeighbours.requiredVoicePackVersion = "1.2.0"
+IANeighbours.requiredVoicePackVersion = "1.3.0"
 IANeighbours.pendingVoicePackWarning = false
 IANeighbours.voicePackWarningNotificationShown = false
 --- True after voice_pack_version.xml matches requiredVoicePackVersion; false until check runs or on mismatch/missing. IAConversation skips audio when false.
@@ -74,7 +95,7 @@ IANeighbours.debugGrassFoliageFill = false
 IANeighbours.frameTimeLogThresholdMs = 2
 -- Map-init debug: wireframe sphere radius (visual only; overlapSphere for blocking still uses PLACE_COLLISION_CHECK_RADIUS).
 IANeighbours.collisionProbeSpheres = {}
-IANeighbours.DebugAiFarmId = nil
+IANeighbours.DebugAiFarmId = 1
 -- On-foot situation: public_place parking slots reserved this frame (see isPlaceBlocked forPublicPlaceParkingSelection + reserveRoadsideParkingSliot) to avoid multiple NPCs at same map place
 IANeighbours.roadsideParkingReservedKeys = {}
 
@@ -93,12 +114,25 @@ IANeighbours.removeModRequested = false
 IANeighbours.xmlHelper = nil
 IANeighbours.placesLoader = nil
 IANeighbours.gameLoopHelper = nil
+IANeighbours.questRuntimes = IANeighbours.questRuntimes or {}
+IANeighbours.questSavegame = nil
 --- Set when an incoming phone ring is scheduled (cleared on Answer/Decline or dialog close).
 IANeighbours.pendingIncomingPhoneNeighbourId = nil
 --- While IAPhoneDialogGUI is open (incoming UI or idle phone opened by keybind).
 IANeighbours.incomingPhoneRingDialogOpen = false
+--- While the phone shell (IAPhoneDialogGUI) is on screen, whatever the reason: incoming ring UI,
+--- dialling outgoing call or the idle phone the player opened with the phone keybind (R17).
+--- This is a HUD state and must NOT be treated as "player is in a conversation" — see
+--- refreshActiveConversationState() / isPhoneShellOpen().
+--- R19: the flag is only a cache. The authoritative predicate is `isPhoneDialogInGuiStack()`
+--- (engine dialog list); `isPhoneShellOpen()` self-heals this flag from it.
+IANeighbours.phoneShellOpen = false
 --- True after gui/IAPhoneTexture.xml was registered with g_overlayManager (imageSliceId iaPhone.*).
 IANeighbours._phoneGuiTextureRegistered = false
+--- True after the R19 phone art (gui/IAPhoneTextureV2.xml as "iaPhoneV2" + gui/IAPhoneIcons.xml as
+--- "iaPhoneIcons") was registered. False keeps the phone shell on the legacy iphone.dds look
+--- (IAPhoneDialogGUI.USE_V2_ART is then ignored).
+IANeighbours._phoneGuiArtV2Registered = false
 --- { neighbourId, neighbourName?, conversation } while an incoming call is pending or the phone UI is open; built before the ring sound / Answer flow.
 IANeighbours._incomingPhonePayload = nil
 --- Standalone phone IAConversation (no IASituation); updated in IANeighbours:update after Answer.
@@ -108,8 +142,44 @@ IANeighbours._incomingCallRingSample = nil
 IANeighbours._pendingIncomingPhoneStartedWallClockSec = nil
 --- Real-time cap for an unanswered pending offer; after this, payload clears (ring stopped by `clearPendingIncomingPhoneOffer`).
 IANeighbours.PENDING_INCOMING_PHONE_MAX_SEC = 20
---- `playSample` loop count for `sound/incoming_call.ogg`. **0** = repeat the clip until `stopIncomingCallRingSound()` (ring runs for the full `PENDING_INCOMING_PHONE_MAX_SEC` window). Set to **1** for a single play-through only. Per-loop duration = length of the `.ogg` in your DAW.
+--- `playSample` loop count for `sound/incoming_call.ogg`.
+--- **0** repeats until `stopIncomingCallRingSound()`; **1** plays once.
+--- Per-loop duration is the `.ogg` length in your DAW.
 IANeighbours.INCOMING_CALL_RING_SAMPLE_LOOPS = 2
+--- OUTGOING (player-initiated) call used for the post-quest completion conversation.
+--- This is the phone WAITING tone (dialling / line is ringing), NOT the incoming ring.
+--- WAITING tone: sound/outgoing_call.ogg (Ogg Vorbis). It is looped (playSample loops = 0) until the
+--- character answers or the call is cancelled. The engine only decodes Ogg Vorbis samples, so the tone
+--- must ship as .ogg - an .mp3 keeps the line silent. OUTGOING_CALL_WAITING_FALLBACK_SOUND (an already
+--- shipped loopable phone ambience) is used when the file is missing, so nothing errors and the call
+--- still connects even before a tone is supplied.
+IANeighbours.OUTGOING_CALL_WAITING_SOUND = "sound/outgoing_call.ogg"
+--- Last-resort waiting tone used when the waiting tone file is missing (shipped with the mod).
+IANeighbours.OUTGOING_CALL_WAITING_FALLBACK_SOUND = "sound/phone_background_1.ogg"
+--- playSample volume (0..1) for the outgoing waiting tone.
+IANeighbours.OUTGOING_CALL_WAITING_VOLUME = 0.6
+--- Real seconds (_wallClockSec, independent of game time) the waiting tone plays before the
+--- character answers the outgoing call (same 2 s feeling as the old completion ring delay).
+IANeighbours.OUTGOING_CALL_CONNECT_DELAY_SEC = 2
+--- Real seconds the "No answer" state stays on screen when the called character is asleep
+--- (`IANeighbour:isAsleep`). During this time the outgoing layout runs, then the shell returns to
+--- the contact list: no call, no conversation, no missed-call marker (the player dialled).
+IANeighbours.OUTGOING_CALL_NO_ANSWER_SEC = 2.5
+--- Why a player-initiated dial ended without a conversation. Only "sleep" today; kept as a field so
+--- the log line (`phone/no_answer reason=...`) stays meaningful if another reason is added.
+IANeighbours.OUTGOING_CALL_NO_ANSWER_SLEEP = "sleep"
+--- Passed to cancelOutgoingQuestCompletionCall and IATestRunner.onOutgoingCallEnd.
+IANeighbours.OutgoingCallEndReason = {
+	ANSWERED = "answered",
+	CONVERSATION_ENDED = "conversation_ended",
+	PHONE_DIALOG_CLOSED = "phone_dialog_closed",
+	CANCELLED_BY_PLAYER = "cancelled_by_player",
+	IN_GAME_MENU = "in_game_menu",
+	INCOMING_CALL = "incoming_call",
+	MOD_REMOVED = "mod_removed",
+	STATE_RESET = "state_reset",
+	NO_ANSWER = "no_answer",
+}
 --- Passed to `clearPendingIncomingPhoneOffer` (missed = not answered; others = explicit player / UI actions).
 IANeighbours.IncomingCallEndReason = {
 	MISSED_RING_FINISHED = "missed_ring_finished",
@@ -118,12 +188,24 @@ IANeighbours.IncomingCallEndReason = {
 	DECLINED = "declined",
 	PHONE_DIALOG_CLOSED = "phone_dialog_closed",
 }
+--- R19: who started the call. `in` = the character rang (NPC is the caller -> `hello_in/` greeting),
+--- `out` = the player dialled from the contact list (-> `hello/` greeting). Defaults to `in`.
+IANeighbours.CALL_DIRECTION_IN = "in"
+IANeighbours.CALL_DIRECTION_OUT = "out"
 --- Refreshed by refreshActiveConversationState(): nil | "phone_ring" | "phone" | "personal"
 IANeighbours._activeConversationKind = nil
 --- When _activeConversationKind is "personal", "phone" or "phone_ring", which neighbour the player is engaged with.
 IANeighbours._activeConversationNeighbourId = nil
 --- Set in answerIncomingPhoneFromPayload, cleared in onStandalonePhoneConversationClosed.
 IANeighbours.activeStandalonePhoneNeighbourId = nil
+--- { neighbourId, neighbourName, conversation, startedWallClockSec, waitingSoundAttempts } while an
+--- OUTGOING (player-initiated) call is dialling; nil otherwise. Never overlaps `_incomingPhonePayload`.
+IANeighbours._outgoingCallPayload = nil
+--- Waiting-tone sample handle for the outgoing call (deleted on answer / cancel / reset).
+IANeighbours._outgoingCallWaitingSample = nil
+--- Conversation started by the outgoing call once answered; cleared when that call ends so
+--- `onOutgoingCallEnd` fires exactly once for the answered conversation.
+IANeighbours._outgoingCallAnsweredConversation = nil
 --- Monotonic seconds from `dt` in update() (`dt` is milliseconds per frame here, same as gameMs / IAConversation; not game time).
 IANeighbours._wallClockSec = 0
 --- Minimum real seconds between inbound phone rings (any character).
@@ -135,6 +217,9 @@ IANeighbours._globalInboundPhoneCooldownUntilWallClockSec = IANeighbours.GLOBAL_
 IANeighbours._homebaseSetupWarningCooldownSec = 60
 --- Real-time accumulator (seconds) driving the homebase setup warning (reset on each fire).
 IANeighbours._homebaseSetupWarningAccumSec = 0
+--- AutoDrive startup status is announced once per loaded mission; empty graphs get time to initialize.
+IANeighbours._autoDriveStartupNotificationShown = false
+IANeighbours._autoDriveStartupGraphWaitSec = 0
 
 IANeighbours.mapInitJob = nil
 IANeighbours.mapInitDialogKeybind = nil
@@ -167,7 +252,9 @@ IANeighbours.PLACE_DEBUG_BOX_LENGTH_LARGE_AREA = 22.5  -- box length when sizeTy
 IANeighbours.PLACE_DEBUG_SIDE_LARGE_AREA = 4.5    -- box half-width when sizeType == "large_area" (3x PLACE_DEBUG_SIDE_M)
 IANeighbours.PLACE_DEBUG_BOX_LENGTH_SILO = 4     -- box length when sizeType == "silo" (farmer silo building)
 IANeighbours.PLACE_DEBUG_SIDE_SILO = 2.0          -- box half-width when sizeType == "silo"
---- For vehicle+attachment places: two extra collision probes along local −Z (rear of debug box), at this fraction of the back segment length (center→rear edge). Matches IAHelper_computePlaceDebugBoxCorners back = boxLength − PLACE_DEBUG_FRONT_M.
+--- For vehicle+attachment places, add two collision probes along local −Z
+--- (rear of debug box) at this fraction of the back segment (center→rear edge).
+--- Matches IAHelper_computePlaceDebugBoxCorners: back = boxLength − PLACE_DEBUG_FRONT_M.
 IANeighbours.PLACE_ATTACH_BACK_PROBE_FRACTIONS = { 1 / 4, 2 / 4, 3 / 4 }
 IANeighbours.mapInitPlaceDebugParents = {}  -- legacy: { parentNode } per place (corner boxes now drawn as lines, not scene nodes)
 IANeighbours.mapInitPlaceDebugBoxes = {}    -- { corners = {{x,y,z} x4}, centerX, centerY, centerZ } drawn per-frame as connected lines (borrow-return box style)
@@ -192,71 +279,130 @@ IANeighbours.PLACE_COLLISION_DEBUG_SPHERE_RADIUS_CHARACTER_ONLY_M = 0.4
 --- Wider sphere (m) for on-foot public_place parking selection only (isPlaceBlocked with forPublicPlaceParkingSelection); detects parked vehicles better than PLACE_COLLISION_CHECK_RADIUS.
 IANeighbours.ROADSIDE_PARKING_OCCUPANCY_RADIUS_M = 3.5
 
---- Collision filter groups (from i3d collisionFilterGroup via getCollisionFilterGroup) to exclude from place blocking after overlap - e.g. sidewalks (0x601c). Add water plane's group here once you log it on a hit node (same idea as sidewalks, not name-based).
+--- Collision filter groups (from i3d collisionFilterGroup via
+--- getCollisionFilterGroup) to exclude after overlap, e.g. sidewalks (0x601c).
+--- Add a water plane's group after logging it on a hit node; do not use names.
 IANeighbours.PLACE_BLOCKING_EXCLUDE_COLLISION_FILTER_GROUPS = { 0x601c, 0x80000000 }
 
---- Optional overlapSphere collisionMask (FS25 GDN: integer, default all bits). When set, only layers matching this mask are queried - use if you know the bitmask that omits water/static decorative layers (discover via map / GDN); leave nil for full query + post-filters above.
+--- Optional overlapSphere collisionMask (FS25 GDN: integer, defaults to all bits).
+--- Set only when a bitmask is known to omit water/static decorative layers;
+--- otherwise leave nil for the full query and post-filters above.
 IANeighbours.PLACE_OVERLAP_SPHERE_COLLISION_MASK = nil
 
---- Node names (case insensitive) excluded from place blocking: exact "collision", "tipCollision"; or name containing listed substrings (e.g. "trigger", "boundary", "mapboundaries", "waterplane"). IAHelper also checks getNodeIdFullName and parent chain so hits under mapBoundaries still match.
+--- Case-insensitive node names excluded from place blocking: exact
+--- "collision"/"tipCollision", or names containing "trigger", "boundary",
+--- "mapboundaries", or "waterplane". IAHelper also checks full names/parents.
 IANeighbours.PLACE_BLOCKING_EXCLUDE_NODE_NAMES = { "collision", "tipcollision", "trigger", "boundary", "mapboundaries", "waterplane" }
 
-source(IANeighbours.dir .. "IAHelper.lua")
-source(IANeighbours.dir .. "IAHumanCharacter.lua")
-source(IANeighbours.dir .. "gui/IAConversationDialog.lua")
-source(IANeighbours.dir .. "gui/IAMapInitDialogGUI.lua")
-source(IANeighbours.dir .. "gui/IAMapPlacesGenDialogGUI.lua")
-source(IANeighbours.dir .. "gui/IAMapFirstLoadTutorialDialogGUI.lua")
-source(IANeighbours.dir .. "gui/IAPhoneDialogGUI.lua")
-source(IANeighbours.dir .. "gui/ConstructionFoSGUI.lua")
-source(IANeighbours.dir .. "gui/IABulkRemoveConfirmGUI.lua")
-source(IANeighbours.dir .. "IAConversation.lua")
-source(IANeighbours.dir .. "IANeighbourDynamicConversationData.lua")
-source(IANeighbours.dir .. "XMLHelper.lua")
-source(IANeighbours.dir .. "IANeighbour.lua")
-source(IANeighbours.dir .. "IANeighbourVehicle.lua")
-source(IANeighbours.dir .. "IANeighbourPlaceable.lua")
-source(IANeighbours.dir .. "IAEquipmentPresence.lua")
-source(IANeighbours.dir .. "IAAIJob.lua")
-source(IANeighbours.dir .. "IAFieldwork.lua")
-source(IANeighbours.dir .. "IAFieldOutcomeMissionProbeEvaluator.lua")
-source(IANeighbours.dir .. "IASituation.lua")
-source(IANeighbours.dir .. "IASituationConfig.lua")
-source(IANeighbours.dir .. "IAMapPlace.lua")
-source(IANeighbours.dir .. "IAPlacesLoader.lua")
-source(IANeighbours.dir .. "IAMapInitJob.lua")
-source(IANeighbours.dir .. "IAHomebaseParking.lua")
-source(IANeighbours.dir .. "IAGameLoopHelper.lua")
-source(IANeighbours.dir .. "IAFieldOutcomeMission.lua")
-source(IANeighbours.dir .. "IATargetMapHotspot.lua")
-source(IANeighbours.dir .. "IAHud.lua")
-local ok_placeable, err_placeable = pcall(function()
-	source(IANeighbours.dir .. "IAPlaceableHelper.lua")
+source(IANeighbours.dir .. "lib/core/IAHelper.lua")
+source(IANeighbours.dir .. "lib/core/IAHumanCharacter.lua")
+source(IANeighbours.dir .. "lib/gui/IAConversationDialog.lua")
+source(IANeighbours.dir .. "lib/gui/IAMapInitDialogGUI.lua")
+source(IANeighbours.dir .. "lib/gui/IAMapPlacesGenDialogGUI.lua")
+source(IANeighbours.dir .. "lib/gui/IAMapFirstLoadTutorialDialogGUI.lua")
+source(IANeighbours.dir .. "lib/gui/IAPhoneDialogGUI.lua")
+source(IANeighbours.dir .. "lib/gui/ConstructionFoSGUI.lua")
+source(IANeighbours.dir .. "lib/gui/IABulkRemoveConfirmGUI.lua")
+source(IANeighbours.dir .. "lib/world/IAFarmlandTrade.lua")
+source(IANeighbours.dir .. "lib/conversation/IAConversationAssets.lua")
+source(IANeighbours.dir .. "lib/conversation/IAConversation.lua")
+source(IANeighbours.dir .. "lib/neighbour/IANeighbourDynamicConversationData.lua")
+source(IANeighbours.dir .. "lib/core/XMLHelper.lua")
+source(IANeighbours.dir .. "lib/neighbour/IANeighbour.lua")
+source(IANeighbours.dir .. "lib/neighbour/IANeighbourVehicle.lua")
+source(IANeighbours.dir .. "lib/neighbour/IANeighbourPlaceable.lua")
+source(IANeighbours.dir .. "lib/neighbour/IAEquipmentPresence.lua")
+source(IANeighbours.dir .. "lib/neighbour/IAAIJob.lua")
+source(IANeighbours.dir .. "lib/world/IAFieldwork.lua")
+source(IANeighbours.dir .. "lib/mission/IAFieldOutcomeMissionProbeEvaluator.lua")
+source(IANeighbours.dir .. "lib/situation/IASituation.lua")
+source(IANeighbours.dir .. "lib/situation/IASituationConfig.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestDefinition.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestRuntime.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestStateMachine.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestConditionEvaluator.lua")
+-- World/places forest scan (50 m cell grid, tree density, border + slope filters, spot search).
+-- Sourced BEFORE the quest position resolver, whose `forest` selector delegates to it.
+source(IANeighbours.dir .. "lib/world/IAForestPlaces.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestPositionResolver.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestFieldSurvey.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestVehicleProvisioning.lua")
+-- R18: unified borrow return (collect pose = real unit pose, original-slot parking, trailer
+-- emptying). Sourced before the step handlers/manager that call it.
+source(IANeighbours.dir .. "lib/quest/IAQuestBorrowReturn.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestItemProvisioning.lua")
+source(IANeighbours.dir .. "lib/quest/IAWorldObjectTransport.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestFieldwork.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestMeeting.lua")
+-- R24 (Kyle workout): follow path + facing next waypoint, no animation. Sourced before the step
+-- handlers that tick it. Merge with feature/charakter_animation later.
+source(IANeighbours.dir .. "lib/quest/IAQuestFollow.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestStepHandlers.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestStepExecution.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestSavegame.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestMission.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestManager.lua")
+source(IANeighbours.dir .. "lib/ui/IAQuestUI.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestRewards.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestLint.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestVehicleCondition.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestSnowHelper.lua")
+source(IANeighbours.dir .. "lib/quest/IAQuestOfferTrigger.lua")
+source(IANeighbours.dir .. "lib/world/IAMapPlace.lua")
+source(IANeighbours.dir .. "lib/world/IAPlacesLoader.lua")
+source(IANeighbours.dir .. "lib/world/IAMapInitJob.lua")
+source(IANeighbours.dir .. "lib/neighbour/IAHomebaseParking.lua")
+source(IANeighbours.dir .. "lib/situation/IAGameLoopHelper.lua")
+source(IANeighbours.dir .. "lib/mission/IAFieldOutcomeMission.lua")
+source(IANeighbours.dir .. "lib/world/IATargetMapHotspot.lua")
+source(IANeighbours.dir .. "lib/ui/IAQuestItemIcon.lua")
+source(IANeighbours.dir .. "lib/ui/IAQuestWorldMarker.lua")
+-- R17: reusable time-skip cinematic (camera above the player + ~360x time + rotating overlay).
+-- Sourced before IAHud because IAHud:draw renders its overlay.
+source(IANeighbours.dir .. "lib/situation/IATimeSkipCinematic.lua")
+source(IANeighbours.dir .. "lib/ui/IAHud.lua")
+IAsafeCall("IANeighbours.sourcePlaceableHelper", function()
+source(IANeighbours.dir .. "lib/world/IAPlaceableHelper.lua")
 end)
-if not ok_placeable then
-	print("[IANeighbours] ERROR sourcing IAPlaceableHelper.lua: " .. tostring(err_placeable))
-end
 
-local ok_detector, err_detector = pcall(function()
-	source(IANeighbours.dir .. "IAPlaceablePlacementDetector.lua")
+IAsafeCall("IANeighbours.sourcePlaceablePlacementDetector", function()
+source(IANeighbours.dir .. "lib/world/IAPlaceablePlacementDetector.lua")
 end)
-if not ok_detector then
-	print("[IANeighbours] ERROR sourcing IAPlaceablePlacementDetector.lua: " .. tostring(err_detector))
-end
 
-local ok_delivery_helper, err_delivery_helper = pcall(function()
-	source(IANeighbours.dir .. "IAFieldOutcomeDeliveryHelper.lua")
+IAsafeCall("IANeighbours.sourceFieldOutcomeDeliveryHelper", function()
+source(IANeighbours.dir .. "lib/mission/IAFieldOutcomeDeliveryHelper.lua")
 end)
-if not ok_delivery_helper then
-	print("[IANeighbours] ERROR sourcing IAFieldOutcomeDeliveryHelper.lua: " .. tostring(err_delivery_helper))
-end
-source(IANeighbours.dir .. "IAMissionBorrow.lua")
-source(IANeighbours.dir .. "IAForceCompleteContract.lua")
-source(IANeighbours.dir .. "IASettings.lua")
-if IANeighbours.debug then
-	source(IANeighbours.dir .. "lib/testFramework/IATestRunner.lua")
-	source(IANeighbours.dir .. "lib/testFramework/IATestScenarios.lua")
-	source(IANeighbours.dir .. "lib/testFramework/IATestRegistry.lua")
+source(IANeighbours.dir .. "lib/mission/IAMissionBorrow.lua")
+source(IANeighbours.dir .. "lib/mission/IAForceCompleteContract.lua")
+source(IANeighbours.dir .. "lib/core/IASettings.lua")
+source(IANeighbours.dir .. "lib/debug/IADebugDraw.lua")
+source(IANeighbours.dir .. "lib/debug/IAConsoleCommands.lua")
+source(IANeighbours.dir .. "lib/core/IAInput.lua")
+source(IANeighbours.dir .. "lib/ui/IADialogLoader.lua")
+source(IANeighbours.dir .. "lib/world/IAFarmlandTools.lua")
+source(IANeighbours.dir .. "lib/neighbour/IANeighbourRoster.lua")
+source(IANeighbours.dir .. "lib/neighbour/IAPhoneCallLifecycle.lua")
+source(IANeighbours.dir .. "lib/world/IAPlaceBlocking.lua")
+source(IANeighbours.dir .. "lib/world/IAPlaceTools.lua")
+source(IANeighbours.dir .. "IAAutoDriveHelper.lua")
+source(IANeighbours.dir .. "IADriveSituation.lua")
+-- R17: the AI test harness must load independently of the debug log flag, which now defaults to
+-- false in production. The harness arms itself by writing lib/testFramework/iaTestActive.xml into
+-- the mod folder (excluded from release builds), so that file is the real switch:
+-- load the framework when the debug log is on (dev) OR when an active-test file is present.
+local iaTestActivePath = IANeighbours.dir .. "lib/testFramework/iaTestActive.xml"
+local iaHasActiveTestFile = fileExists ~= nil and fileExists(iaTestActivePath) == true
+-- Release zips do not ship lib/testFramework (helper/Build-ModZip.ps1), so only source it when present.
+local iaHasTestFramework = fileExists ~= nil and fileExists(IANeighbours.dir .. "lib/testFramework/IATestRunner.lua") == true
+if iaHasTestFramework and (IANeighbours.debug or iaHasActiveTestFile) then
+	local okTestRunner = IAsafeCall("IANeighbours.sourceTestFramework", function()
+source(IANeighbours.dir .. "lib/testFramework/IATestRunner.lua")
+source(IANeighbours.dir .. "lib/testFramework/IATestScenarios.lua")
+source(IANeighbours.dir .. "lib/testFramework/IATestRegistry.lua")
+	end)
+	if not okTestRunner then
+		IAprintConsole("IANeighbours:load", "Test framework failed to load; see IA-Log for details")
+	end
 end
 
 -- Vehicle borrow-access spec: register at mod load (before loadMap / validateTypes), not via source().
@@ -266,7 +412,7 @@ if g_specializationManager ~= nil then
 		g_specializationManager:addSpecialization(
 			"borrowAccess",
 			"IABorrowAccess",
-			IANeighbours.dir .. "IABorrowAccess.lua",
+			IANeighbours.dir .. "lib/quest/IABorrowAccess.lua",
 			nil
 		)
 	end
@@ -280,13 +426,42 @@ function IANeighbours:loadMap()
 		return
 	end
 
+	-- Reset outgoing-call runtime state on (re)load so a stale dialling call never survives a savegame load.
+	IANeighbours._outgoingCallPayload = nil
+	IANeighbours._outgoingCallAnsweredConversation = nil
+	IANeighbours.stopOutgoingCallWaitingSound(IANeighbours.OutgoingCallEndReason.STATE_RESET)
+	IANeighbours._autoDriveStartupNotificationShown = false
+	IANeighbours._autoDriveStartupGraphWaitSec = 0
+	-- R17: the phone shell is transient UI — never let an open-phone flag survive a (re)load.
+	IANeighbours.incomingPhoneRingDialogOpen = false
+	IANeighbours.phoneShellOpen = false
+
+	-- Reset the R17 time-skip cinematic on (re)load: drop a stale camera and restore the time scale
+	-- the player had selected before the skip (a reload must never leave 360x active).
+	if IATimeSkipCinematic ~= nil and type(IATimeSkipCinematic.stop) == "function" then
+		IAsafeCall("IANeighbours.loadMap.stopTimeSkip", IATimeSkipCinematic.stop, "load_map")
+	end
+
 	IANeighbours.didStripVanillaFieldMissionsOnLoad = false
 	IANeighbours.didNormalizeAssignedFieldCropsOnFirstLoad = true -- DISABLED: leave field state unchanged on initial farmland assignment
 
 	local ui = g_currentMission.inGameMenu
 
+	if FSCareerMissionInfo ~= nil and type(FSCareerMissionInfo.saveToXMLFile) == "function" then
+		FSCareerMissionInfo.saveToXMLFile = Utils.appendedFunction(FSCareerMissionInfo.saveToXMLFile, function()
+			if IAQuestSavegame ~= nil and IANeighbours.questSavegame ~= nil then
+				IAsafeCall("IANeighbours.saveQuestState",
+					function() IANeighbours.questSavegame:save(IANeighbours.questRuntimes) end)
+			end
+			if IAQuestManager ~= nil and IANeighbours.questManager ~= nil and type(IANeighbours.questManager.onSave) == "function" then
+				IAsafeCall("IANeighbours.saveQuestManager",
+					function() IANeighbours.questManager:onSave() end)
+			end
+		end)
+	end
+
 	-- if IANeighbours.debug then
-	-- 	print("--- IANeighbours "..g_currentMission.missionInfo.savegameDirectory.."/guiProfiles.xml")
+	-- 	IAprintDebug("IANeighbours:loadMap", "IANeighbours "..g_currentMission.missionInfo.savegameDirectory.."/guiProfiles.xml")
 	-- 	local xmlFile = loadXMLFile("Temp", "dataS/guiProfiles.xml")
 	-- 	saveXMLFileTo(xmlFile, g_currentMission.missionInfo.savegameDirectory.."/guiProfiles.xml")
 	-- 	delete(xmlFile);
@@ -295,6 +470,32 @@ function IANeighbours:loadMap()
 
 	-- Initialize IAXMLHelper
 	IANeighbours.xmlHelper = IAXMLHelper.new(IANeighbours)
+	IANeighbours.questSavegame = IAQuestSavegame.new(IANeighbours)
+	IANeighbours.questRuntimes = IANeighbours.questRuntimes or {}
+	IANeighbours.questUI = IAQuestUI.new(IANeighbours)
+	IANeighbours.questRewards = IAQuestRewards.new(IANeighbours)
+	IANeighbours.questManager = IAQuestManager.new(IANeighbours)
+	IANeighbours.questManager.ui = IANeighbours.questUI
+	IANeighbours.questManager.rewards = IANeighbours.questRewards
+	IANeighbours.questManager:loadDefinitions()
+	IANeighbours.questSavegame:load(IANeighbours.questRuntimes)
+	IANeighbours.questManager:syncFromSavegame()
+	
+	if IANeighbours.update ~= nil then
+		local _previousUpdate = IANeighbours.update
+		function IANeighbours:update(dt)
+			if _previousUpdate ~= nil then
+				_previousUpdate(self, dt)
+			end
+			if self.questManager ~= nil and type(self.questManager.update) == "function" then
+				local timer = self.debugPerformance and IAHelper_frameTimerStart() or nil
+				self.questManager:update(dt, { dt = dt, time = self.gameSeconds or g_currentMission and g_currentMission.time or nil })
+				if timer ~= nil then
+					IAHelper_frameTimerEnd(timer, self.frameTimeLogThresholdMs, "IAQuestManager:update")
+				end
+			end
+		end
+	end
 	
 	-- Initialize IAPlacesLoader (loads all places into IANeighbours.places from XML + init + placeables)
 	IANeighbours.placesLoader = IAPlacesLoader.new(IANeighbours)
@@ -313,6 +514,17 @@ function IANeighbours:loadMap()
 
 	if IAFieldOutcomeMission ~= nil and type(IAFieldOutcomeMission.registerWithMissionManager) == "function" then
 		IAFieldOutcomeMission.registerWithMissionManager()
+	end
+
+	-- Quest contracts: register the field-independent mission type and block accepting them
+	-- from the standard contracts overview (they are accepted via smalltalk / iaStartQuest).
+	if IAQuestMission ~= nil then
+		if type(IAQuestMission.registerWithMissionManager) == "function" then
+			IAQuestMission.registerWithMissionManager()
+		end
+		if type(IAQuestMission.installContractsAcceptGuard) == "function" then
+			IAQuestMission.installContractsAcceptGuard()
+		end
 	end
 
 	if IAForceCompleteContract ~= nil and type(IAForceCompleteContract.install) == "function" then
@@ -340,18 +552,51 @@ function IANeighbours:loadMap()
 	
 	--g_currentMission.aiSystem:consoleCommandAIEnableDebug()
 
+	IANeighbours.registerConsoleCommands()
+	--[=====[
 	if addConsoleCommand ~= nil then
 		addConsoleCommand("iaForceFieldwork", "Fields of Stories: force a neighbour into a fieldwork situation", "consoleCommandIaForceFieldwork", IANeighbours, "[index|id|name]")
-		addConsoleCommand("iaRebuildSchedule", "Fields of Stories: rebuild a neighbour's daily fieldwork schedule (regenerates contract offers)", "consoleCommandIaRebuildSchedule", IANeighbours, "[index|id|name]")
-		addConsoleCommand("iaForceSituation", "Fields of Stories: force a neighbour into a specific situation (if eligible)", "consoleCommandIaForceSituation", IANeighbours, "[index|id|name]; [situationId]")
-		addConsoleCommand("iaTriggerNextCall", "Fields of Stories: trigger the next incoming phone call now (bypasses cooldowns)", "consoleCommandIaTriggerNextCall", IANeighbours, "[neighbour index|id|name]")
+		addConsoleCommand(
+			"iaRebuildSchedule",
+			"Fields of Stories: rebuild a neighbour's daily fieldwork schedule (regenerates contract offers)",
+			"consoleCommandIaRebuildSchedule", IANeighbours, "[index|id|name]")
+		addConsoleCommand(
+			"iaForceSituation",
+			"Fields of Stories: force a neighbour into a specific situation (if eligible)",
+			"consoleCommandIaForceSituation", IANeighbours, "[index|id|name]; [situationId]")
+		addConsoleCommand(
+			"iaTriggerNextCall",
+			"Fields of Stories: trigger the next incoming phone call now (bypasses cooldowns)",
+			"consoleCommandIaTriggerNextCall", IANeighbours, "[neighbour index|id|name]")
 		addConsoleCommand("iaToggleVehiclePresenceDebug", "Fields of Stories: toggle map-wide vehicle/attachment presence debug markers", "consoleCommandIaToggleVehiclePresenceDebug", IANeighbours)
-		addConsoleCommand("iaToggleFieldworkBorderDebug", "Fields of Stories: toggle fieldwork border/alignment debug markers (all active fieldworks)", "consoleCommandIaToggleFieldworkBorderDebug", IANeighbours)
-		addConsoleCommand("iaToggleFieldMissionProbeDebug", "Fields of Stories: toggle field-outcome mission probe debug markers (active phone contracts)", "consoleCommandIaToggleFieldMissionProbeDebug", IANeighbours)
-		addConsoleCommand("iaToggleGrassFoliageDebug", "Fields of Stories: toggle 0.5m-grid grass foliage fill level debug markers (GRASS_MOWING missions)", "consoleCommandIaToggleGrassFoliageDebug", IANeighbours)
+		addConsoleCommand(
+			"iaToggleFieldworkBorderDebug",
+			"Fields of Stories: toggle fieldwork border/alignment debug markers (all active fieldworks)",
+			"consoleCommandIaToggleFieldworkBorderDebug", IANeighbours)
+		addConsoleCommand(
+			"iaToggleFieldMissionProbeDebug",
+			"Fields of Stories: toggle field-outcome mission probe debug markers (active phone contracts)",
+			"consoleCommandIaToggleFieldMissionProbeDebug", IANeighbours)
+		addConsoleCommand(
+			"iaToggleGrassFoliageDebug",
+			"Fields of Stories: toggle 0.5m-grid grass foliage fill level debug markers (GRASS_MOWING missions)",
+			"consoleCommandIaToggleGrassFoliageDebug", IANeighbours)
 		addConsoleCommand("iaShowFieldProbes", "Fields of Stories: show ring+grid probe debug markers for a field by farmland ID", "consoleCommandIaShowFieldProbes", IANeighbours, "[farmlandId]")
-		addConsoleCommand("iaDumpGrowthStates", "Fields of Stories: dump all growth state names via getFruitTypeGrowthStateName (optional fruit name filter)", "consoleCommandIaDumpGrowthStates", IANeighbours, "[fruitName]")
-		addConsoleCommand("iaDumpSeedCalendar", "Fields of Stories: dump current month/period + planting calendar for all fruit types", "consoleCommandIaDumpSeedCalendar", IANeighbours, "[fruitNameFilter]")
+		addConsoleCommand(
+			"iaDumpGrowthStates",
+			"Fields of Stories: dump all growth state names via getFruitTypeGrowthStateName (optional fruit name filter)",
+			"consoleCommandIaDumpGrowthStates", IANeighbours, "[fruitName]")
+		-- TEMP: combine auger pipe fold verification (remove once spawn/parking wiring is confirmed)
+		addConsoleCommand("iaCombinePipeInfo", "Fields of Stories (TEMP): print nearest combine pipe (auger) state fields", "consoleCommandIaCombinePipeInfo", IANeighbours)
+		addConsoleCommand("iaFoldCombinePipe", "Fields of Stories (TEMP): fold the nearest combine's auger pipe in", "consoleCommandIaFoldCombinePipe", IANeighbours)
+		addConsoleCommand("iaUnfoldCombinePipe", "Fields of Stories (TEMP): unfold the nearest combine's auger pipe out", "consoleCommandIaUnfoldCombinePipe", IANeighbours)
+		addConsoleCommand("iaLiftState", "Fields of Stories: print lowered/fold state of nearest implements", "consoleCommandIaLiftState", IANeighbours, "[neighbourIndex]")
+		addConsoleCommand("iaLift", "Fields of Stories: force-lift the nearest implement", "consoleCommandIaLift", IANeighbours, "[neighbourIndex]")
+		addConsoleCommand("iaDumpJoints", "Fields of Stories: dump all fields of attacher joints on neighbour 1's tractor", "consoleCommandIaDumpJoints", IANeighbours)
+		addConsoleCommand(
+			"iaDumpSeedCalendar",
+			"Fields of Stories: dump current month/period + planting calendar for all fruit types",
+			"consoleCommandIaDumpSeedCalendar", IANeighbours, "[fruitNameFilter]")
 		addConsoleCommand("iaSpawnPlaceable", "Fields of Stories: spawn a placeable at the player position (optional: xmlFilename)", "consoleCommandIaSpawnPlaceable", IANeighbours, "[xmlFilename]")
 		addConsoleCommand("iaSiloAccessTest", "Fields of Stories (TEMP): test silo access — dump silo data for current mission's farmer", "consoleCommandIaSiloAccessTest", IANeighbours)
 		addConsoleCommand("iaSiloSetForeign", "Fields of Stories (TEMP): set foreignSilo=true on all farmer silos", "consoleCommandIaSiloSetForeign", IANeighbours)
@@ -359,16 +604,23 @@ function IANeighbours:loadMap()
 		addConsoleCommand("iaSiloSetFarm99", "Fields of Stories (TEMP): restore ownerFarmId=99 on all farmer silos", "consoleCommandIaSiloSetFarm99", IANeighbours)
 		addConsoleCommand("iaSiloStationFarm1", "Fields of Stories (TEMP): set unloadingStation+loadingStation.ownerFarmId=1 on all silos", "consoleCommandIaSiloStationFarm1", IANeighbours)
 		addConsoleCommand("iaSiloStationRestore", "Fields of Stories (TEMP): restore unloadingStation+loadingStation.ownerFarmId on all silos", "consoleCommandIaSiloStationRestore", IANeighbours)
-		addConsoleCommand("iaSiloDumpFuncs", "Fields of Stories (TEMP): dump all functions on unloadingStation, loadingStation, storageSystem to find access gate", "consoleCommandIaSiloDumpFuncs", IANeighbours)
-		addConsoleCommand("iaSiloHookTest", "Fields of Stories (TEMP): test silo access hooks — show status, mark/unmark a silo, verify getIsFillAllowedFromFarm", "consoleCommandIaSiloHookTest", IANeighbours)
+		addConsoleCommand(
+			"iaSiloDumpFuncs",
+			"Fields of Stories (TEMP): dump all functions on unloadingStation, loadingStation, storageSystem to find access gate",
+			"consoleCommandIaSiloDumpFuncs", IANeighbours)
+		addConsoleCommand(
+			"iaSiloHookTest",
+			"Fields of Stories (TEMP): test silo access hooks — show status, mark/unmark a silo, verify getIsFillAllowedFromFarm",
+			"consoleCommandIaSiloHookTest", IANeighbours)
 		addConsoleCommand("iaCyclePlaceSize", "Fields of Stories: cycle placeable tool size (1-5) for construction preview", "consoleCommandIaCyclePlaceSize", IANeighbours)
 		addConsoleCommand("iaHarvestTrack", "Fields of Stories (TEMP): show harvest tracking state for all active FoS missions", "consoleCommandIaHarvestTrack", IANeighbours)
 		-- Performance debugging console commands
 		addConsoleCommand("iaPerfToggleNeighbours", "Fields of Stories: toggle skipNeighbourUpdate (disable all neighbour per-frame updates)", "consoleCommandIaPerfToggleNeighbours", IANeighbours)
-		addConsoleCommand("iaPerfToggleDebugDrawing", "Fields of Stories: toggle skipDebugDrawing (disable all per-frame debug visual overlays)", "consoleCommandIaPerfToggleDebugDrawing", IANeighbours)
+		addConsoleCommand("iaPerfToggleDebugDrawing", "Fields of Stories: toggle skipDebugDrawing (disable all per-frame debug visual overlays)",
+			"consoleCommandIaPerfToggleDebugDrawing", IANeighbours)
 		addConsoleCommand("iaPerfToggleBorrowUpdate", "Fields of Stories: toggle skipBorrowUpdate (disable per-frame IAMissionBorrow.update)", "consoleCommandIaPerfToggleBorrowUpdate", IANeighbours)
 		addConsoleCommand("iaPerfStatus", "Fields of Stories: print current performance debugging toggle states", "consoleCommandIaPerfStatus", IANeighbours)
-		addConsoleCommand("iaPerfEnableAll", "Fields of Stories: enable debugPerformance + set threshold to 0 (always log)", "consoleCommandIaPerfEnableAll", IANeighbours)
+		addConsoleCommand("iaPerfEnableAll", "Fields of Stories: enable labeled profiling [thresholdMs, default 2]", "consoleCommandIaPerfEnableAll", IANeighbours)
 		addConsoleCommand("iaPerfDisableAll", "Fields of Stories: disable all performance debugging toggles and guards", "consoleCommandIaPerfDisableAll", IANeighbours)
 		-- TEMP: combine auger pipe fold verification (remove once spawn/parking wiring is confirmed)
 		addConsoleCommand("iaCombinePipeInfo", "Fields of Stories (TEMP): print nearest combine pipe (auger) state fields", "consoleCommandIaCombinePipeInfo", IANeighbours)
@@ -381,6 +633,7 @@ function IANeighbours:loadMap()
 		addConsoleCommand("iaHudDebugDraw", "Fields of Stories: toggle per-frame debug logging from the HUD draw hook", "consoleCommandIaHudDebugDraw", IANeighbours)
 
 	end
+]=====]
 
 	-- Mod settings: load persisted values and register the in-game settings page UI
 	-- (Pause menu -> General settings). UI registration is deferred to the first
@@ -400,10 +653,10 @@ function IANeighbours:loadMap()
 
 	IANeighbours.registerNpcMapHotspotTexture()
 	IANeighbours.registerCharacterPortraitTextures()
-	g_gui:loadProfiles(Utils.getFilename("gui/guiProfiles.xml", IANeighbours.dir))
+	g_gui:loadProfiles(Utils.getFilename("lib/gui/guiProfiles.xml", IANeighbours.dir))
 	-- Bitmap GUI elements do not get modEnvironment; register phone atlas
 	if not IANeighbours._phoneGuiTextureRegistered and g_overlayManager ~= nil and g_overlayManager.addTextureConfigFile ~= nil then
-		local texPath = Utils.getFilename("gui/IAPhoneTexture.xml", IANeighbours.dir)
+		local texPath = Utils.getFilename("lib/gui/IAPhoneTexture.xml", IANeighbours.dir)
 		if texPath ~= nil and texPath ~= "" and fileExists(texPath) then
 			g_overlayManager:addTextureConfigFile(texPath, "iaPhone")
 			IANeighbours._phoneGuiTextureRegistered = true
@@ -430,137 +683,7 @@ function IANeighbours:loadMap()
 	--IANeighbours.xmlHelper:dumpXML("dataS/gui/dialogs/ConversationDialog.xml", "ConversationDialog.xml")
 
 	
-	-- Remove and re-register the on-foot SHIFT+R action event so the FS HUD rebuilds the prompt with the new
-	-- label ("Start Conversation" vs "Use Phone"); changing text on an existing visible event does not refresh it.
-	local function registerConversationActionEvent(showConversation)
-		if g_inputBinding == nil or InputAction == nil or InputAction.IAStartConversation == nil or IANeighbours.conversationActionEventTarget == nil then
-			return false
-		end
-		local oldEventId = IANeighbours.conversationKeybind
-		if oldEventId ~= nil and oldEventId ~= "" and g_inputBinding.removeActionEvent ~= nil then
-			IAsafePcall("IANeighbours.registerConversationActionEvent removeActionEvent", function()
-				g_inputBinding:removeActionEvent(oldEventId)
-			end)
-		end
-		local textKey = showConversation == true and "gui_hud_start_conversation" or "input_IAUsePhone"
-		local fallbackText = showConversation == true and "Start Conversation" or "Use Phone"
-		local actionText = (g_i18n ~= nil and g_i18n.getText ~= nil) and g_i18n:getText(textKey) or fallbackText
-		local convSuccess
-		local eventId
-		convSuccess, eventId = g_inputBinding:registerActionEvent(InputAction.IAStartConversation, IANeighbours.conversationActionEventTarget, function ()
-			IANeighbours:onStartConversation()
-		end, false, true, false, true)
-		IANeighbours.conversationKeybind = eventId
-		if IANeighbours.conversationKeybind ~= nil then
-			g_inputBinding:setActionEventText(IANeighbours.conversationKeybind, actionText)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.conversationKeybind, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.conversationKeybind, true)
-			g_inputBinding:setActionEventActive(IANeighbours.conversationKeybind, true)
-		end
-		return convSuccess == true and IANeighbours.conversationKeybind ~= nil
-	end
-	IANeighbours.registerConversationActionEvent = registerConversationActionEvent
-
-	local function addPlayerActionEvents(selfx, parentFunc, ...)
-		parentFunc(selfx, ...)
-		-- One on-foot SHIFT+R action event. The Controls/keybind menu uses input_IAStartConversation
-		-- ("Conversation / Phone"), while the HUD prompt event is re-registered when its label changes.
-		IANeighbours.conversationActionEventTarget = selfx
-		IANeighbours.registerConversationActionEvent(false)
-		IANeighbours.usePhoneKeybind = nil
-		IANeighbours._conversationActionEventsState = "phone"
-
-		-- Map Init dialog (Shift+F3): always registered active; no conditional deactivation in update()
-		_, IANeighbours.mapInitDialogKeybind = g_inputBinding:registerActionEvent(InputAction.IAMapInitDialog, selfx, function ()
-			IANeighbours.openMapInitDialog()
-		end, false, true, false, true)
-		g_inputBinding:setActionEventTextPriority(IANeighbours.mapInitDialogKeybind, GS_PRIO_MEDIUM)
-		g_inputBinding:setActionEventTextVisibility(IANeighbours.mapInitDialogKeybind, false)
-		g_inputBinding:setActionEventActive(IANeighbours.mapInitDialogKeybind, true)
-
-		if IANeighbours.debug then
-			-- Relative targets debug (Shift+F6): request run in IAMapInitJob:update -> IAPlacesLoader:setDisplayedRelativeTargets (nodes + placeables)
-			_, IANeighbours.mapNodesDebugKeybind = g_inputBinding:registerActionEvent(InputAction.IAMapNodesDebug, selfx, function ()
-				if IANeighbours.mapInitJob == nil then
-					IANeighbours.mapInitJob = IAMapInitJob.new(IANeighbours)
-				end
-				IANeighbours.mapInitJob.mapNodesDebugRequested = true
-			end, false, true, false, true)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.mapNodesDebugKeybind, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.mapNodesDebugKeybind, false)
-			g_inputBinding:setActionEventActive(IANeighbours.mapNodesDebugKeybind, true)
-
-			-- Relative target focus (Ctrl+Y): cycle through displayed relative targets (nodes + placeables); focused one labeled "focused"
-			_, IANeighbours.mapNodeFocusKeybind = g_inputBinding:registerActionEvent(InputAction.IAMapNodeFocus, selfx, function ()
-				if IANeighbours.placesLoader then
-					IANeighbours.placesLoader:cycleFocusedRelativeTargetAndRebuild()
-				end
-			end, false, true, false, true)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.mapNodeFocusKeybind, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.mapNodeFocusKeybind, false)
-			g_inputBinding:setActionEventActive(IANeighbours.mapNodeFocusKeybind, true)
-
-			-- Relative target focus back (Ctrl+Shift+Z): cycle backwards through displayed relative targets
-			_, IANeighbours.mapNodeFocusBackKeybind = g_inputBinding:registerActionEvent(InputAction.IAMapNodeFocusBack, selfx, function ()
-				if IANeighbours.placesLoader then
-					IANeighbours.placesLoader:cycleFocusedRelativeTargetBackAndRebuild()
-				end
-			end, false, true, false, true)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.mapNodeFocusBackKeybind, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.mapNodeFocusBackKeybind, false)
-			g_inputBinding:setActionEventActive(IANeighbours.mapNodeFocusBackKeybind, true)
-
-			-- Jump to next i3d entry (Ctrl+I): cycles focus to next target whose name/reference contains ".i3d"
-			_, IANeighbours.mapNodeFocusNextI3dKeybind = g_inputBinding:registerActionEvent(InputAction.IAMapNodeFocusNextI3D, selfx, function ()
-				if IANeighbours.placesLoader then
-					IANeighbours.placesLoader:cycleFocusedRelativeTargetToNextI3dAndRebuild()
-				end
-			end, false, true, false, true)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.mapNodeFocusNextI3dKeybind, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.mapNodeFocusNextI3dKeybind, false)
-			g_inputBinding:setActionEventActive(IANeighbours.mapNodeFocusNextI3dKeybind, true)
-		end
-
-		-- Placeable tool size selection keybind: cycles IANeighbours.placeableToolSizeIndex (1-5).
-		-- Visible only when the construction screen is open and a Fields of Stories tool placeable is selected.
-		-- triggerAlways=true is required because the construction screen sets its own input context.
-		if InputAction ~= nil and InputAction.IAPlaceSizeSelect ~= nil then
-			_, IANeighbours.placeSizeKeybind = g_inputBinding:registerActionEvent(InputAction.IAPlaceSizeSelect, selfx, function ()
-				
-				IAprintDebug("placeSizeKeybind", "triggered", nil, nil, nil)
-				IANeighbours:cyclePlaceableToolSize()
-			end, false, true, true, true)
-			g_inputBinding:setActionEventTextPriority(IANeighbours.placeSizeKeybind, GS_PRIO_VERY_HIGH)
-			g_inputBinding:setActionEventTextVisibility(IANeighbours.placeSizeKeybind, true)
-			g_inputBinding:setActionEventActive(IANeighbours.placeSizeKeybind, false)  -- only active when construction screen open
-		else
-			print("[IANeighbours] WARNING: InputAction.IAPlaceSizeSelect not found — place size keybind not registered")
-		end
-	end
-	PlayerInputComponent.registerGlobalPlayerActionEvents = Utils.overwrittenFunction(
-		PlayerInputComponent.registerGlobalPlayerActionEvents, addPlayerActionEvents)
-
-	local function addVehicleActionEvents(selfx, parentFunc, ...)
-		parentFunc(selfx, ...)
-		if g_inputBinding == nil or InputAction == nil or InputAction.IAStartConversation == nil then
-			return
-		end
-		local success, eventId = g_inputBinding:registerActionEvent(InputAction.IAStartConversation, selfx, function ()
-			IANeighbours:onUsePhone()
-		end, false, true, false, true)
-		if success and eventId ~= nil then
-			IANeighbours.vehiclePhoneKeybind = eventId
-			g_inputBinding:setActionEventText(eventId, (g_i18n ~= nil and g_i18n.getText ~= nil) and g_i18n:getText("input_IAUsePhone") or "Use Phone")
-			g_inputBinding:setActionEventTextPriority(eventId, GS_PRIO_MEDIUM)
-			g_inputBinding:setActionEventTextVisibility(eventId, true)
-			g_inputBinding:setActionEventActive(eventId, true)
-		end
-	end
-	if Vehicle ~= nil and Vehicle.registerActionEvents ~= nil then
-		Vehicle.registerActionEvents = Utils.overwrittenFunction(Vehicle.registerActionEvents, addVehicleActionEvents)
-	elseif Enterable ~= nil and Enterable.registerActionEvents ~= nil then
-		Enterable.registerActionEvents = Utils.overwrittenFunction(Enterable.registerActionEvents, addVehicleActionEvents)
-	end
+	IANeighbours.registerActionEventHooks()
 
 
 	if g_currentMission.maxNumHirables == 10 then
@@ -585,281 +708,6 @@ function IANeighbours:loadMap()
 --	IANeighbours.fixInGameMenu(guiIANeighbours,"ingameMenuFieldsOfStories", {0,0,1024,1024}, 2, IANeighbours:makeIANeighboursEnabledPredicate())
 
 --	guiIANeighbours:initialize()	
-end
-
---- Register overlay atlases: `iaFosNpc.npc` (map) and `iaFosNpcSm.npc` (small map list).
-function IANeighbours.registerNpcMapHotspotTexture()
-	if g_overlayManager == nil or g_overlayManager.addTextureConfigFile == nil then
-		return
-	end
-	if not IANeighbours._iaNpcMapHotspotMainRegistered then
-		local path = IANeighbours.dir .. "textures/iaNpcMapHotspot.xml"
-		if fileExists(path) then
-			g_overlayManager:addTextureConfigFile(path, "iaFosNpc")
-		end
-		IANeighbours._iaNpcMapHotspotMainRegistered = true
-	end
-	if not IANeighbours._iaNpcMapHotspotSmallRegistered then
-		local pathSm = IANeighbours.dir .. "textures/iaNpcMapHotspotSmall.xml"
-		if fileExists(pathSm) then
-			g_overlayManager:addTextureConfigFile(pathSm, "iaFosNpcSm")
-		end
-		IANeighbours._iaNpcMapHotspotSmallRegistered = true
-	end
-end
-
---- Highest character portrait id (images/<id>.dds) to look for when registering slices.
-IANeighbours.CHARACTER_PORTRAIT_MAX_ID = 21
-
---- Overlay-manager prefix for a character portrait texture config (slice id is `<prefix>.portrait`).
-function IANeighbours.getCharacterPortraitSlicePrefix(id)
-	return "iaFosChar" .. tostring(id)
-end
-
---- Full slice id (e.g. `iaFosChar3.portrait`) used by GUI bitmaps via setImageSlice.
-function IANeighbours.getCharacterPortraitSliceId(id)
-	return IANeighbours.getCharacterPortraitSlicePrefix(id) .. ".portrait"
-end
-
---- Register one overlay atlas per character portrait (images/<id>.dds) so GUI bitmaps can use slices.
-function IANeighbours.registerCharacterPortraitTextures()
-	if g_overlayManager == nil or g_overlayManager.addTextureConfigFile == nil then
-		return
-	end
-	if IANeighbours._characterPortraitTexturesRegistered == nil then
-		IANeighbours._characterPortraitTexturesRegistered = {}
-	end
-	for id = 1, IANeighbours.CHARACTER_PORTRAIT_MAX_ID do
-		if not IANeighbours._characterPortraitTexturesRegistered[id] then
-			local cfgPath = IANeighbours.dir .. "textures/characters/char_" .. tostring(id) .. ".xml"
-			if fileExists(cfgPath) then
-				g_overlayManager:addTextureConfigFile(cfgPath, IANeighbours.getCharacterPortraitSlicePrefix(id))
-				IANeighbours._characterPortraitTexturesRegistered[id] = true
-			end
-		end
-	end
-end
-
---- Load once per career session (PlayerStyle XML configs for HumanModel neighbours).
-function IANeighbours.initPlayerStyleTemplates()
-	if IANeighbours.maleStyleTemplate ~= nil then
-		return
-	end
-	local m = PlayerStyle.new()
-	m:loadConfigurationXML("dataS/character/playerM/playerM.xml")
-	IANeighbours.maleStyleTemplate = m
-	local f = PlayerStyle.new()
-	f:loadConfigurationXML("dataS/character/playerF/playerF.xml")
-	IANeighbours.femaleStyleTemplate = f
-end
-
---- Read the scenario XML and create real NPC engine objects for every farmer neighbour,
---- registering them in g_npcManager BEFORE the engine loads savegame npc.xml.
---- The NPCs are stored in self._preRegisteredNpcs[id] so registerFarmerNPCs() can
---- reassign them to the neighbour objects once those are loaded.
-function IANeighbours:preRegisterFarmerNpcNames()
-	if g_npcManager == nil or g_npcManager.nameToNPC == nil then
-		return
-	end
-	if self._preRegisteredNpcs ~= nil then
-		return  -- already done
-	end
-	local scenarioPath = Utils.getFilename("default_scenarios/fields_of_stories_scenario.xml", self.dir)
-	if scenarioPath == nil or scenarioPath == "" or not fileExists(scenarioPath) then
-		if IANeighbours.debug then
-			print("--- IANeighbours:preRegisterFarmerNpcNames() - scenario file not found: " .. tostring(scenarioPath))
-		end
-		return
-	end
-	local xmlFile = loadXMLFile("IANeighboursScenarioPreReg", scenarioPath)
-	if xmlFile == nil then
-		return
-	end
-
-	-- Find next NPC index (same logic as registerFarmerNPCs)
-	local nextIndex = 0
-	if g_npcManager.npcs ~= nil then
-		for i = 1, #g_npcManager.npcs do
-			if g_npcManager.npcs[i] ~= nil then
-				nextIndex = i
-			end
-		end
-		nextIndex = nextIndex + 1
-	else
-		nextIndex = 1
-	end
-
-	self._preRegisteredNpcs = {}
-	local rootKey = "scenario.neighbours"
-	local i = 0
-	local count = 0
-	while true do
-		local neighbourKey = rootKey .. ".neighbour(" .. i .. ")"
-		local nid = getXMLInt(xmlFile, neighbourKey .. "#id", nil)
-		if nid == nil then
-			break
-		end
-		local job = getXMLString(xmlFile, neighbourKey .. "#job", nil)
-		local role = getXMLString(xmlFile, neighbourKey .. "#role", nil)
-		if job == "Farmer" and role == "Neighbour" then
-			local npcKey = "FARMER_NPC_" .. tostring(nid)
-			local npcName = getXMLString(xmlFile, neighbourKey .. "#name", nil) or ("Farmer " .. tostring(nid))
-			local npcIndex = nextIndex + count
-			local imagePath = Utils.getFilename("images/" .. tostring(nid) .. ".dds", self.dir)
-
-			local ok, npc = pcall(function()
-				local npcObj = NPC.new()
-				npcObj:load("dataS2/npc/farmer/farmer.xml", npcKey, npcName)
-				npcObj.index = npcIndex
-				npcObj.name = npcKey
-				npcObj.title = npcName
-				npcObj.imageFilename = imagePath
-				return npcObj
-			end)
-			if ok and npc ~= nil then
-				IAHelper_registerNpcInManager(npc, npcIndex)
-				g_npcManager.nameToNPC[npcKey] = npc
-				self._preRegisteredNpcs[nid] = npc
-				count = count + 1
-			end
-		end
-		i = i + 1
-	end
-	delete(xmlFile)
-	if IANeighbours.debug then
-		print("--- IANeighbours:preRegisterFarmerNpcNames() - pre-registered " .. count .. " farmer NPCs")
-	end
-end
-
-function IANeighbours:registerFarmerNPCs()
-	-- Find existing max NPC index in g_npcManager
-	local nextIndex = 0
-	if g_npcManager ~= nil and g_npcManager.npcs ~= nil then
-		for i = 1, #g_npcManager.npcs do
-			if g_npcManager.npcs[i] ~= nil then
-				nextIndex = i
-			end
-		end
-		nextIndex = nextIndex + 1
-	else
-		nextIndex = 1
-	end
-	
-	-- Dynamically find all farmer neighbours
-	local farmerNeighbours = {}
-	for _, neighbour in ipairs(self.neighbours or {}) do
-		if neighbour ~= nil and neighbour.job == "Farmer" and neighbour.role == "Neighbour" then
-			table.insert(farmerNeighbours, neighbour)
-		end
-	end
-	
-	IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: Gestartet. nextIndex=" .. nextIndex .. ", anzahlFarmer=" .. #farmerNeighbours, nil, nil, nil)
-	
-	-- Sort by id for deterministic index assignment
-	table.sort(farmerNeighbours, function(a, b) return a.id < b.id end)
-	
-	-- Create REAL NPC engine objects for each farmer neighbour
-	for i, neighbour in ipairs(farmerNeighbours) do
-		local npcIndex = nextIndex + i - 1
-		local npcKey = "FARMER_NPC_" .. tostring(neighbour.id)
-		local npcName = neighbour.name or "Farmer"
-		local npcImage = neighbour:_characterPortraitImagePathForMap()
-		
-		IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: npcIndex=" .. npcIndex .. " npcKey=" .. npcKey .. " npcName=" .. npcName, nil, nil, nil)
-
-		-- Reuse NPC already created by preRegisterFarmerNpcNames() during loadMap()
-		local preNpc = self._preRegisteredNpcs ~= nil and self._preRegisteredNpcs[neighbour.id] or nil
-		if preNpc ~= nil then
-			neighbour.registeredNpc = preNpc
-			IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: reused pre-registered NPC for " .. neighbour.name, nil, nil, nil)
-		else
-			-- Ensure existing registered NPC also has its index set (from a previous registration, e.g. save reload)
-			if neighbour.registeredNpc ~= nil then
-				neighbour.registeredNpc.index = npcIndex
-				IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: NPC fuer " .. neighbour.name .. " existiert bereits, update Index auf " .. npcIndex, nil, nil, nil)
-				IAHelper_registerNpcInManager(neighbour.registeredNpc, npcIndex)
-			end
-
-			IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: Erstelle NPC " .. npcIndex .. " fuer " .. neighbour.name .. " (key=" .. npcKey .. ")", nil, nil, nil)
-
-			-- Create and load a REAL engine NPC object
-			local success, npc = pcall(function()
-				local npcObj = NPC.new()
-				npcObj:load("dataS2/npc/farmer/farmer.xml", npcKey, npcName)
-				npcObj.index = npcIndex  -- Important for farmland.npcIndex assignment in updateFarmlands()
-				npcObj.name = npcKey     -- Override XML template default ("Unknown NPC"); must match nameToNPC key so save/reload resolves
-				npcObj.title = npcName
-				npcObj.imageFilename = npcImage
-				return npcObj
-			end)
-
-			if success and npc ~= nil then
-				IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: NPC geladen fuer " .. neighbour.name .. " mit Index " .. npcIndex, nil, nil, nil)
-				IAHelper_registerNpcInManager(npc, npcIndex)
-				if g_npcManager ~= nil and g_npcManager.nameToNPC ~= nil then
-					g_npcManager.nameToNPC[npcKey] = npc
-				end
-				neighbour.registeredNpc = npc
-			else
-				local errMsg = tostring(npc)
-				IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: FEHLGESCHLAGEN fuer " .. npcName .. ": " .. errMsg, nil, nil, nil)
-			end
-		end
-	end
-	
-	IAprintDebug("IANeighbours:registerFarmerNPCs()", "- registerFarmerNPCs: Fertig", nil, nil, nil)
-end
-
-function IANeighbours:getCharacterPortraitPath(characterId, gender)
-	if characterId == nil then
-		return nil
-	end
-	
-	local basePath = Utils.getFilename("dataS2/character/npc/portraits/", self.dir)
-	
-	-- Try specific character portrait
-	local filename = string.format("%snpc_%d.dds", basePath, characterId)
-	if fileExists(filename) then
-		return filename
-	end
-	
-	-- Try PNG fallback
-	filename = string.format("%snpc_%d.png", basePath, characterId)
-	if fileExists(filename) then
-		return filename
-	end
-	
-	return nil
-end
-
-function IANeighbours:getDefaultCharacterPortraitPath(gender)
-	local basePath = Utils.getFilename("dataS2/character/npc/portraits/", self.dir)
-	if gender ~= nil and string.lower(gender) == "female" then
-		return string.format("%snpc_default_female.dds", basePath)
-	end
-	return string.format("%snpc_default_male.dds", basePath)
-end
-
-function IANeighbours.clearPlayerStyleTemplates()
-	IANeighbours.maleStyleTemplate = nil
-	IANeighbours.femaleStyleTemplate = nil
-end
-
---- Open the Map Init dialog if conditions are met (map init run or mod loaded with config; dialog loaded). Can be opened on foot or in a vehicle.
--- @return boolean true if the dialog was opened
-function IANeighbours.openMapInitDialog()
-	-- Allow opening on foot or in a vehicle. We only block when the mod is explicitly blocked.
-	-- (The dialog itself can still guide the user even before outbound XML finished loading.)
-	local canOpen = (not IANeighbours.BlockMod) and IANeighbours.ensureMapInitDialogLoaded()
-	if not canOpen then
-		return false
-	end
-	-- Places are already loaded from fields_of_stories_<mapId>.xml in loadData/loadMapConfiguration
-	local dialog = g_gui:showDialog("IAMapInitDialogGUI")
-	if dialog and dialog.target and dialog.target.setDialog then
-		dialog.target:setDialog(dialog)
-	end
-	return dialog ~= nil
 end
 
 --- Remove mod runtime objects (situations, vehicles, neighbours, NPCs) and block further updates.
@@ -911,246 +759,31 @@ function IANeighbours:resolveNeighbourForConsoleToken(token)
 	return nil
 end
 
---- Developer console: iaToggleVehiclePresenceDebug
-function IANeighbours:consoleCommandIaToggleVehiclePresenceDebug()
-	IANeighbours.debugVehiclePresencePositions = not IANeighbours.debugVehiclePresencePositions
-	print("[iaToggleVehiclePresenceDebug] debugVehiclePresencePositions=" .. tostring(IANeighbours.debugVehiclePresencePositions))
-end
-
---- Developer console: iaToggleFieldworkBorderDebug
-function IANeighbours:consoleCommandIaToggleFieldworkBorderDebug()
-	IANeighbours.debugFieldworkBorderGeometry = not IANeighbours.debugFieldworkBorderGeometry
-	print("[iaToggleFieldworkBorderDebug] debugFieldworkBorderGeometry=" .. tostring(IANeighbours.debugFieldworkBorderGeometry))
-end
-
---- Developer console: iaToggleFieldMissionProbeDebug
-function IANeighbours:consoleCommandIaToggleFieldMissionProbeDebug()
-	IANeighbours.debugFieldMissionProbes = not IANeighbours.debugFieldMissionProbes
-	print("[iaToggleFieldMissionProbeDebug] debugFieldMissionProbes=" .. tostring(IANeighbours.debugFieldMissionProbes))
-	if IAFieldOutcomeMission ~= nil and type(IAFieldOutcomeMission.syncProbeDebugMarkersForAllActive) == "function" then
-		IAFieldOutcomeMission.syncProbeDebugMarkersForAllActive()
+--- True when the AI test harness should run (a test is armed or a run-all sequence is active).
+--- R17: this must NOT depend on IANeighbours.debug — that switch defaults to false now, and the
+--- harness is the only thing that drives the scenario action queue.
+--- @return boolean
+function IANeighbours.isTestHarnessActive()
+	if IATestRunner == nil then
+		return false
 	end
-end
-
---- Developer console: iaToggleGrassFoliageDebug
-function IANeighbours:consoleCommandIaToggleGrassFoliageDebug()
-	IANeighbours.debugGrassFoliageFill = not IANeighbours.debugGrassFoliageFill
-	print("[iaToggleGrassFoliageDebug] debugGrassFoliageFill=" .. tostring(IANeighbours.debugGrassFoliageFill))
-	if IAFieldOutcomeMission ~= nil and type(IAFieldOutcomeMission.syncGrassFoliageDebugMarkersForAllActive) == "function" then
-		IAFieldOutcomeMission.syncGrassFoliageDebugMarkersForAllActive()
-	end
-end
-
---- Developer console: iaShowFieldProbes [farmlandId]
-function IANeighbours:consoleCommandIaShowFieldProbes(farmlandIdStr)
-	local farmlandId = tonumber(farmlandIdStr)
-	if farmlandId == nil then
-		print("[iaShowFieldProbes] usage: iaShowFieldProbes <farmlandId>")
-		return
-	end
-	if IAHelper_getFieldForFarmlandId == nil then
-		print("[iaShowFieldProbes] IAHelper_getFieldForFarmlandId not available")
-		return
-	end
-	local field = IAHelper_getFieldForFarmlandId(farmlandId)
-	if field == nil then
-		print("[iaShowFieldProbes] no field found for farmlandId=" .. tostring(farmlandId))
-		return
-	end
-	if IAHelper_showFieldProbesDebug == nil then
-		print("[iaShowFieldProbes] IAHelper_showFieldProbesDebug not available")
-		return
-	end
-	IAHelper_showFieldProbesDebug(field)
-end
-
---- TEMP developer console: iaCombinePipeInfo
--- Find the nearest combine with a movable pipe (auger spout) and print its
--- spec_pipe state fields so we can verify the fold-in mapping before wiring it
--- into spawn/parking. Remove together with iaFoldCombinePipe.
-function IANeighbours:consoleCommandIaCombinePipeInfo()
-	local refX, refY, refZ = self:resolvePlayerRefPosition()
-	if refX == nil then
-		print("[iaCombinePipeInfo] could not resolve player position")
-		return
-	end
-	local vehicle, distSq = IAHelper_findNearestVehicleWithPipe(refX, refY, refZ)
-	if vehicle == nil then
-		print("[iaCombinePipeInfo] no combine with a movable pipe found")
-		return
-	end
-	local spec = vehicle.spec_pipe
-	local name = (vehicle.getFullName ~= nil) and vehicle:getFullName() or tostring(vehicle)
-	print(string.format("[iaCombinePipeInfo] %s (dist=%.1fm)", tostring(name), math.sqrt(distSq or 0)))
-	print(string.format("  currentState=%s targetState=%s foldMinState=%s foldMaxState=%s",
-		tostring(spec.currentState), tostring(spec.targetState),
-		tostring(spec.foldMinState), tostring(spec.foldMaxState)))
-	print(string.format("  hasMovablePipe=%s anim=%s foldMinTime=%s foldMaxTime=%s",
-		tostring(spec.hasMovablePipe), tostring(spec.animation and spec.animation.name),
-		tostring(spec.foldMinTime), tostring(spec.foldMaxTime)))
-end
-
---- TEMP developer console: iaFoldCombinePipe
--- Find the nearest combine with a movable pipe and fold its auger spout in via
--- IAHelper_foldCombinePipeIn (the production logic). Remove this command once the
--- spawn/parking wiring is verified.
-function IANeighbours:consoleCommandIaFoldCombinePipe()
-	local refX, refY, refZ = self:resolvePlayerRefPosition()
-	if refX == nil then
-		print("[iaFoldCombinePipe] could not resolve player position")
-		return
-	end
-	local vehicle, distSq = IAHelper_findNearestVehicleWithPipe(refX, refY, refZ)
-	if vehicle == nil then
-		print("[iaFoldCombinePipe] no combine with a movable pipe found")
-		return
-	end
-	local ok, msg = IAHelper_foldCombinePipeIn(vehicle)
-	local name = (vehicle.getFullName ~= nil) and vehicle:getFullName() or tostring(vehicle)
-	print(string.format("[iaFoldCombinePipe] %s (dist=%.1fm) -> ok=%s %s",
-		tostring(name), math.sqrt(distSq or 0), tostring(ok), tostring(msg)))
-end
-
---- TEMP developer console: iaUnfoldCombinePipe
--- Find the nearest combine with a movable pipe and unfold its auger spout out via
--- IAHelper_unfoldCombinePipeOut. Counterpart of iaFoldCombinePipe.
-function IANeighbours:consoleCommandIaUnfoldCombinePipe()
-	local refX, refY, refZ = self:resolvePlayerRefPosition()
-	if refX == nil then
-		print("[iaUnfoldCombinePipe] could not resolve player position")
-		return
-	end
-	local vehicle, distSq = IAHelper_findNearestVehicleWithPipe(refX, refY, refZ)
-	if vehicle == nil then
-		print("[iaUnfoldCombinePipe] no combine with a movable pipe found")
-		return
-	end
-	local ok, msg = IAHelper_unfoldCombinePipeOut(vehicle)
-	local name = (vehicle.getFullName ~= nil) and vehicle:getFullName() or tostring(vehicle)
-	print(string.format("[iaUnfoldCombinePipe] %s (dist=%.1fm) -> ok=%s %s",
-		tostring(name), math.sqrt(distSq or 0), tostring(ok), tostring(msg)))
-end
-
---- TEMP developer console: consoleCommandIaOpenConstruction
-function IANeighbours:consoleCommandIaOpenConstruction()
-    if g_gui ~= nil then
-        print("[iaOpenConstruction] trying g_gui:showGui")
-        g_gui:showGui("ConstructionScreen")
-    end
-end
-
---- Developer console: iaHudForceShow — toggle the construction-place HUD overlay to always draw.
-function IANeighbours:consoleCommandIaHudForceShow()
-	if IAHud == nil then
-		print("[iaHudForceShow] IAHud not available")
-		return
-	end
-	IAHud.forceShow = not IAHud.forceShow
-	print("[iaHudForceShow] forceShow = " .. tostring(IAHud.forceShow))
-end
-
---- Developer console: iaHudDebugDraw — toggle per-frame debug logging from IAHud:draw().
-function IANeighbours:consoleCommandIaHudDebugDraw()
-	if IAHud == nil then
-		print("[iaHudDebugDraw] IAHud not available")
-		return
-	end
-	IAHud.debugDraw = not IAHud.debugDraw
-	print("[iaHudDebugDraw] debugDraw = " .. tostring(IAHud.debugDraw))
-end
-
-
---- Developer console: iaSpawnPlaceable
--- Spawn a placeable at the player's current position. Uses IAPlaceableHelper.spawnPlaceable.
--- Optional argument: store item XML path (defaults to the delivery silo XML).
-function IANeighbours:consoleCommandIaSpawnPlaceable(xmlFilename)
-	if IAPlaceableHelper == nil or type(IAPlaceableHelper.spawnPlaceable) ~= "function" then
-		print("[iaSpawnPlaceable] IAPlaceableHelper.spawnPlaceable not available")
-		return
-	end
-	local refX, refY, refZ = self:resolvePlayerRefPosition()
-	if refX == nil then
-		print("[iaSpawnPlaceable] could not resolve player position")
-		return
-	end
-	local xml = (type(xmlFilename) == "string" and xmlFilename:match("^%s*(.-)%s*$") ~= "") and xmlFilename:match("^%s*(.-)%s*$")
-		or (IAFieldOutcomeDeliveryHelper ~= nil and IAFieldOutcomeDeliveryHelper.DELIVERY_SILO_XML)
-		or "data/placeables/mapUS/storage/storage.xml"
-	local farmId = g_currentMission ~= nil and type(g_currentMission.getFarmId) == "function" and g_currentMission:getFarmId() or 1
-	print(string.format("[iaSpawnPlaceable] spawning '%s' at (%.1f, %.1f, %.1f) farmId=%d", xml, refX, refY, refZ, farmId))
-	IAPlaceableHelper.spawnPlaceable(xml, refX, refY, refZ, 0, farmId,
-		function(placeable, errorMsg)
-			if placeable ~= nil then
-				print(string.format("[iaSpawnPlaceable] OK — placeable spawned at (%.1f, %.1f, %.1f)", refX, refY, refZ))
-			else
-				print("[iaSpawnPlaceable] FAILED: " .. tostring(errorMsg))
-			end
+	if IATestRegistry ~= nil then
+		if IATestRegistry.enabled == false then
+			return false
 		end
-	)
-end
-
---- TEMP: find all farmer silos and return them as an array of placeables.
-function IANeighbours:iaFindAllFarmerSilos()
-	local out = {}
-	if g_currentMission == nil or g_currentMission.placeableSystem == nil then return out end
-	local ps = g_currentMission.placeableSystem
-	if ps.placeables == nil then return out end
-	for _, p in ipairs(ps.placeables) do
-		if p ~= nil and p.configFileNameClean == "farma400modified" then
-			out[#out + 1] = p
+		if type(IATestRegistry.hasActiveTests) == "function" and IATestRegistry.hasActiveTests() then
+			return true
 		end
 	end
-	return out
-end
-
---- TEMP: iaSiloAccessTest — dump silo data
-function IANeighbours:consoleCommandIaSiloAccessTest()
-	local silos = self:iaFindAllFarmerSilos()
-	print(string.format("[iaSiloAccessTest] Found %d farma400 silo(s)", #silos))
-	for i, s in ipairs(silos) do
-		local ss = s.spec_silo
-		print(string.format("[iaSiloAccessTest] Silo #%d uniqueId=%s ownerFarmId=%d foreignSilo=%s storagePerFarm=%s unloadingStation.ownerFarmId=%d loadingStation.ownerFarmId=%d",
-			i, tostring(s.uniqueId), s.ownerFarmId or -1,
-			tostring(ss ~= nil and ss.foreignSilo), tostring(ss ~= nil and ss.storagePerFarm),
-			ss ~= nil and ss.unloadingStation ~= nil and ss.unloadingStation.ownerFarmId or -1,
-			ss ~= nil and ss.loadingStation ~= nil and ss.loadingStation.ownerFarmId or -1))
-		-- Dump supported fill types
-		if ss ~= nil and ss.unloadingStation ~= nil and ss.unloadingStation.supportedFillTypes ~= nil then
-			local fts = {}
-			for ft, _ in pairs(ss.unloadingStation.supportedFillTypes) do fts[#fts+1] = tostring(ft) end
-			print(string.format("[iaSiloAccessTest]   unloadFillTypes: %s", table.concat(fts, ",")))
-		end
-		if ss ~= nil and ss.loadingStation ~= nil and ss.loadingStation.supportedFillTypes ~= nil then
-			local fts = {}
-			for ft, _ in pairs(ss.loadingStation.supportedFillTypes) do fts[#fts+1] = tostring(ft) end
-			print(string.format("[iaSiloAccessTest]   loadFillTypes: %s", table.concat(fts, ",")))
-		end
-		-- Dump storage fill levels
-		if ss ~= nil and ss.storages ~= nil and ss.storages[1] ~= nil then
-			local st = ss.storages[1]
-			if st.fillLevels ~= nil then
-				local fls = {}
-				for ft, lvl in pairs(st.fillLevels) do
-					fls[#fls+1] = string.format("%s=%d", tostring(ft), lvl)
-				end
-				print(string.format("[iaSiloAccessTest]   fillLevels: {%s}", table.concat(fls, ", ")))
-			end
-			if st.getFreeCapacity ~= nil then
-				print(string.format("[iaSiloAccessTest]   freeCapacity=%d", st:getFreeCapacity()))
-			end
-		end
+	if IATestRunner._testActive == true or IATestRunner._autoRunStarted == true then
+		return true
 	end
-end
-
---- TEMP: iaSiloSetForeign — set foreignSilo=true on all farmer silos
-function IANeighbours:consoleCommandIaSiloSetForeign()
-	local silos = self:iaFindAllFarmerSilos()
-	for _, s in ipairs(silos) do
-		if s.spec_silo ~= nil then
-			s.spec_silo.foreignSilo = true
-			print(string.format("[iaSiloSetForeign] %s foreignSilo=true", tostring(s.uniqueId)))
-		end
+	if type(IATestRunner._autoRunQueue) == "table" and #IATestRunner._autoRunQueue > 0 then
+		return true
 	end
+		return false
+end
+	--[=====[
 	print(string.format("[iaSiloSetForeign] Done. %d silo(s) updated. Try unloading now.", #silos))
 end
 
@@ -1324,13 +957,15 @@ function IANeighbours:consoleCommandIaSiloHookTest(markOrUnmark, idToken)
 				local ss = target.spec_silo
 				if ss ~= nil and ss.unloadingStation ~= nil then
 					local us = ss.unloadingStation
-					local ok, result = pcall(us.getIsFillAllowedFromFarm, us, 1)
+					local ok, result = IAsafeCall("IANeighbours.testSiloHooks.getIsFillAllowedFromFarm",
+						us.getIsFillAllowedFromFarm, us, 1)
 					print(string.format("[iaSiloHookTest] getIsFillAllowedFromFarm(farmId=1) -> ok=%s result=%s",
 						tostring(ok), tostring(result)))
 					-- Also test the loading station side
 					if ss.loadingStation ~= nil then
 						local ls = ss.loadingStation
-						local ok2, result2 = pcall(ls.getIsFillAllowedToFarm, ls, 1)
+						local ok2, result2 = IAsafeCall("IANeighbours.testSiloHooks.getIsFillAllowedToFarm",
+							ls.getIsFillAllowedToFarm, ls, 1)
 						print(string.format("[iaSiloHookTest] getIsFillAllowedToFarm(farmId=1) -> ok=%s result=%s",
 							tostring(ok2), tostring(result2)))
 					end
@@ -1359,9 +994,11 @@ function IANeighbours:consoleCommandIaSiloHookTest(markOrUnmark, idToken)
 					local flFunc = nil
 					local flv = nil
 					if type(storage.getFillLevel) == "function" then
-						local ok1, r1 = pcall(storage.getFillLevel, storage)
+						local ok1, r1 = IAsafeCall("IANeighbours.testSiloHooks.getFillLevel",
+							storage.getFillLevel, storage)
 						if ok1 then fl0 = r1 end
-						local ok2, r2 = pcall(storage.getFillLevel, storage, 0)
+						local ok2, r2 = IAsafeCall("IANeighbours.testSiloHooks.getFillLevel",
+							storage.getFillLevel, storage, 0)
 						if ok2 then flv = r2 end
 					end
 					if storage.fillLevel ~= nil then
@@ -1370,7 +1007,8 @@ function IANeighbours:consoleCommandIaSiloHookTest(markOrUnmark, idToken)
 					-- Also try getFillLevels (plural) which returns a table
 					local flsTable = {}
 					if type(storage.getFillLevels) == "function" then
-						local ok3, r3 = pcall(storage.getFillLevels, storage)
+						local ok3, r3 = IAsafeCall("IANeighbours.testSiloHooks.getFillLevels",
+							storage.getFillLevels, storage)
 						if ok3 and type(r3) == "table" then
 							for ftIdx, amt in pairs(r3) do
 								flsTable[#flsTable+1] = string.format("%d=%dL", ftIdx, amt)
@@ -1392,12 +1030,14 @@ function IANeighbours:consoleCommandIaSiloHookTest(markOrUnmark, idToken)
 		-- Test the actual hook inline
 		local unloadResult = "n/a"
 		if ss ~= nil and ss.unloadingStation ~= nil then
-			local ok, r = pcall(ss.unloadingStation.getIsFillAllowedFromFarm, ss.unloadingStation, 1)
+			local ok, r = IAsafeCall("IANeighbours.testSiloHooks.getIsFillAllowedFromFarm",
+				ss.unloadingStation.getIsFillAllowedFromFarm, ss.unloadingStation, 1)
 			unloadResult = ok and tostring(r) or ("err:" .. tostring(r))
 		end
 		local loadResult = "n/a"
 		if ss ~= nil and ss.loadingStation ~= nil then
-			local ok, r = pcall(ss.loadingStation.getIsFillAllowedToFarm, ss.loadingStation, 1)
+			local ok, r = IAsafeCall("IANeighbours.testSiloHooks.getIsFillAllowedToFarm",
+				ss.loadingStation.getIsFillAllowedToFarm, ss.loadingStation, 1)
 			loadResult = ok and tostring(r) or ("err:" .. tostring(r))
 		end
 
@@ -1420,7 +1060,7 @@ function IANeighbours:consoleCommandIaHarvestTrack()
 	local found = 0
 	for _, m in ipairs(g_missionManager.missions) do
 		if m ~= nil and m.iaFieldsOfStoriesMission == true and m.getMissionTypeName ~= nil then
-			local okName, typeName = pcall(m.getMissionTypeName, m)
+			local okName, typeName = IAsafeCall("IANeighbours.isFieldOutcomeMission", m.getMissionTypeName, m)
 			if okName and typeName == "iaFieldOutcomeMission" and m.status ~= MissionStatus.FINISHED then
 				local jt = IAFieldwork.normalizeFieldworkJobType(tostring(m.iaFoSFieldworkJob or ""))
 				if IAFieldwork.isDeliveryRequiredJobType(jt) then
@@ -1451,7 +1091,7 @@ function IANeighbours:consoleCommandIaHarvestTrack()
 	local dumpedNeighbourIds = {}
 	for _, m in ipairs(g_missionManager.missions) do
 		if m ~= nil and m.iaFieldsOfStoriesMission == true and m.getMissionTypeName ~= nil then
-			local okName, typeName = pcall(m.getMissionTypeName, m)
+			local okName, typeName = IAsafeCall("IANeighbours.isFieldOutcomeMission", m.getMissionTypeName, m)
 			if okName and typeName == "iaFieldOutcomeMission" and m.status ~= MissionStatus.FINISHED then
 				local jt = IAFieldwork.normalizeFieldworkJobType(tostring(m.iaFoSFieldworkJob or ""))
 				if IAFieldwork.isDeliveryRequiredJobType(jt) then
@@ -1490,8 +1130,11 @@ function IANeighbours:consoleCommandIaHarvestTrack()
 							-- unloadingStation getFillLevel for both ftIdx values
 							if silo.spec_silo.unloadingStation ~= nil and type(silo.spec_silo.unloadingStation.getFillLevel) == "function" then
 								local us = silo.spec_silo.unloadingStation
-								local flMission = select(2, pcall(us.getFillLevel, us, missionFtIdx, 1))
-								local flWindrow = windrowFtIdx ~= nil and select(2, pcall(us.getFillLevel, us, windrowFtIdx, 1)) or nil
+								local flMission = select(2, IAsafeCall("IANeighbours.testHarvestTrack.getFillLevel",
+									us.getFillLevel, us, missionFtIdx, 1))
+								local flWindrow = windrowFtIdx ~= nil and select(2,
+									IAsafeCall("IANeighbours.testHarvestTrack.getFillLevel",
+										us.getFillLevel, us, windrowFtIdx, 1)) or nil
 								print(string.format("[iaHarvestTrack]   unloadSt.getFillLevel(ftIdx=%s)=%s  getFillLevel(ftIdx=%s)=%s",
 									tostring(missionFtIdx), tostring(flMission),
 									tostring(windrowFtIdx), tostring(flWindrow)))
@@ -1522,6 +1165,129 @@ function IANeighbours:resolvePlayerRefPosition()
 		return g_localPlayer:getPosition()
 	end
 	return nil, nil, nil
+end
+
+--- Helper: print lowered/fold/attacher-joint state for one IANeighbourVehicle.
+function IANeighbours:_iaPrintVehicleLiftState(iaVeh)
+	local gv = iaVeh.vehicle
+	local name = (iaVeh.vehicleName or iaVeh.xmlFilename or iaVeh.name or "?")
+	local lowered = "N/A"
+	if gv ~= nil and type(gv.getIsLowered) == "function" then
+		lowered = tostring(gv:getIsLowered())
+	end
+	local foldStr = "N/A"
+	if gv ~= nil and type(gv.getFoldAnimTime) == "function" then
+		foldStr = string.format("%.3f", gv:getFoldAnimTime())
+	elseif gv ~= nil and gv.spec_foldable ~= nil and gv.spec_foldable.foldDirection ~= nil then
+		foldStr = "dir=" .. tostring(gv.spec_foldable.foldDirection)
+	end
+	local attachedTo = "none"
+	if gv ~= nil and type(gv.getAttacherVehicle) == "function" then
+		local att = gv:getAttacherVehicle()
+		if type(att) == "table" then
+			attachedTo = (att.getName and att:getName()) or tostring(att)
+		end
+	end
+	local jointState = "N/A"
+	if gv ~= nil and type(gv.getAttacherVehicle) == "function" then
+		local att = gv:getAttacherVehicle()
+		if type(att) == "table" and att.spec_attacherJoints ~= nil and att.spec_attacherJoints.attacherJoints ~= nil then
+			local parts = {}
+			for _, joint in pairs(att.spec_attacherJoints.attacherJoints) do
+				if joint ~= nil and joint.allowsLowering == true then
+					table.insert(parts, string.format("j%d:ma=%.2f,ua=%.2f,la=%.2f,mv=%s,im=%s",
+						joint.attacherJointIndex or joint.index or "?",
+						joint.moveAlpha or -1,
+						joint.upperAlpha or -1,
+						joint.lowerAlpha or -1,
+						tostring(joint.moveDown),
+						tostring(joint.isMoving)))
+				end
+			end
+			jointState = #parts > 0 and table.concat(parts, " ") or "none"
+		end
+	end
+	print(string.format("  %s uid=%s getIsLowered=%s fold=%s attachedTo=%s joints=[%s]",
+		tostring(name), tostring(iaVeh.uniqueId), lowered, foldStr, attachedTo, jointState))
+end
+
+--- iaLiftState: print lowered/fold state of neighbour attachments (or nearest implement if no neighbour given).
+function IANeighbours:consoleCommandIaLiftState(neighbourToken)
+	local n = self:resolveNeighbourForConsoleToken(neighbourToken)
+	if n ~= nil then
+		print("[iaLiftState] Neighbour: " .. tostring(n.name))
+		for _, iv in pairs(n.vehicles) do
+			self:_iaPrintVehicleLiftState(iv)
+		end
+		return
+	end
+	-- Fall back to nearest implement to player
+	local px, py, pz = self:resolvePlayerRefPosition()
+	if px == nil then print("[iaLiftState] no player position") return end
+	local bestD, bestVeh = nil, nil
+	for _, neigh in pairs(self.neighbours) do
+		for _, iv in pairs(neigh.vehicles) do
+			local gv = iv.vehicle
+			if gv ~= nil and gv.rootNode ~= nil then
+				local vx, _, vz = getWorldTranslation(gv.rootNode)
+				local d = (vx-px)*(vx-px) + (vz-pz)*(vz-pz)
+				if bestD == nil or d < bestD then bestD, bestVeh = d, iv end
+			end
+		end
+	end
+	if bestVeh == nil then print("[iaLiftState] no vehicles found") return end
+	self:_iaPrintVehicleLiftState(bestVeh)
+end
+
+--- iaLift: force-lift nearest implement or a specific neighbour's attachments.
+function IANeighbours:consoleCommandIaLift(neighbourToken)
+	local n = self:resolveNeighbourForConsoleToken(neighbourToken)
+	if n ~= nil then
+		for _, iv in pairs(n.vehicles) do
+			print("[iaLift] Lifting: " .. tostring(iv.vehicleName or iv.xmlFilename or "?"))
+			self:_iaPrintVehicleLiftState(iv)
+			iv:tryLift("console")
+			self:_iaPrintVehicleLiftState(iv)
+		end
+		return
+	end
+	-- Fall back to nearest implement to player
+	local px, py, pz = self:resolvePlayerRefPosition()
+	if px == nil then print("[iaLift] no player position") return end
+	local bestD, bestVeh = nil, nil
+	for _, neigh in pairs(self.neighbours) do
+		for _, iv in pairs(neigh.vehicles) do
+			local gv = iv.vehicle
+			if gv ~= nil and gv.rootNode ~= nil then
+				local vx, _, vz = getWorldTranslation(gv.rootNode)
+				local d = (vx-px)*(vx-px) + (vz-pz)*(vz-pz)
+				if bestD == nil or d < bestD then bestD, bestVeh = d, iv end
+			end
+		end
+	end
+	if bestVeh == nil then print("[iaLift] no vehicles found") return end
+	print("[iaLift] Lifting nearest: " .. tostring(bestVeh.vehicleName or bestVeh.xmlFilename or "?"))
+	self:_iaPrintVehicleLiftState(bestVeh)
+	bestVeh:tryLift("console")
+	self:_iaPrintVehicleLiftState(bestVeh)
+end
+
+--- iaDumpJoints: dump every field of every attacher joint on neighbour 1's tractor.
+function IANeighbours:consoleCommandIaDumpJoints()
+	local n = self.neighbours[1]
+	if n == nil then print("[iaDumpJoints] no neighbour 1") return end
+	for _, iv in pairs(n.vehicles) do
+		local gv = iv.vehicle
+		if gv ~= nil and gv.spec_attacherJoints ~= nil and gv.spec_attacherJoints.attacherJoints ~= nil then
+			print("[iaDumpJoints] Tractor: " .. tostring(iv.vehicleName or iv.xmlFilename or "?"))
+			for idx, joint in pairs(gv.spec_attacherJoints.attacherJoints) do
+				print("  Joint #" .. tostring(idx) .. ":")
+				for k, v in pairs(joint) do
+					print("    " .. tostring(k) .. " = " .. tostring(v) .. " (type=" .. type(v) .. ")")
+				end
+			end
+		end
+	end
 end
 
 --- Developer console: iaDumpSeedCalendar
@@ -1571,13 +1337,13 @@ function IANeighbours:consoleCommandIaDumpSeedCalendar(fruitNameFilter)
 			for p = 1, maxPeriods do
 				local allowed = nil
 				if hasEngineApi then
-					local ok, r = pcall(function()
+					local ok, r = IAsafeCall("IANeighbours.isFruitTypePlantingAllowed", function()
 						return fruitType:getIsPlantingAllowedInPeriod(growthMode, p)
 					end)
 					if ok and type(r) == "boolean" then
 						allowed = r
 					else
-						local ok2, r2 = pcall(function()
+						local ok2, r2 = IAsafeCall("IANeighbours.isFruitTypePlantingAllowed", function()
 							return fruitType:getIsPlantingAllowedInPeriod(p, growthMode)
 						end)
 						if ok2 and type(r2) == "boolean" then
@@ -1616,7 +1382,7 @@ function IANeighbours:consoleCommandIaDumpSeedCalendar(fruitNameFilter)
 
 			local isCurrentPlantable = false
 			if period ~= nil then
-				local ok3, r3 = pcall(function()
+				local ok3, r3 = IAsafeCall("IANeighbours.isFruitTypePlantingAllowed", function()
 					return iaIsFruitTypePlantingAllowedInPeriod(fruitType.index, period, growthMode)
 				end)
 				if ok3 then
@@ -1890,11 +1656,53 @@ function IANeighbours:consoleCommandIaPerfStatus()
 	print("=======================================")
 end
 
---- Performance debugging: iaPerfEnableAll — enable profiling and set threshold to 0 (always log)
-function IANeighbours:consoleCommandIaPerfEnableAll()
+function IANeighbours:installPerformanceInstrumentation()
+	if self._mainFunctionsProfiled or IAHelper_profileWrap == nil then
+		return self._mainFunctionsProfiled == true
+	end
+	self._mainFunctionsProfiled = true
+	self.updateFarmlands = IAHelper_profileWrap("IANeighbours:updateFarmlands", self.updateFarmlands)
+	if IANeighbour ~= nil then
+		IANeighbour.update = IAHelper_profileWrap("IANeighbour:update", IANeighbour.update)
+	end
+	if IASituation ~= nil then
+		IASituation.update = IAHelper_profileWrap("IASituation:update", IASituation.update)
+	end
+	if IAConversation ~= nil then
+		IAConversation.update = IAHelper_profileWrap("IAConversation:update", IAConversation.update)
+	end
+	if IAFieldOutcomeMission ~= nil then
+		IAFieldOutcomeMission.update = IAHelper_profileWrap("IAFieldOutcomeMission:update", IAFieldOutcomeMission.update)
+	end
+	if IAGameLoopHelper ~= nil then
+		IAGameLoopHelper.selectNewSituation = IAHelper_profileWrap(
+			"IAGameLoopHelper:selectNewSituation", IAGameLoopHelper.selectNewSituation)
+		IAGameLoopHelper.generateNewSituation = IAHelper_profileWrap(
+			"IAGameLoopHelper:generateNewSituation", IAGameLoopHelper.generateNewSituation)
+		IAGameLoopHelper.selectRandomPlaceForSituation = IAHelper_profileWrap(
+			"IAGameLoopHelper:selectRandomPlaceForSituation", IAGameLoopHelper.selectRandomPlaceForSituation)
+		IAGameLoopHelper.rebuildDailySituationSchedule = IAHelper_profileWrap(
+			"IAGameLoopHelper:rebuildDailySituationSchedule", IAGameLoopHelper.rebuildDailySituationSchedule)
+		IAGameLoopHelper.collectOpenFieldworkCandidates = IAHelper_profileWrap(
+			"IAGameLoopHelper:collectOpenFieldworkCandidates", IAGameLoopHelper.collectOpenFieldworkCandidates)
+		IAGameLoopHelper.validateScheduleEntry = IAHelper_profileWrap(
+			"IAGameLoopHelper:validateScheduleEntry", IAGameLoopHelper.validateScheduleEntry)
+	end
+	return true
+end
+
+--- Performance debugging: iaPerfEnableAll [thresholdMs] — enable labeled profiling.
+function IANeighbours:consoleCommandIaPerfEnableAll(thresholdMs)
+	local threshold = tonumber(thresholdMs)
+	if threshold ~= nil then
+		IANeighbours.frameTimeLogThresholdMs = math.max(0, threshold)
+	elseif tonumber(IANeighbours.frameTimeLogThresholdMs) == nil then
+		IANeighbours.frameTimeLogThresholdMs = 2
+	end
 	IANeighbours.debugPerformance = true
-	IANeighbours.frameTimeLogThresholdMs = 0
-	print("[iaPerf] debugPerformance = true, frameTimeLogThresholdMs = 0 (always log)")
+	IANeighbours:installPerformanceInstrumentation()
+	print("[iaPerf] debugPerformance = true, frameTimeLogThresholdMs = "
+		.. tostring(IANeighbours.frameTimeLogThresholdMs) .. " (logged only above threshold)")
 end
 
 --- Performance debugging: iaPerfDisableAll — disable profiling and reset all skip guards
@@ -2013,12 +1821,12 @@ function IANeighbours:consoleCommandIaRebuildSchedule(argStr)
 		print("[iaRebuildSchedule] No neighbour matches: " .. token)
 		return
 	end
-	if self.gameLoopHelper == nil or self.gameLoopHelper.rebuildDailyFieldworkSchedule == nil then
+	if self.gameLoopHelper == nil or self.gameLoopHelper.rebuildDailySituationSchedule == nil then
 		print("[iaRebuildSchedule] gameLoopHelper not available")
 		return
 	end
-	self.gameLoopHelper:rebuildDailyFieldworkSchedule(neighbour)
-	local tasks = neighbour.fieldworkScheduleTasks or {}
+	self.gameLoopHelper:rebuildDailySituationSchedule(neighbour)
+	local tasks = neighbour.situationScheduleTasks or {}
 	local contractCount = 0
 	for _, row in ipairs(tasks) do
 		if row ~= nil and row.contractEnabled == true then
@@ -2028,10 +1836,17 @@ function IANeighbours:consoleCommandIaRebuildSchedule(argStr)
 	print(string.format("[iaRebuildSchedule] Done: %s -> %d tasks, %d contract offers",
 		tostring(neighbour.name), #tasks, contractCount))
 end
+]=====]
 
 --- Best-effort cleanup: each neighbour's :delete() (situations, vehicles, NPCs, hotspots), then clear mod runtime tables.
 function IANeighbours:performRemoveModCleanup()
-	pcall(function() IANeighbours:clearAllDebugPoints() end)
+	-- Never leave a waiting tone / calling UI behind when the mod is removed mid-call.
+	IAsafeCall("IANeighbours.delete", function()
+		IANeighbours.cancelOutgoingQuestCompletionCall(IANeighbours.OutgoingCallEndReason.MOD_REMOVED)
+	end)
+	IAsafeCall("IANeighbours.delete",
+		function() IANeighbours.stopOutgoingCallWaitingSound(IANeighbours.OutgoingCallEndReason.MOD_REMOVED) end)
+	IAsafeCall("IANeighbours.delete", function() IANeighbours:clearAllDebugPoints() end)
 	self.mapInitPlaceMarkersVisible = false
 
 	local nbs = self.neighbours or {}
@@ -2042,7 +1857,7 @@ function IANeighbours:performRemoveModCleanup()
 	self.neighbours = {}
 	for _, neighbour in ipairs(copy) do
 		if neighbour ~= nil and neighbour.delete ~= nil then
-			pcall(function() neighbour:delete() end)
+			IAsafeCall("IANeighbours.deleteNeighbour", function() neighbour:delete() end)
 		end
 	end
 
@@ -2070,10 +1885,11 @@ function IANeighbours:deleteNeighbour(neighbour)
 		end
 	end
 	if neighbour.delete ~= nil then
-		pcall(function() neighbour:delete() end)
+		IAsafeCall("IANeighbours.deleteNeighbour", function() neighbour:delete() end)
 	end
 end
 
+--[=====[
 --- Ensure the Map Init dialog is loaded (for Shift+F3 when no map config).
 -- @return boolean true if the dialog can be shown
 function IANeighbours.ensureMapInitDialogLoaded()
@@ -2244,7 +2060,10 @@ function IANeighbours.clearPendingIncomingPhoneOffer(reason)
 	end
 end
 
---- While `_incomingPhonePayload` is set: enforce `PENDING_INCOMING_PHONE_MAX_SEC`. `MISSED_RING_FINISHED` only if the sample stops without us deleting it (non-loop / engine edge case); looping ring normally ends via timeout or `clearPendingIncomingPhoneOffer`.
+--- While `_incomingPhonePayload` is set, enforce
+--- `PENDING_INCOMING_PHONE_MAX_SEC`. `MISSED_RING_FINISHED` applies only if the
+--- sample stops without deletion; looping rings normally end via timeout or
+--- `clearPendingIncomingPhoneOffer`.
 function IANeighbours.updatePendingIncomingPhoneLifecycle()
 	if IANeighbours._incomingPhonePayload == nil then
 		return
@@ -2350,8 +2169,8 @@ end
 function IANeighbours.isGlobalInboundPhoneCooldownActive()
 	local untilSec = IANeighbours._globalInboundPhoneCooldownUntilWallClockSec
 	if IANeighbours.debug then
-		--print("--- IANeighbours.isGlobalInboundPhoneCooldownActive() - untilSec=" .. tostring(untilSec))
-		--print("--- IANeighbours.isGlobalInboundPhoneCooldownActive() - wallClockSec=" .. tostring(IANeighbours._wallClockSec))
+		--IAprintDebug("IANeighbours.isGlobalInboundPhoneCooldownActive", "untilSec=" .. tostring(untilSec))
+		--IAprintDebug("IANeighbours.isGlobalInboundPhoneCooldownActive", "wallClockSec=" .. tostring(IANeighbours._wallClockSec))
 	end
 	if untilSec == nil then
 		return false
@@ -2601,7 +2420,7 @@ function IANeighbours:consoleCommandIaTriggerNextCall(argStr)
 		for i = 1, #nbs do
 			local n = nbs[i]
 			if n ~= nil and n.initialized and n.job == "Farmer" and n.role == "Neighbour" then
-				local tasks = n.fieldworkScheduleTasks
+				local tasks = n.situationScheduleTasks
 				if tasks ~= nil then
 					for _, row in ipairs(tasks) do
 						if row ~= nil and row.contractEnabled == true then
@@ -2716,14 +2535,99 @@ end
 function IANeighbours:getModDirectory()
 	return IANeighbours.dir
 end
+]=====]
+
+--- Report AutoDrive detection and whether the current map has a waypoint network, once per mission.
+--- Empty graphs are deferred briefly because AutoDrive can expose its graph manager before loading
+--- the map's waypoint data.
+function IANeighbours:updateAutoDriveStartupNotification(dt)
+	if self._autoDriveStartupNotificationShown or not self.outboundXMLLoaded then
+		return
+	end
+	if IAAutoDriveHelper == nil or type(IAAutoDriveHelper.getAD) ~= "function" then
+		return
+	end
+
+	local messageKey
+	local waypointCount = 0
+	local autoDrive = IAAutoDriveHelper.getAD()
+	if autoDrive == nil then
+		messageKey = "ia_autodrive_startup_absent"
+	else
+		local ready = false
+		if type(IAAutoDriveHelper.isAutoDriveReady) == "function" then
+			ready = IAAutoDriveHelper.isAutoDriveReady()
+		end
+		if not ready or type(IAAutoDriveHelper.getADGM) ~= "function" then
+			return
+		end
+
+		local graphManager = IAAutoDriveHelper.getADGM()
+		if graphManager == nil or type(graphManager.getWayPoints) ~= "function" then
+			return
+		end
+		local ok, waypoints = IAsafeCall("IANeighbours.getAutoDriveWaypoints",
+			graphManager.getWayPoints, graphManager)
+		if not ok or type(waypoints) ~= "table" then
+			return
+		end
+		for _ in pairs(waypoints) do
+			waypointCount = waypointCount + 1
+		end
+
+		if waypointCount == 0 then
+			self._autoDriveStartupGraphWaitSec = (self._autoDriveStartupGraphWaitSec or 0) + ((dt or 0) / 1000)
+			if self._autoDriveStartupGraphWaitSec < 15 then
+				return
+			end
+			messageKey = "ia_autodrive_startup_no_course"
+		else
+			messageKey = "ia_autodrive_startup_course"
+		end
+	end
+
+	if g_currentMission == nil or type(g_currentMission.addIngameNotification) ~= "function" then
+		return
+	end
+	local msg = nil
+	if g_i18n ~= nil and type(g_i18n.getText) == "function" then
+		msg = g_i18n:getText(messageKey)
+	end
+	if msg == nil or msg == "" or msg == messageKey then
+		if messageKey == "ia_autodrive_startup_absent" then
+			msg = "AutoDrive was not detected. No AutoDrive course/network is available."
+		elseif messageKey == "ia_autodrive_startup_course" then
+			msg = string.format("AutoDrive detected. A course/network is available (%d waypoints).", waypointCount)
+		else
+			msg = "AutoDrive detected, but no course/network is available."
+		end
+	elseif messageKey == "ia_autodrive_startup_course" then
+		msg = string.format(msg, waypointCount)
+	end
+	-- Brand prefix so the notification is recognisable as a Fields of Stories message.
+	msg = "FoS: " .. msg
+
+	local notificationType = nil
+	if FSBaseMission ~= nil then
+		notificationType = FSBaseMission.INGAME_NOTIFICATION_INFO or FSBaseMission.INGAME_NOTIFICATION_OK
+	end
+	if notificationType ~= nil then
+		local ok = IAsafeCall("IANeighbours.addNotification",
+			g_currentMission.addIngameNotification, g_currentMission, notificationType, msg)
+		if ok then
+			self._autoDriveStartupNotificationShown = true
+		end
+	end
+end
 
 --- executed per frame
 -- @param number dt delta time in milliseconds (same convention as gameMs / inbound timers in this class)
 function IANeighbours:update(dt)
-
 	-- Per-frame profiling: measure wall-clock time spent in this update (reported below if over threshold).
 	-- Gated by debugPerformance so nothing is computed when profiling is off.
 	local frameTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
+	local perfCapture = frameTimer ~= nil and IANeighbours._missionFramePerformanceCapture or nil
+	local perfCapturePhase = perfCapture ~= nil and perfCapture.phase or nil
 
 	if g_currentMission == nil or g_currentMission.missionInfo == nil then
 		return
@@ -2745,8 +2649,17 @@ function IANeighbours:update(dt)
 	end
 
 	-- Real-time accumulator for inbound-phone cooldown (dt is ms per frame; not in-game clock).
+	local lifecycleTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
 	IANeighbours._wallClockSec = (IANeighbours._wallClockSec or 0) + ((dt or 0) / 1000)
 	IANeighbours.updatePendingIncomingPhoneLifecycle()
+	IANeighbours.updateOutgoingCallLifecycle()
+	-- R17: drive the time-skip cinematic (dt is milliseconds, same as this update).
+	if IATimeSkipCinematic ~= nil and type(IATimeSkipCinematic.update) == "function" then
+		IATimeSkipCinematic.update(dt)
+	end
+	if lifecycleTimer ~= nil then
+		IAHelper_frameTimerEnd(lifecycleTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update.phoneLifecycle")
+	end
 
 	-- Opening the in-game menu (ESC) can dismiss the conversation dialog without IAConversationDialog:onClose();
 	-- when the menu closes, sync so onExternalDialogClose runs (cursor + situation refs) and controls work again.
@@ -2806,12 +2719,12 @@ function IANeighbours:update(dt)
 	-- On a fresh game the outbound file doesn't exist yet; loadData() cleanly falls back to the scenario preset seed.
 	if not self.outboundXMLLoaded and g_currentMission.missionInfo.mapId ~= nil then
 		if IANeighbours.debug then
-			print("--- IANeighbours:update() - Loading outbound XML once")
+			IAprintDebug("IANeighbours:update", "Loading outbound XML once")
 		end
 		-- Check configuration before loading (succeeds even when map config is missing; neighbours/vehicles still load)
 		if not self.xmlHelper:checkConfiguration() then
 			if IANeighbours.debug then
-				print("--- IANeighbours:update() - Configuration check failed, skipping XML load")
+				IAprintConsole("IANeighbours:update", "Configuration check failed, skipping XML load")
 			end
 			self.BlockMod = true
 			return false
@@ -2831,12 +2744,13 @@ function IANeighbours:update(dt)
 		if IABorrowAccess ~= nil and IABorrowAccess.rebuildBorrowedIdSet ~= nil then
 			IABorrowAccess.rebuildBorrowedIdSet()
 		end
+		self._r17OrphanBorrowFrames = 0
 
-		if IANeighbours.debug and IATestRunner ~= nil then
-			if IATestRegistry ~= nil and IATestRegistry.verbose then
-				print("[FOS_TEST] IATestRunner: outboundXMLLoaded = true, will call tryAutoRun()")
-			end
-
+		-- R17: run the auto-run sequence whenever a test is armed — independent of the debug log.
+		if IANeighbours.isTestHarnessActive() and IATestRegistry ~= nil and IATestRegistry.verbose then
+			IAprintDebug("IANeighbours:update", "[FOS_TEST] IATestRunner: outboundXMLLoaded = true, will call tryAutoRun()")
+		end
+		if IANeighbours.isTestHarnessActive() then
 			-- Auto-run test system: start the auto-run sequence once the mod is fully loaded
 			IATestRunner.tryAutoRun()
 		end
@@ -2845,13 +2759,13 @@ function IANeighbours:update(dt)
 		if self.xmlHelper.mapConfigFileNotFound and not self.mapInitJobRun and not IANeighbours.pendingMapPlacesBootstrap then
 			self.mapInitJobRun = true
 			if IANeighbours.debug then
-				print("--- IANeighbours:update() - Map init mode enabled (no map config for active map)")
+				IAprintDebug("IANeighbours:update", "Map init mode enabled (no map config for active map)")
 			end
 			local mapId = g_currentMission.missionInfo.mapId
 			if mapId then
 				local added = IAMapInitJob.saveAutoPlaces(self)
 				if IANeighbours.debug and added > 0 then
-					print("--- IANeighbours:update() - saveAutoPlaces added " .. tostring(added) .. " roadside places")
+					IAprintDebug("IANeighbours:update", "saveAutoPlaces added " .. tostring(added) .. " roadside places")
 				end
 			end
 		end
@@ -2875,7 +2789,24 @@ function IANeighbours:update(dt)
 	end
 
 	-- Recurring real-time warning while any character's homebase setup is incomplete.
+	IANeighbours:updateAutoDriveStartupNotification(dt)
 	IANeighbours:updateHomebaseSetupWarning(dt)
+
+	-- R17: one-shot orphan-borrow sweep (IAQuestManager:releaseOrphanBorrows). `isBorrowedByPlayer` is
+	-- persisted, so a run cancelled by an older build left its machines flagged borrowed and every
+	-- later quest asking for them failed with "no free fleet vehicle" (marcus_return_machine,
+	-- marcus_repair_marathon). Deferred ~60 frames after the outbound XML loaded so quest runtimes,
+	-- the fleet and the contract-borrow sessions are all restored before deciding who owns what.
+	if self.outboundXMLLoaded and not self._r17OrphanBorrowSwept and self._r17OrphanBorrowFrames ~= nil then
+		self._r17OrphanBorrowFrames = self._r17OrphanBorrowFrames + 1
+		if self._r17OrphanBorrowFrames >= 60 then
+			self._r17OrphanBorrowSwept = true
+			local manager = self.questManager
+			if manager ~= nil and type(manager.releaseOrphanBorrows) == "function" then
+				IAsafeCall("IANeighbours.releaseOrphanBorrows", manager.releaseOrphanBorrows, manager, "load")
+			end
+		end
+	end
 
 	-- Deferred first-run places: show warning dialog once (after outbound load), OK runs bootstrap + saveAutoPlaces
 	if self.outboundXMLLoaded and IANeighbours.pendingMapPlacesBootstrap
@@ -2895,25 +2826,37 @@ function IANeighbours:update(dt)
 	-- Check if it's time to save outbound XML (separate timer)
 	--if self.outboundSaveTimer >= self.outboundSaveInterval then
 	--	if IANeighbours.debug then
-	--		print("--- IANeighbours:update() - Saving outbound XML")
+	--		IAprintDebug("IANeighbours:update", "Saving outbound XML")
 	--	end
 	--	IANeighbours.xmlHelper:saveOutboundXMLToXMLFile()
 	--	self.outboundSaveTimer = 0  -- Reset timer
 		
 
-		--print("--- IANeighbours:update() - Player count: "..tostring(g_currentMission.playerSystem:getPlayerCount()))
+		--IAprintDebug("IANeighbours:update", "Player count: "..tostring(g_currentMission.playerSystem:getPlayerCount()))
 		--printObj(g_currentMission.playerSystem:getPlayers(),2,"g_currentMission.playerSystem:getPlayers")
 		--printObj(g_currentMission.playerSystem:getPlayerByIndex(1),2,"Player1")
 		--printObj(g_currentMission.playerSystem:getPlayerByIndex(2),2,"Player2")
 		
 
 	--	if IANeighbours.debug then
-	--		print("--- IANeighbours: Auto-saved outbound XML")
+	--		IAprintDebug("IANeighbours", "Auto-saved outbound XML")
 	--	end
 	--end
 
 
+	local neighbourTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
 	IANeighbours:updateNeighbours(dt,self.gameSeconds,game5Seconds)
+	if neighbourTimer ~= nil then
+		IAHelper_frameTimerEnd(neighbourTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update.neighbours")
+	end
+
+	-- Daily phone-based quest offers (Phase C4): once per in-game day per character it rings a
+	-- quest-offer conversation when an offerable quest is available. Pending offers are resolved
+	-- here (accept starts the quest, decline/miss clears the offer for the day).
+	local questServicesTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
+	if IAQuestOfferTrigger ~= nil and IAQuestOfferTrigger.tick ~= nil then
+		IAQuestOfferTrigger.tick(self)
+	end
 
 	-- Tool placeable detection: convert placed markers into real IAMapPlace entries
 	if IAPlaceablePlacementDetector ~= nil and IAPlaceablePlacementDetector.checkForNewToolPlaceables ~= nil then
@@ -2925,9 +2868,15 @@ function IANeighbours:update(dt)
 	if not IANeighbours.skipBorrowUpdate and IAMissionBorrow ~= nil and type(IAMissionBorrow.update) == "function" then
 		IAMissionBorrow.update(dt)
 	end
+	if questServicesTimer ~= nil then
+		IAHelper_frameTimerEnd(questServicesTimer, IANeighbours.frameTimeLogThresholdMs,
+			"IANeighbours:update.questAndBorrowServices")
+	end
 
-	-- AI-assisted test runner: process action queue when a test is active
-	if IANeighbours.debug and IATestRunner ~= nil then
+	-- AI-assisted test runner: process action queue when a test is active.
+	-- R17: gated on the test harness state, NOT on IANeighbours.debug (which now defaults to false).
+	local testRunnerTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
+	if IANeighbours.isTestHarnessActive() then
 		IATestRunner.update(dt)
 
 		-- Auto-run system: count down the startup delay and launch tests when ready.
@@ -2936,8 +2885,12 @@ function IANeighbours:update(dt)
 			IATestRunner.tryAutoRun()
 		end
 	end
+	if testRunnerTimer ~= nil then
+		IAHelper_frameTimerEnd(testRunnerTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update.testRunner")
+	end
 
 	-- Debug drawing block: skipped entirely when skipDebugDrawing is true
+	local debugDrawTimer = IANeighbours.debugPerformance and IAHelper_frameTimerStart() or nil
 	if not IANeighbours.skipDebugDrawing then
 	if IANeighbours.debugVehiclePresencePositions == true then
 		IANeighbours:drawVehiclePresenceDebugMarkers()
@@ -2951,16 +2904,14 @@ function IANeighbours:update(dt)
 	local markersOn = IANeighbours.mapInitPlaceMarkersVisible == true
 	local hasProbeSpheres = markersOn and IANeighbours.collisionProbeSpheres ~= nil and #IANeighbours.collisionProbeSpheres > 0
 	local hasPlaceBoxes = markersOn and IANeighbours.mapInitPlaceDebugBoxes ~= nil and #IANeighbours.mapInitPlaceDebugBoxes > 0
-	-- In construction mode, suppress place markers when the construction menu is closed.
+	-- Place markers belong to the construction menu: hide them while it is closed.
 	-- Probe/outcome debug points are NOT flagged as constructionSuppressed, so they keep drawing.
 	local suppressPlaceMarkers = false
-	if IAMapInitDialogGUI ~= nil and IAMapInitDialogGUI.constructionMenuMode == true then
-		if g_constructionScreen == nil or not g_constructionScreen.isOpen then
-			markersOn = false
-			hasProbeSpheres = false
-			hasPlaceBoxes = false
-			suppressPlaceMarkers = true
-		end
+	if g_constructionScreen == nil or not g_constructionScreen.isOpen then
+		markersOn = false
+		hasProbeSpheres = false
+		hasPlaceBoxes = false
+		suppressPlaceMarkers = true
 	end
 	if hasDebugPoints or hasProbeSpheres or hasPlaceBoxes then
 		-- Only draw debug markers within this distance (m) from player / current vehicle
@@ -3042,9 +2993,15 @@ function IANeighbours:update(dt)
 		end
 	end
 	end -- IANeighbours.skipDebugDrawing guard
+	if debugDrawTimer ~= nil then
+		IAHelper_frameTimerEnd(debugDrawTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update.debugDrawing")
+	end
 
 	if frameTimer ~= nil then
-		IAHelper_frameTimerEnd(frameTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update")
+		local elapsedMs = IAHelper_frameTimerEnd(frameTimer, IANeighbours.frameTimeLogThresholdMs, "IANeighbours:update")
+		if perfCapture ~= nil then
+			IANeighbours:recordMissionFramePerformanceSample(perfCapturePhase, "fosUpdate", elapsedMs)
+		end
 	end
 
 end
@@ -3052,8 +3009,8 @@ function IANeighbours:bindSavegameEvents()
 
 	FSCareerMissionInfo.saveToXMLFile = Utils.appendedFunction(FSCareerMissionInfo.saveToXMLFile, function()
 		if IANeighbours.xmlHelper ~= nil then
-			pcall(function() IANeighbours.xmlHelper:saveOutboundXMLToXMLFile() end)
-			pcall(function() IANeighbours.xmlHelper:saveInboundXMLToXMLFile() end)
+			IAsafeCall("IANeighbours.saveOutboundXML", function() IANeighbours.xmlHelper:saveOutboundXMLToXMLFile() end)
+			IAsafeCall("IANeighbours.saveInboundXML", function() IANeighbours.xmlHelper:saveInboundXMLToXMLFile() end)
 		end
 	end)
 
@@ -3064,9 +3021,10 @@ function IANeighbours:hideDialog()
 		IANeighbours.nearbySituation:hideConversation()
 	end
 end
+--[=====[
 
 --- Keep the single on-foot SHIFT+R action event active and update its HUD label. The Controls/keybind menu
---- still uses input_IAStartConversation ("Conversation / Phone"); this event text is only the in-game prompt.
+--- still uses input_IAStartConversation ("Talk / Open Phone"); this event text is only the in-game prompt.
 --- When the prompt mode changes, the action event is removed and re-registered so the FS HUD rebuilds text.
 --- @param useConversationHint boolean true when a conversation can currently be started
 function IANeighbours.refreshConversationActionEvents(useConversationHint)
@@ -3245,7 +3203,7 @@ end
 function IANeighbours:updateFarmlands()
 	self:reclassifyPlacesByPlayerFarmland()
 	if IANeighbours.debug then
-		--print("--- IANeighbours:updateFarmlands() - Starting farmland update")
+		--IAprintDebug("IANeighbours:updateFarmlands", "Starting farmland update")
 	end
 
 	-- Only strip vanilla missions in realistic mode; classic mode leaves them intact.
@@ -3254,7 +3212,7 @@ function IANeighbours:updateFarmlands()
 		if g_fieldManager ~= nil then
 			local fieldsList = nil
 			if type(g_fieldManager.getFields) == "function" then
-				local ok, list = pcall(function()
+				local ok, list = IAsafeCall("IANeighbours.getFields", function()
 					return g_fieldManager:getFields()
 				end)
 				if ok and list ~= nil then
@@ -3276,7 +3234,8 @@ function IANeighbours:updateFarmlands()
 							local m = field.currentMission
 							local skip = m.iaFieldsOfStoriesMission == true
 							if not skip and IAFieldOutcomeMission ~= nil and type(m.getMissionTypeName) == "function" then
-								local okT, typeName = pcall(m.getMissionTypeName, m)
+								local okT, typeName = IAsafeCall("IANeighbours.isFieldOutcomeMission",
+									m.getMissionTypeName, m)
 								if okT and typeName == IAFieldOutcomeMission.NAME then
 									skip = true
 								end
@@ -3297,7 +3256,7 @@ function IANeighbours:updateFarmlands()
 		if g_fieldManager ~= nil then
 			local fieldsList = nil
 			if type(g_fieldManager.getFields) == "function" then
-				local ok, list = pcall(function()
+				local ok, list = IAsafeCall("IANeighbours.getFields", function()
 					return g_fieldManager:getFields()
 				end)
 				if ok and list ~= nil then
@@ -3319,6 +3278,80 @@ function IANeighbours:updateFarmlands()
 	
 	local farmlands = g_farmlandManager:getFarmlands()
 
+	-- Live density sample vs Field cache: FieldState:update(worldX, worldZ) (engine; see FieldManager debug / GDN).
+	local IA_DEBUG_FIELDSTATE_FARMLAND_ID = nil--110
+	if IANeighbours.debug then
+		local dbgFarmland = nil
+		for _, f in pairs(farmlands) do
+			if f ~= nil and f.id == IA_DEBUG_FIELDSTATE_FARMLAND_ID then
+				dbgFarmland = f
+				break
+			end
+		end
+		if dbgFarmland ~= nil and dbgFarmland.field ~= nil then
+			local field = dbgFarmland.field
+			local cx, cz = nil, nil
+			if type(field.getCenterOfFieldWorldPosition) == "function" then
+				cx, cz = field:getCenterOfFieldWorldPosition()
+			end
+			local function fieldStateToStr(label, fs)
+				if fs == nil then
+					return label .. "=nil"
+				end
+				return string.format(
+					"%s valid=%s fruit=%s growth=%s ground=%s spray=%s/%s lime=%s plow=%s weed=%s roller=%s stones=%s",
+					label,
+					tostring(fs.isValid),
+					tostring(fs.fruitTypeIndex),
+					tostring(fs.growthState),
+					tostring(fs.groundType),
+					tostring(fs.sprayType),
+					tostring(fs.sprayLevel),
+					tostring(fs.limeLevel),
+					tostring(fs.plowLevel),
+					tostring(fs.weedState),
+					tostring(fs.rollerLevel),
+					tostring(fs.stoneLevel)
+				)
+			end
+			local cachedStr = "cached=n/a"
+			if type(field.getFieldState) == "function" then
+				local okC, fsCached = IAsafeCall("IANeighbours.getFieldState", field.getFieldState, field)
+				if okC and fsCached ~= nil then
+					cachedStr = fieldStateToStr("cached", fsCached)
+				elseif not okC then
+					cachedStr = "cached pcall error: " .. tostring(fsCached)
+				end
+			end
+			local sampledStr = "sampled=n/a"
+			if cx ~= nil and cz ~= nil and FieldState ~= nil and type(FieldState.new) == "function" then
+				local probe = FieldState.new()
+				if type(probe.update) == "function" then
+					local okU, errU = IAsafeCall("IANeighbours.updateFieldProbe", probe.update, probe, cx, cz)
+					if okU then
+						sampledStr = fieldStateToStr("sampled(FieldState:update)", probe)
+					else
+						sampledStr = "sampled FieldState:update error: " .. tostring(errU)
+					end
+				else
+					sampledStr = "sampled: FieldState instance has no update()"
+				end
+			elseif cx == nil or cz == nil then
+				sampledStr = "sampled: no field center (getCenterOfFieldWorldPosition)"
+			end
+			print(string.format(
+				"--- IANeighbours:updateFarmlands() - fieldState debug farmlandId=%s center=(%.2f, %.2f) | %s | %s",
+				tostring(IA_DEBUG_FIELDSTATE_FARMLAND_ID),
+				cx or 0,
+				cz or 0,
+				cachedStr,
+				sampledStr
+			))
+		else
+			--IAprintDebug("IANeighbours:updateFarmlands", "fieldState debug: no farmland or field for id " .. tostring(IA_DEBUG_FIELDSTATE_FARMLAND_ID))
+		end
+	end
+
 	local totalFarmlands = 0
 	local ownedFarmlands = 0
 	local unownedFarmlandsCount = 0
@@ -3338,7 +3371,7 @@ function IANeighbours:updateFarmlands()
 		end
 	end
 	if IANeighbours.debug then
-		--print("--- IANeighbours:updateFarmlands() - Total farmlands: "..tostring(totalFarmlands)..", Owned: "..tostring(ownedFarmlands)..", Unowned: "..tostring(unownedFarmlandsCount))
+		--IAprintDebug("IANeighbours:updateFarmlands", "Total farmlands: "..tostring(totalFarmlands)..", Owned: "..tostring(ownedFarmlands)..", Unowned: "..tostring(unownedFarmlandsCount))
 	end
 	
 	-- First, remove farmlands from assignedFarmlands if they are now owned by player
@@ -3379,7 +3412,7 @@ function IANeighbours:updateFarmlands()
 		end
 	end
 	if IANeighbours.debug and removedCount > 0 then
-		--print("--- IANeighbours:updateFarmlands() - Removed "..tostring(removedCount).." farmlands from neighbours (now owned)")
+		--IAprintDebug("IANeighbours:updateFarmlands", "Removed "..tostring(removedCount).." farmlands from neighbours (now owned)")
 	end
 	
 	-- Get all farmer neighbours (job=Farmer and role=Neighbour)
@@ -3387,25 +3420,25 @@ function IANeighbours:updateFarmlands()
 	for _, neighbour in pairs(IANeighbours.neighbours) do
 		if neighbour ~= nil then
 			if IANeighbours.debug then
-				--print("--- IANeighbours:updateFarmlands() - Checking neighbour: "..neighbour.name..", job: "..tostring(neighbour.job)..", role: "..tostring(neighbour.role))
+				--IAprintDebug("IANeighbours:updateFarmlands", "Checking neighbour: "..neighbour.name..", job: "..tostring(neighbour.job)..", role: "..tostring(neighbour.role))
 			end
 			if neighbour.job == "Farmer" and neighbour.role == "Neighbour" then
 				table.insert(farmerNeighbours, neighbour)
 				if IANeighbours.debug then
-					--print("--- IANeighbours:updateFarmlands() - Added farmer neighbour: "..neighbour.name)
+					--IAprintDebug("IANeighbours:updateFarmlands", "Added farmer neighbour: "..neighbour.name)
 				end
 			end
 		end
 	end
 	
 	if IANeighbours.debug then
-		--print("--- IANeighbours:updateFarmlands() - Found "..tostring(#farmerNeighbours).." farmer neighbours")
+		--IAprintDebug("IANeighbours:updateFarmlands", "Found "..tostring(#farmerNeighbours).." farmer neighbours")
 	end
 	
 	-- If no farmer neighbours exist, return early
 	if #farmerNeighbours == 0 then
 		if IANeighbours.debug then
-			--print("--- IANeighbours:updateFarmlands() - No farmer neighbours found, returning early")
+			--IAprintDebug("IANeighbours:updateFarmlands", "No farmer neighbours found, returning early")
 		end
 		return
 	end
@@ -3415,7 +3448,7 @@ function IANeighbours:updateFarmlands()
 	for _, neighbour in pairs(farmerNeighbours) do
 		if neighbour.assignedFarmlands ~= nil then
 			if IANeighbours.debug then
-				--print("--- IANeighbours:updateFarmlands() - "..neighbour.name.." has "..tostring(#neighbour.assignedFarmlands).." assigned farmlands")
+				--IAprintDebug("IANeighbours:updateFarmlands", neighbour.name.." has "..tostring(#neighbour.assignedFarmlands).." assigned farmlands")
 			end
 			for _, farmlandId in ipairs(neighbour.assignedFarmlands) do
 				assignedFarmlandIds[farmlandId] = true
@@ -3432,7 +3465,7 @@ function IANeighbours:updateFarmlands()
 	end
 	
 	if IANeighbours.debug then
-		--print("--- IANeighbours:updateFarmlands() - Found "..tostring(#unownedFarmlands).." unowned farmlands to assign")
+		--IAprintDebug("IANeighbours:updateFarmlands", "Found "..tostring(#unownedFarmlands).." unowned farmlands to assign")
 	end
 	
 	-- Distribute unowned farmlands evenly among farmer neighbours
@@ -3457,7 +3490,7 @@ function IANeighbours:updateFarmlands()
 			end
 		end
 		if IANeighbours.debug then
-			--print("--- IANeighbours:updateFarmlands() - Assigned "..tostring(assignedCount).." farmlands to farmer neighbours")
+			--IAprintDebug("IANeighbours:updateFarmlands", "Assigned "..tostring(assignedCount).." farmlands to farmer neighbours")
 		end
 	end
 	
@@ -3495,7 +3528,7 @@ function IANeighbours:updateFarmlands()
 					if IANeighbours.debug then
 						local ft = (g_fruitTypeManager and g_fruitTypeManager.getFruitTypeByIndex) and g_fruitTypeManager:getFruitTypeByIndex(idx)
 						local nameStr = (ft and ft.name) or tostring(idx)
-						--print("--- IANeighbours:updateFarmlands() - Sync lastCrop "..tostring(neighbour.name).." farmland "..tostring(farmlandId).." -> "..tostring(nameStr).." ("..tostring(idx)..")")
+						--IAprintDebug("IANeighbours:updateFarmlands", "Sync lastCrop "..tostring(neighbour.name).." farmland "..tostring(farmlandId).." -> "..tostring(nameStr).." ("..tostring(idx)..")")
 					end
 				elseif idx == nil or idx == 0 or (FruitType.UNKNOWN ~= nil and idx == FruitType.UNKNOWN) then
 					-- Bare / fallow: no fruitTypeIndex sync, but still assign planned next crop once (SEED / schedule / outbound XML).
@@ -3522,9 +3555,9 @@ function IANeighbours:updateFarmlands()
 	if IANeighbours.debug then
 		for _, neighbour in pairs(farmerNeighbours) do
 			local count = neighbour.assignedFarmlands ~= nil and #neighbour.assignedFarmlands or 0
-			--print("--- IANeighbours:updateFarmlands() - "..tostring(neighbour.name).." has "..tostring(count).." assigned farmlands")
+			--IAprintDebug("IANeighbours:updateFarmlands", tostring(neighbour.name).." has "..tostring(count).." assigned farmlands")
 		end
-		--print("--- IANeighbours:updateFarmlands() - Finished farmland update")
+		--IAprintDebug("IANeighbours:updateFarmlands", "Finished farmland update")
 	end
 end
 
@@ -3600,7 +3633,12 @@ function IANeighbours:normalizeAssignedFieldCropsOnFirstLoad(farmlands, farmerNe
 								local fromName = (fromFt and fromFt.name) or tostring(fruitIndex)
 								local toFt = (g_fruitTypeManager and g_fruitTypeManager.getFruitTypeByIndex) and g_fruitTypeManager:getFruitTypeByIndex(newCrop)
 								local toName = (toFt and toFt.name) or tostring(newCrop)
-								print("--- IANeighbours:normalizeAssignedFieldCropsOnFirstLoad() - "..tostring(neighbour.name).." farmland "..tostring(farmlandId)..": foreign crop "..tostring(fromName).." -> "..tostring(toName).." (harvest-ready)")
+								print(
+									"--- IANeighbours:normalizeAssignedFieldCropsOnFirstLoad() - " ..
+									tostring(neighbour.name) .. " farmland " ..
+									tostring(farmlandId) .. ": foreign crop " ..
+									tostring(fromName) .. " -> " .. tostring(toName) ..
+									" (harvest-ready)")
 							end
 						end
 					end
@@ -3614,6 +3652,7 @@ function IANeighbours:normalizeAssignedFieldCropsOnFirstLoad(farmlands, farmerNe
 		print("--- IANeighbours:normalizeAssignedFieldCropsOnFirstLoad() - Converted "..tostring(convertedCount).." foreign-crop field(s) to wheat (harvest-ready)")
 	end
 end
+]=====]
 function IANeighbours:updateNeighbours(dt,gameSeconds,game5Seconds)
 	-- Performance guard: skip entire neighbour update loop when toggled via iaPerfToggleNeighbours
 	if IANeighbours.skipNeighbourUpdate then
@@ -3628,14 +3667,14 @@ function IANeighbours:updateNeighbours(dt,gameSeconds,game5Seconds)
 		if neighbour ~= nil and type(neighbour.update) == "function" then
 			neighbour:update(dt,gameSeconds,game5Seconds)
 			-- Check if this neighbour is in conversation range
-			--print("--- IANeighbours:updateNeighbours() - "..neighbour.name.." distance to player: "..tostring(neighbour.distanceToPlayer))
+			--IAprintDebug("IANeighbours:updateNeighbours", neighbour.name.." distance to player: "..tostring(neighbour.distanceToPlayer))
 			if g_localPlayer ~= nil and IANeighbours.conversationKeybind ~= nil then
 				if neighbour.initialized and neighbour.distanceToPlayer ~= nil then
 					-- Check if neighbour is in conversation range (distance < 20)
 					local sit = neighbour.activeSituation
-					--print("--- IANeighbours:updateNeighbours() - "..neighbour.name.." distance to player: "..tostring(neighbour.distanceToPlayer))
-					--print("--- IANeighbours:updateNeighbours() - "..neighbour.name.." activeSituation: "..tostring(sit))
-					--print("--- IANeighbours:updateNeighbours() - "..neighbour.name.." characterVisibility: "..tostring(sit ~= nil and sit.characterVisibility or nil))
+					--IAprintDebug("IANeighbours:updateNeighbours", neighbour.name.." distance to player: "..tostring(neighbour.distanceToPlayer))
+					--IAprintDebug("IANeighbours:updateNeighbours", neighbour.name.." activeSituation: "..tostring(sit))
+					--IAprintDebug("IANeighbours:updateNeighbours", neighbour.name.." characterVisibility: "..tostring(sit ~= nil and sit.characterVisibility or nil))
 					-- Fieldwork forces characterVisibility to "no" in IASituation; when AI is paused and NPC is shown on foot (npcVisibleWhilePaused), allow conversation range like "yes"/"in_car".
 					local visibilityOk = sit ~= nil and (sit.characterVisibility == "yes" or sit.characterVisibility == "in_car")
 					local fieldworkOnFoot = sit ~= nil and sit.jobType ~= nil and sit.npcVisibleWhilePaused == true
@@ -3647,7 +3686,7 @@ function IANeighbours:updateNeighbours(dt,gameSeconds,game5Seconds)
 							nearbySituation = sit
 						end
 						if IANeighbours.debug then
-							--print("--- IANeighbours:updateNeighbours() - "..neighbour.name.." is in range: "..tostring(neighbour.distanceToPlayer))
+							--IAprintDebug("IANeighbours:updateNeighbours", neighbour.name.." is in range: "..tostring(neighbour.distanceToPlayer))
 						end
 					end
 				end
@@ -3656,7 +3695,7 @@ function IANeighbours:updateNeighbours(dt,gameSeconds,game5Seconds)
 	end
 	
 	-- Enable or disable conversation keybind based on whether any neighbour is in range
-	--print("--- IANeighbours:updateNeighbours() - neighbourInRange: "..tostring(neighbourInRange)..", g_localPlayer:getIsInVehicle(): "..tostring(g_localPlayer:getIsInVehicle()))
+	--IAprintDebug("IANeighbours:updateNeighbours", "neighbourInRange: "..tostring(neighbourInRange)..", g_localPlayer:getIsInVehicle(): "..tostring(g_localPlayer:getIsInVehicle()))
 	local playerIsInVehicle = g_localPlayer ~= nil and g_localPlayer.getIsInVehicle ~= nil and g_localPlayer:getIsInVehicle()
 	local conversationAvailable = neighbourInRange and not playerIsInVehicle and not IANeighbours.isIncomingPhoneSessionActive()
 	if conversationAvailable then
@@ -3680,7 +3719,7 @@ function IANeighbours:loadVehicleIdMapping()
 	
 	if not fileExists(filePath) then
 		if IANeighbours.debug then
-			print("--- IANeighbours:loadVehicleIdMapping() - Outbound file does not exist: "..filePath)
+			IAprintDebug("IANeighbours:loadVehicleIdMapping", "Outbound file does not exist: "..filePath)
 		end
 		IANeighbours.vehicleIdMapping = {}
 		return
@@ -3690,7 +3729,7 @@ function IANeighbours:loadVehicleIdMapping()
 	
 	if xmlFile == nil then
 		if IANeighbours.debug then
-			print("--- IANeighbours:loadVehicleIdMapping() - Failed to load outbound XML file: "..filePath)
+			IAprintConsole("IANeighbours:loadVehicleIdMapping", "Failed to load outbound XML file: "..filePath)
 		end
 		IANeighbours.vehicleIdMapping = {}
 		return
@@ -3714,7 +3753,7 @@ function IANeighbours:loadVehicleIdMapping()
 		if uniqueId ~= nil then
 			IANeighbours.vehicleIdMapping[externalId] = uniqueId
 			if IANeighbours.debug then
-				--print("--- IANeighbours:loadVehicleIdMapping() - Loaded mapping: "..externalId.." -> "..uniqueId)
+				--IAprintDebug("IANeighbours:loadVehicleIdMapping", "Loaded mapping: "..externalId.." -> "..uniqueId)
 			end
 		end
 		
@@ -3724,7 +3763,7 @@ function IANeighbours:loadVehicleIdMapping()
 	delete(xmlFile)
 	
 	if IANeighbours.debug then
-		--print("--- IANeighbours:loadVehicleIdMapping() - Loaded "..tostring(vehicleIndex).." vehicle mappings")
+		--IAprintDebug("IANeighbours:loadVehicleIdMapping", "Loaded "..tostring(vehicleIndex).." vehicle mappings")
 	end
 end
 
@@ -3785,943 +3824,6 @@ function IANeighbours:getIANeighbourVehicleByUniqueId(uniqueId)
 	return nil, nil
 end
 
-function IANeighbours:addDebugPoint(node)
-	table.insert(IANeighbours.debugPoints, node)
-end
-
---- Add a debug point at world position (x, y, z). Drawn every frame in update. Optional label and rotation (yaw radians).
--- @param number x world X
--- @param number y world Y
--- @param number z world Z
--- @param string|nil text optional label (e.g. place type) to render at position
--- @param number|nil rotationY optional yaw in radians (so the "2 units behind" tick uses correct direction)
-function IANeighbours:addDebugPointAtPosition(x, y, z, text, rotationY, constructionSuppressed)
-	if x == nil or y == nil or z == nil then
-		return
-	end
-	if g_currentMission == nil or g_currentMission.terrainRootNode == nil then
-		return
-	end
-	local node = createTransformGroup("IAMapInitPlaceDebug")
-	if node == nil or node == 0 then
-		return
-	end
-	setTranslation(node, x, y, z)
-	if rotationY ~= nil then
-		setRotation(node, 0, rotationY, 0)
-	end
-	link(g_currentMission.terrainRootNode, node)
-	table.insert(IANeighbours.debugPoints, { node = node, text = text, constructionSuppressed = constructionSuppressed == true })
-	return node
-end
-
---- Remove one debug point created by addDebugPointAtPosition (or raw node entry). Does not clear map-init parents or probe spheres.
-function IANeighbours:removeDebugPointNode(node)
-	if node == nil or node == 0 or IANeighbours.debugPoints == nil then
-		return
-	end
-	for i = #IANeighbours.debugPoints, 1, -1 do
-		local debugPoint = IANeighbours.debugPoints[i]
-		local n = type(debugPoint) == "table" and debugPoint.node or debugPoint
-		if n == node then
-			if entityExists(node) then
-				unlink(node)
-				delete(node)
-			end
-			table.remove(IANeighbours.debugPoints, i)
-			return
-		end
-	end
-end
-
---- Overlap callback used by isPositionBlockedByCollision: collects transform IDs of overlapping collision shapes.
-function IANeighbours:overlapCollectorCallback(transformId)
-	if transformId ~= nil then
-		-- Use instance storage so helpers don't depend on the global singleton name.
-		table.insert(self._overlapCollectorIds or {}, transformId)
-	end
-	return true
-end
-
---- Raw world-position overlap (overlapSphere + filters). For map places, use IAMapPlace:isBlockedByCollision(options).
--- Uses physics overlapSphere; terrain is excluded so only buildings, vehicles, placeables, etc. count as blocking.
--- For map places, callers (IAMapPlace:isBlockedByCollision) pass y = surfaceY + radius so the probe does not extend below ground.
--- @param number x world X
--- @param number y world Y
--- @param number z world Z
--- @param number radiusM optional radius in meters (default PLACE_COLLISION_CHECK_RADIUS)
--- @param number|table excludeNodeId optional: single node id, or table of node ids to exclude (node and all nested children not counted as blocking)
--- @return boolean blocked, table blockingInfos (array of "name (id=N)" strings), table blockingNodeIds (array of node ids for debug points)
--- [deprecated] isPositionBlockedByCollision moved to getPositionBlockedByCollision(neighbours, ...) in IAHelper.lua
-
---- Draw a wireframe “sphere” as three great circles at (px,py,pz) with radius radiusM. Uses DebugUtil.drawDebugCircle (XZ) + drawDebugLine (XY and YZ). RGB 0–255 converted to 0–1 for DebugUtil.
-function IANeighbours.drawCollisionProbeSphereWireframe(px, py, pz, radiusM, r255, g255, b255)
-	if radiusM == nil or radiusM <= 0 or px == nil or pz == nil then
-		return
-	end
-	local pyv = py or 0
-	local r = math.max(0, math.min(1, (r255 or 80) / 255))
-	local g = math.max(0, math.min(1, (g255 or 200) / 255))
-	local bcol = math.max(0, math.min(1, (b255 or 255) / 255))
-	local col = { r, g, bcol }
-	local steps = math.max(18, math.min(40, math.floor(radiusM * 12 + 18)))
-	if DebugUtil ~= nil and DebugUtil.drawDebugCircle ~= nil then
-		DebugUtil.drawDebugCircle(px, pyv, pz, radiusM, steps, col, false, false, false)
-	end
-	if drawDebugLine == nil then
-		return
-	end
-	local function seg(x1, y1, z1, x2, y2, z2)
-		drawDebugLine(x1, y1, z1, r, g, bcol, x2, y2, z2, r, g, bcol)
-	end
-	for i = 1, steps do
-		local a1 = ((i - 1) / steps) * 2 * math.pi
-		local a2 = (i / steps) * 2 * math.pi
-		-- XY plane at world Z = pz
-		local xa1, ya1 = px + math.cos(a1) * radiusM, pyv + math.sin(a1) * radiusM
-		local xa2, ya2 = px + math.cos(a2) * radiusM, pyv + math.sin(a2) * radiusM
-		seg(xa1, ya1, pz, xa2, ya2, pz)
-		-- YZ plane at world X = px
-		local yb1, zb1 = pyv + math.cos(a1) * radiusM, pz + math.sin(a1) * radiusM
-		local yb2, zb2 = pyv + math.cos(a2) * radiusM, pz + math.sin(a2) * radiusM
-		seg(px, yb1, zb1, px, yb2, zb2)
-	end
-end
-
---- Get debug box length in meters for a place. Single source of truth for all place debug display.
--- @param boolean withVehicle legacy size flag
--- @param boolean withAttachment legacy size flag
--- @param string sizeType optional (character/vehicle/vehicle_attachment/oversize_vehicle/large_area)
-function IANeighbours.getPlaceDebugBoxLength(withVehicle, withAttachment, sizeType)
-	local st = sizeType ~= nil and string.lower(tostring(sizeType)) or nil
-	if st == "large_area" then
-		return IANeighbours.PLACE_DEBUG_BOX_LENGTH_LARGE_AREA
-	end
-	if st == "silo" then
-		return IANeighbours.PLACE_DEBUG_BOX_LENGTH_SILO
-	end
-	if st == "oversize_vehicle" then
-		return IANeighbours.PLACE_DEBUG_BOX_LENGTH_OVERSIZE
-	end
-	if withAttachment == true then
-		return IANeighbours.PLACE_DEBUG_BOX_LENGTH_ATTACH
-	end
-	if withVehicle == true then
-		return IANeighbours.PLACE_DEBUG_BOX_LENGTH_VEHICLE
-	end
-	return nil
-end
-
---- Get debug box half-width (side extent) in meters for a place. Default PLACE_DEBUG_SIDE_M; "large_area" widens it.
--- @param boolean withVehicle legacy size flag (currently unused; kept for symmetry with getPlaceDebugBoxLength)
--- @param boolean withAttachment legacy size flag (currently unused; kept for symmetry)
--- @param string sizeType optional (character/vehicle/vehicle_attachment/oversize_vehicle/large_area)
-function IANeighbours.getPlaceDebugBoxSide(withVehicle, withAttachment, sizeType)
-	local st = sizeType ~= nil and string.lower(tostring(sizeType)) or nil
-	if st == "large_area" then
-		return IANeighbours.PLACE_DEBUG_SIDE_LARGE_AREA
-	end
-	if st == "silo" then
-		return IANeighbours.PLACE_DEBUG_SIDE_SILO
-	end
-	return IANeighbours.PLACE_DEBUG_SIDE_M
-end
-
---- For long attach debug box: world positions of rear collision probes (excluding center). Empty if not withAttachment or no back span.
--- Uses getWorldPositionFromYawLocalOffset — same frame as IAHelper_computePlaceDebugBoxCorners (local offset (off[1], 0, off[2]); back at local Z = −back).
-function IANeighbours.getAttachBackProbeWorldPositions(centerX, centerY, centerZ, rotationY, withVehicle, withAttachment, sizeType)
-	if withAttachment ~= true or centerX == nil or centerZ == nil then
-		return {}
-	end
-	local boxLen = IANeighbours.getPlaceDebugBoxLength(withVehicle, withAttachment, sizeType)
-	if boxLen == nil or boxLen <= 0 then
-		return {}
-	end
-	local front = IANeighbours.PLACE_DEBUG_FRONT_M or 3
-	local back = math.max(0, boxLen - front)
-	if back <= 0 then
-		return {}
-	end
-	local fracs = IANeighbours.PLACE_ATTACH_BACK_PROBE_FRACTIONS
-	if fracs == nil or #fracs == 0 then
-		fracs = { 1 / 3, 2 / 3 }
-	end
-	local ry = rotationY or 0
-	local cy = centerY or 0
-	local out = {}
-	for _, frac in ipairs(fracs) do
-		if frac ~= nil and frac > 0 then
-			local localZ = -back * frac
-			local wx, _, wz = getWorldPositionFromYawLocalOffset(centerX, cy, centerZ, ry, 0, 0, localZ)
-			if wx ~= nil and wz ~= nil then
-				table.insert(out, { wx, wz })
-			end
-		end
-	end
-	return out
-end
-
---- Merge two isPositionBlockedByCollision results; dedupes blockingNodeIds while keeping parallel blockingInfos.
-function IANeighbours.mergeBlockingCollisionResults(blocked1, infos1, ids1, blocked2, infos2, ids2)
-	if blocked2 ~= true then
-		return blocked1, infos1, ids1
-	end
-	if blocked1 ~= true then
-		return blocked2, infos2, ids2
-	end
-	infos1, ids1 = infos1 or {}, ids1 or {}
-	infos2, ids2 = infos2 or {}, ids2 or {}
-	local infos, ids = {}, {}
-	local seen = {}
-	for i, nid in ipairs(ids1) do
-		if nid ~= nil and not seen[nid] then
-			seen[nid] = true
-			table.insert(ids, nid)
-			table.insert(infos, infos1[i] or ("id=" .. tostring(nid)))
-		end
-	end
-	for i, nid in ipairs(ids2) do
-		if nid ~= nil and not seen[nid] then
-			seen[nid] = true
-			table.insert(ids, nid)
-			table.insert(infos, infos2[i] or ("id=" .. tostring(nid)))
-		end
-	end
-	return true, infos, ids
-end
-
---- Add center debug point and optional corner box for one place. Use this from rebuildMapInitDebugPoints and Map Init dialog to avoid duplicating logic.
--- When IANeighbours.debug is true: appends collision status " [blocked: ...]" / " [OK]" / " [ignoreCollision]" and may add points at blocking nodes; draws a 2.5 m wireframe sphere (visual only).
--- When debug is false: no collision queries (fast path when many place markers are rebuilt at once).
--- @param number excludeNodeId optional extra exclude root (merged in IAMapPlace:isBlockedByCollision when placeRef set)
--- @param boolean ignoreCollision optional when true: do not run overlap check; label shows collision check off (debug only)
--- @param table placeRef optional IAMapPlace — when set, collision matches situation selection / isPlaceBlockedByCollision (Y from terrain, full collision excludes)
-function IANeighbours:addPlaceDebugPointsAt(x, y, z, rotation, label, withVehicle, withAttachment, excludeNodeId, ignoreCollision, placeRef, sizeType)
-	if x == nil or z == nil or label == nil then
-		return
-	end
-	local rot = rotation or 0
-	local yVal = (y ~= nil) and y or 0
-	local blocked, blockingInfos, blockingNodeIds = false, {}, {}
-	local statusSuffix = ""
-	if IANeighbours.debug == true then
-		if ignoreCollision == true then
-			statusSuffix = " [ignoreCollision]"
-		else
-			if placeRef ~= nil and placeRef.isBlockedByCollision ~= nil then
-				blocked, blockingInfos, blockingNodeIds = placeRef:isBlockedByCollision({ excludeNodeIds = excludeNodeId })
-			else
-				local physR = IANeighbours.PLACE_COLLISION_CHECK_RADIUS or 0.5
-				if withVehicle ~= true and withAttachment ~= true then
-					physR = IANeighbours.PLACE_COLLISION_CHECK_RADIUS_CHARACTER_ONLY or 0.25
-				end
-				blocked, blockingInfos, blockingNodeIds = getPositionBlockedByCollision(self, x, yVal + physR, z, nil, excludeNodeId)
-				if withAttachment == true then
-					local probes = IANeighbours.getAttachBackProbeWorldPositions(x, yVal, z, rot, withVehicle, withAttachment, sizeType)
-					for _, p in ipairs(probes) do
-						local wx, wz = p[1], p[2]
-						if wx ~= nil and wz ~= nil then
-							local surf = yVal
-							if g_terrainNode ~= nil and getTerrainHeightAtWorldPos ~= nil then
-								local ty = getTerrainHeightAtWorldPos(g_terrainNode, wx, 0, wz)
-								if ty ~= nil then
-									surf = ty
-								end
-							end
-							local b2, inf2, id2 = getPositionBlockedByCollision(self, wx, surf + physR, wz, nil, excludeNodeId)
-							blocked, blockingInfos, blockingNodeIds = IANeighbours.mergeBlockingCollisionResults(blocked, blockingInfos, blockingNodeIds, b2, inf2, id2)
-						end
-					end
-				end
-			end
-			if blocked and blockingInfos and #blockingInfos > 0 then
-				statusSuffix = " [blocked: " .. table.concat(blockingInfos, ", ") .. "]"
-			else
-				statusSuffix = blocked and " [blocked]" or " [OK]"
-			end
-		end
-	end
-	if IANeighbours.debug == true and ignoreCollision ~= true then
-		local rSphere = IANeighbours.PLACE_COLLISION_DEBUG_SPHERE_RADIUS_M or 2.5
-		if withVehicle ~= true and withAttachment ~= true then
-			rSphere = IANeighbours.PLACE_COLLISION_DEBUG_SPHERE_RADIUS_CHARACTER_ONLY_M or 0.25
-		end
-		if IANeighbours.collisionProbeSpheres == nil then
-			IANeighbours.collisionProbeSpheres = {}
-		end
-		local function pushProbeSphere(sx, sz, syCenter, cr, cg, cb)
-			table.insert(IANeighbours.collisionProbeSpheres, { x = sx, y = syCenter, z = sz, radius = rSphere, r = cr, g = cg, b = cb })
-		end
-		local sphereY = (placeRef ~= nil and placeRef.getCollisionDebugSphereCenterWorldY ~= nil)
-			and placeRef:getCollisionDebugSphereCenterWorldY()
-			or (yVal + rSphere)
-		pushProbeSphere(x, z, sphereY, 80, 200, 255)
-		if withAttachment == true then
-			local probes = IANeighbours.getAttachBackProbeWorldPositions(x, yVal, z, rot, withVehicle, withAttachment, sizeType)
-			for _, p in ipairs(probes) do
-				local wx, wz = p[1], p[2]
-				if wx ~= nil and wz ~= nil then
-					local rearY = yVal + rSphere
-					if placeRef ~= nil and placeRef.getCollisionDebugSphereCenterWorldYAt ~= nil then
-						rearY = placeRef:getCollisionDebugSphereCenterWorldYAt(wx, wz)
-					elseif g_terrainNode ~= nil and getTerrainHeightAtWorldPos ~= nil then
-						local ty = getTerrainHeightAtWorldPos(g_terrainNode, wx, 0, wz)
-						if ty ~= nil then
-							rearY = ty + rSphere
-						end
-					end
-					pushProbeSphere(wx, wz, rearY, 220, 160, 80)
-				end
-			end
-		end
-	end
-	IANeighbours:addDebugPointAtPosition(x, yVal, z, label .. statusSuffix, rot, true)
-	if blocked and blockingNodeIds and #blockingNodeIds > 0 then
-		for i, nodeId in ipairs(blockingNodeIds) do
-			if nodeId ~= nil and entityExists(nodeId) then
-				local bx, by, bz = getWorldTranslation(nodeId)
-				if bx ~= nil and bz ~= nil then
-					local nodeLabel = (blockingInfos and blockingInfos[i]) or ("id=" .. tostring(nodeId))
-					self:addDebugPointAtPosition(bx, by or 0, bz, "block: " .. nodeLabel, nil, true)
-				end
-			end
-		end
-	end
-	IAHelper_addPlaceDebugBox(IANeighbours, x, yVal, z, rot, withVehicle, withAttachment, sizeType)
-end
-
---- Clear all debug points (unlink and delete nodes). Also deletes place corner parents.
-function IANeighbours:clearAllDebugPoints()
-	if IANeighbours.debugPoints ~= nil then
-		for _, debugPoint in pairs(IANeighbours.debugPoints) do
-			if debugPoint ~= nil then
-				local node = type(debugPoint) == "table" and debugPoint.node or debugPoint
-				if node ~= nil and entityExists(node) then
-					unlink(node)
-					delete(node)
-				end
-			end
-		end
-		IANeighbours.debugPoints = {}
-	end
-	IANeighbours.collisionProbeSpheres = {}
-	IANeighbours.mapInitPlaceDebugBoxes = {}
-	if IANeighbours.mapInitPlaceDebugParents ~= nil then
-		for _, parent in ipairs(IANeighbours.mapInitPlaceDebugParents) do
-			if parent ~= nil and entityExists(parent) then
-				unlink(parent)
-				delete(parent)
-			end
-		end
-		IANeighbours.mapInitPlaceDebugParents = {}
-	end
-end
-
---- Get traffic system root node or "splineNodes" if mission has direct spline list. Used by getTrafficSplineShapeIds / addPlacesFromTrafficSplines.
--- @return number|string|nil - trafficRoot node id, "splineNodes", or nil
-function IANeighbours:getTrafficSystemRoot()
-	if g_currentMission == nil or g_currentMission.terrainRootNode == nil then
-		return nil
-	end
-	local trafficRoot = nil
-	if g_currentMission.trafficSystem ~= nil then
-		if g_currentMission.trafficSystem.node ~= nil and entityExists(g_currentMission.trafficSystem.node) then
-			trafficRoot = g_currentMission.trafficSystem.node
-		elseif g_currentMission.trafficSystem.rootNode ~= nil and entityExists(g_currentMission.trafficSystem.rootNode) then
-			trafficRoot = g_currentMission.trafficSystem.rootNode
-		elseif g_currentMission.trafficSystem.rootNodeId ~= nil and entityExists(g_currentMission.trafficSystem.rootNodeId) then
-			trafficRoot = g_currentMission.trafficSystem.rootNodeId
-		elseif g_currentMission.trafficSystem.splineNodes ~= nil and #g_currentMission.trafficSystem.splineNodes > 0 then
-			trafficRoot = "splineNodes"
-		end
-	end
-	if trafficRoot == nil then
-		trafficRoot = findNodeByUserAttribute(g_currentMission.terrainRootNode, "onCreate", "TrafficSystem.onCreate")
-	end
-	return trafficRoot
-end
-
---- Collect valid traffic spline shape IDs (node IDs that respond to getSplineLength >= 0.01). Used for debug points and for adding places from splines.
--- @return table - array of shapeId (number)
-function IANeighbours:getTrafficSplineShapeIds()
-	local out = {}
-	local trafficRoot = self:getTrafficSystemRoot()
-	if trafficRoot == nil then
-		return out
-	end
-	local splineNodes = {}
-	if trafficRoot == "splineNodes" then
-		for _, sn in ipairs(g_currentMission.trafficSystem.splineNodes) do
-			if sn ~= nil and ((type(sn) == "number" and entityExists(sn)) or (type(sn) == "table" and sn.node and entityExists(sn.node))) then
-				table.insert(splineNodes, type(sn) == "table" and sn.node or sn)
-			end
-		end
-	else
-		local n = getNumOfChildren(trafficRoot)
-		for i = 0, n - 1 do
-			local child = getChildAt(trafficRoot, i)
-			if child ~= nil and entityExists(child) then
-				table.insert(splineNodes, child)
-			end
-		end
-	end
-	for _, candidate in ipairs(splineNodes) do
-		if candidate ~= nil and entityExists(candidate) then
-			local shapeId = findSplineShapeInSubtree(candidate, MAX_TRAFFIC_SPLINE_SEARCH_DEPTH)
-			if shapeId ~= nil then
-				table.insert(out, shapeId)
-			end
-		end
-	end
-	return out
-end
-
---- Map-init debug: mark vehicle shop spawn rectangle from `g_currentMission.storeSpawnPlaces` (same L/W and max caps as IAPlacesLoader workshop grid).
--- Start = spawn origin (s=0,t=0); end = world corner at (s=L,t=W), opposite the origin along both axes.
-function IANeighbours:addStoreSpawnAreaDebugPoints()
-	local m = g_currentMission
-	local list = m and m.storeSpawnPlaces
-	if list == nil or type(list) ~= "table" then
-		return
-	end
-	local terrainYOffset = 0.15
-	for si, spawn in ipairs(list) do
-		if spawn ~= nil and type(spawn) == "table" then
-			local sx = tonumber(spawn.startX)
-			local sy = tonumber(spawn.startY)
-			local sz = tonumber(spawn.startZ)
-			local L = tonumber(spawn.width)
-			local W = tonumber(spawn.length)
-			if sx ~= nil and sz ~= nil and L ~= nil and W ~= nil and L > 0 and W > 0 then
-				local maxL = tonumber(spawn.maxWidth)
-				local maxW = tonumber(spawn.maxLength)
-				if maxL ~= nil and maxL > 0 and maxL < math.huge and maxL < L then
-					L = maxL
-				end
-				if maxW ~= nil and maxW > 0 and maxW < math.huge and maxW < W then
-					W = maxW
-				end
-				local ux, uy, uz = normalizeVec3(spawn.dirX, spawn.dirY, spawn.dirZ)
-				local vx, vy, vz = normalizeVec3(spawn.dirPerpX, spawn.dirPerpY, spawn.dirPerpZ)
-				if ux ~= nil and vx ~= nil then
-					local yOff = tonumber(spawn.yOffset) or 0
-					local function worldYAt(wx, wz)
-						local yy = (sy or 0) + yOff
-						if g_terrainNode ~= nil and getTerrainHeightAtWorldPos ~= nil then
-							local th = getTerrainHeightAtWorldPos(g_terrainNode, wx, 0, wz)
-							if th ~= nil and th == th then
-								yy = th + terrainYOffset
-							end
-						end
-						return yy
-					end
-					local xEnd = sx + ux * L + vx * W
-					local zEnd = sz + uz * L + vz * W
-					self:addDebugPointAtPosition(sx, worldYAt(sx, sz), sz, string.format("Vehicle shop area start (#%d)", si), nil, true)
-					self:addDebugPointAtPosition(xEnd, worldYAt(xEnd, zEnd), zEnd, string.format("Vehicle shop area end (#%d)", si), nil, true)
-				end
-			end
-		end
-	end
-end
-
---- Rebuild debug points from IANeighbours.places (all places with absolute coords). When both withVehicle and withAttachment are false: one center point only. sizeType may override legacy vehicle/attachment box dimensions.
-function IANeighbours:rebuildMapInitDebugPoints()
-	IANeighbours:clearAllDebugPoints()
-	local places = self.places
-	if places ~= nil then
-		for _, place in ipairs(places) do
-			if place and place.x ~= nil and place.z ~= nil
-				and not (IAMapInitDialogGUI and IAMapInitDialogGUI.shouldExcludePlaceFromMapInitDebug and IAMapInitDialogGUI.shouldExcludePlaceFromMapInitDebug(place)) then
-				local label = IAMapInitDialogGUI and IAMapInitDialogGUI.getLabelForMapInitPlaceEntry and IAMapInitDialogGUI.getLabelForMapInitPlaceEntry(place) or place.type
-				local excl = (IANeighbours.debug == true) and self:getPrimaryPlaceDebugCollisionExcludeNodeId(place) or nil
-				self:addPlaceDebugPointsAt(place.x, place.y or 0, place.z, place.rotation or 0, label, place.withVehicle, place.withAttachment, excl, place.ignoreCollision == true, place, place.sizeType)
-			end
-		end
-	end
-	self:addStoreSpawnAreaDebugPoints()
-end
-
---- Remove the place nearest to the current player/vehicle position from IANeighbours.places, save, and rebuild debug points.
--- @return boolean true if a place was removed
-function IANeighbours:removeNearestPlace()
-	local px, py, pz = nil, nil, nil
-	if g_localPlayer then
-		local v = g_localPlayer.getCurrentVehicle and g_localPlayer:getCurrentVehicle()
-		if v and v.rootNode and entityExists(v.rootNode) then
-			px, py, pz = getWorldTranslation(v.rootNode)
-		else
-			px, py, pz = g_localPlayer:getPosition()
-		end
-	end
-	local places = self.places
-	if px == nil or pz == nil or places == nil or #places == 0 then
-		return false
-	end
-	local bestIdx = nil
-	local bestDistSq = math.huge
-	for i, place in ipairs(places) do
-		if place and place.x ~= nil and place.z ~= nil then
-			local dx = (place.x or 0) - px
-			local dz = (place.z or 0) - pz
-			local distSq = dx * dx + dz * dz
-			if distSq < bestDistSq then
-				bestDistSq = distSq
-				bestIdx = i
-			end
-		end
-	end
-	if bestIdx == nil then
-		return false
-	end
-	local removedPlace = places[bestIdx]
-	table.remove(places, bestIdx)
-
-	-- Clean up the removed place ID from all neighbours' assignedHomebasePlaceIds / assignedWorkplacePlaceIds
-	if removedPlace and removedPlace.id ~= nil and self.neighbours ~= nil then
-		local removedId = removedPlace.id
-		for _, n in pairs(self.neighbours) do
-			if n and not n.isDeleted then
-				if n.assignedHomebasePlaceIds ~= nil then
-					for i = #n.assignedHomebasePlaceIds, 1, -1 do
-						local aid = n.assignedHomebasePlaceIds[i]
-						if aid == removedId or (tonumber(tostring(aid)) == tonumber(tostring(removedId))) then
-							table.remove(n.assignedHomebasePlaceIds, i)
-						end
-					end
-				end
-				if n.assignedWorkplacePlaceIds ~= nil then
-					for i = #n.assignedWorkplacePlaceIds, 1, -1 do
-						local wid = n.assignedWorkplacePlaceIds[i]
-						if wid == removedId or (tonumber(tostring(wid)) == tonumber(tostring(removedId))) then
-							table.remove(n.assignedWorkplacePlaceIds, i)
-						end
-					end
-				end
-			end
-		end
-	end
-
-	if IANeighbours.xmlHelper and g_currentMission and g_currentMission.missionInfo and g_currentMission.missionInfo.mapId then
-		if IANeighbours.debug then
-			print("--- saveMapConfigToFile caller: IANeighbours:removeNearestPlace mapId=" .. tostring(g_currentMission.missionInfo.mapId))
-		end
-		IANeighbours.xmlHelper:saveMapConfigToFile(g_currentMission.missionInfo.mapId)
-	end
-	if IANeighbours.mapInitPlaceMarkersVisible == true then
-		IANeighbours:rebuildMapInitDebugPoints()
-	end
-	return true
-end
-
---- Find the place nearest to a given world position (x,z), within maxDist meters, without removing it.
--- Used by the "remove" tool to inspect the place type before deletion.
--- @param x number World X of reference point
--- @param z number World Z of reference point
--- @param maxDist number Maximum distance in meters (default 5)
--- @return IAMapPlace|nil the nearest place within range, or nil
-function IANeighbours:findNearestPlaceAt(x, z, maxDist)
-	local places = self.places
-	if x == nil or z == nil or places == nil or #places == 0 then
-		return nil
-	end
-	local maxDistSq = (maxDist or 5) * (maxDist or 5)
-	local bestPlace = nil
-	local bestDistSq = math.huge
-	for _, place in ipairs(places) do
-		if place and place.x ~= nil and place.z ~= nil then
-			local dx = (place.x or 0) - x
-			local dz = (place.z or 0) - z
-			local distSq = dx * dx + dz * dz
-			if distSq < bestDistSq then
-				bestDistSq = distSq
-				bestPlace = place
-			end
-		end
-	end
-	if bestDistSq > maxDistSq then
-		return nil
-	end
-	return bestPlace
-end
-
---- Remove the place nearest to a given world position (x,z), within maxDist meters.
--- Used by the "remove" tool placeable via IAPlaceablePlacementDetector.
--- @param x number World X of reference point
--- @param z number World Z of reference point
--- @param maxDist number Maximum distance in meters (default 5)
--- @return IAMapPlace|nil the removed place, or nil if none found
-function IANeighbours:removeNearestPlaceAt(x, z, maxDist)
-	local places = self.places
-	if x == nil or z == nil or places == nil or #places == 0 then
-		return nil
-	end
-	local maxDistSq = (maxDist or 5) * (maxDist or 5)
-	local bestIdx = nil
-	local bestDistSq = math.huge
-	for i, place in ipairs(places) do
-		if place and place.x ~= nil and place.z ~= nil then
-			local dx = (place.x or 0) - x
-			local dz = (place.z or 0) - z
-			local distSq = dx * dx + dz * dz
-			if distSq < bestDistSq then
-				bestDistSq = distSq
-				bestIdx = i
-			end
-		end
-	end
-	if bestIdx == nil or bestDistSq > maxDistSq then
-		return nil
-	end
-	local removedPlace = places[bestIdx]
-	table.remove(places, bestIdx)
-
-	-- Clean up the removed place ID from all neighbours' assignedHomebasePlaceIds / assignedWorkplacePlaceIds
-	if removedPlace and removedPlace.id ~= nil and self.neighbours ~= nil then
-		local removedId = removedPlace.id
-		for _, n in pairs(self.neighbours) do
-			if n and not n.isDeleted then
-				if n.assignedHomebasePlaceIds ~= nil then
-					for i = #n.assignedHomebasePlaceIds, 1, -1 do
-						local aid = n.assignedHomebasePlaceIds[i]
-						if aid == removedId or (tonumber(tostring(aid)) == tonumber(tostring(removedId))) then
-							table.remove(n.assignedHomebasePlaceIds, i)
-						end
-					end
-				end
-				if n.assignedWorkplacePlaceIds ~= nil then
-					for i = #n.assignedWorkplacePlaceIds, 1, -1 do
-						local wid = n.assignedWorkplacePlaceIds[i]
-						if wid == removedId or (tonumber(tostring(wid)) == tonumber(tostring(removedId))) then
-							table.remove(n.assignedWorkplacePlaceIds, i)
-						end
-					end
-				end
-			end
-		end
-	end
-
-	if IANeighbours.xmlHelper and g_currentMission and g_currentMission.missionInfo and g_currentMission.missionInfo.mapId then
-		if IANeighbours.debug then
-			print("--- saveMapConfigToFile caller: IANeighbours:removeNearestPlaceAt mapId=" .. tostring(g_currentMission.missionInfo.mapId))
-		end
-		IANeighbours.xmlHelper:saveMapConfigToFile(g_currentMission.missionInfo.mapId)
-	end
-	if IANeighbours.mapInitPlaceMarkersVisible == true then
-		IANeighbours:rebuildMapInitDebugPoints()
-	end
-	return removedPlace
-end
-
---- Remove ALL places matching a given type (and optionally sizeType + characterId).
--- For public places (shop, gas_station, etc.), all places of that type are removed.
--- For character_homebase, only places assigned to the given characterId are removed.
--- @param ptype string Place type (e.g. "public_place", "character_homebase")
--- @param sizeType string|nil Optional size type filter (e.g. "vehicle")
--- @param characterId number|nil Optional character ID to scope removal to (for homebases)
--- @return number Count of places removed
-function IANeighbours:removePlacesByType(ptype, sizeType, characterId)
-	local places = self.places
-	if ptype == nil or places == nil or #places == 0 then
-		return 0
-	end
-
-	-- If characterId is given, collect the set of place IDs assigned to that character
-	local assignedPlaceIds = nil
-	if characterId ~= nil and self.neighbours ~= nil then
-		for _, n in pairs(self.neighbours) do
-			if n ~= nil and not n.isDeleted and n.id == characterId and n.assignedHomebasePlaceIds ~= nil then
-				assignedPlaceIds = {}
-				for _, pid in ipairs(n.assignedHomebasePlaceIds) do
-					assignedPlaceIds[tostring(pid)] = true
-				end
-				break
-			end
-		end
-	end
-
-	-- Collect indices to remove (iterate backwards for stable removal)
-	local toRemove = {}
-	for i = #places, 1, -1 do
-		local place = places[i]
-		if place ~= nil then
-			local st = (place.getSemanticType ~= nil and place:getSemanticType()) or place.type
-			if st == ptype then
-				local sizeMatch = (sizeType == nil or place.sizeType == sizeType)
-				local charMatch = true
-				if characterId ~= nil then
-					if assignedPlaceIds ~= nil and place.id ~= nil then
-						charMatch = assignedPlaceIds[tostring(place.id)] == true
-					else
-						charMatch = false
-					end
-				end
-				if sizeMatch and charMatch then
-					toRemove[#toRemove + 1] = i
-				end
-			end
-		end
-	end
-
-	if #toRemove == 0 then
-		return 0
-	end
-
-	-- Remove places (already in descending index order from the backwards loop)
-	for _, idx in ipairs(toRemove) do
-		local removedPlace = places[idx]
-		table.remove(places, idx)
-
-		-- Clean up the removed place ID from all neighbours' assignedHomebasePlaceIds / assignedWorkplacePlaceIds
-		if removedPlace and removedPlace.id ~= nil and self.neighbours ~= nil then
-			local removedId = removedPlace.id
-			for _, n in pairs(self.neighbours) do
-				if n and not n.isDeleted then
-					if n.assignedHomebasePlaceIds ~= nil then
-						for j = #n.assignedHomebasePlaceIds, 1, -1 do
-							local aid = n.assignedHomebasePlaceIds[j]
-							if aid == removedId or (tonumber(tostring(aid)) == tonumber(tostring(removedId))) then
-								table.remove(n.assignedHomebasePlaceIds, j)
-							end
-						end
-					end
-					if n.assignedWorkplacePlaceIds ~= nil then
-						for j = #n.assignedWorkplacePlaceIds, 1, -1 do
-							local wid = n.assignedWorkplacePlaceIds[j]
-							if wid == removedId or (tonumber(tostring(wid)) == tonumber(tostring(removedId))) then
-								table.remove(n.assignedWorkplacePlaceIds, j)
-							end
-						end
-					end
-				end
-			end
-		end
-	end
-
-	local count = #toRemove
-
-	-- Save and rebuild
-	if IANeighbours.xmlHelper and g_currentMission and g_currentMission.missionInfo and g_currentMission.missionInfo.mapId then
-		if IANeighbours.debug then
-			print(string.format("--- saveMapConfigToFile caller: IANeighbours:removePlacesByType ptype=%s count=%d mapId=%s",
-				tostring(ptype), count, tostring(g_currentMission.missionInfo.mapId)))
-		end
-		IANeighbours.xmlHelper:saveMapConfigToFile(g_currentMission.missionInfo.mapId)
-	end
-	if IANeighbours.mapInitPlaceMarkersVisible == true then
-		IANeighbours:rebuildMapInitDebugPoints()
-	end
-
-	return count
-end
-
---- Cycle the placeable tool size index (1-5) used by IAPlaceablePlacementDetector.
--- Called by the "Fields of Stories: Place Size Selection" keybind and /iaCyclePlaceSize console command.
-function IANeighbours:cyclePlaceableToolSize()
-	local idx = (self.placeableToolSizeIndex or 1) + 1
-	if idx > (self.PLACEABLE_TOOL_MAX_SIZE or 5) then
-		idx = 1
-	end
-	self.placeableToolSizeIndex = idx
-	if self.debug then
-		local sizeNames = { "character", "vehicle", "vehicle+attachment", "oversize", "large area", "silo" }
-		print("--- IANeighbours: placeableToolSizeIndex = " .. tostring(idx) .. " (" .. (sizeNames[idx] or "?") .. ")")
-	end
-end
-
---- Console command handler: cycle placeable tool size.
-function IANeighbours:consoleCommandIaCyclePlaceSize()
-	self:cyclePlaceableToolSize()
-end
-
---- End the map init phase: remove init vehicle (eject player and delete), clear all debug points, close dialog.
-function IANeighbours:endInitPhase()
-	local vehicle = g_localPlayer and g_localPlayer.getCurrentVehicle and g_localPlayer:getCurrentVehicle()
-	if vehicle ~= nil and IAMapInitJob.isInitVehicle(vehicle) then
-		if vehicle.requestToLeave then
-			vehicle:requestToLeave(g_localPlayer)
-		elseif g_currentMission and g_currentMission.requestToLeaveVehicle and g_localPlayer and g_localPlayer.connection then
-			g_currentMission:requestToLeaveVehicle(g_localPlayer.connection, vehicle)
-		end
-		vehicle:delete(true)
-	end
-	IANeighbours:clearAllDebugPoints()
-	IANeighbours.mapInitPlaceMarkersVisible = false
-	if g_gui and g_gui.currentDialog and g_gui.currentDialog.target and g_gui.currentDialog.target.dialog then
-		local d = g_gui.currentDialog
-		if d.target and d.target.dialog == d and d.target.className and string.find(tostring(d.target.className), "IAMapInitDialogGUI") then
-			g_gui:closeDialog(d)
-		end
-	end
-end
-
--- Tolerance (metres) when re-locating a saved hidden object by name + world position on load.
-IANeighbours.HIDDEN_OBJECT_MATCH_EPS = 0.5
--- Max distance (metres, 2D) from the player to consider a "gate" object for removal.
-IANeighbours.HIDE_GATE_MAX_DISTANCE = 20
-
---- Collect map nodes whose (lowercased) name contains `substr`, with world position and an index-path
---- hint. Reuses the same map-node traversal used elsewhere (IAMapInitJob.getMapRootNode +
---- collectRuntimeMapNodes), so it walks g_currentMission.maps[1] like the rest of map init.
--- @param string substr - case-insensitive substring to match against node names (e.g. "gate")
--- @return table[] - array of { nodeId, name, x, y, z, index }
-function IANeighbours.collectMapNodesByNameSubstring(substr)
-	local out = {}
-	if substr == nil or substr == "" then
-		return out
-	end
-	local needle = string.lower(tostring(substr))
-	local root = IAMapInitJob and IAMapInitJob.getMapRootNode and IAMapInitJob.getMapRootNode()
-	if root == nil then
-		return out
-	end
-	local nodes = IAMapInitJob.collectRuntimeMapNodes(root)
-	for _, n in ipairs(nodes) do
-		if n ~= nil and n.nodeId ~= nil and entityExists(n.nodeId) and n.name ~= nil and n.name ~= "" then
-			if string.find(string.lower(n.name), needle, 1, true) then
-				local x, y, z = getWorldTranslation(n.nodeId)
-				if x ~= nil and z ~= nil then
-					out[#out + 1] = {
-						nodeId = n.nodeId,
-						name = n.name,
-						x = x,
-						y = y or 0,
-						z = z,
-						index = (n.hierarchyPath ~= nil) and table.concat(n.hierarchyPath, "|") or ""
-					}
-				end
-			end
-		end
-	end
-	return out
-end
-
---- Find the map object nearest to the player/vehicle whose node name contains "gate", remove it from
---- the scene entirely (delete, not just setVisibility) and persist it in the map config so it stays
---- gone after a reload.
--- @return boolean removed
--- @return string|nil removedName
-function IANeighbours:hideNearestGateObject()
-	local px, _, pz
-	if g_localPlayer then
-		local v = g_localPlayer.getCurrentVehicle and g_localPlayer:getCurrentVehicle()
-		if v and v.rootNode and entityExists(v.rootNode) then
-			px, _, pz = getWorldTranslation(v.rootNode)
-		else
-			px, _, pz = g_localPlayer:getPosition()
-		end
-	end
-	if px == nil or pz == nil then
-		return false, nil
-	end
-
-	local candidates = IANeighbours.collectMapNodesByNameSubstring("gate")
-	local maxDist = IANeighbours.HIDE_GATE_MAX_DISTANCE or 20
-	local maxDistSq = maxDist * maxDist
-	local best = nil
-	local bestDistSq = math.huge
-	for _, c in ipairs(candidates) do
-		local dx = c.x - px
-		local dz = c.z - pz
-		local distSq = dx * dx + dz * dz
-		if distSq < bestDistSq and distSq <= maxDistSq then
-			bestDistSq = distSq
-			best = c
-		end
-	end
-	if best == nil then
-		return false, nil
-	end
-
-	-- Persist before deletion: world position + index path must reflect the live scene.
-	if self.hiddenMapObjects == nil then
-		self.hiddenMapObjects = {}
-	end
-	table.insert(self.hiddenMapObjects, {
-		name = best.name,
-		index = best.index,
-		x = best.x,
-		y = best.y,
-		z = best.z
-	})
-
-	-- Remove the whole node subtree (visual + collision) so the gate is gone, not just hidden.
-	-- unlink + delete is the same removal pattern used elsewhere in the mod for map-linked nodes.
-	if entityExists(best.nodeId) then
-		pcall(function()
-			unlink(best.nodeId)
-			delete(best.nodeId)
-		end)
-	end
-
-	if IANeighbours.xmlHelper and g_currentMission and g_currentMission.missionInfo and g_currentMission.missionInfo.mapId then
-		if IANeighbours.debug then
-			print("--- saveMapConfigToFile caller: IANeighbours:hideNearestGateObject mapId=" .. tostring(g_currentMission.missionInfo.mapId))
-		end
-		IANeighbours.xmlHelper:saveMapConfigToFile(g_currentMission.missionInfo.mapId)
-	end
-	return true, best.name
-end
-
---- Re-locate and delete all persisted hidden map objects (called once after the map config loads).
---- Each entry is matched by node name + saved world position (within HIDDEN_OBJECT_MATCH_EPS), which is
---- robust to scene child-index shifts caused by earlier deletions. All targets are resolved first and
---- only then deleted, so multiple hidden siblings still resolve to the correct nodes.
--- @return number - count of objects removed
-function IANeighbours:applyHiddenMapObjects()
-	local list = self.hiddenMapObjects
-	if list == nil or #list == 0 then
-		return 0
-	end
-	local root = IAMapInitJob and IAMapInitJob.getMapRootNode and IAMapInitJob.getMapRootNode()
-	if root == nil then
-		return 0
-	end
-	local nodes = IAMapInitJob.collectRuntimeMapNodes(root)
-	local eps = IANeighbours.HIDDEN_OBJECT_MATCH_EPS or 0.5
-	local eps2 = eps * eps
-	local used = {}
-	local toDelete = {}
-	for _, h in ipairs(list) do
-		if h ~= nil and h.name ~= nil and h.x ~= nil and h.z ~= nil then
-			local best = nil
-			local bestDistSq = math.huge
-			for _, n in ipairs(nodes) do
-				if n ~= nil and n.nodeId ~= nil and not used[n.nodeId] and entityExists(n.nodeId) and n.name == h.name then
-					local x, y, z = getWorldTranslation(n.nodeId)
-					if x ~= nil and z ~= nil then
-						local dx = x - h.x
-						local dy = (y or 0) - (h.y or 0)
-						local dz = z - h.z
-						local distSq = dx * dx + dy * dy + dz * dz
-						if distSq < bestDistSq then
-							bestDistSq = distSq
-							best = n.nodeId
-						end
-					end
-				end
-			end
-			if best ~= nil and bestDistSq <= eps2 then
-				used[best] = true
-				toDelete[#toDelete + 1] = best
-			end
-		end
-	end
-	local removed = 0
-	for _, nodeId in ipairs(toDelete) do
-		if entityExists(nodeId) then
-			local ok = pcall(function()
-				unlink(nodeId)
-				delete(nodeId)
-			end)
-			if ok then
-				removed = removed + 1
-			end
-		end
-	end
-	return removed
-end
-
 -- Get uniqueId from externalId mapping
 -- @param string externalId - External ID
 -- @return string|nil - Unique ID if found, nil otherwise
@@ -4745,289 +3847,6 @@ function IANeighbours:setVehicleIdMapping(externalId, uniqueId)
 	IANeighbours.vehicleIdMapping[externalId] = uniqueId
 end
 
---- Static placeable definitions per farmer neighbour (keyed by externalId).
--- Each entry maps an externalId string to an array of placeable definitions.
--- A placeable definition contains:
---   xmlFilename (string) — Store item XML path relative to mod directory
--- The position is resolved from the neighbour's homebase / large_area farm place.
--- Silo placeables are now spawned via dedicated silo IAMapPlaces (sizeType="silo").
--- Add non-silo farmer placeables here (e.g. sheds) by farmer externalId.
-IANeighbours.FARMER_PLACEABLES = {
-}
-
---- Get placeable uniqueId by externalId (mirrors vehicleIdMapping pattern).
--- @param string externalId
--- @return string|nil uniqueId
-function IANeighbours:getPlaceableUniqueIdByExternalId(externalId)
-	if externalId == nil or IANeighbours.placeableIdMapping == nil then
-		return nil
-	end
-	return IANeighbours.placeableIdMapping[externalId]
-end
-
---- Set placeable ID mapping (externalId -> uniqueId).
--- @param string externalId
--- @param string uniqueId
-function IANeighbours:setPlaceableIdMapping(externalId, uniqueId)
-	if externalId == nil or uniqueId == nil then
-		return
-	end
-	if IANeighbours.placeableIdMapping == nil then
-		IANeighbours.placeableIdMapping = {}
-	end
-	IANeighbours.placeableIdMapping[externalId] = uniqueId
-end
-
---- Add a single map-init entry to IANeighbours.places (via IAPlacesLoader so it is available for situation spawning).
--- @param table entry - Map-init entry with type, x, y, z, rotation, optional id, optional characterNumber, optional withVehicle, optional withAttachment
-function IANeighbours:addPlaceFromMapInitEntry(entry)
-	if self.placesLoader == nil or self.placesLoader.addPlaceFromMapInitEntry == nil then
-		return
-	end
-	self.placesLoader:addPlaceFromMapInitEntry(entry)
-end
-
---- Roadside places from traffic splines (see IAPlacesLoader:addPlacesFromTrafficSplines).
-function IANeighbours:addPlacesFromTrafficSplines(options)
-	if self.placesLoader == nil or self.placesLoader.addPlacesFromTrafficSplines == nil then
-		return 0
-	end
-	return self.placesLoader:addPlacesFromTrafficSplines(options)
-end
-
---- Add places from g_currentMission.economyManager.sellingStations unload trigger aiNodes (see IAPlacesLoader:addPlacesFromSellingStations).
-function IANeighbours:addPlacesFromSellingStations(options)
-	if self.placesLoader == nil or self.placesLoader.addPlacesFromSellingStations == nil then
-		return 0
-	end
-	return self.placesLoader:addPlacesFromSellingStations(options)
-end
-
---- Merge optional single/table exclude ids with runtime node ids from a place (each valid id and descendants ignored by overlap).
--- @param number|table|nil optionExclude - from options.excludeNodeIds
--- @param table|nil placeRuntimeList - array of engine node ids
--- @return number|table|nil - argument to isPositionBlockedByCollision
-function IANeighbours:mergeCollisionExcludeNodeIds(optionExclude, placeRuntimeList)
-	if placeRuntimeList == nil or #placeRuntimeList == 0 then
-		return optionExclude
-	end
-	local merged = {}
-	local seen = {}
-	local function add(nid)
-		if nid ~= nil and entityExists(nid) and not seen[nid] then
-			seen[nid] = true
-			merged[#merged + 1] = nid
-		end
-	end
-	if type(optionExclude) == "number" then
-		add(optionExclude)
-	elseif type(optionExclude) == "table" then
-		for _, n in ipairs(optionExclude) do
-			add(n)
-		end
-	end
-	for _, n in ipairs(placeRuntimeList) do
-		add(n)
-	end
-	if #merged == 0 then
-		return nil
-	end
-	if #merged == 1 then
-		return merged[1]
-	end
-	return merged
-end
-
---- Resolve place.collisionExcludeRefIds (or mapRefNodeId fallback) + resolvedMapNodeId to engine node ids. Caches scene walk and ref→runtime per session.
--- @param IAMapPlace place
-function IANeighbours:ensurePlaceCollisionExcludeRuntimeNodes(place)
-	if place == nil or place.ignoreCollision == true then
-		return
-	end
-	local refKeys = {}
-	if place.collisionExcludeRefIds ~= nil then
-		for _, rid in ipairs(place.collisionExcludeRefIds) do
-			if rid ~= nil and tostring(rid) ~= "" then
-				refKeys[#refKeys + 1] = tostring(rid)
-			end
-		end
-	end
-	if #refKeys == 0 and place.mapRefNodeId ~= nil and tostring(place.mapRefNodeId) ~= "" then
-		refKeys[1] = tostring(place.mapRefNodeId)
-	end
-	local out = {}
-	local seen = {}
-	local function add(id)
-		if id ~= nil and entityExists(id) and not seen[id] then
-			seen[id] = true
-			out[#out + 1] = id
-		end
-	end
-	add(place.resolvedMapNodeId)
-	IAprintDebug("IANeighbours:ensurePlaceCollisionExcludeRuntimeNodes()","getMapReferenceData()",nil,nil,nil)
-	local refData = IAMapInitJob and IAMapInitJob.getMapReferenceData and IAMapInitJob.getMapReferenceData()
-	IAprintDebug("IANeighbours:ensurePlaceCollisionExcludeRuntimeNodes()","refData: " .. tostring(refData and #refData or 0),nil,nil,nil)
-	if refData ~= nil and next(refData) ~= nil and #refKeys > 0 and IAMapInitJob.collectRuntimeMapNodes ~= nil then
-		local mapRoot = IAMapInitJob.getMapRootNode and IAMapInitJob.getMapRootNode()
-		if self._collisionRuntimeNodesList == nil or self._collisionRuntimeNodesRoot ~= mapRoot then
-			self._collisionRuntimeNodesRoot = mapRoot
-			self._collisionRuntimeNodesList = (mapRoot and IAMapInitJob.collectRuntimeMapNodes(mapRoot)) or {}
-		end
-		if self._collisionRefKeyToRuntime == nil then
-			self._collisionRefKeyToRuntime = {}
-		end
-		local rlist = self._collisionRuntimeNodesList
-		for _, key in ipairs(refKeys) do
-			local nidNum = tonumber(key)
-			if nidNum ~= nil then
-				local rt = self._collisionRefKeyToRuntime[key]
-				if rt ~= nil and entityExists(rt) then
-					add(rt)
-				else
-					local ref = refData[nidNum]
-					if ref ~= nil and IAMapInitJob.buildXmlEntryFromMapRef ~= nil then
-						local xmlEntry = IAMapInitJob.buildXmlEntryFromMapRef(nidNum, ref)
-						if xmlEntry ~= nil and IAMapInitJob.findRuntimeNodeForXmlEntry ~= nil then
-							rt = IAMapInitJob.findRuntimeNodeForXmlEntry(xmlEntry, rlist, {})
-							if rt ~= nil and entityExists(rt) then
-								self._collisionRefKeyToRuntime[key] = rt
-								add(rt)
-							end
-						end
-					end
-				end
-			end
-		end
-	end
-	place.collisionExcludeRuntimeNodeIds = out
-end
-
---- First runtime exclude node for debug overlap display (single id API).
-function IANeighbours:getPrimaryPlaceDebugCollisionExcludeNodeId(place)
-	if place == nil then
-		return nil
-	end
-	self:ensurePlaceCollisionExcludeRuntimeNodes(place)
-	if place.collisionExcludeRuntimeNodeIds ~= nil and #place.collisionExcludeRuntimeNodeIds > 0 then
-		return place.collisionExcludeRuntimeNodeIds[1]
-	end
-	return place.resolvedMapNodeId
-end
-
---- Reserved public_place slot (on-foot parking) and/or another neighbour's active situation at this logical place. No physics query.
--- @param table options optional - same as isPlaceBlocked (forPublicPlaceParkingSelection)
--- @return boolean
-function IANeighbours:isPlaceBlockedByOccupancy(place, options)
-	if place == nil then
-		if IANeighbours.debug then
-			print("--- IANeighbours:isPlaceBlockedByOccupancy() - Place is nil")
-		end
-		return false
-	end
-	if IANeighbours.neighbours == nil then
-		return false
-	end
-
-	local publicPlaceParkingSelect = options ~= nil and options.forPublicPlaceParkingSelection == true
-	local sem = (place.getSemanticType ~= nil and place:getSemanticType()) or place.type
-	local ptype = string.lower(tostring(sem or ""))
-	local allowsVehicle = (place.withVehicle ~= false)
-	local isPublicPlaceParkingCandidate = (ptype == "public_place") and allowsVehicle
-	if publicPlaceParkingSelect and isPublicPlaceParkingCandidate and self:isRoadsideParkingSlotReserved(place) then
-		return true
-	end
-
-	if place.id ~= nil and IAEquipmentPresence ~= nil and IAEquipmentPresence.State.isPlaceBlockedByFleetPresenceState ~= nil then
-		local excludeUid = options ~= nil and options.excludePresenceUniqueId or nil
-		if IAEquipmentPresence.State.isPlaceBlockedByFleetPresenceState(place.id, excludeUid) then
-			if IANeighbours.debug then
-				print("--- IANeighbours:isPlaceBlockedByOccupancy() - Place blocked by fleet presenceState placeId=" .. tostring(place.id))
-			end
-			return true
-		end
-	end
-
-	for _, neighbour in pairs(IANeighbours.neighbours) do
-		if neighbour ~= nil and neighbour.activeSituation ~= nil then
-			local situation = neighbour.activeSituation
-			if situation.place ~= nil and placesMatchForSituationBlocking(place, situation.place) then
-				if IANeighbours.debug then
-					print("--- IANeighbours:isPlaceBlockedByOccupancy() - Place is blocked by neighbour: "..tostring(neighbour.name))
-				end
-				return true
-			end
-		end
-	end
-
-	return false
-end
-
---- Physics overlap at place position (collision excludes applied). Does not check active situations or parking reservation.
--- Delegates to IAMapPlace:isBlockedByCollision(options).
--- @param table options optional - excludeNodeIds, forPublicPlaceParkingSelection (wider radius for public_place), collisionRadiusM
--- @return boolean
-function IANeighbours:isPlaceBlockedByCollision(place, options)
-	if place == nil or place.ignoreCollision == true or place.x == nil or place.z == nil then
-		return false
-	end
-	if place.isBlockedByCollision == nil then
-		return false
-	end
-	return select(1, place:isBlockedByCollision(options))
-end
-
--- Check if a specific place is blocked (has a situation from any neighbour, reserved parking slot, or physics at the position).
--- Physics branch: IAMapPlace:isBlockedByCollision(options).
--- Used for situation selection and homebase vehicle placement so occupied positions are respected.
--- @param IAMapPlace place - The place to check
--- @param table options optional - { excludeNodeIds = { nodeId, ... } } nodes to exclude from collision check (e.g. neighbour's vehicles when placing at homebase);
---   excludePresenceUniqueId = string — skip this vehicle when checking presenceState.parkingPlaceId occupancy;
---   forPublicPlaceParkingSelection = true — for type public_place with withVehicle ~= false: treat reserved slots (roadsideParkingReservedKeys) as blocked and use ROADSIDE_PARKING_OCCUPANCY_RADIUS_M for collision instead of PLACE_COLLISION_CHECK_RADIUS.
--- @return boolean - true if the place is blocked, false if available
-function IANeighbours:isPlaceBlocked(place, options)
-	if place == nil then
-		if IANeighbours.debug then
-			print("--- IANeighbours:isPlaceBlocked() - Place is nil")
-		end
-		return false
-	end
-
-	if IANeighbours.neighbours == nil then
-		return false
-	end
-
-	return self:isPlaceBlockedByOccupancy(place, options) or self:isPlaceBlockedByCollision(place, options)
-end
-
---- Stable key for exclusive use of a public_place slot when parking on-foot vehicles (see IAGameLoopHelper).
-function IANeighbours:roadsideParkingReservationKeyForPlace(place)
-	if place == nil then
-		return nil
-	end
-	if place.id ~= nil then
-		return "id:" .. tostring(place.id)
-	end
-	if place.x ~= nil and place.z ~= nil then
-		-- 0.5 m grid groups duplicate spline samples at the same world spot
-		local gx = math.floor((place.x or 0) * 2 + 0.5)
-		local gz = math.floor((place.z or 0) * 2 + 0.5)
-		return "xz:" .. tostring(gx) .. ":" .. tostring(gz)
-	end
-	return nil
-end
-
-function IANeighbours:isRoadsideParkingSlotReserved(place)
-	local k = self:roadsideParkingReservationKeyForPlace(place)
-	return k ~= nil and self.roadsideParkingReservedKeys[k] == true
-end
-
-function IANeighbours:reserveRoadsideParkingSlot(place)
-	local k = self:roadsideParkingReservationKeyForPlace(place)
-	if k ~= nil then
-		self.roadsideParkingReservedKeys[k] = true
-	end
-end
-
 -- Get all active situations from all neighbours
 -- @return table - Array of all active IASituation objects
 function IANeighbours:getAllActiveSituations()
@@ -5044,19 +3863,20 @@ function IANeighbours:getAllActiveSituations()
 	end
 	
 	if IANeighbours.debug then
-		--print("--- IANeighbours:getAllActiveSituations() - Found "..tostring(#activeSituations).." active situations")
+		--IAprintDebug("IANeighbours:getAllActiveSituations", "Found "..tostring(#activeSituations).." active situations")
 	end
 	
 	return activeSituations
 end
 
+--[=====[
 -- Reset farmlands to default when there is no active situation on the farmland
 -- Rules:
 -- - If isOwned=true and farmId is 1, do nothing (player's farmland)
 -- - If isOwned=true and farmId is 99, reset it to farmId 0
 function IANeighbours:resetFarmlandsToDefault()
 	if IANeighbours.debug then
-		--print("--- IANeighbours:resetFarmlandsToDefault() - Starting farmland reset check")
+		--IAprintDebug("IANeighbours:resetFarmlandsToDefault", "Starting farmland reset check")
 	end
 	
 	-- Get all active situations
@@ -5085,7 +3905,7 @@ function IANeighbours:resetFarmlandsToDefault()
 				if farmland.isOwned == true and farmland.farmId == 1 then
 					-- Do nothing, this is the player's farmland
 					if IANeighbours.debug then
-						--print("--- IANeighbours:resetFarmlandsToDefault() - Skipping player farmland: "..tostring(farmland.id))
+						--IAprintDebug("IANeighbours:resetFarmlandsToDefault", "Skipping player farmland: "..tostring(farmland.id))
 					end
 				-- If isOwned=true and farmId is 99, reset it to farmId 0
 				elseif farmland.isOwned == true and (farmland.farmId == 99 or farmland.farmId == 2) then
@@ -5109,12 +3929,41 @@ function IANeighbours:resetFarmlandsToDefault()
 	end
 	
 	if IANeighbours.debug then
-		--print("--- IANeighbours:resetFarmlandsToDefault() - Reset "..tostring(resetCount).." farmlands to default")
+		--IAprintDebug("IANeighbours:resetFarmlandsToDefault", "Reset "..tostring(resetCount).." farmlands to default")
 	end
 	
 	return resetCount
 end
 
+--- Count how many AI neighbours currently have an active drive situation
+--- This is used to enforce the max parallel AutoDrive drives limit.
+--- @return integer number of active drive situations
+function IANeighbours.countActiveDriveSituations()
+    local count = 0
+    if IANeighbours.neighbours == nil then
+        return 0
+    end
+    for _, neighbour in pairs(IANeighbours.neighbours) do
+        local s = neighbour.activeSituation
+        if s ~= nil and s.config ~= nil and s.config.type == "ia_drive" then
+            count = count + 1
+        end
+    end
+    return count
+end
+
+]=====]
+--- Count active AutoDrive situations for compatibility limits.
+function IANeighbours.countActiveDriveSituations()
+	local count = 0
+	for _, neighbour in pairs(IANeighbours.neighbours or {}) do
+		local situation = neighbour.activeSituation
+		if situation ~= nil and situation.config ~= nil and situation.config.type == "ia_drive" then
+			count = count + 1
+		end
+	end
+	return count
+end
 
 
 -- Insert a custom tab into the in-game menu paging bar (page name must match the GUI root name).
@@ -5123,7 +3972,7 @@ function IANeighbours.fixInGameMenu(frame,pageName,uvs,position,predicateFunc)
 	local abovePrices = 0;
 
 	if IANeighbours.debug then
-		print("--- IANeighbours.fixInGameMenu")
+		IAprintDebug("IANeighbours.fixInGameMenu", "")
 		DebugUtil.printTableRecursively(inGameMenu.pagingElement)
 	end
 
@@ -5137,7 +3986,7 @@ function IANeighbours.fixInGameMenu(frame,pageName,uvs,position,predicateFunc)
 		if child == inGameMenu["pageStatistics"] then
 			abovePrices = i;
 			if IANeighbours.debug then
-				print("--- found Statistics position - "..tostring(abovePrices))
+				IAprintDebug("IANeighbours.fixInGameMenu", "found Statistics position - "..tostring(abovePrices))
 			end
 		end
 	end
@@ -5194,39 +4043,8 @@ end
 
 
 
--- Per-frame / per-cycle profiling: wrap the heaviest recurring "main" functions so each call is
--- wall-clock timed and printed (with its function name) when it exceeds IANeighbours.frameTimeLogThresholdMs.
--- IANeighbours:update is already instrumented inline, so it is intentionally not wrapped here.
-if IANeighbours.debugPerformance and IAHelper_profileWrap ~= nil and not IANeighbours._mainFunctionsProfiled then
-	IANeighbours._mainFunctionsProfiled = true
-
-	-- IANeighbours per-frame hot paths
-	IANeighbours.updateNeighbours = IAHelper_profileWrap("IANeighbours:updateNeighbours", IANeighbours.updateNeighbours)
-	IANeighbours.updateFarmlands  = IAHelper_profileWrap("IANeighbours:updateFarmlands", IANeighbours.updateFarmlands)
-
-	-- Per-entity update functions (run every frame, once per neighbour / situation / conversation / mission)
-	if IANeighbour ~= nil then
-		IANeighbour.update = IAHelper_profileWrap("IANeighbour:update", IANeighbour.update)
-	end
-	if IASituation ~= nil then
-		IASituation.update = IAHelper_profileWrap("IASituation:update", IASituation.update)
-	end
-	if IAConversation ~= nil then
-		IAConversation.update = IAHelper_profileWrap("IAConversation:update", IAConversation.update)
-	end
-	if IAFieldOutcomeMission ~= nil then
-		IAFieldOutcomeMission.update = IAHelper_profileWrap("IAFieldOutcomeMission:update", IAFieldOutcomeMission.update)
-	end
-
-	-- IAGameLoopHelper: the most complex on-demand orchestrators (situation/fieldwork generation & scheduling)
-	if IAGameLoopHelper ~= nil then
-		IAGameLoopHelper.selectNewSituation             = IAHelper_profileWrap("IAGameLoopHelper:selectNewSituation", IAGameLoopHelper.selectNewSituation)
-		IAGameLoopHelper.generateNewSituation           = IAHelper_profileWrap("IAGameLoopHelper:generateNewSituation", IAGameLoopHelper.generateNewSituation)
-		IAGameLoopHelper.selectRandomPlaceForSituation  = IAHelper_profileWrap("IAGameLoopHelper:selectRandomPlaceForSituation", IAGameLoopHelper.selectRandomPlaceForSituation)
-		IAGameLoopHelper.rebuildDailyFieldworkSchedule  = IAHelper_profileWrap("IAGameLoopHelper:rebuildDailyFieldworkSchedule", IAGameLoopHelper.rebuildDailyFieldworkSchedule)
-		IAGameLoopHelper.collectOpenFieldworkCandidates = IAHelper_profileWrap("IAGameLoopHelper:collectOpenFieldworkCandidates", IAGameLoopHelper.collectOpenFieldworkCandidates)
-		IAGameLoopHelper.validateScheduleEntry          = IAHelper_profileWrap("IAGameLoopHelper:validateScheduleEntry", IAGameLoopHelper.validateScheduleEntry)
-	end
+if IANeighbours.debugPerformance then
+	IANeighbours:installPerformanceInstrumentation()
 end
 
 addModEventListener(IANeighbours)

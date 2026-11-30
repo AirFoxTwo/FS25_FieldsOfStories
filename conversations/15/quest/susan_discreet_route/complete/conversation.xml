@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The delivery arrived without incident." text_de="Die Lieferung ist angekommen, ohne Zwischenfälle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. Thank you for the call. Without incident, that's what I like to hear." text_de="Keller. Danke für den Anruf. Ohne Zwischenfälle, das höre ich gern." />
+  <entry id="3" previousId="2" speaker="player" text_en="As agreed." text_de="Wie abgesprochen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="As agreed. I'm satisfied." text_de="Wie abgesprochen. Ich bin zufrieden." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's settled." text_de="Dann ist die Sache erledigt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Settled. And I know who I have to thank for it." text_de="Erledigt. Und ich weiß, wem ich das verdanke." relationship="plus" />
+</conversation>

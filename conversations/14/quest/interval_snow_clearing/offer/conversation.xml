@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="You can see what it looks like." text_de="Du siehst ja, wie's aussieht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Everything in the village is snowed in and people can barely get through. We could use a cleared area there." text_de="Im Ort ist alles zugeschneit, und die Leute kommen kaum mehr durch. Wir bräuchten da eine freie Fläche." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I clear it?" text_de="Soll ich das freiräumen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes please, I'll send you the spot. Just pull through so people can walk again." text_de="Ja bitte, ich schick dir die Stelle. Einfach durchziehen, dass man wieder laufen kann." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll clear it." text_de="Ich räum das frei." startQuest="interval_snow_clearing" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage it right now." text_de="Im Moment schaff ich's nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That's worth more than you think." text_de="Danke dir! Das ist mehr wert, als du denkst." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understandable. Still, it would have been nice." text_de="Verständlich. Aber schön wär's trotzdem gewesen." />
+</conversation>

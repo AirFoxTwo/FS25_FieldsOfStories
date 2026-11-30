@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the sentence you hear most often?" text_de="Was ist der Satz, den du am häufigsten hörst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I just need a screw. It's never just a screw." text_de="Ich brauche nur eine Schraube. Es ist nie nur eine Schraube."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then? What is it then?" text_de="Und dann? Was ist es dann?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Maybe they really do only need a screw." text_de="Vielleicht brauchen sie wirklich nur eine Schraube."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then it's a screw, two washers and a coffee. The coffee is the expensive part." text_de="Dann ist es eine Schraube, zwei Unterlegscheiben und ein Kaffee. Der Kaffee ist der teuerste Teil." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's never just a screw. Ask anyone who's ever come for one." text_de="Es ist nie nur eine Schraube. Frag jeden, der schon mal eine geholt hat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring the coffee." text_de="Dann bringe ich Kaffee mit."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then it takes longer, and it gets more comfortable." text_de="Dann dauert es länger, und es wird gemütlicher." relationship="plus"/>
+</conversation>

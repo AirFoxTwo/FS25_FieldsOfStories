@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="It's really coming down out there." text_de="Da draußen schüttet es richtig."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. The fields needed it, even if the market stall doesn't." text_de="Ja. Die Felder brauchten es, auch wenn der Marktstand es nicht braucht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least you won't have to water anything today." text_de="Zumindest musst du heute nichts gießen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Bad weather always hits the market days hardest." text_de="Schlechtes Wetter trifft die Markttage immer am härtesten."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="True, but the regulars still come. They know our produce." text_de="Stimmt, aber die Stammkunden kommen trotzdem. Sie kennen unsere Ware." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Let's stay positive. The rain will pass." text_de="Bleiben wir positiv. Der Regen zieht weiter." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="You're right. A bit of rain never hurt anyone." text_de="Du hast recht. Ein bisschen Regen hat noch niemandem geschadet."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. And everything is greener afterwards." text_de="Genau. Und danach ist alles grüner." relationship="plus"/>
+</conversation>

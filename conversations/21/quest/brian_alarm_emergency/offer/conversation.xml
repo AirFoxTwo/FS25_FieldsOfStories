@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The barn alarm has gone off." text_de="Der Stallalarm hat ausgelöst." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The feed reserve is used up, and I can't get away from the barn." text_de="Die Futterreserve ist aufgebraucht, und ich komm hier am Stall nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Do you need feed?" text_de="Brauchst du Futter?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Two pallets of feed are waiting for me at the shop. Would you fetch them and bring them to the barn? Quick as you can." text_de="Zwei Paletten Futter stehen im Laden für mich bereit. Würdest du sie holen und zum Stall bringen? So schnell du kannst." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then I'll fetch the pallets and bring them to the barn." text_de="Dann hol ich die Paletten und bring sie zum Stall." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly. Two full pallets. And please hurry, the animals are standing there without feed." text_de="Genau. Zwei volle Paletten. Und beeil dich bitte, die Tiere stehen ohne Futter da." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll get them from the shop right away and bring them to the barn." text_de="Ich hol sie sofort im Laden und bring sie zum Stall." startQuest="brian_alarm_emergency" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage it right now, sorry." text_de="Ich schaffe es gerade nicht, sorry." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. I'll be waiting at the barn." text_de="Danke. Ich warte am Stall auf dich." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="Okay. Then I'll have to manage it myself somehow." text_de="Okay. Dann muss ich es selbst irgendwie schaffen." />
+</conversation>

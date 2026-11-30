@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The file is at the office, unopened and complete." text_de="Die Akte ist im Amt, ungeöffnet und vollständig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then the matter is closed, without anyone having to talk about it." text_de="Dann ist die Sache erledigt, ohne dass jemand darüber reden musste." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="I handed it in directly there." text_de="Ich hab sie direkt dort abgegeben." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And nothing of it went anywhere else, I take it." text_de="Und nichts davon ist woanders hingelangt, nehme ich an." />
+  <entry id="5" previousId="4" speaker="player" text_en="Discretion was the point." text_de="Diskretion war ja der Punkt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="And you kept it. Thank you." text_de="Und du hast sie gehalten. Danke." relationship="plus" />
+</conversation>

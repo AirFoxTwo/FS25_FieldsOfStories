@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I would like to have the plough back clean; washing it is still outstanding." text_de="Ich würde den Pflug gern sauber zurückhaben; die Wäsche steht noch aus." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Bring it back clean to my yard and unhitch it there after you have collected it." text_de="Bring ihn sauber auf meinen Hof zurück und kupple ihn dort ab, sobald du ihn abgeholt hast." />
+  <entry id="3" previousId="2" speaker="player" text_en="Of course, I will look after the plough." text_de="Gern, ich kümmere mich um den Pflug." startQuest="emma_plough_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I am afraid I cannot get to the plough today." text_de="Diesmal schaffe ich es leider nicht, den Pflug zu erledigen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="That helps so much; I appreciate you taking on the plough." text_de="Das hilft mir sehr; mit dem Pflug bist du mir eine Stütze." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem; I will find another way to deal with the plough later." text_de="Kein Problem; dann finde ich später einen anderen Weg für den Pflug." />
+</conversation>

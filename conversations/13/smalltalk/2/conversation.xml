@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="It's coming down steadily." text_de="Es regnet in Strömen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Good for the young trees. The soil has been dry too long." text_de="Gut für die jungen Bäume. Der Boden war zu lange trocken."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then at least the forest benefits." text_de="Dann profitiert wenigstens der Wald."/>
+  <entry id="4" previousId="2" speaker="player" text_en="The forest paths will be a mess after this." text_de="Die Waldwege sind danach eine einzige Schlammpiste."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They can take it. We just have to drive carefully." text_de="Das halten sie aus. Wir müssen nur vorsichtig fahren." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="If that's how you feel, we'll leave the paths alone." text_de="Wenn du das so siehst, lassen wir die Wege in Ruhe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll take it easy out there." text_de="Ich lasse es draußen ruhig angehen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Better safe than sorry in the wet." text_de="Gut. Bei Nässe ist Vorsicht besser als Nachsicht." relationship="plus"/>
+</conversation>

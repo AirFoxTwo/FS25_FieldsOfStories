@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Oh Joe, it's good that you're here. I was just thinking that the mineral feed for the dairy cows will only last for two more days. Do you know if anything has been ordered yet?" text_de="Ach Joe, gut, dass du da bist. Ich hab gerade überlegt, dass das Mineralfutter für die Milchkühe nur noch für zwei Tage reicht. Weißt du, ob da schon was bestellt ist?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="I thought we had reordered that last week." text_de="Ich dachte, das hätten wir letzte Woche schon nachbestellt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Could be, but I can't find any receipt for it. Just to be safe, we should place another order." text_de="Kann sein, aber ich finde keinen Beleg dafür. Sicherheitshalber sollten wir nochmal eine Bestellung aufgeben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Yes, it's better to order it again. Better safe than sorry." text_de="Ja, bestell das lieber nochmal. Sicher ist sicher."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Okay, I'll order it right away when I'm inside. They have the feed in stock anyway." text_de="Okay, dann bestell ich das gleich, wenn ich drin bin. Die haben das Futter eh vorrätig." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I'll check my documents later to see if I find anything." text_de="Ich schau nachher mal in meinen Unterlagen, ob ich was finde."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Do that. But let me know so we don't order it twice." text_de="Mach das. Aber sag mir Bescheid, damit wir nicht doppelt bestellen." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="If you think so, I'll just order it." text_de="Wenn du meinst, dann bestell ich das eben."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That would be good. I'll get you the order number." text_de="Das wäre gut. Ich lege dir die Bestellnummer noch zurecht." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I'll take care of it later. It's good that you're thinking of it." text_de="Ich kümmere mich nachher drum. Ist ja gut, dass du dran denkst."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Thank you. But we shouldn't forget to order it today, otherwise, it'll be tight." text_de="Danke dir. Aber wir sollten nicht vergessen, es noch heute zu bestellen, sonst wird es eng."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I'll order it online right when I'm on the computer." text_de="Ich bestell das gleich online, wenn ich am Computer bin."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Perfect, but remember that the delivery time can sometimes take two days." text_de="Perfekt, aber denk dran, dass die Lieferzeit manchmal zwei Tage beträgt." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I'll call the supplier briefly; they will deliver tomorrow." text_de="Ich ruf kurz beim Händler an, die liefern dann morgen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, call them. They were quite quick last time." text_de="Ja, ruf mal an. Die waren letztes Mal recht schnell." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Good, then I'll let you take the lead; you know the terms better." text_de="Gut, dann lass ich dir den Vortritt, du kennst die Konditionen besser."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I can do it too if you have too much on your plate." text_de="Ich kann das auch machen, wenn du zu viel um die Ohren hast." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="We can also order it together if you want." text_de="Wir können das auch zusammen bestellen, wenn du willst."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="That would be great. Then we can discuss the quantity right away before you start." text_de="Das wäre super. Dann können wir gleich die Menge besprechen, bevor du loslegst."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Let's do it right away so it's done." text_de="Lass uns das gleich machen, dann ist es erledigt."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Then I'll wait a moment and we'll go in together after I've spoken to the workshop." text_de="Dann warte ich kurz und wir gehen zusammen rein, nachdem ich mit der Werkstatt gesprochen habe." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I have some time this afternoon, so we can sort it out calmly." text_de="Ich habe heute Nachmittag etwas Zeit, da können wir das in Ruhe klären."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That works well. Just let me know when it's convenient for you." text_de="Das passt gut. Dann sag mir Bescheid, wenn es dir recht ist." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I actually wanted to leave right away, but you're right, we shouldn't put it off." text_de="Eigentlich wollte ich gerade los, aber du hast recht, wir sollten es nicht aufschieben."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="No stress, we can also do it later. The main thing is that we don't forget." text_de="Kein Stress, wir können es auch später machen. Hauptsache, wir vergessen es nicht." relationship="plus"/>
+</conversation>

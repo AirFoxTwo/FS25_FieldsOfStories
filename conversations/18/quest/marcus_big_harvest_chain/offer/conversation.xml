@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm completely stressed out right now, honestly." text_de="Ich bin gerade völlig im Stress, ehrlich." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My combine is in the workshop with a damaged part, and the grain is ripe. At the dealer there's a loaned machine with header and trailer waiting for me." text_de="Mein Mähdrescher steht mit einem Schaden in der Werkstatt, und das Getreide ist reif. Beim Händler steht eine Leihmaschine samt Mähwerk und Anhänger für mich bereit." />
+  <entry id="3" previousId="2" speaker="player" text_en="And that one has to go back as well?" text_de="Und die muss hinterher auch wieder zurück?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, back to the dealer after the harvest, that's part of the deal. I can't manage the field and the return in time." text_de="Ja, nach der Ernte zurück zum Händler, das gehört dazu. Ich schaffe weder das Feld noch die Rückgabe rechtzeitig." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the loaned machine, harvest the field and bring everything back." text_de="Ich hol die Leihmaschine, ernte das Feld und bring alles wieder zurück." startQuest="marcus_big_harvest_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too big for me right now." text_de="Das ist mir gerade zu groß." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Honestly, that saves my harvest. And the grain goes with the machine, not just the combine." text_de="Danke. Ehrlich, das rettet mir die Ernte. Und das Korn geht mit der Maschine weg, nicht nur der Drescher." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I get it. Then the field just keeps standing." text_de="Versteh ich. Dann bleibt das Feld eben stehen." />
+</conversation>

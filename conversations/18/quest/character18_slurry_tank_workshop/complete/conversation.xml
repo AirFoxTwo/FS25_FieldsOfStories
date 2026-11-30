@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The slurry is spread on your field, and the empty tank is at the workshop, uncoupled." text_de="Die Gülle ist auf deinem Feld ausgebracht, und das leere Fass steht abgekoppelt bei der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. You got the slurry out before bringing the tank in." text_de="Gut. Du hast die Gülle ausgebracht, bevor du das Fass hergebracht hast." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, the tank was empty by the time I reached the workshop." text_de="Ja, bei der Ankunft an der Werkstatt war das Fass leer." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was the order of things. Thanks for taking care of both parts." text_de="So sollte es laufen. Danke, dass du beides erledigt hast." relationship="plus" />
+</conversation>

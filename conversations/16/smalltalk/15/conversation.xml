@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In June it's all about one type of machine for you, isn't it?" text_de="Im Juni geht es bei dir nur noch um einen Maschinentyp, oder?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Balers. Everyone needs one, nobody has one, and everyone needs it at the same time." text_de="Pressen. Jeder braucht eine, keiner hat eine, und alle brauchen sie gleichzeitig."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then you lend out your demo machine." text_de="Und dann verleihst du deine Vorführmaschine."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's good business, though." text_de="Das ist doch ein gutes Geschäft."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A bit. And usually I sell it afterwards, because by then the customer knows what it can do." text_de="Ein bisschen. Und meistens verkaufe ich sie danach, weil der Kunde dann weiß, was sie kann." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's only good business once the machine comes back in one piece." text_de="Gutes Geschäft ist es erst, wenn die Maschine heil zurückkommt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll drive it extra carefully." text_de="Dann fahre ich sie besonders vorsichtig."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I say that to everyone. With you I even believe it." text_de="Das sage ich jedem. Bei dir glaube ich es sogar." relationship="plus"/>
+</conversation>

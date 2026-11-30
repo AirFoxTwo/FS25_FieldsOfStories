@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What would you change about the farm, if you could change one thing?" text_de="Was würdest du am Hof ändern, wenn du eine Sache ändern könntest?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd like to hand it over in better shape than I found it. That's the whole plan." text_de="Ich möchte ihn in besserem Zustand weitergeben, als ich ihn bekommen habe. Das ist der ganze Plan."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing more ambitious?" text_de="Nichts Ehrgeizigeres?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a strange thing to aim for." text_de="Das ist ein merkwürdiges Ziel."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's the only thing that lasts. A bigger barn is just a bigger barn." text_de="Es ist das Einzige, was bleibt. Eine größere Scheune ist nur eine größere Scheune." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Strange? My father handed me a farm with a broken roof and expected thanks for it." text_de="Merkwürdig? Mein Vater hat mir einen Hof mit kaputtem Dach übergeben und Dankbarkeit dafür erwartet." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you're fixing the roof." text_de="Also reparierst du das Dach."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I'm fixing the roof. And the drainage. And then I'll stop. Probably." text_de="Ich repariere das Dach. Und die Entwässerung. Und dann höre ich auf. Wahrscheinlich." relationship="plus"/>
+</conversation>

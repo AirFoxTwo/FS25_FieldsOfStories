@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The trailer has to go to the workshop, the brake doesn't pull evenly on one side." text_de="Der Anhänger muss zur Werkstatt, die Bremse zieht auf einer Seite nicht richtig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm." text_de="Er steht bei mir am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you can't get away yourself?" text_de="Und du kommst selbst nicht weg?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'm stuck in my own schedule and can't get loose today. So you hitch it up and take it over." text_de="Ich steck in meinem eigenen Zeitplan und komm heute nicht los. Also hängst du ihn an und fährst ihn rüber." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll pick it up and bring it to the workshop." text_de="Ich hol ihn und bring ihn zur Werkstatt." startQuest="paul_trailer_pickup" />
+  <entry id="6" previousId="4" speaker="player" text_en="That won't fit in my day." text_de="Das passt heute nicht in meinen Tag." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Take it slow, with a brake like that I'd rather you arrive late than not at all." text_de="Gut. Fahr langsam, bei so einer Bremse bist du mir lieber spät dran als gar nicht." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine, then it keeps standing for now." text_de="Gut, dann bleibt er erst mal stehen." />
+</conversation>

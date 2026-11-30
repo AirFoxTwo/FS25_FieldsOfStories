@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you ever plan too tightly?" text_de="Planst du manchmal zu eng?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Always. I build a schedule with no gaps and then one flat tyre ruins the week." text_de="Immer. Ich baue einen Plan ohne Lücken, und dann ruiniert ein Platten die Woche."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you've learned to leave room." text_de="Du hast also gelernt, Luft zu lassen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Planning properly is just being organised." text_de="Richtig planen heißt einfach organisiert sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Organised is fine. Organised with no slack is a nicer word for stressed." text_de="Organisiert ist gut. Organisiert ohne Luft ist nur ein schöneres Wort für gestresst." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It is organised. It's also why I don't sleep much." text_de="Es ist organisiert. Deshalb schlafe ich auch wenig." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="What would you cut first?" text_de="Was würdest du zuerst streichen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The third thing on the list. It's never as urgent as it looks." text_de="Das Dritte auf der Liste. Es ist nie so dringend, wie es aussieht." relationship="plus"/>
+</conversation>

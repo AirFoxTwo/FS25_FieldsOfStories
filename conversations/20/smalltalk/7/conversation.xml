@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people bring your crates back?" text_de="Bringen die Leute deine Kisten zurück?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Mostly. The ones who don't usually turn up with plums as an apology." text_de="Meistens. Die anderen kommen irgendwann mit Pflaumen als Entschuldigung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a good way of settling it." text_de="Das ist eine gute Art, es zu regeln."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You're too soft about that." text_de="Du bist da zu weich."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Soft or not, I've never had to buy a crate twice." text_de="Weich oder nicht, ich musste noch nie eine Kiste zweimal kaufen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'm not soft. I know exactly who still has one." text_de="Ich bin nicht weich. Ich weiß genau, wer noch eine hat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll make sure I bring yours back." text_de="Ich bringe deine bestimmt zurück."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I know you will. You're not on my list." text_de="Ich weiß. Du stehst nicht auf meiner Liste." relationship="plus"/>
+</conversation>

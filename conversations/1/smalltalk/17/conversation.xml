@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the house get quieter in autumn?" text_de="Wird das Haus im Herbst ruhiger?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It gets fuller. Jars on every surface, onions hanging, and the cellar filling up." text_de="Es wird voller. Gläser auf jeder Fläche, Zwiebeln an der Wand, und der Keller füllt sich."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Do you still preserve everything yourself?" text_de="Machst du noch alles selbst ein?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a lot of work for a few jars." text_de="Das ist eine Menge Arbeit für ein paar Gläser."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Not for a few jars. For the whole winter and for the feeling of a full shelf." text_de="Nicht für ein paar Gläser. Für den ganzen Winter und für das Gefühl, ein volles Regal zu haben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And what would you have me do? Buy it in plastic?" text_de="Und was hättest du gern? Dass ich es in Plastik kaufe?" relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair enough. Save me a jar of the plums." text_de="Schon gut. Heb mir ein Glas von den Pflaumen auf."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I already did. The one at the front with your name on the lid." text_de="Habe ich längst. Das vorn mit deinem Namen auf dem Deckel." relationship="plus"/>
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Last week I had the automatic steering in. The parallel driving lanes were already a difference." text_de="Letzte Woche hatte ich die automatische Lenkung drin. Die parallelen Fahrgassen waren schon ein Unterschied."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds good. Can you tell that directly in the work?" text_de="Klingt gut. Merkt man das direkt an der Arbeit?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, especially with long stretches. You have less overlap and save on corrections." text_de="Ja, vor allem bei langen Schlägen. Man hat weniger Überlappung und spart sich Korrekturen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Are you planning to retrofit this for all machines?" text_de="Hast du vor, das bei allen Maschinen nachzurüsten?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Not likely for all. First the main machines where it really pays off." text_de="Eher nicht bei allen. Erst mal die Hauptmaschinen, wo es sich wirklich lohnt." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like it will quickly pay off in everyday life." text_de="Klingt, als ob sich das im Alltag schnell bezahlt macht."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I think so too. Especially with large areas, it adds up." text_de="Ja, das denke ich auch. Gerade bei den großen Flächen summiert sich das."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Do you already have a plan which machine you will retrofit first?" text_de="Hast du schon einen Plan, welche Maschine du zuerst umrüstest?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Most likely the big tractor. It runs the most on the fields." text_de="Vermutlich der große Traktor. Der läuft am meisten auf den Flächen." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="And what are the other contractors doing? They've probably already done it too." text_de="Und was machen die anderen Lohnunternehmer? Die haben das sicher auch schon."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="A few have already done that. They are quite satisfied with it." text_de="Ein paar haben das schon. Die sind ganz zufrieden damit." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="I can imagine that it helps with soil cultivation too." text_de="Ich könnte mir vorstellen, dass es auch bei der Bodenbearbeitung was bringt."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, it could help with soil cultivation as well, but it's not as critical as with sowing." text_de="Ja, bei der Bodenbearbeitung könnte es auch was bringen, aber da ist es nicht so kritisch wie bei der Aussaat." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="And the operation? Is it complicated?" text_de="Und die Bedienung? Ist das kompliziert?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No, it's actually quite intuitive. After a few rounds, you've got it." text_de="Nee, das ist eigentlich ziemlich intuitiv. Nach ein paar Runden hast du es drauf." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="And how much does something like that cost? Is it even worth it?" text_de="Und was kostet so was? Lohnt sich das überhaupt?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Costs quite a bit, but when you calculate what you save on seed and time, it puts it into perspective." text_de="Kostet nicht wenig, aber wenn du rechnest, was du an Saatgut und Zeit sparst, relativiert sich das."/>
+  <entry id="18" previousId="17" speaker="player" text_en="But if you are out so much, it might be worth it." text_de="Aber wenn du so viel unterwegs bist, könnte es sich lohnen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Sure, you have to calculate it. But with my contracts, it could pay off over the season." text_de="Klar, man muss es durchrechnen. Aber bei meinen Aufträgen könnte es sich über die Saison rechnen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I don't know if I would invest that much money." text_de="Ich weiß nicht, ob ich da so viel Geld reinstecken würde."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's also a thing. You first have to have the money." text_de="Das ist auch so eine Sache. Man muss erst mal das Geld haben." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Have you considered renting it first?" text_de="Hast du mal überlegt, es erst zu mieten?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Renting might be something for getting started. But buying in the long run is cheaper." text_de="Mieten wäre vielleicht was für den Einstieg. Aber auf Dauer kaufen ist günstiger." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="The main thing is, you need to find some peace. Otherwise, it's always stressful." text_de="Hauptsache, du kommst mal zur Ruhe. Ist ja sonst immer stressig."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's true, but in my mind, I'm still focused on work. The technology doesn't let me go." text_de="Stimmt schon, aber im Kopf bin ich trotzdem bei der Arbeit. Die Technik lässt mich nicht los."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Sometimes you have to switch off too, or else you'll wear yourself out." text_de="Manchmal musst du auch abschalten, sonst machst du dich kaputt."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It's hard. But I'm trying. In this circle, it's somewhat working." text_de="Schwer. Aber ich versuch's ja. In der Runde hier klappt's halbwegs." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Maybe such technology helps you have less stress." text_de="Vielleicht hilft dir so eine Technik ja, weniger Stress zu haben."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Could be. If I don't have to correct constantly, I save my nerves." text_de="Könnte sein. Wenn ich nicht ständig korrigieren muss, spare ich Nerven." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="Tell me, how does the overlap work exactly." text_de="Erzähl mal, wie das mit der Überlappung genau funktioniert."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="The parallel driving lanes ensure that you have less overlap. This saves you fuel and seed." text_de="Die parallelen Fahrgassen sorgen dafür, dass du weniger Überlappung hast. Dadurch sparst du Sprit und Saatgut."/>
+  <entry id="32" previousId="31" speaker="player" text_en="That sounds like the technology would pay off quickly." text_de="Das klingt, als ob sich die Technik schnell bezahlt machen würde."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I think so. Especially if you drive a lot, it makes a noticeable difference." text_de="Ich denke schon. Gerade wenn du viel fährst, macht sich das bemerkbar." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="And are the driving lanes really that much better than normal steering?" text_de="Und sind die Fahrgassen wirklich so viel besser als mit dem normalen Lenken?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="You have less deviation and less double processing. That's quite clear." text_de="Du hast weniger Versatz und weniger Doppelbearbeitung. Das ist schon deutlich." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Could this also be used on slopes?" text_de="Könnte man das auch bei Hanglagen einsetzen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="It is more difficult on slopes, but the modern systems can handle it." text_de="Bei Hanglagen ist es schwieriger, aber die modernen Systeme kommen damit klar." relationship="plus"/>
+</conversation>

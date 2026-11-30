@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The barrier is dismantled and lying in the trash container at the selling point." text_de="Die Schranke ist abgebaut und liegt im Müllcontainer an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Dismantled and properly disposed of?" text_de="Abgebaut und richtig entsorgt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Dismantled and thrown in, nothing is lying around anymore." text_de="Abgebaut und reingeworfen, nichts liegt mehr rum." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the way is finally clear." text_de="Dann ist der Weg endlich frei." />
+  <entry id="5" previousId="4" speaker="player" text_en="That thing was heavier than it looked." text_de="Das Ding war schwerer, als es aussah." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

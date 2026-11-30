@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Tell me one of your jokes. The bad ones." text_de="Erzähl mal einen von deinen Witzen. Die schlechten."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I have exactly three jokes, and I've been telling them at every celebration for twenty years." text_de="Ich habe genau drei Witze, und ich erzähle sie seit zwanzig Jahren bei jeder Feier."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And people still laugh?" text_de="Und die Leute lachen trotzdem?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then tell me the third one." text_de="Dann erzähl den dritten."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They laugh because they know it's coming. That's more honest than a good joke." text_de="Sie lachen, weil sie wissen, dass er kommt. Das ist ehrlicher als ein guter Witz." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Laughing would be too much. They smile out of habit." text_de="Lachen wäre übertrieben. Sie lächeln aus Gewohnheit." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then stick to your three." text_de="Dann bleib bei deinen dreien."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the plan. A fourth would only upset the balance." text_de="Das habe ich vor. Ein vierter würde nur das Gleichgewicht stören." relationship="plus"/>
+</conversation>

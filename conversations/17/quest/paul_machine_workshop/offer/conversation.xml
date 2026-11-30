@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good thing you're here - I can't get away from this yard right now." text_de="Gut, dass du da bist - ich komm hier gerade nicht weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My tractor has to go to the workshop. I've already promised two runs for today, so I can't drive it myself." text_de="Mein Traktor muss in die Werkstatt. Ich hab für heute schon zwei Fahrten zugesagt, also kann ich ihn nicht selbst rüberfahren." />
+  <entry id="3" previousId="2" speaker="player" text_en="What's wrong with it?" text_de="Was stimmt denn nicht mit ihm?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The clutch grabs when pulling away. That won't get better on its own, and I don't want to wait until it gives up completely." text_de="Die Kupplung rupft beim Anfahren. Das wird von allein nicht besser, und ich will nicht warten, bis sie ganz aufgibt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Alright, I'll take it over to the workshop." text_de="Gut, ich bring ihn zur Werkstatt." startQuest="paul_machine_workshop" />
+  <entry id="6" previousId="4" speaker="player" text_en="Can't do it today, Paul." text_de="Heute schaffe ich das nicht, Paul." />
+  <entry id="7" previousId="5" speaker="npc" text_en="That works. Have them look at it, and then bring it back and park it in the yard where it belongs." text_de="Das passt so. Lass sie danach schauen, und bring ihn dann zurück und stell ihn im Hof ab, wo er hingehört." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. Then I'll drive over myself later." text_de="Kein Ding. Dann fahr ich später selbst rüber." />
+</conversation>

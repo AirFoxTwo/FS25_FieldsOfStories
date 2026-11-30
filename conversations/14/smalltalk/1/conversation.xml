@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="The town looks good in this weather." text_de="Bei dem Wetter macht die Stadt einen guten Eindruck."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It does. First impressions matter, especially on a day like this." text_de="In der Tat. Der erste Eindruck zählt, gerade an so einem Tag."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The square always looks its best in the sun." text_de="Der Platz sieht in der Sonne immer am besten aus."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Still, there's always something that needs fixing." text_de="Trotzdem gibt es immer irgendetwas zu reparieren."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's the job. We see to it, one thing at a time." text_de="Das ist die Aufgabe. Wir kümmern uns, Stück für Stück." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd rather keep today's worries at the office, if you don't mind." text_de="Ich möchte die Sorgen von heute lieber im Büro lassen, wenn es recht ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Understood. Let's leave business at the office." text_de="Verstanden. Lassen wir das Geschäftliche im Büro."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="A sensible attitude. The town could use more of it." text_de="Eine vernünftige Haltung. Davon könnte die Stadt mehr gebrauchen." relationship="plus"/>
+</conversation>

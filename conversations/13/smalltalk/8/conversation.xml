@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you like the new forestry machines?" text_de="Magst du die neuen Forstmaschinen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They work. But everything beeps at you, and half the beeps mean nothing." text_de="Sie funktionieren. Aber alles piept einen an, und die Hälfte der Pieptöne bedeutet nichts."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You'd rather have an axe." text_de="Du hättest lieber eine Axt."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Modern machines are safer, though." text_de="Moderne Maschinen sind aber sicherer."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Safer, yes. An axe never stopped halfway through because of a sensor." text_de="Sicherer, ja. Eine Axt hat nie wegen eines Sensors mittendrin aufgehört." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I didn't say I'd give the machine back. I said it beeps too much." text_de="Ich habe nicht gesagt, dass ich die Maschine hergebe. Ich habe gesagt, dass sie zu viel piept." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair. I'll turn the beeps off if I ever drive it." text_de="Gut. Ich schalte die Pieptöne ab, wenn ich sie je fahre."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then you'll be the only one who enjoys the job." text_de="Dann bist du der Einzige, dem die Arbeit Spaß macht." relationship="plus"/>
+</conversation>

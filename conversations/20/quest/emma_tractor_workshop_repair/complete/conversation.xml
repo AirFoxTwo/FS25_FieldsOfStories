@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The repaired tractor is back at your yard." text_de="Der reparierte Traktor steht wieder auf deinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I am so glad that worked out. Thanks for taking care of the tractor." text_de="Wie schön, dass das geklappt hat. Danke, dass du dich um den Traktor gekümmert hast." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You are very welcome; I am glad it helps." text_de="Sehr gern, schön, dass es dir hilft." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was a real help; I am glad the repair is done." text_de="Das war eine echte Hilfe; ich bin froh, dass die Reparatur erledigt ist." />
+</conversation>

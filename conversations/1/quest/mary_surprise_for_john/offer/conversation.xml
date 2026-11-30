@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I got something for John, and it's meant to stay a surprise." text_de="Ich hab für John was besorgt, und das soll eine Überraschung bleiben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm as a package, and I want it put at his place without him seeing it beforehand." text_de="Es steht bei mir am Hof als Paket, und ich will es ihm hinstellen, ohne dass er es vorher sieht." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I bring it over to him?" text_de="Und ich bringe es zu ihm rüber?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. Just put it down at his farm and don't say a word. I want to see his face when he finds it." text_de="Ja. Stell es bei ihm einfach ab und sag kein Wort. Ich will sein Gesicht sehen, wenn er es findet." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll pick up the package and take it to him." text_de="Ich hol das Paket und bringe es zu ihm rüber." startQuest="mary_surprise_for_john" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't get to it today." text_de="Heute komme ich nicht dazu." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you, sweetheart. You don't know how happy that makes me." text_de="Danke, Schatz. Du weißt gar nicht, wie sehr ich mich freue." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Shame. But there's no rush, it's meant to stay a surprise." text_de="Schade. Aber es eilt nicht, es soll ja eine Überraschung bleiben." />
+</conversation>

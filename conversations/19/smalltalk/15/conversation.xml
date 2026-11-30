@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the first cut decide the winter feed?" text_de="Entscheidet der erste Schnitt über das Winterfutter?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Most of it. Cut too late and the feed is poor all winter." text_de="Zum größten Teil. Zu spät gemäht und das Futter ist den ganzen Winter schlecht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a lot of pressure for one week." text_de="Das ist viel Druck für eine Woche."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Grass grows back. It's not that serious." text_de="Gras wächst nach. So schlimm ist das nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It grows back. The quality doesn't come back the same, though." text_de="Es wächst nach. Die Qualität kommt nicht genauso zurück." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Tell that to a cow in February." text_de="Sag das einer Kuh im Februar." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll keep my machines off your grass." text_de="Ich halte meine Maschinen von deinem Gras fern."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Appreciated. A wheel track in the swath costs me feed." text_de="Danke. Eine Spur im Schwad kostet mich Futter." relationship="plus"/>
+</conversation>

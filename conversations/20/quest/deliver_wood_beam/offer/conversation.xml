@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Wood beams have to get out of my yard." text_de="Holzträger müssen raus aus meinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A pallet of wood beams has to go to the selling point. It's far too awkward by hand." text_de="Eine Palette Holzträger muss zur Verkaufsstelle. Das ist viel zu unhandlich für die Hand." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll bring the pallet over." text_de="Ich bring die Palette rüber." startQuest="deliver_wood_beam" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't manage that today." text_de="Das schaffe ich heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! A loader is the best way to do it." text_de="Danke dir! Mit dem Frontlader geht das am besten." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it stays lying there." text_de="Kein Problem, dann bleibt sie liegen." />
+</conversation>

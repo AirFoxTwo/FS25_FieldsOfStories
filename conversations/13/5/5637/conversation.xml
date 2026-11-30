@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Can't you sleep either? I keep thinking about the young maples in the clearing in district 14." text_de="Kannst du auch nicht schlafen? Ich denk die ganze Zeit an die jungen Bergahorne auf der Lichtung im Distrikt 14."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What about them? Are they not doing well?" text_de="Was ist mit denen? Geht's denen nicht gut?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="They're doing fine, but they're too close to the old spruces. They block their light." text_de="Denen geht's gut, aber sie stehen zu dicht unter den alten Fichten. Die nehmen ihnen das Licht weg."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And you want to remove the spruces?" text_de="Und du willst die Fichten rausnehmen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, during the next thinning. A few old spruces need to be taken out so the maples have a chance." text_de="Ja, bei der nächsten Durchforstung. Ein paar alte Fichten müssen weichen, damit die Ahorne eine Chance haben." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="That sounds like a reasonable plan." text_de="Das klingt nach einem vernünftigen Plan."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'll take a closer look at it tomorrow and measure the density." text_de="Ich schau mir das morgen nochmal genau an und mess die Dichte." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Isn't it risky to just cut down trees?" text_de="Ist das nicht riskant, einfach Bäume zu fällen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Not risky, but you have to be careful not to take out too much at once." text_de="Nicht riskant, aber man muss aufpassen, dass man nicht zu viel auf einmal rausnimmt." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="You're worried about the spruces, aren't you?" text_de="Du machst dir Sorgen um die Fichten, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="More about the maples. The old spruces aren't so vital anymore and are getting dense." text_de="Eher um die Ahorne. Die alten Fichten sind nicht mehr so vital und machen dicht."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Have you discussed this with the district manager?" text_de="Hast du das schon mit dem Revierleiter besprochen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Not officially yet. I want to have the data from tomorrow first." text_de="Noch nicht offiziell. Ich will erst die Daten von morgen haben." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Can I come see it tomorrow if you want?" text_de="Kann ich mir morgen mal mit ansehen, wenn du magst?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sure, if you feel like it. I'll be out early." text_de="Klar, wenn du Lust hast. Ich bin früh unterwegs." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Will the thinning be a lot of work?" text_de="Wird die Durchforstung viel Arbeit?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="A few trees, it's manageable. Most of it is documentation." text_de="Ein paar Bäume, das hält sich in Grenzen. Das meiste ist Dokumentation." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I thought you would already be asleep." text_de="Ich dachte, du wärst schon lange weggetreten."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I often ponder about the forest in the evenings. Especially when something happens with the maples." text_de="Ich grüble abends oft über den Wald. Besonders wenn sich so was wie bei den Ahornen tut."/>
+  <entry id="20" previousId="19" speaker="player" text_en="What's planned for tomorrow?" text_de="Was ist morgen geplant?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I'll go through the area again and count the young trees." text_de="Ich geh die Stelle nochmal durch und zähl die jungen Bäume." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Oh, just let the trees grow, they'll manage it." text_de="Ach, lass die Bäume doch einfach wachsen, die regeln das schon."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="It's not that simple. If you do nothing, the maples will suffocate." text_de="So einfach ist das nicht. Wenn man nichts macht, ersticken die Ahorne." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Should I make you some tea or something?" text_de="Soll ich dir einen Tee machen oder so?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That would be nice, but I think I'll just roll over again." text_de="Das wäre nett, aber ich glaub, ich dreh mich nochmal um." relationship="plus"/>
+</conversation>

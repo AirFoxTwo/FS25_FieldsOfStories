@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The campaign is running and I'm standing here without any material." text_de="Der Wahlkampf läuft und ich steh ohne Material da." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six pallets are at the yard and they have to get to the office." text_de="Sechs Paletten stehen beim Hof, die müssen ins Amt." />
+  <entry id="3" previousId="2" speaker="player" text_en="What's on them?" text_de="Was steht da drauf?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Posters, flyers, a few stands. All harmless, just a lot." text_de="Plakate, Flyer, ein paar Ständer. Alles harmlos, nur viel." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring the pallets over." text_de="Ich bring die Paletten hin." startQuest="martin_campaign_support" />
+  <entry id="6" previousId="4" speaker="player" text_en="I've got no time for campaigning." text_de="Für Wahlkampf hab ich keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! I won't forget that." text_de="Danke dir! Das vergesse ich dir nicht." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Politics isn't everyone's thing." text_de="Versteh ich. Politik ist nicht jedermanns Sache." />
+</conversation>

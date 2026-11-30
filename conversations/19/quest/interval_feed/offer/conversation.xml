@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The feed delivery is due again." text_de="Die Futterlieferung steht wieder an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two pallets of mineral feed are waiting for me at the shop. They have to get to my farm, and the barn isn't letting me go at the moment." text_de="Zwei Paletten Mineralfutter stehen im Laden für mich bereit. Die müssen zu mir auf den Hof, und der Stall lässt mich gerade nicht los." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll pick them up and bring them over." text_de="Ich hol sie ab und bring sie rüber." startQuest="interval_feed" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. And drive slowly, the pallets are stacked high." text_de="Danke dir. Und fahr langsam, die Paletten sind hoch gestapelt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's all right. Then I'll try again later." text_de="Schon gut. Dann versuche ich es später noch mal." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Marcus's tractor is standing on the dealer lot." text_de="Der Traktor von Marcus steht auf dem Händlerplatz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good, then I can take a look at it." text_de="Gut, dann kann ich ihn mir ansehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="It drove fine, everything in one piece." text_de="Er ließ sich fahren, alles heil." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's good to hear. Then the rest can take its course." text_de="Das hört man gern. Dann geht der Rest seinen Gang." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly." text_de="Gern." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. I'll be in touch." text_de="Danke dir. Ich melde mich." relationship="plus" />
+</conversation>

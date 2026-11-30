@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's that time again: today I need someone to pull along with me." text_de="Es ist wieder so weit: ich brauche heute jemanden, der mitzieht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="On my own I always slack off." text_de="Allein lasse ich mich immer hängen." />
+  <entry id="3" previousId="2" speaker="player" text_en="And where do we meet?" text_de="Und wo treffen wir uns?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="At my yard. We warm up there in peace, then we run two kilometres together." text_de="Bei mir am Hof. Da wärmen wir uns in Ruhe auf, dann laufen wir zwei Kilometer zusammen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good. I'll come to your yard. But overtaking doesn't count." text_de="Gut. Ich komm zu dir. Aber überholen gilt nicht." startQuest="interval_workout" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not this week. I'll let you know." text_de="Nicht diese Woche. Ich sag dir Bescheid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Bring water, I'll bring the rest." text_de="Gut. Bring Wasser mit, ich bring den Rest." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. The route isn't running away from me." text_de="Schon gut. Die Strecke läuft mir nicht weg." />
+</conversation>

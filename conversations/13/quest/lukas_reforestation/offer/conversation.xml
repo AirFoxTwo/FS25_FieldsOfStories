@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm starting the reforestation, but the pallets are still standing at the yard." text_de="Ich fang mit der Aufforstung an, aber die Paletten stehen noch beim Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Five of them from the tree nursery. They have to go into the forest, otherwise I'm stuck." text_de="Fünf Stück aus der Baumschule. Die müssen in den Wald, sonst komm ich nicht weiter." />
+  <entry id="3" previousId="2" speaker="player" text_en="Are you planting yourself?" text_de="Setzt du selber?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, by hand. It's work, but I prefer doing the planting myself." text_de="Ja, mit der Hand. Das ist zwar Arbeit, aber die setz ich lieber selbst." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the pallets over." text_de="Ich bring die Paletten weg." startQuest="lukas_reforestation" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's not going to work today." text_de="Heute geht das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. I'm looking forward to planting." text_de="Danke. Ich freu mich aufs Pflanzen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. I'll plant later then." text_de="Schon gut. Dann setz ich später." />
+</conversation>

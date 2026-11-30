@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In autumn your second season starts." text_de="Im Herbst geht bei dir die zweite Saison los."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Slurry, hauling, and everything that got left in summer. It only goes quiet once it freezes." text_de="Gülle, Transport, und alles, was im Sommer liegen geblieben ist. Ruhig wird es erst, wenn es friert."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the machines go into the shed." text_de="Und die Maschinen kommen in die Halle."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then there's no time for anything else." text_de="Dann bleibt keine Zeit für irgendwas anderes."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Washed, checked, and then into the shed. What's left outside now is still there in spring." text_de="Gewaschen, geprüft, und dann in die Halle. Was jetzt draußen steht, steht im Frühling noch da." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="There's always time if you plan it. Autumn is the only month I get to do my sums." text_de="Zeit bleibt immer, wenn man sie plant. Der Herbst ist der einzige Monat, in dem ich nachrechnen kann." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then do your sums. I'll come back when it freezes." text_de="Dann rechne. Ich komme wieder, wenn es friert."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Come earlier. Then I'll do them with you." text_de="Komm früher. Dann rechne ich mit dir." relationship="plus"/>
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey, Joe. I just stopped for a moment to check something on my phone." text_de="Na, Joe. Hab nur kurz angehalten, um mir was auf dem Handy anzusehen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What are you looking at?" text_de="Was schaust du dir an?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The documents on drip irrigation that I received earlier. I'm interested in whether it saves water." text_de="Die Unterlagen zur Tröpfchenbewässerung, die ich vorhin bekommen habe. Mich interessiert, ob es Wasser spart."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you think it really makes a difference?" text_de="Glaubst du, das bringt wirklich was?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I have no idea if it works. That's why I'm looking at the numbers. But so far, it doesn't look bad." text_de="Keine Ahnung, ob es was bringt. Deshalb schau ich mir die Zahlen an. Aber bisher sieht es nicht schlecht aus." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I've heard quite a bit about it. It's supposed to be efficient." text_de="Ich hab schon einiges darüber gehört. Soll ja effizient sein."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I've read that too. Especially for vegetables, it should save a lot of water." text_de="Ja, das hab ich auch gelesen. Vor allem bei Gemüse soll es eine Menge Wasser sparen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Do you have specific numbers?" text_de="Hast du konkrete Zahlen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I just have the numbers in mind. The water consumption is supposed to go down by almost a third if you set it up correctly." text_de="Ich hab die Zahlen grad auf dem Schirm. Der Wasserverbrauch soll um fast ein Drittel runtergehen, wenn man das richtig einstellt." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Sounds like something for the committee." text_de="Klingt nach was für den Ausschuss."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Could be. I'll take it along and see if there's any interest." text_de="Könnte sein. Ich werd's mal mitnehmen und schauen, ob es dafür Interesse gibt." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="That might be something for my operation too." text_de="Für meinen Betrieb wäre das vielleicht auch was."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="For your operation? It's worth looking more closely to see if it fits your crops." text_de="Für deinen Betrieb? Da lohnt es sich, mal genauer zu schauen, ob das zu deinen Kulturen passt." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Are you getting interested in agriculture now?" text_de="Interessierst du dich jetzt auch für Landwirtschaft?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Not just agriculture. But when it comes to water, it concerns the whole community." text_de="Nicht nur Landwirtschaft. Aber wenn es um Wasser geht, betrifft das ja die ganze Gemeinde." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Working again?" text_de="Schon wieder am Arbeiten?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Not directly, but it's still on my mind. The committee might want to know something about it." text_de="Nicht direkt, aber es beschäftigt mich noch. Der Ausschuss will vielleicht was dazu wissen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What's the committee got to do with it?" text_de="Was hat der Ausschuss damit zu tun?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The committee advises on funding for water-saving technology. This topic might fit in." text_de="Der Ausschuss berät über Fördermittel für wassersparende Technik. Da könnte das Thema reinpassen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Sounds like more bureaucracy." text_de="Das klingt nach mehr Bürokratie."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="It's not bureaucracy at first. More like a decision-making aid on whether we should support it." text_de="Bürokratie ist es erst mal nicht. Eher eine Entscheidungshilfe, ob wir das unterstützen." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Maybe this is a meaningful topic." text_de="Vielleicht ist das ja mal ein sinnvolles Thema."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I think so too. It would be something different from the usual complaints." text_de="Finde ich auch. Es wäre mal was anderes als die üblichen Beschwerden."/>
+  <entry id="24" previousId="23" speaker="player" text_en="What would need to be done?" text_de="Was müsste man da tun?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="First, understand the data. Then see if it's worthwhile for the businesses here." text_de="Erst mal die Daten verstehen. Dann sehen, ob es sich für die Betriebe hier lohnt." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="I could show you something about it if you want." text_de="Ich könnte dir dazu was zeigen, wenn du willst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I'll take a look at it myself first. But thanks." text_de="Ich werd's mir erst mal selbst in Ruhe ansehen. Aber danke." relationship="plus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Do you think people are interested?" text_de="Ob das die Leute interessiert?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Some might be, others not. The committee has to weigh that." text_de="Manche vielleicht, andere nicht. Der Ausschuss muss das abwägen." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I saw you by chance." text_de="Ich hab dich zufällig gesehen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, one can't always just sit at the desk. But I use the time." text_de="Ja, man kann nicht immer nur am Schreibtisch sitzen. Aber ich nutze die Zeit."/>
+  <entry id="32" previousId="31" speaker="player" text_en="You are quite diligent." text_de="Du bist aber fleißig."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Oh, it's no big deal. I just wanted to check something quickly before I continue." text_de="Ach, das ist keine große Sache. Ich wollte nur kurz was nachsehen, bevor ich weiterfahre." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I thought you finished work after hours." text_de="Ich dachte, du machst nach Feierabend Schluss mit der Arbeit."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Actually, yes. But some things just won't let go of you." text_de="Eigentlich schon. Aber manche Sachen lassen einen nicht los." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Have you heard anything new?" text_de="Hast du was Neues gehört?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Nothing exciting. Just the usual inquiries." text_de="Nichts Aufregendes. Nur die üblichen Anfragen." relationship="plus"/>
+</conversation>

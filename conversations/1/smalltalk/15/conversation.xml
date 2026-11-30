@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the hay in yet?" text_de="Ist das Heu schon drin?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The first cut is in. Arms scratched, hair full of it, and I smell like a hayloft." text_de="Der erste Schnitt ist drin. Die Arme zerkratzt, das Haar voller Heu, und ich rieche wie ein Heuboden."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds like a good day." text_de="Das klingt nach einem guten Tag."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should let someone else do the heavy part." text_de="Du solltest das Schwere jemand anderen machen lassen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is a good day. Nothing on this farm smells better than fresh hay." text_de="Es ist ein guter Tag. Nichts auf diesem Hof riecht besser als frisches Heu." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And who would that be? You?" text_de="Und wer soll das sein? Du?" relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd hold the ladder at least." text_de="Ich würde wenigstens die Leiter halten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's all I need. Someone to hold the ladder and hand me the water." text_de="Mehr brauche ich nicht. Einer, der die Leiter hält und mir das Wasser reicht." relationship="plus"/>
+</conversation>

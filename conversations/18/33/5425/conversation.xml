@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. I need to position the tractor so they can access the seed drill in the workshop." text_de="Na, Joe. Ich muss erst den Schlepper so hinstellen, dass die in der Werkstatt an die Sämaschine kommen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No stress, I can wait. What do you want to have done?" text_de="Kein Stress, ich kann warten. Was willst du denn machen lassen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The wave discs should better get through the old stubble. I'm done with plowing beforehand." text_de="Die Wellenscheiben sollen besser durch die alte Stoppel kommen. Ich hab keinen Bock mehr, vorher zu pflügen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds like a good idea. Plowing on the slope is always tricky anyway." text_de="Das klingt nach einer guten Idee. Auf dem Hang ist das Umpflügen eh immer heikel."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, that's true. If that works, it will save me a lot of work in the fall." text_de="Ja, da ist schon was dran. Wenn das klappt, spar ich mir im Herbst einiges an Arbeit." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Have you ever tried sowing without plowing?" text_de="Hast du das schon mal ausprobiert, ohne Pflug zu säen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Not really. But the old seed drill is sturdy; it should manage if it's set up correctly." text_de="Nicht so richtig. Aber die alte Sämaschine ist robust, die sollte das packen, wenn sie richtig eingestellt ist." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="And you think the wave discs can handle the stubble without a mess?" text_de="Und du meinst, die Wellenscheiben packen die Stoppel ohne Sauerei?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Hopefully. If the discs don't grip, I'm in for a surprise on the slope." text_de="Hoffentlich. Wenn die Scheiben nicht greifen, hab ich am Hang gleich die Bescherung." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="You seem a bit annoyed today. Everything okay?" text_de="Du wirkst heute wieder schön genervt. Alles gut?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Annoyed? No, just stressed. Time is running out, and the machine isn't working the way I want." text_de="Genervt? Nee, nur im Stress. Die Zeit rennt und die Maschine will nicht so wie ich."/>
+  <entry id="12" previousId="11" speaker="player" text_en="What's the problem with the machine?" text_de="Was ist denn das Problem mit der Maschine?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Oh, the seed drill needs constant attention. The old machines never do what they're supposed to." text_de="Ach, die Sämaschine braucht halt ständig Aufmerksamkeit. Die alten Geschichten machen nie, was sie sollen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I know you. Something's bothering you; otherwise, you wouldn't be like this." text_de="Ich kenn dich doch. Irgendwas stimmt nicht, sonst wärst du nicht so."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No, it's nothing special. Just always so much stuff to keep in mind." text_de="Nee, es ist nichts Besonderes. Nur immer so viel Zeug, das man im Kopf behalten muss." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Let me guess: The FIAT has an issue again?" text_de="Lass mich raten: Der FIAT hat wieder was?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="The FIAT? It's running fine. It's about the seed drill and the stupid stubble." text_de="Der FIAT? Der läuft schon. Es geht um die Sämaschine und die blöde Stoppel." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Do you need help maneuvering?" text_de="Brauchst du Hilfe beim Rangieren?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, keep an eye on the left side. But it's manageable." text_de="Ja, halt mal ein Auge auf die linke Seite. Aber eigentlich geht's schon."/>
+  <entry id="20" previousId="19" speaker="player" text_en="It's fine; you can handle the rest on your own." text_de="Passt schon, den Rest schaffst du allein."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, it's going fine. I just want them to find the right angle on the discs." text_de="Ja, das läuft schon. Ich will nur, dass die den richtigen Winkel an den Scheiben finden." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Are you sure you'll make it to the workshop today?" text_de="Du bist sicher, dass du die Werkstatt heute noch schaffst?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I have to. I don't have forever; they need the tractor soon." text_de="Muss ja. Ich hab nicht ewig Zeit, die brauchen den Schlepper gleich." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Should I help you with the seed drill when you're done?" text_de="Soll ich dir mit der Sämaschine helfen, wenn du fertig bist?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="No, let it be. I need to sort this out with the workshop myself." text_de="Nee, lass mal. Ich muss das mit der Werkstatt erst selbst klären." relationship="plus"/>
+</conversation>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I notice every time how the small unevennesses here challenge the ankles. Exactly what you can't achieve in the studio." text_de="Ich merk jedes Mal, wie die kleinen Unebenheiten hier die Fußgelenke fordern. Genau das, was man im Studio nie so hinbekommt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="True, you constantly have to compensate." text_de="Stimmt, da muss man ständig ausgleichen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, and that happens completely automatically without much thought. The body just wants to stay stable." text_de="Ja, und das passiert ganz automatisch, ohne dass man groß drüber nachdenkt. Der Körper will einfach stabil bleiben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="But in the studio, you have specially unstable surfaces for that." text_de="Aber im Studio hat man doch extra instabile Unterlagen dafür."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="They are good too, but here the ground constantly adjusts differently. It's like random training." text_de="Die sind auch gut, aber hier passt sich der Boden ständig anders an. Das ist wie ein Zufallstraining."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Random training sounds good, I'll remember that." text_de="Zufallstraining klingt gut, das merk ich mir."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Do that, even if it's just a few minutes on the way home." text_de="Mach das, und wenn's nur ein paar Minuten auf dem Nachhauseweg sind." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="And all without effort, just while walking." text_de="Und das ganz ohne Aufwand, einfach beim Gehen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly, the body learns to react to new things. You can't easily replicate that." text_de="Genau, der Körper lernt, auf Neues zu reagieren. Das kann man nicht so leicht nachstellen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="I find it amazing how much the body does." text_de="Ich find's erstaunlich, wie viel der Körper da macht."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, often you don't even notice how active you are." text_de="Ja, oft merkt man gar nicht, wie aktiv man dabei ist." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I really need to get out of the studio more often." text_de="Da muss ich glatt öfter raus aus dem Studio."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Wouldn't be a bad idea, a few rounds a week bring more than some courses." text_de="Wäre keine schlechte Idee, so ein paar Runden in der Woche bringen mehr als mancher Kurs."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Maybe I should move my running route to the forest." text_de="Vielleicht sollte ich meine Laufrunde mal in den Wald verlegen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Give it a try, the softer ground is also better for the joints." text_de="Probier's aus, der weichere Boden ist auch besser für die Gelenke." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Do you really think that helps with the deep muscles?" text_de="Meinst du, das bringt wirklich was für die Tiefenmuskulatur?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Definitely. The many small corrections train exactly the little muscles around the joint." text_de="Auf jeden Fall. Die vielen kleinen Korrekturen trainieren genau die kleinen Muskeln rund ums Gelenk."/>
+  <entry id="18" previousId="17" speaker="player" text_en="So I should look for uneven paths more often?" text_de="Also sollte ich öfter mal unebene Wege suchen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Can't hurt. The switch between firm and loose challenges the joints anew every time." text_de="Kann nicht schaden. Der Wechsel zwischen fest und locker fordert die Gelenke jedes Mal neu."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I'll find a new path tomorrow." text_de="Ich such mir morgen mal einen neuen Weg."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Good idea, a little variety keeps the body awake." text_de="Gute Idee, ein bisschen Abwechslung hält den Körper wach." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Then my morning walk is already training." text_de="Dann ist mein morgendlicher Spaziergang ja schon Training."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="You see, you're already doing more right than you think." text_de="Siehst du, du machst schon mehr richtig, als du denkst."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Sometimes it's really too easy to just walk straight." text_de="Manchmal ist es echt zu einfach, nur geradeaus zu laufen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Exactly, and then you wonder why it pinches." text_de="Eben, und dann wundert man sich, warum es zwickt." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="But if you always take the same route, the body gets used to it, right?" text_de="Aber wenn man immer nur denselben Weg geht, gewöhnt sich der Körper dran, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's true. That's why it's good to vary the distance from time to time." text_de="Da ist was dran. Deshalb ist es gut, ab und zu die Strecke zu variieren."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Then I'll change the route more often from now on." text_de="Dann wechsel ich ab jetzt öfter die Strecke."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's enough, the body will thank you for it." text_de="Das reicht schon, der Körper wird's dir danken." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="You think about training even when walking, right?" text_de="Du denkst auch beim Spazierengehen an Training, oder?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Sure, I can't help it. But let's be honest, it's better than any device that only sets one direction." text_de="Klar, ich kann's nicht lassen. Aber mal ehrlich, besser als irgendein Gerät, das nur eine Richtung vorgibt."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I don't really notice it, I just walk right ahead." text_de="Mir fällt das gar nicht so auf, ich lauf einfach drauflos."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Exactly, that's the beauty of it. You don't have to think about it, the body regulates itself." text_de="Genau, das ist das Schöne. Man muss nicht dran denken, der Körper regelt das von allein."/>
+  <entry id="34" previousId="33" speaker="player" text_en="And it's even fun to go off the beaten path." text_de="Und es macht sogar Spaß, mal querfeldein zu gehen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="That's the real reason why it works." text_de="Das ist der eigentliche Grund, warum es wirkt." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="The main thing is that it benefits your posture." text_de="Hauptsache, es bringt was für die Haltung."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="It mainly strengthens the small stabilizing muscles that are usually hardly activated." text_de="Es stärkt vor allem die kleinen Stützmuskeln, die man sonst selten anspricht." relationship="plus"/>
+  <entry id="38" previousId="31" speaker="player" text_en="So, is the forest floor better than any carpet in the studio?" text_de="Also ist der Waldboden besser als jeder Teppich im Studio?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Something like that, only outside every step is different. That makes the difference." text_de="So ähnlich, nur dass draußen jeder Schritt anders ist. Das macht den Unterschied." relationship="plus"/>
+</conversation>

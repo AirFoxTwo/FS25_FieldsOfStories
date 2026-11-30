@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grain field needs spraying again." text_de="Das Getreidefeld braucht eine Spritzung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The weeds are coming through and I can't get onto the field. Would you spray it for me?" text_de="Das Unkraut kommt durch und ich komm nicht aufs Feld. Würdest du spritzen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take care of the field." text_de="Ich kümmere mich um das Feld." startQuest="interval_weed_control" />
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't work today." text_de="Das geht heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! And not too much, I don't want to burn the field." text_de="Danke dir! Und nicht zu viel Mittel, ich will das Feld nicht verbrennen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then the weeds get another day." text_de="Alles klar, dann kriegt das Unkraut einen Tag mehr." />
+</conversation>

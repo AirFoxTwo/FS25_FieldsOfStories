@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Was it always clear you'd take over the herd?" text_de="War immer klar, dass du die Herde übernimmst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Not at all. I wanted to leave. Then a calf got out and I spent a whole day getting her back." text_de="Überhaupt nicht. Ich wollte weg. Dann ist ein Kalb ausgebrochen und ich habe einen ganzen Tag gebraucht, um es zurückzuholen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And that changed your mind?" text_de="Und das hat deine Meinung geändert?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="One calf doesn't decide a life." text_de="Ein Kalb entscheidet kein Leben."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe not. But by the end of that day she came when I whistled. That did something." text_de="Vielleicht nicht. Aber am Ende des Tages kam sie, als ich pfiff. Das hat etwas gemacht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No. It only showed me I wouldn't be bored." text_de="Nein. Es hat mir nur gezeigt, dass mir nicht langweilig wird." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you still whistle for them?" text_de="Pfeifst du noch nach ihnen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Only for her daughters. They seem to remember." text_de="Nur nach ihren Töchtern. Die scheinen sich zu erinnern." relationship="plus"/>
+</conversation>

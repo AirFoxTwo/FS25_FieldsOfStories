@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sorry, I'll get straight to it: it's only the plough." text_de="Sorry, ich komm direkt zum Punkt: Es ist nur der Pflug." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at the yard, caked solid with clay. From the wet field." text_de="Er steht am Hof und ist komplett mit Lehm zugekrustet. Vom nassen Acker." />
+  <entry id="3" previousId="2" speaker="player" text_en="And it's to be washed off?" text_de="Und der soll abgewaschen werden?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, thoroughly. Then back on its spot at the yard. I can't get away from here, otherwise I'd do it myself." text_de="Ja, gründlich. Danach wieder auf seinen Platz am Hof. Ich komm hier nicht weg, sonst würd ich es selbst machen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the plough and wash it off." text_de="Ich nehm den Pflug mit und wasch ihn ab." startQuest="marcus_plough_washout" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today." text_de="Heute wird das nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. And really down to the metal, the clay is stuck on hard." text_de="Danke. Und wirklich bis aufs Blech, der Lehm sitzt fest." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay. Then it stays as it is for now." text_de="Okay. Dann bleibt er erst mal so stehen." />
+</conversation>

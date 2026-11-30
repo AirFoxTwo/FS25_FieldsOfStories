@@ -1,0 +1,982 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="paul_machine_workshop">
+    <name>
+      <de>Maschine zur Werkstatt</de>
+      <en>Machine to the workshop</en>
+    </name>
+    <description>
+      <de>Paul bittet dich, seinen Traktor in die Werkstatt zu bringen, ihn dort reparieren zu lassen und wieder an seinen Hof zu stellen.</de>
+      <en>Paul asks you to bring his tractor to the workshop, have it repaired there and park it back at his yard.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>130</relationship>
+    </reward>
+    <steps>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zu Pauls Traktor</de>
+          <en>Drive to Paul's tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Nimm Pauls Traktor</de>
+          <en>Take Paul's tractor</en>
+        </name>
+        <character>17</character>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre den Traktor zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="repair_tractor" type="repair_vehicle">
+        <name>
+          <de>Lass den Traktor reparieren</de>
+          <en>Have the tractor repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Traktor zurück zu Pauls Hof</de>
+          <en>Tractor back to Paul's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Traktor zu Paul</de>
+          <en>Return tractor to Paul</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_convoy">
+    <name>
+      <de>Konvoi zur Werkstatt</de>
+      <en>Convoy to the workshop</en>
+    </name>
+    <description>
+      <de>Paul braucht einen ganzen Konvoi in der Werkstatt: Traktor und Anhänger.</de>
+      <en>Paul needs a whole convoy at the workshop: tractor and trailer.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>800</money>
+      <relationship>260</relationship>
+    </reward>
+    <steps>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zu Pauls Traktor</de>
+          <en>Drive to Paul's tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Nimm Pauls Traktor</de>
+          <en>Take Paul's tractor</en>
+        </name>
+        <character>17</character>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Anhänger an</de>
+          <en>Attach the trailer</en>
+        </name>
+        <character>17</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="bring_convoy" type="vehicles_near_place">
+        <name>
+          <de>Beide zur Werkstatt bringen</de>
+          <en>Bring both to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>30</goalDistanceThreshold>
+        <vehicles>
+          <vehicle>
+            <vehicleType>tractor</vehicleType>
+          </vehicle>
+          <vehicle>
+            <attachmentCategory>Trailer</attachmentCategory>
+          </vehicle>
+        </vehicles>
+        <requirePlayerExit>true</requirePlayerExit>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_special_transport">
+    <name>
+      <de>Spezialtransport</de>
+      <en>Special transport</en>
+    </name>
+    <description>
+      <de>Ein Spezialtransport steht an: Bringe die Maschine zum Händler und stelle sie ab.</de>
+      <en>A special transport is due: bring the machine to the dealer and park it.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>360</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol die Maschine</de>
+          <en>Get the machine</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="vehicleDealer" />
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_machine_wash">
+    <name>
+      <de>Maschine waschen</de>
+      <en>Wash the machine</en>
+    </name>
+    <description>
+      <de>Paul bittet dich, seinen Traktor zu waschen.</de>
+      <en>Paul asks you to wash his tractor.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol den Traktor</de>
+          <en>Get the tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="wash_tractor" type="wash_vehicle">
+        <name>
+          <de>Wasche den Traktor</de>
+          <en>Wash the tractor</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Fahre den Wagen zum Hof</de>
+          <en>Drive the vehicle back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="return_park" type="park_vehicle">
+        <name>
+          <de>Stelle das Fahrzeug ab</de>
+          <en>Park the vehicle</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_trailer_pickup">
+    <name>
+      <de>Anhänger holen</de>
+      <en>Pick up the trailer</en>
+    </name>
+    <description>
+      <de>Paul bittet dich, den Anhänger vom Hof abzuholen und zur Werkstatt zu bringen.</de>
+      <en>Paul asks you to pick up the trailer from the farm and bring it to the workshop.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zu Pauls Traktor</de>
+          <en>Drive to Paul's tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol den Traktor</de>
+          <en>Get the tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Anhänger an</de>
+          <en>Attach the trailer</en>
+        </name>
+        <character>17</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="bring_trailer" type="vehicles_near_place">
+        <name>
+          <de>Anhänger zur Werkstatt</de>
+          <en>Trailer to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>30</goalDistanceThreshold>
+        <vehicles>
+          <vehicle>
+            <attachmentCategory>Trailer</attachmentCategory>
+          </vehicle>
+        </vehicles>
+        <requirePlayerExit>true</requirePlayerExit>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_sprayer_clean_return">
+    <name>
+      <de>Feldspritze reinigen &amp; zurück</de>
+      <en>Clean and return the sprayer</en>
+    </name>
+    <description>
+      <de>Paul bittet dich, die Feldspritze zu reinigen und zurückzubringen.</de>
+      <en>Paul asks you to clean the sprayer and bring it back.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>700</money>
+      <relationship>230</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_sprayer" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol die Feldspritze</de>
+          <en>Get the sprayer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>attachment</vehicleType>
+          <attachmentCategory>Sprayer</attachmentCategory>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="wash_sprayer" type="wash_vehicle">
+        <name>
+          <de>Reinige die Feldspritze</de>
+          <en>Clean the sprayer</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre mit der Spritze zum Hof</de>
+          <en>Drive the sprayer back home</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="detach_sprayer" type="detach_vehicle">
+        <name>
+          <de>Kuppel die Feldspritze ab</de>
+          <en>Unhitch the sprayer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>17</character>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="park_sprayer" type="park_vehicle">
+        <name>
+          <de>Spritze zu Paul</de>
+          <en>Return sprayer to Paul</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_spare_part_field_delivery">
+    <name>
+      <de>Ersatzteil-Lieferung aufs Feld</de>
+      <en>Spare part delivery to the field</en>
+    </name>
+    <description>
+      <de>Paul bittet dich, ein Ersatzteil direkt aufs Feld zu bringen.</de>
+      <en>Paul asks you to bring a spare part straight to the field.</en>
+    </description>
+    <type>delivery</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_part: data/cartWheel_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>6</timeLimitHours>
+    <reward>
+      <money>500</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>17</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_part" type="spawn_item">
+        <name>
+          <de>Hol das Ersatzteil</de>
+          <en>Get the spare part</en>
+        </name>
+        <position selector="placeType">
+          <character>17</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/cartWheel.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>60</mass>
+        <itemName>cartWheel</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_part" type="pickup_item">
+        <name>
+          <de>Nimm das Ersatzteil auf</de>
+          <en>Pick up the spare part</en>
+        </name>
+        <itemStepRef>spawn_part</itemStepRef>
+        <itemName>cartWheel</itemName>
+      </step>
+      <step id="deliver_part" type="deliver_item">
+        <name>
+          <de>Ersatzteil zur Werkstatt</de>
+          <en>Part to the workshop</en>
+        </name>
+        <itemStepRef>spawn_part</itemStepRef>
+        <itemName>cartWheel</itemName>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_season_chain">
+    <name>
+      <de>Saison-Kette</de>
+      <en>Season chain</en>
+    </name>
+    <description>
+      <de>Paul braucht eine Saison-Kette: Hol die Maschine, wasche sie und bring sie zur Werkstatt.</de>
+      <en>Paul needs a season chain: get the machine, wash it and bring it to the workshop.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>1400</money>
+      <relationship>400</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol den Traktor</de>
+          <en>Get the tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="wash_tractor" type="wash_vehicle">
+        <name>
+          <de>Wasche den Traktor</de>
+          <en>Wash the tractor</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+      </step>
+      <step id="repair_tractor" type="repair_vehicle">
+        <name>
+          <de>Lass den Traktor reparieren</de>
+          <en>Have the tractor repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor ab</de>
+          <en>Park the tractor</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_emergency_mission">
+    <name>
+      <de>Notfalleinsatz</de>
+      <en>Emergency mission</en>
+    </name>
+    <description>
+      <de>Paul bittet dich nachts um einen Notfalleinsatz: Bring die Maschine zur Werkstatt.</de>
+      <en>Paul asks you for an emergency mission at night: bring the machine to the workshop.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>6</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1000</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol die Maschine</de>
+          <en>Get the machine</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_field_machine_return">
+    <name>
+        <de>Dreckigen Pflug zurückbringen</de>
+        <en>Return the dirty plough</en>
+    </name>
+    <description>
+        <de>Paul kam heute Nacht vom Feld zurück und hat seinen Pflug voller Erde am Hof stehen lassen. Hol den Pflug, wasche den Ackerboden gründlich ab und stell ihn wieder an Pauls Hof ab.</de>
+        <en>Paul came back from the field last night and left his plough caked with soil at the yard. Collect the plough, wash the soil off thoroughly and park it back at Paul's yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+        <money>700</money>
+        <relationship>230</relationship>
+    </reward>
+    <steps>
+        <step id="prepare_tractor" type="spawn_vehicle">
+          <character>17</character>
+          <name>
+            <de>Hol den Pflug vom Hof</de>
+            <en>Get the plough from the yard</en>
+          </name>
+          <position selector="neighbourVehicle">
+            <character>17</character>
+            <vehicleType>attachment</vehicleType>
+            <attachmentCategory>Plow</attachmentCategory>
+          </position>
+          <vehicleSource>character</vehicleSource>
+          <vehicleType>attachment</vehicleType>
+          <attachmentCategory>Plow</attachmentCategory>
+        </step>
+        <step id="wash_tractor" type="wash_vehicle">
+          <name>
+            <de>Wasche den Pflug ab</de>
+            <en>Wash the plough</en>
+          </name>
+          <maxAmount>0.05</maxAmount>
+        </step>
+        <step id="goto_home" type="goto">
+          <name>
+            <de>Bringe den Pflug zu Pauls Hof</de>
+            <en>Bring the plough to Paul's yard</en>
+          </name>
+          <position selector="placeType">
+            <placeType>character_homebase</placeType>
+            <character>17</character>
+            <minPlaceSize>vehicle</minPlaceSize>
+          </position>
+        </step>
+        <step id="detach_plough" type="detach_vehicle">
+          <name>
+            <de>Kuppel den Pflug ab</de>
+            <en>Unhitch the plough</en>
+          </name>
+          <position selector="placeType">
+            <placeType>character_homebase</placeType>
+            <character>17</character>
+            <minPlaceSize>vehicle_attachment</minPlaceSize>
+          </position>
+          <character>17</character>
+          <attachmentCategory>Plow</attachmentCategory>
+        </step>
+        <step id="park_tractor" type="park_vehicle">
+          <name>
+            <de>Pflug zu Paul</de>
+            <en>Return plough to Paul</en>
+          </name>
+          <position selector="placeType">
+            <placeType>character_homebase</placeType>
+            <character>17</character>
+            <minPlaceSize>vehicle_attachment</minPlaceSize>
+          </position>
+        </step>
+    </steps>
+  </quest>
+  <quest id="paul_slurry_tank_pump_repair">
+    <name>
+      <de>Güllefass-Pumpe reparieren</de>
+      <en>Repair the slurry tank pump</en>
+    </name>
+    <description>
+      <de>Pauls Güllefass verliert an der Pumpe Gülle — die Dichtung ist hin. Häng das Fass an, bring es zur Werkstatt, lass die Pumpe reparieren, wasche es ab und kuppel es wieder an seinem Platz am Hof ab.</de>
+      <en>Paul's slurry tank is leaking at the pump — the seal has gone. Hitch up the tank, bring it to the workshop, have the pump repaired, wash it and unhitch it back on its own spot at the yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>36</timeLimitHours>
+    <reward>
+      <money>820</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_slurry_tank" type="goto">
+        <name>
+          <de>Fahre zu Pauls Güllefass</de>
+          <en>Drive to Paul's slurry tank</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <attachmentCategory>Slurry Tank</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="attach_slurry_tank" type="attach_vehicle">
+        <name>
+          <de>Häng das Güllefass an</de>
+          <en>Hitch up the slurry tank</en>
+        </name>
+        <character>17</character>
+        <attachmentCategory>Slurry Tank</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Güllefass zur Werkstatt</de>
+          <en>Take the tank to the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="repair_slurry_tank" type="repair_vehicle">
+        <name>
+          <de>Lass die Pumpe reparieren</de>
+          <en>Have the pump repaired</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="wash_slurry_tank" type="wash_vehicle">
+        <name>
+          <de>Wasche das Güllefass ab</de>
+          <en>Wash off the slurry tank</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_home" type="goto">
+        <name>
+          <de>Güllefass zu Pauls Hof</de>
+          <en>Tank to Paul's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_slurry_tank" type="detach_vehicle">
+        <name>
+          <de>Kuppel das Güllefass ab</de>
+          <en>Unhitch the slurry tank</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>17</character>
+        <attachmentCategory>Slurry Tank</attachmentCategory>
+      </step>
+    </steps>
+  </quest>
+  <quest id="paul_cultivator_wash_return">
+    <name><de>Kultivator vom Feld reinigen und zurückbringen</de><en>Wash and return the cultivator from the field</en></name>
+    <description><de>Hol Pauls Kultivator vom Feld, wasche ihn und stelle ihn wieder auf seinem Hof ab.</de><en>Collect Paul's cultivator from the field, wash it and return it to his yard.</en></description>
+    <type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours>
+    <reward><money>600</money><relationship>200</relationship></reward>
+    <steps>
+      <step id="goto_cultivator" type="goto"><name><de>Fahre zum Kultivator</de><en>Go to the cultivator</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement><fallbackPlaceType>dirt_road</fallbackPlaceType></position><goalDistanceThreshold>15</goalDistanceThreshold></step>
+      <step id="collect_cultivator" type="spawn_vehicle"><character>17</character><name><de>Hol den Kultivator</de><en>Collect the cultivator</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement><fallbackPlaceType>dirt_road</fallbackPlaceType></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Cultivator</attachmentCategory></step>
+      <step id="wash_cultivator" type="wash_vehicle"><name><de>Wasche den Kultivator</de><en>Wash the cultivator</en></name><maxAmount>0.05</maxAmount></step>
+      <step id="return_home" type="goto"><name><de>Bring Kultivator zu Paul</de><en>Return cultivator to Paul</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step>
+      <step id="detach_cultivator" type="detach_vehicle"><name><de>Kupple den Kultivator ab</de><en>Unhitch the cultivator</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Cultivator</attachmentCategory></step>
+    </steps>
+  </quest>
+  <quest id="paul_sprayer_repair_return">
+    <name><de>Spritze reparieren und zurückbringen</de><en>Repair and return the sprayer</en></name><description><de>Repariere Pauls Spritze in der Werkstatt, wasche sie ab und bringe sie an ihren Platz auf dem Hof zurück.</de><en>Repair Paul's sprayer at the workshop, wash it and return it to its place at the yard.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>780</money><relationship>240</relationship></reward>
+    <steps><step id="goto_sprayer" type="goto"><name><de>Fahre zu Pauls Spritze</de><en>Drive to Paul's sprayer</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Sprayer</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="prepare_sprayer" type="spawn_vehicle"><character>17</character><name><de>Hol die Spritze</de><en>Get the sprayer</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Sprayer</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Sprayer</attachmentCategory></step><step id="attach_sprayer" type="attach_vehicle"><name><de>Häng die Spritze an</de><en>Hitch up the sprayer</en></name><character>17</character><attachmentCategory>Sprayer</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Bringe die Spritze zur Werkstatt</de><en>Take the sprayer to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="repair_sprayer" type="repair_vehicle"><name><de>Lass die Spritze reparieren</de><en>Have the sprayer repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step><step id="wash_sprayer" type="wash_vehicle"><name><de>Wasche die Spritze ab</de><en>Wash off the sprayer</en></name><maxAmount>0.05</maxAmount></step><step id="goto_home" type="goto"><name><de>Bringe die Spritze zu Pauls Hof</de><en>Bring the sprayer to Paul's yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_sprayer" type="detach_vehicle"><name><de>Kupple die Spritze ab</de><en>Unhitch the sprayer</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Sprayer</attachmentCategory></step><step id="park_sprayer" type="park_vehicle"><name><de>Spritze zurück</de><en>Return sprayer</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position></step></steps>
+  </quest>
+  <quest id="paul_plough_wash_return">
+    <name><de>Pflug reinigen und zurückbringen</de><en>Wash and return the plough</en></name>
+    <description><de>Wasche Pauls Pflug nach dem Feldeinsatz und bringe ihn zu seinem Hof zurück.</de><en>Wash Paul's plough after fieldwork and return it to his yard.</en></description>
+    <type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>650</money><relationship>210</relationship></reward>
+    <steps><step id="collect_plough" type="spawn_vehicle"><character>17</character><name><de>Hol den Pflug</de><en>Collect the plough</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Plow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Plow</attachmentCategory></step><step id="wash_plough" type="wash_vehicle"><name><de>Wasche den Pflug</de><en>Wash the plough</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Pflug zu Pauls Hof</de><en>Return the plough to Paul's yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_plough" type="detach_vehicle"><name><de>Kupple den Pflug ab</de><en>Unhitch the plough</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Plow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="paul_trailer_wash_return">
+    <name><de>Anhänger auswaschen und zurückbringen</de><en>Wash and return the trailer</en></name>
+    <description><de>Wasche Pauls Anhänger aus und stelle ihn wieder auf seinem Hof ab.</de><en>Wash out Paul's trailer and park it back at his yard.</en></description>
+    <type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>1</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>400</money><relationship>140</relationship></reward>
+    <steps><step id="goto_trailer" type="goto"><name><de>Fahre zu Pauls Anhänger</de><en>Drive to Paul's trailer</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Trailer</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="collect_trailer" type="spawn_vehicle"><character>17</character><name><de>Hol den Anhänger</de><en>Collect the trailer</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Trailer</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Trailer</attachmentCategory></step><step id="wash_trailer" type="wash_vehicle"><name><de>Wasche den Anhänger aus</de><en>Wash out the trailer</en></name><maxAmount>0.05</maxAmount></step><step id="detach_trailer" type="detach_vehicle"><name><de>Kupple den Anhänger am Hof ab</de><en>Unhitch the trailer at the yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Trailer</attachmentCategory></step><step id="park_trailer" type="park_vehicle"><name><de>Stelle den Anhänger ab</de><en>Park the trailer</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position></step></steps>
+  </quest>
+  <quest id="paul_disc_harrow_wash_return">
+    <name><de>Grubber reinigen und zurückbringen</de><en>Wash and return the disc harrow</en></name><description><de>Reinige Pauls Scheibenegge und bringe sie zu seinem Hof zurück.</de><en>Wash Paul's disc harrow and return it to his yard.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_disc_harrow" type="spawn_vehicle"><character>17</character><name><de>Hol die Scheibenegge</de><en>Collect the disc harrow</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Disc Harrow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Disc Harrow</attachmentCategory></step><step id="wash_disc_harrow" type="wash_vehicle"><name><de>Wasche die Scheibenegge</de><en>Wash the disc harrow</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Scheibenegge zu Paul</de><en>Return disc harrow to Paul</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_disc_harrow" type="detach_vehicle"><name><de>Kupple die Scheibenegge ab</de><en>Unhitch the disc harrow</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Disc Harrow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="paul_seeder_wash_return">
+    <name><de>Sämaschine reinigen und zurückbringen</de><en>Wash and return the seeder</en></name><description><de>Reinige Pauls Sämaschine und bringe sie zu seinem Hof zurück.</de><en>Wash Paul's seeder and return it to his yard.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_seeder" type="spawn_vehicle"><character>17</character><name><de>Hol die Sämaschine</de><en>Collect the seeder</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Seeder</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Seeder</attachmentCategory></step><step id="wash_seeder" type="wash_vehicle"><name><de>Wasche die Sämaschine</de><en>Wash the seeder</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Sämaschine zu Paul</de><en>Return the seeder to Paul's yard</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_seeder" type="detach_vehicle"><name><de>Kupple die Sämaschine ab</de><en>Unhitch the seeder</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Seeder</attachmentCategory></step></steps>
+  </quest>
+  <quest id="paul_fertilizer_spreader_workshop">
+    <name><de>Düngerstreuer zur Werkstatt</de><en>Fertiliser spreader to the workshop</en></name><description><de>Bring Pauls Düngerstreuer zur Reparatur in die Werkstatt und anschließend zurück auf seinen Hof.</de><en>Take Paul's fertiliser spreader to the workshop for repair and return it to his yard.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>750</money><relationship>240</relationship></reward>
+    <steps><step id="goto_spreader" type="goto"><name><de>Fahre zu Pauls Düngerstreuer</de><en>Find Paul's spreader</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="attach_spreader" type="attach_vehicle"><name><de>Häng den Düngerstreuer an</de><en>Hitch up the spreader</en></name><character>17</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Fahre zur Werkstatt</de><en>Drive to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="repair_spreader" type="repair_vehicle"><name><de>Lass den Streuer reparieren</de><en>Have the spreader repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step><step id="wash_spreader" type="wash_vehicle"><name><de>Wasche den Düngerstreuer</de><en>Wash the spreader</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Streuer zu Pauls Hof</de><en>Return spreader to Paul</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_spreader" type="detach_vehicle"><name><de>Kupple den Streuer ab</de><en>Unhitch the spreader</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Fertilizer Spreader</attachmentCategory></step></steps>
+  </quest>
+  <quest id="paul_slurry_tank_wash_return">
+    <name><de>Güllefass auswaschen und zurückbringen</de><en>Wash out and return the slurry tank</en></name><description><de>Wasche Pauls Güllefass aus und bringe es zu seinem Hof zurück.</de><en>Wash out Paul's slurry tank and return it to his yard.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>650</money><relationship>210</relationship></reward>
+    <steps><step id="collect_slurry_tank" type="spawn_vehicle"><character>17</character><name><de>Hol das Güllefass</de><en>Collect the slurry tank</en></name><position selector="neighbourVehicle"><character>17</character><attachmentCategory>Slurry Tank</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Slurry Tank</attachmentCategory></step><step id="wash_slurry_tank" type="wash_vehicle"><name><de>Wasche das Güllefass aus</de><en>Wash out the slurry tank</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring das Güllefass zu Pauls Hof</de><en>Return slurry tank to Paul</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_slurry_tank" type="detach_vehicle"><name><de>Kupple das Güllefass ab</de><en>Unhitch the slurry tank</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>17</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>17</character><attachmentCategory>Slurry Tank</attachmentCategory></step></steps>
+  </quest>
+  <quest id="paul_combine_workshop">
+    <name><de>Mähdrescher zur Werkstatt</de><en>Combine to the workshop</en></name><description><de>Bring Pauls Mähdrescher mit Schneidwerk und Schneidwerkswagen zur Werkstatt.</de><en>Take Paul's combine with its header and header trailer to the workshop.</en></description><type>transport</type><character>17</character><repeatable>true</repeatable><repeatableCooldownMonths>6</repeatableCooldownMonths><timeLimitHours>48</timeLimitHours><reward><money>2000</money><relationship>200</relationship></reward>
+    <steps><step id="goto_combine" type="goto"><name><de>Fahre zum Mähdrescher</de><en>Drive to the combine</en></name><position selector="neighbourVehicle"><character>17</character><vehicleType>combine</vehicleType></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="prepare_combine" type="spawn_vehicle"><character>17</character><name><de>Nimm den Mähdrescher</de><en>Take the combine</en></name><position selector="neighbourVehicle"><character>17</character><vehicleType>combine</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>combine</vehicleType></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>17</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="bring_convoy_to_workshop" type="vehicles_near_place"><name><de>Bringe den Zug zur Werkstatt</de><en>Bring the convoy to the workshop</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><vehicleType>combine</vehicleType></vehicle><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="paul_header_to_workshop">
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <name><de>Schneidwerk waschen und zur Werkstatt bringen</de><en>Wash and take the header to the workshop</en></name><description><de>Hol Pauls Schneidwerk ab, wasche es, hänge den passenden Schneidwerkswagen an und bringe beides zur Werkstatt.</de><en>Collect and wash Paul's header, attach its matching header trailer, and take both to the workshop.</en></description><type>maintenance</type><character>17</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>800</money><relationship>260</relationship></reward>
+    <steps><step id="goto_farm" type="goto"><name><de>Fahre zu Pauls Schneidwerk</de><en>Drive to Paul's header</en></name><position selector="neighbourVehicle"><character>17</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><goalDistanceThreshold>15</goalDistanceThreshold></step><step id="collect_header" type="spawn_vehicle"><character>17</character><name><de>Hol das Schneidwerk</de><en>Collect the header</en></name><position selector="neighbourVehicle"><character>17</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></step><step id="wash_header" type="wash_vehicle"><name><de>Wasche das Schneidwerk</de><en>Wash the header</en></name><maxAmount>0.05</maxAmount></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>17</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Fahre mit Schneidwerk und Wagen zur Werkstatt</de><en>Drive the header and trailer to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="deliver_header_convoy" type="vehicles_near_place"><name><de>Bring Schneidwerk und Wagen zur Werkstatt (aussteigen)</de><en>Bring the header and trailer to the workshop (exit vehicle)</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="interval_machine_wash">
+    <name>
+      <de>Maschine waschen</de>
+      <en>Wash the machine</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Pauls Maschine waschen und auf seinen Hof zurückbringen.</de>
+      <en>Recurring task: wash Paul's machine and bring it back to his yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>17</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol die Maschine</de>
+          <en>Get the machine</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="wash_machine" type="wash_vehicle">
+        <name>
+          <de>Wasche die Maschine</de>
+          <en>Wash the machine</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zu seinem Hof</de>
+          <en>Drive to his yard</en>
+        </name>
+        <position selector="placeType">
+          <character>17</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_trailer_run">
+    <name>
+      <de>Anhänger-Fahrt</de>
+      <en>Trailer run</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Pauls Anhänger zur Werkstatt bringen.</de>
+      <en>Recurring task: bring Paul's trailer to the workshop.</en>
+    </description>
+    <type>transport</type>
+    <character>17</character>
+    <repeatable>true</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zu Pauls Traktor</de>
+          <en>Drive to Paul's tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <character>17</character>
+        <name>
+          <de>Hol den Traktor</de>
+          <en>Get the tractor</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>17</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Anhänger an</de>
+          <en>Attach the trailer</en>
+        </name>
+        <character>17</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Fahre zur Werkstatt</de>
+          <en>Drive to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="bring_trailer" type="vehicles_near_place">
+        <name>
+          <de>Bringe den Anhänger zur Werkstatt</de>
+          <en>Bring the trailer to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>30</goalDistanceThreshold>
+        <vehicles>
+          <vehicle>
+            <attachmentCategory>Trailer</attachmentCategory>
+          </vehicle>
+        </vehicles>
+      </step>
+    </steps>
+  </quest>
+</quests>

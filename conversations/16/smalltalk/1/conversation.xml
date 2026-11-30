@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Nice day to be working outside." text_de="Ein schöner Tag, um draußen zu arbeiten."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Definitely. Breakdowns are easier to handle in the dry." text_de="Auf jeden Fall. Pannen lassen sich im Trockenen leichter beheben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Let's hope nothing breaks today." text_de="Hoffen wir, dass heute nichts kaputtgeht."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Something always breaks when the weather is good." text_de="Bei gutem Wetter geht immer irgendwas kaputt."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then you know where to find me. Parts and all." text_de="Dann weißt du, wo du mich findest. Teile und alles." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd rather not talk about breakdowns on a day like this." text_de="An so einem Tag möchte ich lieber nicht über Pannen reden." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair. Let's just enjoy the sunshine." text_de="Gut. Genießen wir einfach die Sonne."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Now you're talking. A day without grease on my hands." text_de="So gefällt mir das. Ein Tag ohne Schmierfett an den Händen." relationship="plus"/>
+</conversation>

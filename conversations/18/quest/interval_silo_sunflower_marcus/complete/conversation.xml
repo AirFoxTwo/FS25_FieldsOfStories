@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The sunflower load is at the official station, and the loan truck and semi-trailer are back at your yard." text_de="Die Sonnenblumenfuhre ist an der offiziellen Annahmestelle, und Leih-LKW und Sattelauflieger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. That gives me a little breathing room to deal with the sale." text_de="Gut. Damit habe ich etwas Luft, mich um den Verkauf zu kümmern." />
+  <entry id="3" previousId="2" speaker="player" text_en="The full load is there, ready for the dealer." text_de="Die ganze Ladung ist dort und kann vom Händler übernommen werden." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. The sale stays on my account, and I'll cover your time." text_de="Danke. Der Verkauf läuft über meine Abrechnung, und für deine Zeit komme ich auf." relationship="plus" />
+</conversation>

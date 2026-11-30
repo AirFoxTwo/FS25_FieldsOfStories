@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good morning, Joe. I was just lost in thought. I had an interesting phone call this morning." text_de="Morgen, Joe. Ich war gerade in Gedanken. Heute Morgen hatte ich ein interessantes Telefonat."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What was that phone call about?" text_de="Was war denn das für ein Telefonat?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="A farmer told me about an early ripening wheat variety that supposedly does better on dry soils." text_de="Ein Landwirt hat mir von einer frühreifen Weizensorte erzählt, die auf trockenen Böden wohl besser bringt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds interesting. Do you think that's something for this region?" text_de="Klingt interessant. Glaubst du, das ist was für die Region hier?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Possible. The farmer said it yields significantly more on his dry soils. That could also work for other farms with similar fields." text_de="Möglich. Der Landwirt meinte, auf seinen trockenen Böden bringt die Sorte deutlich mehr Ertrag. Das könnte für andere Betriebe mit ähnlichen Flächen auch passen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Have you heard of such varieties before?" text_de="Hast du schon mal von solchen Sorten gehört?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Not directly about this one, but there are always new breeds. You just have to check what's really the case." text_de="Nicht direkt von dieser, aber es gibt immer wieder neue Züchtungen. Man muss halt prüfen, was wirklich dran ist." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="I would wait and see until there are results." text_de="Ich würde da erst mal abwarten, bis es Ergebnisse gibt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, that makes sense. I will definitely remember that variety." text_de="Ja, das ist vernünftig. Ich werd mir die Sorte auf jeden Fall merken." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="And what do you think the mill will say about it?" text_de="Und was meinst du, wie die Mühle das sieht?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The mill takes what meets the quality standards. If the variety fits, it could become a good business." text_de="Die Mühle nimmt, was die Qualität erfüllt. Wenn die Sorte passt, könnte das ein gutes Geschäft werden." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I don't know. I don't think much of these new varieties." text_de="Ich weiß nicht. Ich halte nicht viel von diesen neuen Sorten."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I wouldn't say that in general. But I understand the skepticism." text_de="So pauschal würde ich das nicht sagen. Aber ich versteh die Skepsis." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="And what does that mean for your work?" text_de="Und was heißt das für deine Arbeit?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="If the quality is right, I could specifically ask for such batches and offer them to a mill." text_de="Falls die Qualität stimmt, könnte ich solche Partien gezielt nachfragen und einer Mühle anbieten." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Oh, phone calls in the morning can be exhausting." text_de="Ach, Telefonate am Morgen können anstrengend sein."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Well, it was about grain. That always occupies me." text_de="Na ja, es ging um Getreide. Das beschäftigt mich halt immer."/>
+  <entry id="18" previousId="17" speaker="player" text_en="You always take it very seriously." text_de="Du nimmst das ja immer sehr genau."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I have to deliver what the mills expect. Accuracy helps." text_de="Ich muss ja auch liefern, was die Mühlen erwarten. Da hilft Genauigkeit." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Tell me. What was going on?" text_de="Erzähl mal. Was war denn los?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="The farmer raved about an early ripening variety. Supposedly significantly better yields on dry soils." text_de="Der Landwirt hat von einer frühreifen Sorte geschwärmt. Angeblich deutlich bessere Erträge auf trockenen Böden."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Sounds like a sales pitch." text_de="Klingt nach einem Verkaufsgespräch."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Could be. But if the yields are right, it's interesting for everyone." text_de="Kann sein. Aber wenn die Erträge stimmen, ist das für alle Seiten interessant." relationship="minus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="And you believe him?" text_de="Und du glaubst ihm das?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Not just like that. I will keep an eye on the variety and take a closer look at the harvest." text_de="Nicht einfach so. Ich werd die Sorte im Auge behalten und bei der Ernte genauer hinschauen." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="What would such a variety mean for you?" text_de="Was würde so eine Sorte für dich bedeuten?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Maybe a new product for my mill customers. Let's see if the quality convinces." text_de="Vielleicht ein neues Produkt für meine Mühlen-Kunden. Mal sehen, ob die Qualität überzeugt." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I thought you traders were more sophisticated." text_de="Ich dachte, ihr Händler seid da abgeklärt."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="You always stay curious about what happens in the market. That's my business." text_de="Man bleibt immer neugierig, was am Markt passiert. Das ist ja mein Geschäft." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I actually just wanted to get some milk." text_de="Ich wollte eigentlich nur Milch holen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="I understand. I'm just quickly grabbing something, but I can't get that phone call out of my head." text_de="Verstehe. Ich greif auch nur schnell was, aber das Telefonat geht mir nicht aus dem Kopf."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What was it about?" text_de="Worum ging's denn?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="It was about grain, specifically an early-maturing wheat variety. The farmer said it performs much better on his dry soils." text_de="Um Getreide, genau genommen um eine frühreife Weizensorte. Der Landwirt meinte, sie bringt auf seinen trockenen Böden viel mehr." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Sounds like work. You should take a break." text_de="Klingt nach Arbeit. Du solltest mal abschalten."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Maybe you're right. But it's still stuck in my mind." text_de="Vielleicht hast du recht. Aber im Kopf bleibt es trotzdem." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="The main thing is, you find what you need here." text_de="Hauptsache, du findest hier, was du brauchst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, I just wanted some milk and maybe something for breakfast." text_de="Ja, ich wollte nur Milch und vielleicht noch was fürs Frühstück." relationship="plus"/>
+</conversation>

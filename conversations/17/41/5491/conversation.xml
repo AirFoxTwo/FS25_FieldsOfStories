@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I'm just finishing up with the CR11. I'll keep it brief." text_de="Hey Joe, bin gerade beim Abstellen vom CR11. Mach's kurz."/>
+  <entry id="2" previousId="1" speaker="player" text_en="All right. How's the harvest going for you?" text_de="Alles klar. Wie läuft die Ernte bei dir?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It's going reasonably well, but the breakage is too high for my liking. I've opened up the threshing basket more." text_de="Läuft einigermaßen, aber der Bruch ist mir zu hoch. Hab den Dreschkorb weiter aufgemacht."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds good if there's less breakage." text_de="Hört sich doch gut an, wenn weniger Bruch drin ist."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Less breakage is good, but I have to see if the higher throughput makes up for losses elsewhere." text_de="Weniger Bruch ist gut, aber ich muss schauen, ob der Mehrdurchsatz die Verluste woanders wieder reinholt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="What kind of losses could that be?" text_de="Was für Verluste könnten das denn sein?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="In the end, you might have more short straw or the cleaning might not keep up. Then you've reduced breakage, but have other problems." text_de="Am Ende hast du vielleicht mehr Kurzstroh oder die Reinigung kommt nicht hinterher. Dann hast du den Bruch gesenkt, aber andere Probleme." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Then you'll probably have to take samples again." text_de="Dann musst du wohl nochmal Proben nehmen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, I guess I won't be able to avoid it. Even more time that I don't have." text_de="Ja, ich werde wohl nicht drum rumkommen. Noch mehr Zeit, die ich nicht habe." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Sounds like a typical compromise." text_de="Klingt nach einem typischen Kompromiss."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Exactly, there's always something. You can't have it all." text_de="Genau, irgendwas ist immer. Man kann nicht alles haben." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="More throughput isn't bad either, is it?" text_de="Mehr Durchsatz ist doch auch nicht schlecht, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="More throughput sounds good at first, but it can also mean more losses. I'm skeptical about that." text_de="Mehr Durchsatz klingt erstmal gut, aber das kann auch mehr Verluste bedeuten. Bin da skeptisch."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Maybe the difference isn't that big." text_de="Vielleicht ist der Unterschied gar nicht so groß."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Could be, but I don't want to take any risks. If there are deductions in the end, I'll be annoyed." text_de="Kann sein, aber ich will nichts riskieren. Wenn's am Ende Abzüge gibt, ärgere ich mich." relationship="minus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Have you compared the numbers?" text_de="Hast du die Zahlen mal verglichen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I have, but the samples are not clear-cut. That makes it so difficult." text_de="Hab ich, aber die Proben sind nicht eindeutig. Das macht es ja so schwierig." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="In the end, it all comes down to the moisture content, right?" text_de="Am Ende entscheidet der Feuchtegehalt, oder?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The moisture content also plays a role, but the breakage has been really noticeable lately." text_de="Der Feuchtegehalt spielt auch rein, aber der Bruch war zuletzt echt auffällig." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="And what does the dealer say about it?" text_de="Und was sagt der Händler dazu?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="The dealer says I should take samples first. But that's going to take time." text_de="Der Händler meint, ich soll erstmal Proben nehmen. Aber das dauert." relationship="minus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="I just wanted to see how the combine is running." text_de="Ich wollte nur mal sehen, wie der Mähdrescher so läuft."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="It's running, but I'm still struggling with the settings. Less breakage, but a bit more throughput." text_de="Der läuft, aber ich hadere noch mit der Einstellung. Weniger Bruch, aber etwas mehr Durchsatz."/>
+  <entry id="24" previousId="23" speaker="player" text_en="What bothers you more: breakage or throughput?" text_de="Was stört dich mehr: Bruch oder Durchsatz?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Actually both. But if the breakage is too high, there are deductions." text_de="Eigentlich beides. Aber wenn der Bruch zu hoch ist, gibt's Abzüge." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="Maybe the higher throughput isn't that bad after all." text_de="Vielleicht ist der höhere Durchsatz ja gar nicht so schlimm."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It can weigh heavily though. I don't want any nasty surprises." text_de="Doch, der kann ins Gewicht fallen. Ich will keine bösen Überraschungen." relationship="minus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Have you tested it under different conditions?" text_de="Hast du das schon mal bei anderen Bedingungen getestet?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I have, but every season is different. It's all about trying things out." text_de="Hab ich, aber jede Saison ist anders. Da hilft nur ausprobieren." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="You look annoyed. Stress with the inspection?" text_de="Du siehst genervt aus. Stress mit der Inspektion?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Stress is normal. But I still need to get the harvester checked before moving on." text_de="Stress ist normal. Aber ich muss den Drescher noch durchchecken lassen, bevor es weitergeht."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Because of the break or general maintenance?" text_de="Wegen dem Bruch oder allgemeine Wartung?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Both. The break has been on my mind for the last few days, but now the harvester needs to be inspected anyway." text_de="Beides. Der Bruch hat mich die letzten Tage beschäftigt, aber jetzt muss der Drescher eh zur Inspektion." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Sounds like you'd prefer to keep going." text_de="Klingt, als ob du am liebsten weitermachen würdest."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Sure, the harvest doesn't wait. But you can't skip maintenance, either." text_de="Klar, die Ernte wartet nicht. Aber ohne Wartung geht's auch nicht." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Then don't let anything hold you back." text_de="Dann lass dich nicht aufhalten."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Thanks, I'll try. But it will take a while anyway." text_de="Danke, ich versuch's. Aber es dauert eh noch." relationship="plus"/>
+</conversation>

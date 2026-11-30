@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is turning the herd out a big moment?" text_de="Ist der erste Weidegang ein großer Moment?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The first day on grass is the best day of the year. For them and for me." text_de="Der erste Tag auf der Weide ist der beste des Jahres. Für sie und für mich."/>
+  <entry id="3" previousId="2" speaker="player" text_en="They must go mad when they get out." text_de="Die drehen sicher durch, wenn sie rauskommen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="It's just grass. They've had grass all winter." text_de="Es ist nur Gras. Sie hatten den ganzen Winter Gras."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Fresh grass after a winter in the barn. You'd run too." text_de="Frisches Gras nach einem Winter im Stall. Du würdest auch rennen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="They've had hay. There's a difference and they know it." text_de="Sie hatten Heu. Das ist ein Unterschied, und sie wissen es." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do the calves go out as well?" text_de="Kommen die Kälber auch raus?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The calves first. They're the ones who've never seen a field." text_de="Die Kälber zuerst. Die haben noch nie ein Feld gesehen." relationship="plus"/>
+</conversation>

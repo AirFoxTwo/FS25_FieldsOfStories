@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the forest need work in early summer?" text_de="Braucht der Wald im Frühsommer Arbeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The young plantation does. The deer find it and the grass chokes it, both at once." text_de="Die junge Pflanzung schon. Das Reh findet sie, und das Gras erstickt sie, beides gleichzeitig."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you fence it." text_de="Also zäunst du sie ein."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a losing battle." text_de="Das klingt nach einem verlorenen Kampf."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Fence, cut, and walk it. A plantation is only lost if nobody visits it." text_de="Zäunen, mähen und hindurchgehen. Eine Pflanzung ist nur verloren, wenn niemand sie besucht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Lost battles are what forests are made of. Fifty years of them, then a canopy." text_de="Aus verlorenen Kämpfen bestehen Wälder. Fünfzig Jahre davon, dann schließt sich das Kronendach." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll walk it with you." text_de="Dann gehe ich mit dir hindurch."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Walk quietly and you'll see who else is living there." text_de="Gut. Geh leise, dann siehst du, wer sonst noch dort wohnt." relationship="plus"/>
+</conversation>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I just dozed off for a moment. What's up?" text_de="Hey Joe, ich bin gerade kurz eingenickt. Was gibt's?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Are you tired from counting trees?" text_de="Na, müde vom vielen Bäumezählen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Counting trees is less exhausting than you think. But the fresh air does make you tired." text_de="Bäume zählen ist weniger anstrengend, als man denkt. Aber die frische Luft macht einen schon müde."/>
+  <entry id="4" previousId="3" speaker="player" text_en="At least you have a job where you are outside." text_de="Wenigstens hast du einen Job, bei dem du draußen bist."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, that's definitely an advantage. Even if it can be tough to be outside in any weather." text_de="Ja, das ist schon ein Vorteil. Auch wenn es manchmal hart ist, bei jedem Wetter draußen zu sein."/>
+  <entry id="6" previousId="5" speaker="player" text_en="But in the forest, it's usually quiet, right?" text_de="Aber im Wald ist es doch meistens ruhig, oder?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, mostly. Only when the wind is strong does it rustle a lot. But it has a calming effect." text_de="Ja, meistens schon. Nur wenn der Wind stark ist, rauscht es ordentlich. Aber das hat was Beruhigendes." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Have you accomplished a lot today?" text_de="Hast du heute schon viel geschafft?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Some things. I was out in the area checking the paths. Nothing special." text_de="Einiges. Ich war im Revier unterwegs und habe die Wege kontrolliert. Nichts Besonderes."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Then everything is running smoothly." text_de="Dann ist ja alles im grünen Bereich."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="You could say that. Everything is going according to plan, that's all I need." text_de="Kann man so sagen. Es läuft alles nach Plan, mehr brauche ich nicht." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I could also use a nap." text_de="Ich könnte auch mal ein Nickerchen gebrauchen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="You should take breaks more often, Joe. Anyone who always works will eventually wear out." text_de="Du solltest dir öfter eine Pause gönnen, Joe. Wer immer arbeitet, macht irgendwann schlapp."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Maybe you're right. But you're not exactly a role model when you're here napping." text_de="Vielleicht hast du recht. Aber du bist ja auch kein Vorbild, wenn du hier am Pennen bist."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I just nodded off for a moment. And even foresters are allowed to close their eyes sometimes." text_de="Ich war nur kurz eingenickt. Und selbst Förster dürfen mal die Augen zumachen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I wanted to ask you something about the forest." text_de="Ich wollte dich was zum Wald fragen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Go ahead. If I can help, I'm happy to." text_de="Schieß los. Wenn ich helfen kann, gerne."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Where is it currently worth cutting wood?" text_de="Wo lohnt es sich denn aktuell, Holz zu schlagen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="That depends on a few things. But during the next thinning, there will surely be some work to do." text_de="Das hängt von ein paar Dingen ab. Aber bei der nächsten Durchforstung gibt es sicher was zu tun."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Sounds like work. Do you need support?" text_de="Klingt nach Arbeit. Brauchst du da Unterstützung?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Not at the moment, but I'll let you know if anything comes up. Thanks for the offer." text_de="Im Moment nicht, aber ich sage Bescheid, falls was anfällt. Danke für das Angebot." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Isn't that risky for the forest floor?" text_de="Ist das nicht riskant für den Waldboden?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No, they do it carefully. Only remove individual trees so that the others have more space." text_de="Nein, die machen das vorsichtig. Nur einzelne Bäume raus, damit die anderen mehr Platz haben." relationship="plus"/>
+  <entry id="24" previousId="17" speaker="player" text_en="Are there any problems with wild boars lately?" text_de="Gibt es irgendwelche Probleme mit Wildschweinen in letzter Zeit?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, they are not uncommon here. You see them from time to time, especially at night." text_de="Ja, die sind hier keine Seltenheit. Man sieht sie ab und zu, vor allem nachts."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Shouldn't something be done about that?" text_de="Sollte man da nicht was unternehmen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="We'll keep an eye on it for now. If it becomes too much, the hunting will need to be adjusted." text_de="Wir beobachten das erstmal. Wenn es zu viel wird, muss die Jagd angepasst werden." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="Everything okay with you? You look a bit worn out." text_de="Alles klar bei dir? Du siehst etwas mitgenommen aus."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Thanks for asking. Yes, I'm fine. It was just a long week." text_de="Danke der Nachfrage. Ja, passt schon. War nur eine lange Woche."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Then make sure to take a break." text_de="Dann gönn dir ruhig eine Auszeit."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="I'll do that. Just put my feet up and do nothing." text_de="Mach ich. Einfach mal die Füße hochlegen und nichts tun."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Exactly, you deserve it." text_de="Genau, das hast du dir verdient."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, sometimes you have to think about yourself too. Thanks, Joe." text_de="Ja, manchmal muss man auch mal an sich denken. Danke, Joe." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="You could finish work early." text_de="Kannst ja mal früher Feierabend machen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Not today, but maybe tomorrow. We'll see." text_de="Heute nicht, aber morgen vielleicht. Mal sehen." relationship="plus"/>
+  <entry id="36" previousId="29" speaker="player" text_en="What happened? Forest fires or something?" text_de="Was war denn los? Waldbrände oder so?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No, no, nothing dramatic. Just a lot of appointments and paperwork. It's exhausting." text_de="Nein, nein, nichts Dramatisches. Nur viele Termine und Papierkram. Das laugt einen aus."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Paperwork is really annoying." text_de="Papierkram ist wirklich nervig."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Yes, but unfortunately it's part of it. The main thing is to be outside every now and then." text_de="Ja, aber gehört leider dazu. Hauptsache, man ist ab und zu draußen." relationship="plus"/>
+</conversation>

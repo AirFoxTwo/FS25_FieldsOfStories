@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a stack of documents here that has to go to the office." text_de="Ich hab hier einen Stapel Dokumente liegen, der muss ins Amt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And I can't get away, half the village is waiting on me." text_de="Und ich komm nicht weg, die halbe Gemeinde wartet auf mich." />
+  <entry id="3" previousId="2" speaker="player" text_en="What kind of paper is it?" text_de="Was ist das für Papier?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Forms, applications, the usual paperwork. It's all in one stack at the yard." text_de="Formulare, Anträge, der übliche Papierkram. Liegt alles als ein Stapel beim Hof." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the stack to the office." text_de="Ich bring den Stapel ins Amt." startQuest="interval_documents" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, unfortunately." text_de="Heute leider nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! You're saving my day." text_de="Danke dir! Du rettest mir den Tag." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. Then the stack will have to wait, it won't complain." text_de="Schon gut. Dann muss der Stapel halt warten, er beschwert sich nicht." />
+</conversation>

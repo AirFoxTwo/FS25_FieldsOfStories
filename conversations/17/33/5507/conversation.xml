@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well Joe, it seems you've come here too. The machine is already turned off." text_de="Na Joe, dich hat's wohl auch her verschlagen. Die Maschine ist schon abgestellt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Of course, I wanted to see if you can handle the shear change." text_de="Klar, wollte sehen, ob du mit dem Scharwechsel klarkommst."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Of course I can handle it, but time is pressing." text_de="Klar komm ich klar, aber die Zeit drängt eben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="How many hours have the shears already been running?" text_de="Wie viele Stunden sind die Schare denn schon gelaufen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="They have processed around 3,000 hectares, that's enough." text_de="Die haben um die 3.000 Hektar runter, das reicht."/>
+  <entry id="6" previousId="5" speaker="player" text_en="It's definitely worth measuring." text_de="Da lohnt sich das Vermessen auf jeden Fall."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I just don't want any nasty surprises. I'd rather do it now." text_de="Ja, ich will halt keine böse Überraschung. Da mach ich das lieber jetzt." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Shouldn't you have changed the shears earlier?" text_de="Hättest du die Schare nicht schon früher wechseln sollen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Maybe, but now it's too late for long discussions. I'll measure first." text_de="Vielleicht, aber jetzt ist zu spät für lange Diskussionen. Ich mess erst mal." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Do you think they'll last another season?" text_de="Meinst du, die halten noch eine Saison?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="At 3,000 hectares, it's over; I won't take any risks. So they'll be changed." text_de="Bei 3.000 Hektar ist Schluss, da mach ich kein Risiko. Also wird gewechselt." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="If you change them, it won't take long." text_de="Wenn du die wechselst, dauert's doch nicht lang."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It won't take long, but I have to measure first. Then a decision will be made." text_de="Dauert nicht lang, aber ich muss erst messen. Und dann wird entschieden." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Do you even have spare parts?" text_de="Hast du überhaupt noch Ersatzteile da?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Spare parts are there, but they'll be checked first. After that, I'll see further." text_de="Ersatzteile sind da, aber erst wird geprüft. Danach seh ich weiter." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I thought you would do it yourself before it starts." text_de="Ich dachte, du machst das selbst, bevor's losgeht."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I will, but I want to be sure with the shears." text_de="Mach ich ja, aber bei den Scharen will ich sicher sein."/>
+  <entry id="18" previousId="17" speaker="player" text_en="If you're doing it yourself, why are you standing here?" text_de="Wenn du selbst machst, warum stehst du dann hier?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Because I need the workshop, you know. I don't have the tools everywhere." text_de="Weil ich die Werkstatt brauche, du weißt schon. Ich hab nicht überall das Werkzeug." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="It's better if you do it yourself, then you'll know what you have." text_de="Besser du machst es selbst, dann weißt du, was du hast."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly, I won't rely on others. The work has to be precise." text_de="Eben, ich verlass mich nicht auf andere. Die Arbeit muss genau sein." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="I could help you if you want." text_de="Ich könnte dir helfen, wenn du willst."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Thanks, but I'll manage. I haven't done this for the first time." text_de="Danke, aber ich komm schon klar. Ich mach das nicht zum ersten Mal."/>
+  <entry id="24" previousId="23" speaker="player" text_en="I just wanted to help, no need to be like that." text_de="Ich wollt nur helfen, kein Grund gleich so zu sein."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Sorry, I didn't mean it that way. But I'm under pressure." text_de="Sorry, so war's nicht gemeint. Aber ich hab halt Druck." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="Alright, then I'll let you do your thing." text_de="Na gut, dann lass ich dich mal machen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, this needs calm and time. I have to concentrate." text_de="Ja, das hier braucht Ruhe und Zeit. Ich muss mich konzentrieren." relationship="neutral"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Maybe you can help me with my machine later." text_de="Vielleicht kannst du mir ja später mal bei meiner Maschine helfen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Once I'm done here, we can talk. But first, I need to get this done." text_de="Wenn ich hier fertig bin, können wir reden. Aber erst muss ich das durchziehen." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="At least you're right on time." text_de="Na, wenigstens bist du rechtzeitig dran."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="On time? It has to fit before the beet sowing." text_de="Rechtzeitig? Vor der Rübenaussaat muss das jetzt passen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Have you ever had problems with worn-out shares?" text_de="Hast du schon mal mit abgenutzten Scharen Probleme gehabt?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Once it unevenly laid the seeds, that was a hassle." text_de="Einmal hat's die Saat ungleichmäßig gelegt, das war ein Ärger."/>
+  <entry id="34" previousId="33" speaker="player" text_en="That sounds like an expensive pleasure." text_de="Das klingt nach einem teuren Spaß."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Expensive and annoying. That's why I'm getting started early now." text_de="Teuer und nervig. Deshalb bin ich jetzt früh dran." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="So you learned your lesson." text_de="Da hast du also deine Lehre draus gezogen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="You could say that, I prefer to check twice now. Better safe than sorry." text_de="Kann man so sagen, ich prüf jetzt lieber zweimal. Sicher ist sicher." relationship="plus"/>
+  <entry id="38" previousId="33" speaker="player" text_en="And how did you solve the problem back then?" text_de="Und wie hast du das Problem damals gelöst?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Had to do everything anew and lost a lot of time. I don't want to go through that again." text_de="Notgedrungen alles neu gemacht und viel Zeit verloren. Das will ich nicht noch mal." relationship="minus"/>
+  <entry id="40" previousId="31" speaker="player" text_en="The beet sowing is only in a few days." text_de="Die Rübenaussaat ist ja erst in ein paar Tagen."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="In a few days? That will be here sooner than you think. I can't afford to waste time." text_de="In ein paar Tagen? Das ist schneller da, als du denkst. Ich hab keine Zeit zu verschenken." relationship="minus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="The main thing is that the laying depth is right afterward." text_de="Hauptsache, die Ablagetiefe stimmt nachher."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Exactly, that's why I want to measure and change. Only then will it be even." text_de="Genau, deshalb will ich messen und wechseln. Nur so wird's gleichmäßig." relationship="plus"/>
+</conversation>

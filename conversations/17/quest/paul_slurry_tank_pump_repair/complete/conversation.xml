@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The pump is repaired, the tank is washed and standing unhitched on its spot." text_de="Die Pumpe ist repariert, das Fass ist gewaschen und steht wieder abgekuppelt auf seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Sealed?" text_de="Dicht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Sealed. And washed as well." text_de="Dicht. Und gewaschen ist es auch." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That works. Thanks." text_de="Das passt so. Danke." relationship="plus" />
+</conversation>

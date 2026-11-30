@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I'm just going through the wheat quotes I saw this morning - they're fluctuating quite a bit again." text_de="Hey Joe, ich geh gerade die Weizennotierungen durch, die ich heute Morgen gesehen hab - die schwanken wieder ganz schön."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Fluctuating? I thought they had become more stable lately." text_de="Schwanken? Ich dachte, die wären in letzter Zeit stabiler geworden."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Stable is relative. The mills are picky, and the producers are speculating on better prices." text_de="Stabil ist relativ. Die Mühlen sind wählerisch, und die Erzeuger spekulieren auf bessere Preise."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And what does that mean for your offer? Are you already committing to it?" text_de="Und was heißt das für dein Angebot? Legst du dich da schon fest?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, I'm waiting to see how the producer reacts first. Committing too early is pointless." text_de="Nein, ich warte erst mal ab, wie der Erzeuger reagiert. Zu früh festlegen bringt nichts." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like there's a lot of negotiating to do. One needs to have a good feel for it." text_de="Klingt nach viel Verhandlungsmasse. Da muss man ein gutes Gespür haben."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That intuition comes with time. But you can't always rely on it." text_de="Das Gespür kommt mit der Zeit. Aber verlassen kann man sich darauf auch nicht immer." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I hope the workshop doesn't call you too early. Otherwise, you won't be able to calculate." text_de="Ich hoffe, die Werkstatt ruft dich nicht zu früh auf. Sonst kommst du nicht zum Rechnen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="They won't let me in here that quickly. So I can continue calculating in peace." text_de="So schnell lassen die mich hier nicht rein. Ich kann also in Ruhe weiterrechnen." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Your pickup is already outside. What do you need to have done?" text_de="Dein Pickup steht ja schon draußen. Was musst du denn machen lassen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Inspection. I want to make sure nothing comes up while I'm on the road." text_de="Inspektion. Ich will sichergehen, dass nichts anfällt, wenn ich unterwegs bin."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Do you often have stress with that? Or is it just precautionary?" text_de="Hast du da öfter Stress mit? Oder ist das nur Vorsorge?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="So far, it has held up well, but I don't want to take any risks. Better to check regularly." text_de="Bisher hielt er sich gut, aber ich will kein Risiko eingehen. Lieber regelmäßig prüfen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I know that. You just want to be sure everything is running." text_de="Ich kenn das. Man will einfach sicher sein, dass alles läuft."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Exactly. On my tours, I need to be able to rely on the car." text_de="Genau. Bei meinen Touren muss ich mich drauf verlassen können, dass der Wagen mitmacht." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Hopefully, they'll figure out quickly if something's wrong." text_de="Hoffentlich finden die hier schnell raus, ob was nicht stimmt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I hope so too. I have enough other issues." text_de="Das hoffe ich auch. Ich hab noch genug andere Baustellen." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Have you been waiting long? The workshop here can take quite a while sometimes." text_de="Wartest du schon lange? Die Werkstatt hier kann sich manchmal ganz schön ziehen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="A little, but I got here early enough. I use the time for the numbers." text_de="Ein bisschen, aber ich bin früh genug da. Ich nutz die Zeit für die Zahlen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="The prices probably won't let you go, will they?" text_de="Die Preise lassen dich wohl nicht los, was?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's how it is in trade. You have to stay on top of it, otherwise, you miss out." text_de="So ist das im Handel. Man muss dranbleiben, sonst verpasst man was." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I hope the coffee here is drinkable. In some workshops, you can forget about that." text_de="Ich hoffe, der Kaffee hier ist trinkbar. Bei manchen Werkstätten kann man den vergessen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I don't have high expectations. The main thing is that the service is right." text_de="Ich hab da keine hohen Erwartungen. Hauptsache, der Service stimmt." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I just stopped by briefly to drop something off. Then I'm heading back." text_de="Ich bin nur kurz vorbeigekommen, um was abzugeben. Danach geht's zurück."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Then don't let yourself be held up. I'm going to keep going through my documents." text_de="Dann lass dich nicht aufhalten. Ich schau weiter meine Unterlagen durch." relationship="plus"/>
+</conversation>

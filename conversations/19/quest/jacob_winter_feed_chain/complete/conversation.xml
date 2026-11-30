@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The hay is delivered. All four bales, dry and clean." text_de="Das Heu ist abgeliefert. Alle vier Ballen, trocken und sauber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Dry and clean, that's good to hear." text_de="Trocken und sauber, das hört man gern." />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing got wet on the way." text_de="Nichts nass geworden unterwegs." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Now the winter can come." text_de="Jetzt kann der Winter kommen." />
+  <entry id="5" previousId="4" speaker="player" text_en="You're set up for it now." text_de="Für den bist du ja jetzt gerüstet." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I can head into the cold season without a bad feeling. Thank you." text_de="Dann kann ich ohne schlechtes Gefühl in die kalte Zeit gehen. Danke." relationship="plus" />
+</conversation>

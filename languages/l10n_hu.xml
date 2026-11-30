@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Relatív térképcélok megjelenítése"/>
+            <text name="input_IAMapNodeFocus" text="Következő célra fókuszálás"/>
+            <text name="input_IAMapNodeFocusBack" text="Előző célra fókuszálás"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Következő i3d-bejegyzéssel rendelkező célra fókuszálás"/>
             <text name="gui_dialog_title" text="Beszélgetés:"/>
             <text name="gui_dialog_answerlabel" text="Te:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Mégse"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Beszélgetés / Telefon"/>
+            <text name="input_IAStartConversation" text="Beszélgetés / Telefon megnyitása"/>
             <text name="input_IAUsePhone" text="Telefon használata"/>
             <text name="gui_hud_start_conversation" text="Beszélgetés indítása"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Hangcsomag"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Szomszéd, Gazdálkodó)"/>
             <text name="fos_char_homebase_desc_21" text="Brian Winter otthona."/>
             <text name="gui_phone_message" text="Bejövő hívás"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Fogadás"/>
             <text name="gui_phone_decline" text="Elutasítás"/>
             <text name="gui_phone_close" text="Bezárás"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Találkozások és beszélgetések"/>
             <text name="gui_help_conversations_body" text="A szomszédok szétszórva élnek a térképen. A velük való találkozás és beszélgetés a realisztikus viselkedésminták mellett a mod központi eleme.&#10;&#10;Beszélgetés indítása:&#10;1. Menj oda egy karakterhez gyalog. Ha elég közel vagy (kb. 5 méter), végrehajthatod a «Beszélgetés indítása» műveletet.&#10;2. Nyomd meg a Shift+R-t a beszélgetés megkezdéséhez.&#10;3. Hallgasd a beszélgetést, vagy olvasd a feliratokat.&#10;4. Ha több válasz jelenik meg, válaszd ki azt, amelyiket mondani szeretnéd. A választásod alakítja a beszélgetést és azt, hogyan változik a kapcsolatod.&#10;5. A jövőben csevegésről és valós cselekvésekről is beszélhetsz majd (pl. gépek kölcsönzése).&#10;&#10;Emberek megtalálása: a karakterek a térkép minden részén megjelennek. A járműben ülő gazdát általában nehéz elérni, de ha gyalog kb. 20 méterre megközelíted, megáll, leállítja a gépet, és rövid idő múlva kiszáll, hogy beszélhess vele.&#10;&#10;A hangos beszélgetések akkor játszódnak le, ha hangcsomag van telepítve; ha nincs, egyszerűen elolvashatod a szöveget."/>
             <text name="gui_help_controls_title" text="Irányítás"/>
-            <text name="gui_help_controls_body" text="Shift+R: Beszélgetés indítása egy közeli személlyel. Ha senki nincs a közelben, helyette a telefonod nyílik meg.&#10;Shift+F3: A Fields of Stories történet- és beállításmenüjének megnyitása.&#10;&#10;Az építési menüben (Fields of Stories jelölő elhelyezése közben):&#10;Shift+Q: A helyméret váltása.&#10;Shift+Delete: A kiválasztott típusú összes hely eltávolítása."/>
+            <text name="gui_help_controls_body" text="Shift+R: Beszélgetés indítása egy közeli személlyel. Ha senki nincs a közelben, helyette a telefonod nyílik meg.&#10;A SHIFT+F3 megnyitja a telefont (Telefon, Közösségi, Beállítások és Setup alkalmazások).&#10;&#10;Az építési menüben (Fields of Stories jelölő elhelyezése közben):&#10;Shift+Q: A helyméret váltása.&#10;Shift+Delete: A kiválasztott típusú összes hely eltávolítása."/>
             <text name="gui_help_relationships_title" text="Kapcsolatok"/>
             <text name="gui_help_relationships_body" text="Minden szomszéd emlékszik arra, mit érez irántad. A jó találkozások idővel bizalmat építenek; a rosszak kerülnek neked.&#10;&#10;Hogyan működik:&#10;- Minden karakternek van kapcsolati szintje (1-ről indul) és pontjai, amelyek a következő szint felé töltődnek.&#10;- Egy barátságos beszélgetés pontokat ad (és egy kis, ehhez illő pénzjutalmat).&#10;- Ha a pontsáv megtelik, a kapcsolati szint emelkedik, és a pontok visszaállnak a következő szinthez. A magasabb szintek több pontot igényelnek, de nagyobb bónuszokat is adnak a szint elérésekor.&#10;- A durva vagy elutasító válaszok pontokba kerülhetnek. Néha még egy látszólag barátságos válasz is negatív érzést válthat ki, és ronthatja a kapcsolatodat. A pontok soha nem mennek nulla alá, és soha nem csökkentenek egy már elért szintet.&#10;&#10;A szántóföldi szerződések is számítanak: egy teljesített szerződés javítja a kapcsolatodat az adott gazdával, míg a kudarc, a lemondás vagy a lejárat ugyanannyival csökkenti.&#10;&#10;A beszélgetés végén olyan üzenetek jelennek meg, mint a «Kapcsolat javult» vagy a «Kapcsolati szint emelkedett»."/>
             <text name="gui_help_story_title" text="Történet fül"/>
             <text name="gui_help_story_body" text="A Történet fül gyors áttekintést ad minden karakterről és a velük való kapcsolatodról. Nyisd meg a menüt Shift+F3-mal, és válaszd a Történet fület.&#10;&#10;Bal oldalon az összes szomszéd görgethető listája található – kattints egy névre a kiválasztásához. Jobb oldalon a kiválasztott karakter portréját, az aktuális kapcsolatodat (pl. Ismerős, Barát vagy Család), a kapcsolati szintet és egy előrehaladási sávot látod, amely megmutatja, hány kapcsolati pontot szereztél a következő szint felé.&#10;&#10;Használd arra, hogy egy pillantással lásd, kit ismersz már jól, és kit kellene gyakrabban meglátogatnod. A pontok és szintek megszerzéséről és elvesztéséről a Kapcsolatok témában olvashatsz."/>
-            <text name="gui_help_contracts_title" text="Szántóföldi szerződések és hívások"/>
+                        <text name="gui_help_quests_title" text="Küldetések"/>
+            <text name="gui_help_quests_body" text="A küldetések a szomszédoktól és más szereplőktől kapott személyes feladatok. Az ajánlatok telefonon érkeznek, ha elérhetők; egyes küldetések beszélgetés közben is elkezdődhetnek. A beszélgetésben fogadd el vagy utasítsd vissza őket. Az ajánlatok a szereplőtől, a kapcsolatotoktól és a küldetés feltételeitől függenek, ezért nem minden küldetés érhető el bármikor.&#10;&#10;Elfogadás után a küldetést a játék szerződés-/küldetéslistájában találod. Kövesd ott és a HUD-on az aktuális célt és az előrehaladást. A lépések között lehet mezőmunka, szállítás, találkozó, illetve kölcsönkapott felszerelés használata/visszaadása; a pontos követelményeket az aktuális cél mutatja. Egyes küldetések időkorlátosak.&#10;&#10;A küldetés teljesítéséért feltüntetett jutalmat kapsz, például pénzt, kapcsolati pontokat, tárgyakat vagy járműveket. A szerződéslistában történő lemondás vagy a határidő elmulasztása a küldetés kudarcához és a megbízóval való kapcsolat romlásához vezethet. A kölcsönkapott vagy lefoglalt felszerelést visszaadják vagy felszabadítják."/>
+            <text name="gui_help_phone_navigation_note" text="A SHIFT+F3 megnyitja a telefont (Telefon, Közösségi, Beállítások és Setup alkalmazások). Az alábbi régebbi menünyitási utasítások a klasszikus menüre vonatkoznak: Beállítások &gt; Régi menü megnyitása. A Közösségi alkalmazásban láthatod a szomszédok adatait, a kapcsolatot és a napi terveket; a Setup megnyitja az építési menüt."/>
+            <text name="gui_help_call_limits_note" text="A telefon Beállítások alkalmazásában vagy a játék beállításaiban külön napi korlátot adhatsz meg a mezőgazdasági hívásokra és a küldetésajánlatokra."/>
+<text name="gui_help_contracts_title" text="Szántóföldi szerződések és hívások"/>
             <text name="gui_help_contracts_body" text="A gazdáknak néha több szántóföldi munkájuk van, mint amennyit el tudnak végezni, és segítségért hívnak. Ezek az ajánlatok valódi, fizetett munkák a földjeiken. Egy egész sorozat földet adhatnak neked teljesítésre.&#10;&#10;A hívás:&#10;1. Egy gazda napközben hívhat (nagyjából 08:00 és 15:00 között). Csörgést hallasz, és hívásértesítést látsz.&#10;2. Nyisd meg a telefont, és nyomd meg a Fogadást az ajánlat meghallgatásához, vagy az Elutasítás / Esc gombot az elutasításhoz.&#10;3. Ugyanaz a gazda később újra próbálkozhat. A szerződéses hívásokra napi korlát vonatkozik (a játékbeállításokban konfigurálható). Ha egyáltalán nem válaszolsz, összesen három további hívási kísérlet lesz.&#10;&#10;A munka kiválasztása: a telefonbeszélgetésben általában elfogadhatod a teljes földterületet vagy csak az első felét, és kiválaszthatod, hogy a saját felszerelésedet használod-e, vagy kölcsönveszed a szomszéd gépeit. Ehhez a gazdának nélkülöznie kell tudnia a gépeit. Természetesen egyszerűen el is utasíthatod a kérést.&#10;&#10;Kölcsönzés nélkül: a saját gépeiddel teljesíted a szerződést. A munka hektáronként van fizetve, és azonnal elvégzettnek számít, amint a föld eléri a szükséges állapotot. A földet mérőpontokkal ellenőrzik, és a teljesítési küszöb a játékbeállításokban konfigurálható.&#10;&#10;Ezeket a szerződéseket mindig telefonon kérik, és csak az elfogadás után válnak láthatóvá a szokásos küldetésmenüben.&#10;&#10;Jutalom és hírnév: a teljesített szerződés kifizet és javítja a kapcsolatodat a gazdával. A kudarc, a lemondás vagy a lejárat az ellenkezőjét teszi."/>
             <text name="gui_help_contracts_body2" text="Kölcsönzéssel: a szomszéd pontosan a szükséges munkagépeket adja kölcsön (a súlyok és a traktor azonban nem kerülnek kölcsönzésre). Ahol szükséges, a kölcsönzött gépek már vetőmaggal, permetezőszerrel, műtrágyával, trágyával vagy hígtrágyával feltöltve indulnak, amelyet szükség esetén a szomszéd gazdaságában lehet utántölteni.&#10;A kölcsönzés valamivel kevesebb fizetést jelent, mint a saját felszerelés használata. Fontos: a kölcsönzött felszereléssel kötött szerződés 99 százalékon marad, amíg minden kölcsönzött gépet vissza nem viszel a szomszéd gazdaságába, és ott le nem kapcsolod. Csak ezután tekinthető a szerződés teljesítettnek.&#10;&#10;Ha kölcsönveszed a felszerelést, a térképen egy jelölőt találsz, amely megmutatja, hol lehet felvenni a gépeket. Ott utántöltheted a fogyóanyagokat (pl. hígtrágya, vetőmag vagy gyomirtó), és a szerződés végén újra leparkolhatod a gépeket."/>
             <text name="gui_help_contracts_body3" text="Aratási és szállítási szerződések&#10;&#10;Egyes szántóföldi munkaszerződések a termés leszállítását is megkövetelik:&#10;&#10;Termésszállítás: arass le egy növényt (pl. kukorica, búza, repce), és szállítsd a gabonát a gazda silójába. A játék nyomon követi, mit gyűjt a kombájnod, és összehasonlítja azzal, amit leszállítasz. Az aratott mennyiség legalább 99 %-át le kell szállítanod.&#10;&#10;Fűnyírás szállítása: nyírd le a füvet, és szállítsd le (bálákban vagy ömlesztve) a gazda silójába.&#10;&#10;Felvétel és szállítás: arasd vagy nyírd le a növényt, és vidd a gazda silójához, amely piros körrel van jelölve a térképen. A siló a szerződés időtartamára átmenetileg elérhető számodra – máshol történő lerakás (pl. a termés eladása) nem számít.&#10;&#10;Fogyóanyagos munkák (mész, műtrágya, hígtrágya, permetezés, vetőmag, trágya): a gazda silója fel van töltve a szükséges fogyóanyaggal, így ott töltheted fel a munkagépedet ahelyett, hogy megvásárolnád.&#10;&#10;Ha több szállítási szerződés osztozik ugyanazon a silón és növénytípuson, a szállítások arányosan oszlanak meg közöttük.&#10;&#10;Feladatlista: a küldetés részletei a Szántóföldi munkát, a Szállítást és (ha gépeket kölcsönöztél) a Felszerelés visszavitelét külön feladatként mutatják az aktuális szállítási előrehaladással.&#10;&#10;Kényszerített teljesítés: a szerződésmenüben lévő «Kényszerített teljesítés» gomb lezár egy majdnem kész szerződést (70 % felett).&#10;&#10;Előrehaladás megjelenítése:&#10;0-80 % a szántóföldi munkát fedi le, 80-99 % azt jelenti, hogy a szántóföldi munka kész, de a szállítás még függőben van. 100 %-nál mindkettő kész – vedd fel a szerződést a küldetésmenüben a fizetéshez.&#10;&#10;Extra szállítási bónusz:&#10;a gazda elvárja, hogy a teljes termés leszállításra kerüljön – ne tarts meg magadnak semmit. A szerződés 100 %-os elérése után is folytathatod a szállítást. A felvételkor a silóban a teljesítéskor lévő mennyiség feletti többlet +50 kapcsolati bónuszt ad."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="A beszélgetések teljesen hangosak lehetnek. A beszélt hang külön hangcsomagként érkezik, hogy maga a mod kicsi maradjon.&#10;&#10;Hangcsomag telepítése: töltsd le a hangcsomagot (a pontos letöltési helyet lásd a mod GitHub-oldalán: AirFoxTwo/FS25_FieldsOfStories), majd csomagold ki úgy, hogy a «conversations» mappája a mod modSettings mappájába kerüljön (modSettings/FS25_FIELDS_OF_STORIES). Ha a csomag hiányzik vagy elavult, figyelmeztető párbeszédablak jelenik meg az «Újra ellenőrzés» és «Figyelmen kívül hagyás» gombokkal. Nélküle is játszhatsz; a beszélgetések továbbra is feliratokat mutatnak, csak beszélt hang nélkül.&#10;&#10;Nyelvek: a mod teljesen le van fordítva angolra és németre. A megjelenített szöveg automatikusan követi a játék nyelvét. A hangcsomagok megfelelő angol és német verzióban érhetők el, és a mod a telepített csomagnak megfelelő hangot játssza le, egyébként a játék nyelvének megfelelőt.&#10;&#10;Beszélgetésgenerálás (haladó): minden karakternek saját beszélgetésszövegei vannak veled. Összesen ez több mint 10 000 írott és hangos beszélgetésrészt tesz ki. Minden beszélgetést manuálisan ellenőriztek (legalábbis a valószerűség szempontjából). A megfogalmazási vagy nyelvtani hibák azonban nem zárhatók ki.&#10;&#10;Hanggenerálás (haladó): minden karakternek saját hangja van, amelyet text-to-speech hangtervből generáltak. Ezeket a hangokat ezután hangklónozással rögzítik az összes beszélgetésszöveghez egy helyi NVIDIA RTX 5080-on. A terv a minőség javítása további optimalizálással vagy akár valódi szinkronszínészekkel, ami azonban jelentős erőfeszítést igényel."/>
             <text name="gui_help_support_title" text="Támogatás és visszajelzés"/>
             <text name="gui_help_support_body" text="Hibát találtál, vagy ötleted van a mod jobbá tételére? Visszajelzésedet szívesen fogadjuk.&#10;&#10;A visszajelzéseket, hibajelentéseket és funkciókéréseket a legjobban a mod GitHub-oldalán keresztül lehet elküldeni: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Probléma bejelentésekor sokat segít, ha mellékeled:&#10;- rövid leírást arról, mi történt és mit vártál,&#10;- a reprodukálás lépéseit,&#10;- a térképet, amelyen játszol,&#10;- a naplófájlodat, ha csatolni tudod.&#10;&#10;A világos, részletes jelentések hatalmas mértékben felgyorsítják a javításokat. Köszönjük, hogy segítesz a Fields of Stories fejlesztésében."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive-utak"/>
+            <text name="gui_help_autodrive_body" text="Opcionális: az AutoDrive moddal a szomszédok a tevékenységeik között az AutoDrive-hálózaton vezetik a járműveiket, ahelyett hogy egyszerűen megjelennének a következő helyen.&#10;&#10;Feltételek:&#10;- Az AutoDrive mod telepítve van és aktív.&#10;- A térképen van legalább 100 útpontos AutoDrive-hálózat, amely összeköti a szomszédok bázisait azokkal a helyekkel, ahová járnak (műhely, bolt, földek, ...). Készíts saját hálózatot, vagy tölts be egy kész útvonalcsomagot az AutoDrive-ban.&#10;- A(z) „Max. párhuzamos AutoDrive-utak” beállítás nem „Kikapcsolva” értéken áll (alapértelmezett). A telefon Beállítások alkalmazásában és a játék beállításaiban találod.&#10;&#10;Egy mentés betöltése után egy „FoS:” értesítés jelzi, hogy az AutoDrive és egy hálózat észlelhető-e.&#10;&#10;Így működik:&#10;- Amikor egy szomszéd tevékenysége véget ér, és a következő máshol zajlik, a szomszéd AutoDrive-val odavezet.&#10;- Ha a következő tevékenységhez másik gép vagy munkagép kell, a szomszéd előbb hazamegy, a bázison lecseréli a felszerelést, majd az új helyre vezet.&#10;- A(z) „Max. párhuzamos AutoDrive-utak” korlátozza, hány szomszéd lehet egyszerre úton. A magasabb érték élénkebb, de több teljesítményt igényel.&#10;- Ha nem található útvonal, vagy egy jármű elakad, az út véget ér, és a szomszéd egyszerűen a következő helyen folytatja."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Megjegyzés: Ez után a játékot menteni kell."/>
             <text name="gui_mapinit_remove_mod" text="Mod adatainak eltávolítása"/>
             <text name="gui_mapinit_open_construction_menu" text="Építési menü megnyitása"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Kölcsönzött felszerelés felvétele"/>
             <text name="ia_mission_borrow_yard_marker" text="Kölcsönzött felszerelés — felvétel és visszavitel"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Mezei munka hívásai naponta"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="A napi mezei munka hívásainak korlátja az összes szomszédtól."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Küldetéshívások naponta"/>
+            <text name="ia_settings_questCallsPerDay_info" text="A napi küldetésajánló hívások korlátja az összes szomszédtól."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Max. párhuzamos AutoDrive-utak"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Az összes NPC egyidejű AutoDrive-útjainak legnagyobb száma. Kikapcsolva = nem indul út. Korlátlan = nincs korlát."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Kikapcsolva"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Korlátlan"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Szerződéses hívások naponta"/>
             <text name="ia_settings_contractCallsPerDay_info" text="A szerződéses hívások maximális száma játéknaponként az összes szomszéd között."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Nincs"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Korlátlan"/>
             <text name="ia_settings_missionOfferMode_title" text="Küldetésajánlat mód"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klasszikus: a vanilla küldetések a térképen maradnak, nincs szerződéses hívás. Realisztikus: csak szomszédos szerződéses hívások, a vanilla küldetések eltávolítva."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klasszikus: a szokásos földmunkaszerződések a térképen maradnak. Realisztikus: a szomszédok földmunkát ajánlva telefonálnak; a szokásos szerződések kikapcsolnak."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klasszikus"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realisztikus"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Szerződéses földek szomszédonként"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Nem elérhető)"/>
             <text name="gui_language" text="hu"/>
+            <text name="gui_phone_settings_advanced" text="Régi menü megnyitása"/>
+            <text name="ia_quest_started" text="Küldetés elkezdődött: %s"/>
+            <text name="ia_quest_title" text="Küldetés"/>
+            <text name="ia_quest_exit_vehicle" text="kiszállás"/>
+            <text name="ia_quest_completed" text="Küldetés teljesítve: %s"/>
+            <text name="ia_quest_failed" text="Küldetés sikertelen: %s"/>
+            <text name="ia_quest_reward" text="Küldetésjutalom: %s"/>
+            <text name="ia_quest_mission_title" text="Küldetés %s számára"/>
+            <text name="ia_quest_character_fallback" text="%s karakter"/>
+            <text name="ia_quest_unknown_giver" text="Ismeretlen"/>
+            <text name="ia_quest_mission_not_acceptable" text="Ezt a szerződést csak a szomszéddal folytatott beszélgetés során lehet elfogadni."/>
+            <text name="ia_quest_loan_vehicle_label" text="Kölcsönjármű"/>
+            <text name="ia_quest_loading_world_objects" text="Objektumok keresése…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="A térkép pásztázása a háttérben zajlik — a játék közben tovább fut."/>
+            <text name="ia_quest_details_steps" text="Előrehaladás"/>
+            <text name="ia_quest_details_task" text="Aktuális feladat"/>
+            <text name="ia_quest_details_relationship" text="Kapcsolat"/>
+            <text name="gui_phone_call_contact" text="%s hívása"/>
+            <text name="gui_phone_quest_call_hint" text="A kapcsolat gomb megnyomásával most felhívhatod: %s."/>
+            <text name="gui_phone_contacts_heading" text="Kapcsolatok"/>
+            <text name="gui_phone_missed_call" text="Nem fogadott hívás"/>
+            <text name="gui_phone_idle_greeting" text="Most nincs hívás. A szomszédok a földeken dolgoznak."/>
+            <text name="gui_phone_idle_contacts_empty" text="Még nincsenek kapcsolataid. Először találkozz a szomszédokkal a térképen."/>
+            <text name="gui_phone_contact_level" text="%s. szint"/>
+            <text name="gui_phone_list_prev" text="Előző"/>
+            <text name="gui_phone_list_next" text="Következő"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Hívás kapcsolása…"/>
+            <text name="gui_phone_no_answer" text="Nincs válasz"/>
+            <text name="gui_phone_hangup" text="Hívás befejezése"/>
+            <text name="gui_phone_menu_help" text="Miben segíthetek?"/>
+            <text name="gui_phone_decline_offer" text="Most nem alkalmas"/>
+            <text name="gui_phone_decline_offer_reply" text="Persze, semmi gond. Talán majd máskor."/>
+            <text name="gui_phone_missed_callback_greeting" text="Szia, kerestél telefonon?"/>
+            <text name="gui_phone_app_back" text="Vissza"/>
+            <text name="gui_phone_app_phone" text="Telefon"/>
+            <text name="gui_phone_app_social" text="Közösségi"/>
+            <text name="gui_phone_app_settings" text="Beállítások"/>
+            <text name="gui_phone_app_setup" text="Építés"/>
+            <text name="gui_phone_app_map" text="Térkép"/>
+            <text name="gui_phone_map_place_size" text="Hely mérete"/>
+            <text name="gui_phone_map_character" text="Karakter (otthon)"/>
+            <text name="gui_phone_map_types_heading" text="Helytípusok"/>
+            <text name="gui_phone_map_save" text="Hely mentése"/>
+            <text name="gui_phone_map_save_fmt" text="Hely mentése: %s"/>
+            <text name="gui_phone_map_generate" text="Helyek létrehozása"/>
+            <text name="gui_phone_map_nudge" text="Jármű elmozdítása balra"/>
+            <text name="gui_phone_map_generated" text="Helyjelölők létrehozva."/>
+            <text name="gui_phone_map_nudged" text="A jármű 5 m-rel balra mozdult."/>
+            <text name="gui_phone_map_unavailable" text="A térképes eszközök most nem érhetők el."/>
+            <text name="gui_phone_social_heading" text="Szomszédok"/>
+            <text name="gui_phone_social_empty" text="Még nem találhatók szomszédok."/>
+            <text name="gui_phone_social_relationship" text="Kapcsolat"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Járművek"/>
+            <text name="gui_phone_social_situation" text="Jelenlegi helyzet"/>
+            <text name="gui_phone_social_schedule" text="Mezei munkaterv"/>
+            <text name="ia_autodrive_startup_absent" text="Az AutoDrive nem található. Nem érhető el AutoDrive-útvonal/hálózat."/>
+            <text name="ia_autodrive_startup_course" text="Az AutoDrive észlelve. Van elérhető útvonal/hálózat (%s útpont)."/>
+            <text name="ia_autodrive_startup_no_course" text="Az AutoDrive észlelve, de nem érhető el útvonal/hálózat."/>
 	</texts>
 </l10n>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="An old hydrant has to go to the selling point." text_de="Ein alter Hydrant muss zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's lying at my farm, compact but solid metal." text_de="Er liegt bei mir am Hof, kompakt, aber aus massivem Metall." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll carry it over." text_de="Ich trag ihn rüber." startQuest="deliver_hydrant" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not right now, sorry." text_de="Jetzt gerade nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! You can just carry it, it's not big." text_de="Danke dir! Den kannst du einfach tragen, groß ist er nicht." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's fine, then I'll take it along another time." text_de="Schon gut, dann nehme ich ihn ein andermal mit." />
+</conversation>

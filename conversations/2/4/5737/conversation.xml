@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, sit down for a moment. I'm trying to clear my head." text_de="Hey Joe, setz dich doch kurz. Ich versuch gerade, den Kopf freizukriegen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="You still seem a bit tense. Did something happen?" text_de="Du wirkst trotzdem etwas angespannt. Ist was passiert?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, you know how it is. You sit here and think about all sorts of things." text_de="Ach, du kennst das. Man sitzt hier und denkt über alles Mögliche nach."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I know that. Come on, tell me what's on your mind." text_de="Das kenne ich. Komm, erzähl, was dir durch den Kopf geht."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Oh, it's nothing specific. Just the usual, you know." text_de="Ach, es ist nichts Konkretes. Nur das Übliche, du weißt schon." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Are you thinking about the farm? There was quite a bit going on today." text_de="Musst du an den Hof denken? Da war doch heute einiges los."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yeah, the farm doesn't let you go. Even if I couldn't help much today." text_de="Ja, der Hof lässt einen nicht los. Auch wenn ich heute nicht viel helfen konnte."/>
+  <entry id="8" previousId="7" speaker="player" text_en="You've done enough as it is. Don't sell yourself short." text_de="Du hast doch auch so genug getan. Mach dich nicht kleiner, als du bist."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Easy to say when you could do more before. But thanks." text_de="Leicht gesagt, wenn man früher mehr machen konnte. Aber danke." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="What has been particularly on your mind today?" text_de="Was hat dich denn heute besonders beschäftigt?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Oh, I saw how you were handling the heavy stuff. Sometimes I feel a bit unnecessary." text_de="Ach, ich hab gesehen, wie du das schwere Zeug machst. Da komm ich mir manchmal überflüssig vor." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="Everyone contributes what they can. You know that." text_de="Jeder trägt bei, was er kann. Das weißt du doch."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I know, but sometimes it feels different. It's just not that easy." text_de="Ich weiß, aber manchmal fühlt es sich anders an. Ist eben nicht so einfach." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I thought you wanted to relax, not brood." text_de="Ich dachte, du wolltest dich entspannen, nicht grübeln."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sometimes it's not that easy to switch off. But you're right." text_de="Manchmal geht das nicht so einfach, das Abschalten. Aber du hast recht." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I just wanted to check in and see how you're doing." text_de="Ich wollte nur mal reinschauen, wie es dir geht."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It's going alright. Just a bit tired from the week." text_de="Passt schon so weit. Nur ein bisschen müde von der Woche."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Tired? You hardly did any physical work today, did you?" text_de="Müde? Du hast dich doch heute kaum körperlich betätigt, oder?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Not physically, but my mind is still working." text_de="Körperlich nicht, aber der Kopf arbeitet trotzdem weiter." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I understand. I also have way too much in my head again." text_de="Verstehe. Ich hab auch wieder viel zu viel im Kopf."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="If you want a coffee too, just let me know." text_de="Wenn du auch so einen Kaffee willst, sag Bescheid." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Do you want to sleep in tomorrow?" text_de="Willst du morgen mal richtig ausschlafen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Sleeping in would be nice, but the farm always calls early." text_de="Ausschlafen wäre schön, aber der Hof ruft ja immer früh." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Sounds good. I could use a break too." text_de="Klingt gut. Ich könnte auch eine Pause gebrauchen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, sometimes it's better to switch off for a bit. Do you want a coffee as well?" text_de="Ja, manchmal ist es besser, kurz abzuschalten. Willst du auch einen Kaffee?"/>
+  <entry id="26" previousId="25" speaker="player" text_en="Sure, but just a small one." text_de="Gerne, aber nur einen kleinen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Coming right up. Here, take a seat." text_de="Kommt sofort. Hier, nimm Platz." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="I prefer something cold. Do you have anything?" text_de="Ich trinke lieber was Kaltes. Hast du was da?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I don't have much cold stuff, but there's water." text_de="Kaltes hab ich nicht viel, aber Wasser ist da." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="Coffee would be great. I also brought something from the bakery." text_de="Kaffee wäre super. Ich hab auch was vom Bäcker mitgebracht."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Oh, from the bakery? That's perfect with the coffee." text_de="Oh, vom Bäcker? Das passt ja perfekt zum Kaffee."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I brought some rolls and something sweet." text_de="Ich hab ein paar Brötchen und was Süßes mitgebracht."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="This is quite a little feast. Now I can really relax." text_de="Das ist ja ein richtiges kleines Festmahl. Jetzt kann ich mich doch noch entspannen." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The baker had those good pastries again today." text_de="Der Bäcker hatte heute wieder diese guten Teilchen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Oh yes, the pastries are always good. I'll have some." text_de="Oh ja, die Teilchen sind immer gut. Da greif ich zu." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Hopefully the coffee isn't too strong." text_de="Hoffentlich ist der Kaffee nicht zu stark."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="It's just right. And if not, there's still milk." text_de="Der ist genau richtig. Und falls nicht, gibt's noch Milch." relationship="plus"/>
+</conversation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Phew, my hip feels like it's nailed down after sitting. I think I need to loosen up." text_de="Puh, meine Hüfte fühlt sich nach dem Sitzen an wie festgetackert. Ich glaub, ich muss mich mal lockern."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yeah, I feel the same way. I thought I was the only one." text_de="Ja, geht mir auch so. Ich dachte schon, ich wär der Einzige."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Nonsense, that's completely normal. But I have an exercise that helps me a lot." text_de="Quatsch, das ist ganz normal. Aber ich hab da eine Übung, die hilft mir total."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What kind is it?" text_de="Was ist das für eine?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="The 90/90 Hip Stretch. I've been doing it for a few weeks and I can really feel my hip loosening up." text_de="Der 90/90 Hip Stretch. Den mach ich seit ein paar Wochen und merk richtig, wie die Hüfte lockerer wird." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like exercise. Does it have to be?" text_de="Klingt nach Sport. Muss das sein?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="No, it's actually really relaxing. You can even do it here on the soft blanket without it looking like exercise." text_de="Nee, das ist echt entspannt. Kann man sogar hier auf der weichen Decke machen, ohne dass es nach Sport aussieht." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I thought you always do that before training." text_de="Ich dachte, du machst das immer vorm Training."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, usually I do it before training. But here it would be good too." text_de="Ja, normalerweise mach ich das vorm Training. Aber hier wär's auch mal ganz gut." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="As a coach, you should know how to prevent this." text_de="Du als Trainer solltest doch wissen, wie man das verhindert."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Sure, I know something. But it's almost too simple to take seriously." text_de="Klar, ich kenn da was. Aber es ist fast zu simpel, um es ernst zu nehmen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Show me if it's so easy." text_de="Zeig mal, wenn es so einfach ist."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Alright, I'll sit differently. But don't laugh when I roll around on the blanket." text_de="Na gut, ich setz mich mal anders hin. Aber nicht lachen, wenn ich hier auf der Decke rumturne." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I thought you always go full throttle." text_de="Ich dachte, du machst immer volles Programm."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sure, I usually do more. But sometimes a little thing is enough to loosen up again." text_de="Klar, sonst mach ich mehr. Aber manchmal reicht so eine kleine Sache, um wieder locker zu werden." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I think I'll just stay sitting and enjoy the break." text_de="Ich glaub, ich bleib einfach sitzen und genieß die Pause."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="That's okay too. But if you get up later, you might regret it." text_de="Ist ja auch okay. Aber wenn du nachher hochkommst, wirst du es vielleicht bereuen." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I actually find it quite comfortable here." text_de="Ich finds hier eigentlich ganz bequem."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, for now. But when you stand up, it could come back to bite you." text_de="Ja, noch. Aber wenn du aufstehst, könnte es sich rächen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Oh, it can't be that bad." text_de="Ach, so schlimm wird's schon nicht sein."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Just wait. I won't sit like this for much longer anyway." text_de="Wart's ab. Ich bleib jedenfalls nicht mehr lang so sitzen." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Then show me your miracle exercise." text_de="Dann zeig mir mal deine Wunderübung."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Alright, I'll show you. It's really not rocket science." text_de="Na gut, ich mach's vor. Ist wirklich kein Hexenwerk." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I thought you were the one who always stays relaxed." text_de="Ich dachte, du bist der, der immer locker bleibt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I stay relaxed, but I know my body. Later I'll be glad I stretched my hip." text_de="Ich bleib locker, aber ich kenn meinen Körper. Nachher bin ich froh, wenn ich die Hüfte gedehnt hab." relationship="plus"/>
+</conversation>

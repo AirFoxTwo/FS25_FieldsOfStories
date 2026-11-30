@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My plough has been standing at the yard covered in soil since last night." text_de="Mein Pflug steht seit der Nacht voller Erde am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't get round to hosing it off." text_de="Ich komm nicht dazu, ihn abzuspritzen." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you want me to clean it?" text_de="Und du willst, dass ich ihn sauber mache?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="If you've got time, yes. Take it, wash the dirt off and put it back in its spot." text_de="Wenn du Zeit hast, ja. Hol ihn, wasch den Dreck runter und stell ihn wieder an seinen Platz." />
+  <entry id="5" previousId="4" speaker="player" text_en="It's standing at your yard?" text_de="Steht er bei dir am Hof?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Right at the yard. You can't miss it." text_de="Direkt am Hof. Du siehst ihn." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll wash it off and put it back." text_de="Okay, ich wasch ihn ab und stell ihn wieder hin." startQuest="paul_field_machine_return" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today." text_de="Heute schaff ich das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Good. And really get all the dirt off, yes?" text_de="Gut. Und wirklich den ganzen Dreck runter, ja?" relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="All right, then it stays dirty for now." text_de="Alles klar, dann bleibt er eben dreckig." />
+</conversation>

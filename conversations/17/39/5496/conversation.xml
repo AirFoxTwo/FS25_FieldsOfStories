@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. I'm just thinking about whether the roller on the carrier is suitable for the heavy clay soil." text_de="Na, Joe. Bin grad am Überlegen, ob die Walze am Carrier für den schweren Lehmboden taugt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The current packing roller is too light for you, right?" text_de="Die jetzige Packerwalze ist dir zu leicht, oder?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, the current roller doesn't provide enough re-compaction. For the big job, I need more pressure." text_de="Genau, die jetzige Walze macht zu wenig Rückverfestigung. Für den großen Auftrag brauche ich mehr Druck."/>
+  <entry id="4" previousId="3" speaker="player" text_en="How much does such a swap cost, approximately?" text_de="Was kostet so ein Tausch denn ungefähr?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I can't say yet, they first need to see which roller fits and what the installation costs." text_de="Kann ich noch nicht sagen, die müssen erst schauen, welche Walze passt und was der Einbau kostet."/>
+  <entry id="6" previousId="5" speaker="player" text_en="If the installation takes too long, you'll fall behind on the job." text_de="Wenn der Einbau zu lang dauert, kommst du mit dem Auftrag in Verzug."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That would be a real problem. I have to meet the deadline no matter what." text_de="Das wäre ein echtes Problem. Ich muss den Termin auf jeden Fall halten." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Do you already have a specific roller in mind?" text_de="Hast du schon eine bestimmte Walze im Auge?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I'm leaning towards a heavier CageRunner, but the workshop has to confirm that." text_de="Ich tendiere zu einer schwereren CageRunner, aber das muss die Werkstatt bestätigen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Maybe it's worth ordering two rollers right away." text_de="Vielleicht lohnt es sich, gleich zwei Walzen zu bestellen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Two? I only need one, and I already have enough investments." text_de="Gleich zwei? Ich brauch nur eine, und ich hab schon genug Investitionen." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe more ballast would suffice instead of a new roller." text_de="Vielleicht reicht auch mehr Ballast statt neuer Walze."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Ballast doesn't help with re-compaction as specifically as a heavier roller. I've already calculated that." text_de="Ballast hilft bei der Rückverfestigung nicht so gezielt wie eine schwerere Walze. Das hab ich schon durchgerechnet." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="The workshop will tell you what can be done." text_de="Die Werkstatt wird dir schon sagen, was geht."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Hopefully, I don't have time for endless discussions." text_de="Hoffentlich, ich hab keine Zeit für ewige Diskussionen." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You're already completely stressed again." text_de="Du bist ja schon wieder völlig gehetzt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="You could say that, the season is pressing, and the orders are piling up." text_de="Kann man wohl sagen, die Saison drückt und die Aufträge stapeln sich."/>
+  <entry id="18" previousId="17" speaker="player" text_en="When is the big job supposed to start?" text_de="Wann soll der Großauftrag denn losgehen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The field needs to be ready in two weeks, and the machine has to be set up beforehand." text_de="In zwei Wochen muss das Feld fertig sein, und vorher muss die Maschine klar sein." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="You let every job stress you out." text_de="Du lässt dich auch von jedem Auftrag stressen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="If you had as many appointments, you'd be sensitive too. But you have no idea about contract farming." text_de="Wenn du so viele Termine hättest, wärst du auch dünnhäutig. Aber du hast ja keine Ahnung von Lohnunternehmen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="I didn't mean it badly, I know you have a lot on your plate." text_de="War nicht böse gemeint, ich weiß ja, dass du viel um die Ohren hast."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="It's okay, I know. The roller is just one part of the project." text_de="Schon gut, ich weiß. Die Walze ist halt nur ein Teil der Baustelle." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="If you weren't so irritable, everyone could help you better." text_de="Wenn du nicht so gereizt wärst, könnte man dir besser helfen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="You can't help me anyway, the workshop has to handle that." text_de="Helfen kannst du mir eh nicht, das muss die Werkstatt machen." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="I'm stressed too, but I don't take it out on everyone." text_de="Ich hab auch Stress, aber ich lass ihn nicht an jedem aus."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="If you say so. I certainly don't have time for games." text_de="Wenn du meinst. Ich hab jedenfalls keine Zeit für Spielchen." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="At least you know what needs to be done." text_de="Immerhin weißt du, was zu tun ist."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's true, but time is still creeping up on me." text_de="Das stimmt, aber die Zeit sitzt mir trotzdem im Nacken." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I thought you just wanted to drop something off quickly?" text_de="Ich dachte, du wolltest nur kurz was abgeben?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, but since I'm here, I want to sort this out with the roller right away. The workshop should tell me if the conversion will be quick." text_de="Ja, aber wenn ich schon mal hier bin, will ich das mit der Walze gleich klären. Die Werkstatt soll mir sagen, ob der Umbau schnell geht."/>
+  <entry id="32" previousId="31" speaker="player" text_en="You should be glad the workshop is so close." text_de="Kannst ja froh sein, dass die Werkstatt so nah ist."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That's true, it saves me at least long trips." text_de="Stimmt, das erspart mir wenigstens lange Wege." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Do they even have time for something like that?" text_de="Ob die für sowas überhaupt Zeit haben?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="If not, I'll have to think of something else. But they know me there." text_de="Wenn nicht, muss ich mir was anderes überlegen. Aber die kennen mich da." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Hopefully, it won't be that expensive." text_de="Hoffentlich wird das nicht so teuer."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="If it secures the job, it's worth it. But I hope it stays within budget." text_de="Wenn's die Arbeit sichert, ist es das wert. Aber ich hoffe, es bleibt im Rahmen." relationship="plus"/>
+</conversation>

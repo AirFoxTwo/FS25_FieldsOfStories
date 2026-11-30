@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. I hope you brought time with you." text_de="Da bist du ja. Ich hoffe, du hast Zeit mitgebracht." />
+  <entry id="2" previousId="1" speaker="player" text_en="Now first explain to me what you're planning with the balls." text_de="Jetzt erklär mir erst mal, was du mit den Bällen vorhast." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Two teams, I referee, and whoever isn't playing sets up. That's the whole concept." text_de="Zwei Mannschaften, ich pfeife, und wer nicht spielt, baut auf. Das ist das ganze Konzept." />
+  <entry id="4" previousId="3" speaker="player" text_en="And who referees when you're playing?" text_de="Und wer pfeift, wenn du mitspielst?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Then nobody does. Everyone finds that fair — that's the trick." text_de="Dann pfeift keiner. Alle finden das fair, das ist der Trick." />
+  <entry id="6" previousId="5" speaker="player" text_en="Good. And where do they go?" text_de="Gut. Und wohin damit?" />
+  <entry id="7" previousId="6" speaker="npc" text_en="Out to the public square. You'll see the marker on the map — put them down where nothing's in the way." text_de="Raus auf den öffentlichen Platz. Du siehst den Punkt auf der Karte — stell sie ab, wo nichts im Weg ist." />
+  <entry id="8" previousId="7" speaker="player" text_en="Then I'll load them up." text_de="Dann lade ich sie auf." />
+  <entry id="9" previousId="8" speaker="npc" text_en="Good. And check in when they're standing there — I want to know that nothing is missing." text_de="Gut. Und melde dich, wenn sie stehen — ich will wissen, dass nichts fehlt." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's lying about in your office that nobody knows about?" text_de="Was liegt eigentlich in deinem Büro herum, das keiner kennt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The village chronicle. Six hundred pages, handwritten, and most of the names mean nothing to anyone now." text_de="Die Ortschronik. Sechshundert Seiten, handgeschrieben, und die meisten Namen kennt keiner mehr."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Have you read it?" text_de="Hast du sie gelesen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like dusty paper." text_de="Das klingt nach verstaubtem Papier."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Twice. It's astonishing how many arguments back then were already about paths and boundaries." text_de="Zweimal. Es ist erstaunlich, wie viele Streitigkeiten damals schon um Wege und Grenzen gingen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's the memory of everything here. It's only dusty because nobody opens it." text_de="Es ist das Gedächtnis von allem hier. Verstaubt ist es nur, weil es keiner aufschlägt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll open it." text_de="Dann schlage ich es mal auf."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good idea. Start at the back, that's where it gets personal." text_de="Gute Idee. Fang hinten an, da wird es persönlich." relationship="plus"/>
+</conversation>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Twenty years with the same barley variety, and it still runs like on the first day. Well, almost." text_de="Zwanzig Jahre dieselbe Gerstensorte, und sie läuft immer noch wie am ersten Tag. Na ja, fast."/>
+  <entry id="2" previousId="1" speaker="player" text_en="True, the variety has really proven itself for you." text_de="Stimmt, die Sorte hat sich echt bewährt bei dir."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Proven, yes, but sometimes I wonder if I'm just convincing myself. The work doesn't get any less." text_de="Bewährt schon, aber manchmal frag ich mich, ob ich mir das nur einrede. Die Arbeit wird ja nicht weniger."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe you just have too much on your plate and think too much." text_de="Vielleicht hast du einfach zu viel um die Ohren und denkst zu viel nach."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, that could be. But if it works, why change? I'll keep it as it is." text_de="Ja, kann sein. Aber wenn's läuft, warum ändern? Ich lass es so." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="But the variety has never had a total failure, has it?" text_de="Aber die Sorte hat doch noch nie einen Totalausfall gehabt, oder?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="No, never. That's the point. It doesn't need miracles, it just grows." text_de="Nein, nie. Das ist ja der Punkt. Die braucht keine Wunder, die wächst einfach." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Maybe you should try a mixture, old and new." text_de="Vielleicht solltest du es mal mit einer Mischung versuchen, alte und neue."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Mix? Then I have two varieties that I don't know well enough. No thanks." text_de="Mischung? Dann hab ich zwei Sorten, die ich nicht richtig kenn. Nein danke." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Why have you never tried a more modern variety?" text_de="Warum hast du nie eine modernere Sorte ausprobiert?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Because the new varieties have never been stable enough for me. They fall over as soon as it gets dry." text_de="Weil die neuen Sorten bei mir noch nie standfest genug waren. Die legen sich hin, sobald es mal trocken wird."/>
+  <entry id="12" previousId="11" speaker="player" text_en="That's true, your soil is often dry in summer." text_de="Das stimmt, bei dir ist der Boden ja oft trocken im Sommer."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly. The old one can handle it without me having to water constantly." text_de="Eben. Die alte hält das aus, ohne dass ich ständig wässern muss." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="But the new varieties are specifically bred for drought." text_de="Aber die neuen Sorten sind doch speziell auf Trockenheit gezüchtet."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="They promise a lot, but they've never worked for me. I trust my old one." text_de="Die versprechen viel, aber bei mir hat's noch nie geklappt. Ich vertrau meiner alten." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Maybe you've just had bad luck with the new varieties." text_de="Vielleicht hast du einfach Pech mit den neuen Sorten gehabt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Bad luck? Maybe. But I don't have time for experiments anymore." text_de="Pech? Vielleicht. Aber ich hab keine Zeit mehr für Experimente." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="The new high-performance varieties do bring significantly more yield." text_de="Die neuen Hochleistungssorten bringen aber deutlich mehr Ertrag."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="More yield doesn't help me if half of it is on the ground. I'd rather stick with what works." text_de="Mehr Ertrag nützt mir nichts, wenn die Hälfte auf dem Boden liegt. Da bleib ich lieber bei dem, was funktioniert."/>
+  <entry id="20" previousId="19" speaker="player" text_en="That sounds reasonable. Better safe than sorry." text_de="Das klingt vernünftig. Sicher ist sicher."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly. I already have enough risk without the harvest collapsing." text_de="Genau. Ich hab schon genug Risiko, ohne dass die Ernte umfällt." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="But the new varieties also have better resistances." text_de="Aber die neuen Sorten haben doch auch bessere Resistenzen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Resistances to fungi maybe, but not to wind and drought. The old one stands like a rock." text_de="Resistenzen gegen Pilze vielleicht, aber nicht gegen Wind und Trockenheit. Die alte steht wie ein Fels." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I thought you were open to new things?" text_de="Ich dachte, du wärst offen für Neues?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Open to new things? I'm open if it brings something. So far it hasn't." text_de="Offen für Neues? Ich bin offen, wenn's was bringt. Bisher hat's das nicht." relationship="minus"/>
+</conversation>

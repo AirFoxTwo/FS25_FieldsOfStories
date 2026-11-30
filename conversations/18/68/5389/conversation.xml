@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Oats, clover, winter wheat... maybe that would be something." text_de="Hafer, Klee, Winterweizen... vielleicht wäre das mal was."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Oats and clover? Sounds like a plan." text_de="Hafer und Klee? Klingt nach einem Plan."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The booklet says it loosens the soil. But I already have so much on my plate." text_de="Im Heft steht, das lockert den Boden. Aber ich hab schon so viel um die Ohren."/>
+  <entry id="4" previousId="3" speaker="player" text_en="But crop rotation would be something to preserve the soil." text_de="Aber Fruchtwechsel wäre doch mal was, um den Boden zu schonen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="True, but that takes time and I don't know if clover grows here." text_de="Schon, aber das kostet Zeit und ich weiß nicht, ob der Klee hier wächst."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Clover definitely grows here, it's robust." text_de="Der Klee wächst hier bestimmt, der ist robust."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That may be, but I've missed the mark so many times." text_de="Mag sein, aber ich hab schon so oft danebengelegen." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe you can just start with a small piece." text_de="Vielleicht kannst du ja erst mal nur ein kleines Stück machen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="A small piece? That hardly does anything." text_de="Ein kleines Stück? Das bringt doch kaum was." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Why are you so unsure about this?" text_de="Warum bist du dir da so unsicher?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Because I don't want to ruin the soil. That's all." text_de="Weil ich den Boden nicht kaputtmachen will. Das ist alles." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="You have that field down there, which was so weak last year." text_de="Du hast doch eh das Feld da unten, das letztes Jahr so schwach war."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly why I'm thinking about it. But I don't really trust the old booklet." text_de="Genau deshalb überleg ich ja. Aber ich trau dem alten Heft nicht so recht." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Maybe you should just give it a try." text_de="Vielleicht solltest du's einfach mal ausprobieren."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Just like that? You don't know how it will go." text_de="Einfach so? Du weißt ja nicht, wie das läuft." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Are you still reading the old booklets?" text_de="Liest du immer noch die alten Hefte?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="They're better than the new stuff. At least they still contain information that's understandable." text_de="Die sind besser als das neue Zeug. Da steht wenigstens noch was drin, was man versteht."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Then you probably have more tips in there." text_de="Dann hast du bestimmt noch mehr Tipps da drin."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Tips? Most of it is outdated. But crop rotation has always been solid." text_de="Tipps? Das meiste ist veraltet. Aber Fruchtwechsel war schon immer solide."/>
+  <entry id="20" previousId="19" speaker="player" text_en="But crop rotation is timeless." text_de="Aber Fruchtwechsel ist doch zeitlos."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Timeless, sure, but each variety is different." text_de="Zeitlos schon, aber jede Sorte ist anders." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="What else is outdated?" text_de="Was ist denn sonst noch veraltet?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Oh, there are hardly any varieties from back then anymore." text_de="Ach, Sorten von damals gibt's kaum noch." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Maybe you should read something new." text_de="Vielleicht solltest du mal was Neues lesen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Read something new? I don't even have time for the old stuff." text_de="Neues lesen? Ich hab nicht mal Zeit für Altes." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="The old booklets have their merits. They contain practical information." text_de="Die alten Hefte haben schon was. Da steht Handfestes drin."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, but times are different. The prices too." text_de="Ja, aber die Zeiten sind anders. Die Preise auch." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Why do you still read them if you're so stressed?" text_de="Warum liest du die überhaupt noch, wenn du so gestresst bist?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Because I hope there's a simple solution written somewhere." text_de="Weil ich hoffe, dass irgendwo eine einfache Lösung steht."/>
+  <entry id="30" previousId="29" speaker="player" text_en="There is no simple solution, you know that." text_de="Die einfache Lösung gibt's nicht, das weißt du."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="I know. But one hopes, you know." text_de="Ich weiß. Aber man hofft halt." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Maybe it helps to talk to someone." text_de="Vielleicht hilft es, mal mit jemandem zu reden."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="With whom? The others are struggling just as much." text_de="Mit wem? Die anderen haben doch genauso zu kämpfen." relationship="minus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="You're just driving yourself crazy with that." text_de="Du machst dich damit nur verrückt."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Easy to say." text_de="Leicht gesagt." relationship="minus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="I thought you wanted to clean up, not read." text_de="Ich dachte, du wolltest aufräumen, nicht lesen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, and you get stuck doing that. That never happens to you, does it?" text_de="Ja, und dabei bleibt man halt hängen. Passiert dir wohl nie, oder?"/>
+  <entry id="38" previousId="37" speaker="player" text_en="Actually, yes, but you always find something while cleaning up." text_de="Doch, aber beim Aufräumen findet man halt immer was."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly. And then you're standing there pondering." text_de="Eben. Und dann stehst du da und grübelst." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Maybe you should just throw the notebook away." text_de="Vielleicht solltest du das Heft einfach wegwerfen."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Throw away? It's still good. Just because you don't do everything right away." text_de="Wegwerfen? Das ist doch noch gut. Nur weil man nicht alles sofort macht."/>
+  <entry id="42" previousId="41" speaker="player" text_en="Well, if it's just distracting you." text_de="Na ja, wenn's dich nur ablenkt."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Distracting? That's research." text_de="Ablenken? Das ist Recherche." relationship="minus"/>
+  <entry id="44" previousId="41" speaker="player" text_en="I thought you wanted to clear some space." text_de="Ich dachte, du willst Platz schaffen."/>
+  <entry id="45" previousId="44" speaker="npc" text_en="Clearing space, yes. But not like that." text_de="Platz schaffen, ja. Aber nicht so." relationship="plus"/>
+  <entry id="46" previousId="41" speaker="player" text_en="Then at least put it aside." text_de="Dann leg's wenigstens zur Seite."/>
+  <entry id="47" previousId="46" speaker="npc" text_en="Yeah, yeah, right away." text_de="Ja, ja, gleich." relationship="plus"/>
+  <entry id="48" previousId="37" speaker="player" text_en="What about crop rotation? Are you seriously considering that?" text_de="Was ist denn mit dem Fruchtwechsel? Überlegst du das ernsthaft?"/>
+  <entry id="49" previousId="48" speaker="npc" text_en="Maybe. But I have enough other things to do." text_de="Vielleicht. Aber ich hab genug anderes zu tun."/>
+  <entry id="50" previousId="49" speaker="player" text_en="Maybe oats, clover, wheat isn't so bad after all." text_de="Vielleicht ist Hafer, Klee, Weizen gar nicht so schlecht."/>
+  <entry id="51" previousId="50" speaker="npc" text_en="Maybe. But I'd have to get seeds and everything." text_de="Vielleicht. Aber ich müsste Saatgut besorgen und alles." relationship="plus"/>
+  <entry id="52" previousId="49" speaker="player" text_en="Then just forget it if you have too much to do." text_de="Dann lass es eben, wenn du zu viel zu tun hast."/>
+  <entry id="53" previousId="52" speaker="npc" text_en="I didn't say I'd forget it. I'm just thinking about it." text_de="Ich hab nicht gesagt, dass ich es lasse. Ich überleg nur." relationship="minus"/>
+  <entry id="54" previousId="49" speaker="player" text_en="I could help you plan that." text_de="Ich könnte dir helfen, das zu planen."/>
+  <entry id="55" previousId="54" speaker="npc" text_en="You? What do you know about crop rotation?" text_de="Du? Was weißt du denn von Fruchtwechsel?" relationship="minus"/>
+</conversation>

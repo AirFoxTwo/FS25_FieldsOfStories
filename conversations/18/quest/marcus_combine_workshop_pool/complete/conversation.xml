@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The combine is standing at the workshop." text_de="Der Mähdrescher steht bei der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Really? Then that's off my plate." text_de="Wirklich? Dann ist das vom Tisch." />
+  <entry id="3" previousId="2" speaker="player" text_en="It's on the lot, all in one piece." text_de="Er steht auf dem Platz, alles heil." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Now I can see to the rest." text_de="Gut. Jetzt kann ich mich um den Rest kümmern." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly." text_de="Gern." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. That was a real help today." text_de="Danke dir. Das war heute wirklich eine Hilfe." relationship="plus" />
+</conversation>

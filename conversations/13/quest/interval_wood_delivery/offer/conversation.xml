@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got logs lying around again." text_de="Ich hab wieder Holz liegen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two logs at the forest edge, they have to get to the selling point, otherwise it'll never happen." text_de="Zwei Stämme am Waldrand, die müssen zur Verkaufsstelle, sonst wird das nie was." />
+  <entry id="3" previousId="2" speaker="player" text_en="Same as always?" text_de="Wieder das gleiche Spiel?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. But you know how it goes: load them up and take them over." text_de="Ja. Aber du weißt ja, wie's geht: aufladen und wegbringen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll handle that." text_de="Ich übernehm das." startQuest="interval_wood_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not this time." text_de="Diesmal nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. I'll ask you next time." text_de="Schon gut. Dann frag ich dich beim nächsten Mal." />
+</conversation>

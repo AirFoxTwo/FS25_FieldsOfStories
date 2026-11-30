@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people care where their food comes from?" text_de="Ist den Leuten wichtig, woher ihr Essen kommt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Some do. Most care what it costs. I try not to lecture either way." text_de="Manche schon. Den meisten ist der Preis wichtig. Ich predige in keine Richtung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's fair. Nobody likes a sermon." text_de="Gut so. Predigten mag keiner."/>
+  <entry id="4" previousId="2" speaker="player" text_en="If it's good, people should pay for it." text_de="Wenn es gut ist, sollen die Leute es bezahlen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They should. Shouting at them about it has never helped, in my experience." text_de="Sollen sie. Ihnen deshalb Vorwürfe zu machen, hat nie geholfen, meiner Erfahrung nach." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd rather sell it cheap than preach about it." text_de="Dann verkaufe ich es lieber billig, statt zu predigen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you let the vegetables argue for you." text_de="Du lässt also das Gemüse für dich argumentieren."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. A good tomato is a better argument than I am." text_de="Genau. Eine gute Tomate argumentiert besser als ich." relationship="plus"/>
+</conversation>

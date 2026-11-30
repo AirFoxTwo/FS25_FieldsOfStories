@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Just parked the FIAT. The power take-off is driving me crazy." text_de="Hab den FIAT grad abgestellt. Die Zapfwelle macht mich fertig."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's wrong with the power take-off?" text_de="Was ist denn mit der Zapfwelle?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The gear ratio doesn't fit anymore. When mulching, the cutter works way too fast, I constantly have to work with half-clutch." text_de="Die Übersetzung passt nicht mehr. Beim Mulchen dreht das Messerwerk viel zu hoch, ich muss ständig mit halber Kupplung arbeiten."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then ask about a different gear ratio." text_de="Dann frag doch mal wegen einer anderen Übersetzung nach."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That's exactly why I'm standing here. But the guys in the workshop will probably say it's not worth it again." text_de="Genau deswegen steh ich hier. Aber die in der Werkstatt sagen bestimmt wieder, das lohnt nicht."/>
+  <entry id="6" previousId="5" speaker="player" text_en="They will find something." text_de="Die werden schon was finden."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Let's wait and see. If they just talk nonsense again, I'll take the tractor back right away." text_de="Mal abwarten. Wenn die wieder nur rumreden, nehm ich den Trecker gleich wieder mit." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="If it's not worth it, you'll have to mulch differently." text_de="Wenn das nicht lohnt, musst du halt anders mulchen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="And how? I can't drive the whole field with half-clutch. That makes the whole day even longer." text_de="Und wie? Ich kann doch nicht das ganze Feld mit halber Kupplung fahren. Das macht den ganzen Tag noch länger." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Maybe there's a used power take-off." text_de="Vielleicht gibt es ja eine gebrauchte Zapfwelle."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Used? If that's another piece of junk, I haven't gained anything." text_de="Gebraucht? Wenn das auch wieder so ein Schrottding ist, hab ich nichts gewonnen." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Sounds annoying. Has it been like this for a long time?" text_de="Klingt nervig. Ist das schon lange so?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The whole season. Same thing every time. I've had enough." text_de="Schon die ganze Saison. Jedes Mal dasselbe. Ich hab die Schnauze voll."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Then let it be checked properly." text_de="Dann lass ihn doch mal richtig durchchecken."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Checked? Do you know how much that costs? I already repair everything myself." text_de="Durchchecken? Weißt du, was das kostet? Ich reparier schon alles selbst." relationship="minus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Maybe it's not the power take-off, but the gearbox." text_de="Vielleicht liegt es nicht an der Zapfwelle, sondern am Getriebe."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It is the gearbox. The power take-off is connected to the gearbox. But I just need a different gear ratio." text_de="Das Getriebe ist es ja. Die Zapfwelle hängt doch am Getriebe. Aber ich brauch nur ne andere Übersetzung." relationship="minus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="I know that, mine had that problem too." text_de="Ich kenn das, bei meinem war das auch mal."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Really? How did you solve it?" text_de="Echt? Wie hast du das gelöst?"/>
+  <entry id="20" previousId="19" speaker="player" text_en="I got the power take-off replaced as well." text_de="Ich hab die Zapfwelle auch tauschen lassen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Replaced? Expensive, but maybe necessary. I'll think about it." text_de="Tauschen lassen? Teuer, aber vielleicht nötig. Ich überleg's mir." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="It wasn't that bad for me, I ignored it." text_de="War bei mir gar nicht so schlimm, hab's ignoriert."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Ignored? I can't ignore it when the tractor is jolting all the time." text_de="Ignoriert? Ich kann nicht ignorieren, wenn der Traktor die ganze Zeit ruckelt." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Sometimes it's the clutch, not the power take-off." text_de="Manchmal liegt's an der Kupplung, nicht an der Zapfwelle."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="The clutch is not the problem. I can clearly feel that the power take-off speed is too high." text_de="Die Kupplung ist nicht das Problem. Ich merk genau, dass die Zapfwellendrehzahl zu hoch ist." relationship="minus"/>
+  <entry id="26" previousId="3" speaker="player" text_en="Maybe the gearbox can be adjusted differently?" text_de="Vielleicht lässt sich das Getriebe anders einstellen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Adjusted differently? The gearbox has fixed gears. There's no fine-tuning." text_de="Anders einstellen? Das Getriebe hat feste Gänge. Da ist nichts mit feinjustieren."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Then only a different gear ratio helps." text_de="Dann hilft nur eine andere Übersetzung."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, that's what I'm saying. Let's see what they say here." text_de="Ja, das sag ich doch. Mal sehen, was die hier sagen." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="Maybe the power take-off speed can be adjusted via the engine speed?" text_de="Vielleicht kann man die Zapfwellendrehzahl über die Motordrehzahl anpassen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="I'm already working with half clutch, that can't be the point. That's only harmful to the clutch." text_de="Ich arbeite doch schon mit halber Kupplung, das kann ja nicht der Sinn sein. Das schadet nur der Kupplung." relationship="minus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="Sounds like a stupid design." text_de="Klingt nach einer blöden Konstruktion."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="It is stupid. The FIAT is otherwise robust, but the PTO shaft is a weak point." text_de="Blöd ist es. Der FIAT ist sonst robust, aber die Zapfwelle ist ne Schwachstelle." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="The old piece of junk has seen better days." text_de="Der alte Bock hat auch schon bessere Tage gesehen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="You can say that again. But as long as it runs, it has to work." text_de="Das kannst du laut sagen. Aber solange er läuft, muss er schuften."/>
+  <entry id="36" previousId="35" speaker="player" text_en="What's broken this time?" text_de="Was ist denn diesmal kaputt?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Not directly broken, but the PTO shaft ratio doesn't fit for mulching. The cutter works too fast." text_de="Nicht direkt kaputt, aber die Zapfwellenübersetzung passt nicht fürs Mulchen. Das Messerwerk dreht zu hoch."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Maybe there's another PTO shaft ratio available from the factory?" text_de="Vielleicht gibt es eine andere Zapfwellenübersetzung ab Werk?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="With a bit of luck. The old FIATs have a few options, but the workshop has to check first." text_de="Mit Glück. Die alten FIATs haben ja ein paar Optionen, aber die Werkstatt muss erst mal gucken." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Can't the speed somehow be throttled?" text_de="Kann man die Drehzahl nicht irgendwie drosseln?"/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Throttled? The PTO shaft has fixed speeds. You'd have to modify something." text_de="Drosseln? Die Zapfwelle hat feste Drehzahlen. Da müsste man was umbauen." relationship="minus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="But that's a specific problem." text_de="Das ist aber ein spezielles Problem."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Specific but annoying. If it were only that, I'd be happy." text_de="Speziell, aber nervig. Wenn es nur das wäre, wäre ich froh." relationship="minus"/>
+  <entry id="44" previousId="35" speaker="player" text_en="You should look for something new." text_de="Man müsste sich mal nach was Neuem umsehen."/>
+  <entry id="45" previousId="44" speaker="npc" text_en="New costs money. And the FIAT has never let me down, except for these little things." text_de="Neues kostet Geld. Und der FIAT hat mich noch nie im Stich gelassen, außer bei solchen Kleinigkeiten."/>
+  <entry id="46" previousId="45" speaker="player" text_en="Sometimes a new purchase pays off in the long run." text_de="Manchmal lohnt sich eine Neuanschaffung auf lange Sicht."/>
+  <entry id="47" previousId="46" speaker="npc" text_en="In the long run? I have to think year to year." text_de="Auf lange Sicht? Ich muss von Jahr zu Jahr denken." relationship="minus"/>
+  <entry id="48" previousId="45" speaker="player" text_en="Sure, the FIAT is robust." text_de="Klar, der FIAT ist robust."/>
+  <entry id="49" previousId="48" speaker="npc" text_en="Robust yes, but the PTO shaft is a real weak spot. Like so often with these models." text_de="Robust ja, aber die Zapfwelle ist eine Baustelle. Wie so oft bei den Modellen." relationship="plus"/>
+  <entry id="50" previousId="45" speaker="player" text_en="You just have to weigh it up." text_de="Du musst halt abwägen."/>
+  <entry id="51" previousId="50" speaker="npc" text_en="You can save that weighing up for yourself, I don't have time for such calculations." text_de="Abwägen kannst du dir sparen, ich hab keine Zeit für solche Rechnungen." relationship="minus"/>
+  <entry id="52" previousId="35" speaker="player" text_en="At least you got it running again." text_de="Wenigstens hast du ihn noch zum Laufen gebracht."/>
+  <entry id="53" previousId="52" speaker="npc" text_en="Just about. The engine stutters now and then too. But first the PTO shaft." text_de="Grad noch. Der Motor ruckelt auch schon ab und zu. Aber erst mal die Zapfwelle."/>
+  <entry id="54" previousId="53" speaker="player" text_en="Sounds like multiple problems." text_de="Klingt nach mehreren Baustellen."/>
+  <entry id="55" previousId="54" speaker="npc" text_en="Multiple problems, I have that all the time. But I have to prioritize." text_de="Mehrere Baustellen, das hab ich dauernd. Aber ich muss priorisieren." relationship="minus"/>
+  <entry id="56" previousId="53" speaker="player" text_en="Maybe you should have everything done at once." text_de="Vielleicht solltest du alles auf einmal machen lassen."/>
+  <entry id="57" previousId="56" speaker="npc" text_en="All at once? I might as well sell the farm." text_de="Alles auf einmal? Da kann ich den Hof gleich verkaufen." relationship="minus"/>
+  <entry id="58" previousId="53" speaker="player" text_en="The engine stutters? That's not a good sign." text_de="Der Motor ruckelt? Das ist kein gutes Zeichen."/>
+  <entry id="59" previousId="58" speaker="npc" text_en="Not a good sign, but it's still running. As long as it wants to, I'm not letting it go." text_de="Kein gutes Zeichen, aber noch läuft er. Solange er will, lass ich ihn nicht los." relationship="plus"/>
+  <entry id="60" previousId="1" speaker="player" text_en="Can I help you in any way?" text_de="Kann ich dir irgendwie helfen?"/>
+  <entry id="61" previousId="60" speaker="npc" text_en="Help? You can't help me unless you have a better PTO shaft with you." text_de="Helfen? Du kannst mir nicht helfen, außer du hast eine bessere Zapfwelle dabei."/>
+  <entry id="62" previousId="61" speaker="player" text_en="I know someone who has old FIAT parts." text_de="Ich kenn jemanden, der hat noch alte FIAT-Teile."/>
+  <entry id="63" previousId="62" speaker="npc" text_en="Old parts? If they are already worn out, that won't help." text_de="Alte Teile? Wenn die auch schon abgenutzt sind, bringt das nichts."/>
+  <entry id="64" previousId="63" speaker="player" text_en="Sometimes you can still find good ones." text_de="Manchmal findet man noch gute."/>
+  <entry id="65" previousId="64" speaker="npc" text_en="Good would be good. But the risk is too high for me." text_de="Gut wäre gut. Aber das Risiko ist mir zu hoch." relationship="minus"/>
+  <entry id="66" previousId="63" speaker="player" text_en="You've bought used stuff before." text_de="Du hast doch auch schon viel gebraucht gekauft."/>
+  <entry id="67" previousId="66" speaker="npc" text_en="If I buy something used, then only if I can check it myself." text_de="Wenn ich was Gebrauchtes kaufe, dann nur, wenn ich es selbst prüfen kann." relationship="plus"/>
+  <entry id="68" previousId="63" speaker="player" text_en="Just a thought." text_de="Ist nur ein Gedanke."/>
+  <entry id="69" previousId="68" speaker="npc" text_en="Thoughts are cheap." text_de="Gedanken sind billig." relationship="minus"/>
+  <entry id="70" previousId="61" speaker="player" text_en="Maybe you can install the PTO shaft from another model." text_de="Vielleicht kann man die Zapfwelle aus einem anderen Modell einbauen."/>
+  <entry id="71" previousId="70" speaker="npc" text_en="From another model? The fit is never the same. I don't want any patchwork." text_de="Aus einem anderen Modell? Die Passform ist nie gleich. Ich will keine Bastelei."/>
+  <entry id="72" previousId="71" speaker="player" text_en="But if it's identical?" text_de="Aber wenn es baugleich ist?"/>
+  <entry id="73" previousId="72" speaker="npc" text_en="Identical sounds nice, but in the end, nothing fits." text_de="Baugleich klingt schön, aber am Ende passt doch nichts." relationship="minus"/>
+  <entry id="74" previousId="71" speaker="player" text_en="Then it's better to leave it." text_de="Dann lass es lieber sein."/>
+  <entry id="75" previousId="74" speaker="npc" text_en="That's what I'm saying. I need a clean solution." text_de="Sag ich ja. Ich brauch ne saubere Lösung." relationship="plus"/>
+  <entry id="76" previousId="71" speaker="player" text_en="You've improvised before." text_de="Du hast doch schon öfter improvisiert."/>
+  <entry id="77" previousId="76" speaker="npc" text_en="I've improvised often, but not with something as important as the PTO shaft." text_de="Improvisiert hab ich oft, aber nicht bei sowas Wichtigem wie der Zapfwelle." relationship="plus"/>
+  <entry id="78" previousId="61" speaker="player" text_en="You seem stressed, just wanted to ask." text_de="Du wirkst gestresst, wollte nur fragen."/>
+  <entry id="79" previousId="78" speaker="npc" text_en="Stressed? I just don't have patience for these things." text_de="Gestresst? Ich hab halt keine Geduld für solche Sachen."/>
+  <entry id="80" previousId="79" speaker="player" text_en="I understand you." text_de="Ich versteh dich ja."/>
+  <entry id="81" previousId="80" speaker="npc" text_en="Then you know I'm not here for fun." text_de="Dann weißt du ja, dass ich nicht zum Vergnügen hier bin." relationship="plus"/>
+  <entry id="82" previousId="79" speaker="player" text_en="You should chill out." text_de="Du solltest mal runterkommen."/>
+  <entry id="83" previousId="82" speaker="npc" text_en="Chill out? If you spend all day with a problem like this, you wouldn't be calm either." text_de="Runterkommen? Wenn du den ganzen Tag mit so einem Problem verbringst, wärst du auch nicht ruhig." relationship="minus"/>
+  <entry id="84" previousId="79" speaker="player" text_en="Do you want a coffee?" text_de="Willst du einen Kaffee?"/>
+  <entry id="85" previousId="84" speaker="npc" text_en="Coffee? Not right now. I want to sort this out first." text_de="Kaffee? Jetzt nicht. Ich will erst die Sache hier klären." relationship="plus"/>
+</conversation>

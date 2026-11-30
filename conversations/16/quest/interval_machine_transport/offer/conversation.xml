@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A machine has to come over to my place." text_de="Eine Maschine muss rüber zu mir." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's still at the dealer lot. I need it in the yard, everything else can wait." text_de="Sie steht noch am Händlerplatz. Ich brauch sie im Hof, alles andere kann warten." />
+  <entry id="3" previousId="2" speaker="player" text_en="Which machine is it?" text_de="Um welche Maschine geht's?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="One I need here. You'll see it at the lot, it's standing on its own." text_de="Um eine, die ich hier brauche. Du siehst sie am Platz, sie steht allein." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get it and bring it over." text_de="Ich hol sie und bring sie rüber." startQuest="interval_machine_transport" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today." text_de="Heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. And park it properly for me." text_de="Stark. Und stell sie mir ordentlich hin." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. Then it'll have to stay where it is." text_de="Kein Ding. Dann muss sie halt stehen bleiben." />
+</conversation>

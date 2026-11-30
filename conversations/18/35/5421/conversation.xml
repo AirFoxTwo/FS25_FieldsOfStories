@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, it's great that you're here. I parked the tractor with the sprayer in front of the workshop. I'm considering whether I should change the nozzles." text_de="Joe, gut, dass du da bist. Ich hab den Traktor mit der Spritze vor der Werkstatt abgestellt. Ich überlege, ob ich die Düsen wechseln lassen soll."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's the problem with the nozzles?" text_de="Was ist denn das Problem mit den Düsen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I want to use a pesticide with a different droplet size this year. I'm not sure if my current nozzles are suitable for that. And I don't want to incur unnecessary expenses." text_de="Ich will dieses Jahr ein Pflanzenschutzmittel mit anderer Tropfengröße verwenden. Ich bin mir nicht sicher, ob meine aktuellen Düsen dafür taugen. Und ich will keine unnötigen Ausgaben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I can give you an honest assessment. Let's take a look." text_de="Ich kann dir eine ehrliche Einschätzung geben. Lass uns mal schauen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That would be good. I just want to know if it's necessary to change the nozzles. If not, I'll leave it." text_de="Das wäre gut. Ich will nur wissen, ob es nötig ist, die Düsen zu wechseln. Wenn nicht, lass ich es."/>
+</conversation>

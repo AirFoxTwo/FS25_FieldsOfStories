@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Relatieve kaartdoelen tonen"/>
+            <text name="input_IAMapNodeFocus" text="Focus op volgend doel"/>
+            <text name="input_IAMapNodeFocusBack" text="Focus op vorig doel"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Focus op volgend doel met i3d-item"/>
             <text name="gui_dialog_title" text="Gesprek met"/>
             <text name="gui_dialog_answerlabel" text="Jij:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Annuleren"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Gesprek / Telefoon"/>
+            <text name="input_IAStartConversation" text="Praat / Open telefoon"/>
             <text name="input_IAUsePhone" text="Telefoon gebruiken"/>
             <text name="gui_hud_start_conversation" text="Gesprek starten"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Voicepack"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Buur, Boer)"/>
             <text name="fos_char_homebase_desc_21" text="Woonplaats van Brian Winter."/>
             <text name="gui_phone_message" text="Inkomend gesprek"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Opnemen"/>
             <text name="gui_phone_decline" text="Weigeren"/>
             <text name="gui_phone_close" text="Sluiten"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Ontmoeten en praten"/>
             <text name="gui_help_conversations_body" text="De buren zijn verspreid over de kaart en leiden hun eigen leven. Hen ontmoeten en met hen praten is, naast de realistische gedragspatronen, een centraal onderdeel van de mod.&#10;&#10;Hoe start je een gesprek:&#10;1. Loop te voet naar een personage toe. Wanneer je dichtbij genoeg bent (ongeveer 5 meter), kun je de actie «Gesprek starten» uitvoeren.&#10;2. Druk op Shift+R om het gesprek te beginnen.&#10;3. Luister naar het gesprek of lees de ondertitels.&#10;4. Wanneer er meerdere antwoorden verschijnen, kies je de zin die je wilt zeggen. Jouw keuze bepaalt het gesprek en hoe je relatie verandert.&#10;5. In de toekomst kun je zowel over koetjes en kalfjes praten als over echte acties (bijv. machines lenen).&#10;&#10;Mensen vinden: personages verschijnen overal op de kaart. Een boer in een voertuig is meestal moeilijk te bereiken, maar als je te voet tot ongeveer 20 meter nadert, stopt hij, zet de machine uit en stapt na een tijdje uit zodat je met hem kunt praten.&#10;&#10;Ingesproken gesprekken worden afgespeeld wanneer een voicepack is geïnstalleerd; zo niet, dan kun je gewoon de tekst lezen."/>
             <text name="gui_help_controls_title" text="Bediening"/>
-            <text name="gui_help_controls_body" text="Shift+R: Start een gesprek met een persoon in de buurt. Als er niemand in de buurt is, opent in plaats daarvan je telefoon.&#10;Shift+F3: Open het verhaal- en instellingenmenu van Fields of Stories.&#10;&#10;In het bouwmenu (tijdens het plaatsen van een Fields of Stories-markering):&#10;Shift+Q: Wissel de plaatsgrootte.&#10;Shift+Delete: Verwijder alle plaatsen van het geselecteerde type."/>
+            <text name="gui_help_controls_body" text="Shift+R: Start een gesprek met een persoon in de buurt. Als er niemand in de buurt is, opent in plaats daarvan je telefoon.&#10;SHIFT+F3 opent je telefoon (apps Telefoon, Social, Instellingen en Setup).&#10;&#10;In het bouwmenu (tijdens het plaatsen van een Fields of Stories-markering):&#10;Shift+Q: Wissel de plaatsgrootte.&#10;Shift+Delete: Verwijder alle plaatsen van het geselecteerde type."/>
             <text name="gui_help_relationships_title" text="Relaties"/>
             <text name="gui_help_relationships_body" text="Elke buur onthoudt hoe hij of zij over jou denkt. Goede ontmoetingen bouwen vertrouwen op; slechte kosten je.&#10;&#10;Hoe het werkt:&#10;- Elk personage heeft een relatieniveau (begint bij 1) en punten die naar het volgende niveau vullen.&#10;- Een vriendelijk gesprek levert punten op (en een kleine bijpassende geldbeloning).&#10;- Wanneer de puntenbalk vol is, stijgt het relatieniveau en worden de punten gereset voor het volgende niveau. Hogere niveaus hebben meer punten nodig, maar geven ook grotere bonussen wanneer je het niveau bereikt.&#10;- Grove of afwijzende antwoorden kunnen punten kosten. Soms kan zelfs een ogenschijnlijk vriendelijk antwoord een negatief gevoel oproepen en je relatie verslechteren. Punten komen nooit onder nul en verlagen nooit een niveau dat je al hebt bereikt.&#10;&#10;Veldcontracten tellen ook mee: een voltooid contract verbetert je relatie met die boer, terwijl falen, annuleren of laten verlopen die evenveel verlaagt.&#10;&#10;Aan het einde van een gesprek verschijnen berichten zoals «Relatie verbeterd» of «Relatieniveau verhoogd»."/>
             <text name="gui_help_story_title" text="Tabblad Verhaal"/>
             <text name="gui_help_story_body" text="Het tabblad Verhaal geeft je een snel overzicht van elk personage en je relatie met hen. Open het menu met Shift+F3 en kies het tabblad Verhaal.&#10;&#10;Links staat een schuifbare lijst van alle buren — klik op een naam om die te selecteren. Rechts zie je het portret van het geselecteerde personage, je huidige relatie (zoals Bekend, Vriend of Familie), het relatieniveau en een voortgangsbalk die toont hoeveel relatiepunten je hebt verdiend voor het volgende niveau.&#10;&#10;Gebruik het om in één oogopslag te zien wie je al goed kent en wie je vaker zou moeten bezoeken. Zie het onderwerp Relaties voor hoe punten en niveaus worden verdiend en verloren."/>
-            <text name="gui_help_contracts_title" text="Veldcontracten en oproepen"/>
+                        <text name="gui_help_quests_title" text="Missies"/>
+            <text name="gui_help_quests_body" text="Missies zijn persoonlijke opdrachten van buren en andere personages. Aanbiedingen komen binnen via de telefoon wanneer ze beschikbaar zijn; sommige missies beginnen ook tijdens een gesprek. Accepteer of weiger ze in het gesprek. Aanbiedingen hangen af van het personage, jullie relatie en de missievoorwaarden, dus niet elke missie is altijd beschikbaar.&#10;&#10;Na acceptatie vind je de missie in de contracten-/missielijst van de game. Volg daar en op de HUD het huidige doel en de voortgang. Stappen kunnen veldwerk, leveringen, ontmoetingen of het gebruiken/terugbrengen van geleende apparatuur omvatten; het doel vermeldt de exacte vereisten. Sommige missies hebben een tijdslimiet.&#10;&#10;Voltooiing levert de vermelde beloningen op, zoals geld, relatiepunten, voorwerpen of voertuigen. Annuleren via de contractenlijst of een deadline missen kan de missie laten mislukken en de relatie met de opdrachtgever verslechteren. Geleende of gereserveerde apparatuur wordt teruggebracht of vrijgegeven."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 opent je telefoon (apps Telefoon, Social, Instellingen en Setup). Oudere instructies hieronder om het menu te openen verwijzen naar het klassieke menu: open dit via Instellingen &gt; Oud menu openen. Social toont informatie over buren, relaties en dagschema’s; Setup opent het bouwmenu."/>
+            <text name="gui_help_call_limits_note" text="In de telefooninstellingen of de game-instellingen kun je afzonderlijke dagelijkse limieten instellen voor veldwerkaanroepen en missieaanbiedingen."/>
+<text name="gui_help_contracts_title" text="Veldcontracten en oproepen"/>
             <text name="gui_help_contracts_body" text="Boeren hebben soms meer veldwerk dan ze aankunnen en bellen je om hulp. Deze aanbiedingen zijn echte, betaalde klussen op hun velden. Ze kunnen je een hele reeks velden geven om af te ronden.&#10;&#10;De oproep:&#10;1. Een boer kan je overdag bellen (ongeveer tussen 08:00 en 15:00). Je hoort een beltoon en ziet een oproepmelding.&#10;2. Open je telefoon en druk op Opnemen om het aanbod te horen, of op Weigeren / Esc om het te negeren.&#10;3. Dezelfde boer kan het later opnieuw proberen. Er is een dagelijkse limiet voor contractoproepen (instelbaar in de spelinstellingen). Als je helemaal niet opneemt, volgen er in totaal nog drie pogingen om je te bellen.&#10;&#10;Het werk kiezen: in het telefoongesprek kun je meestal het hele veld of alleen de eerste helft accepteren, en kiezen of je je eigen materieel gebruikt of de machines van de buur leent. Daarvoor moet de boer zijn machines kunnen missen. Natuurlijk kun je het verzoek ook gewoon afwijzen.&#10;&#10;Zonder lenen: je voltooit het contract met je eigen machines. Het werk wordt per hectare betaald en is klaar zodra het veld de vereiste toestand bereikt. Het veld wordt gecontroleerd met meetpunten en de voltooiingsdrempel is instelbaar in de spelinstellingen.&#10;&#10;Deze contracten worden altijd telefonisch aangevraagd en zijn pas na acceptatie zichtbaar in het gebruikelijke missiemenu.&#10;&#10;Beloning en reputatie: een voltooid contract betaalt je uit en verbetert je relatie met de boer. Falen, annuleren of verlopen doet het tegenovergestelde."/>
             <text name="gui_help_contracts_body2" text="Met lenen: de buur leent je precies de benodigde werktuigen (gewichten en de tractor worden echter niet uitgeleend). Waar nodig beginnen geleende machines al gevuld met zaad, spuitmiddel, kunstmest, mest of drijfmest, die je bij de boerderij van de buur kunt bijvullen wanneer nodig.&#10;Lenen betekent iets minder loon dan het gebruik van je eigen materieel. Belangrijk: een contract met geleend materieel blijft op 99 procent staan totdat je elke geleende machine terugrijdt naar de boerderij van de buur en hem daar afkoppelt. Pas dan geldt het contract als voltooid.&#10;&#10;Als je het materieel leent, vind je een markering op de kaart die laat zien waar de machines kunnen worden opgehaald. Daar kun je de verbruiksartikelen (bijv. drijfmest, zaad of herbicide) bijvullen en aan het einde van het contract de machines weer parkeren."/>
             <text name="gui_help_contracts_body3" text="Oogst- en aflevercontracten&#10;&#10;Sommige veldwerkcontracten vereisen ook dat je de oogst aflevert:&#10;&#10;Oogstaflevering: oogst een gewas (bijv. maïs, tarwe, koolzaad) en lever het graan af bij de silo van de boer. Het spel houdt bij wat je maaidorser verzamelt en vergelijkt dat met wat je aflevert. Je moet minstens 99 % van wat je hebt geoogst afleveren.&#10;&#10;Aflevering van maaien: maai gras en lever het (als balen of los) af bij de silo van de boer.&#10;&#10;Ophalen en afleveren: oogst of maai het gewas en breng het naar de silo van de boer, die op de kaart met een rode cirkel is gemarkeerd. De silo is voor de duur van het contract tijdelijk toegankelijk — ergens anders lossen (bijv. het gewas verkopen) telt niet.&#10;&#10;Verbruiksklussen (kalk, kunstmest, drijfmest, spuitmiddel, zaad, mest): de silo van de boer is gevuld met het benodigde verbruiksartikel, zodat je je werktuig daar kunt bijvullen in plaats van het te kopen.&#10;&#10;Als meerdere aflevercontracten dezelfde silo en hetzelfde gewastype delen, worden de leveringen evenredig over hen verdeeld.&#10;&#10;Takenlijst: de missiedetails tonen Veldwerk, Aflevering en (als je machines hebt geleend) Materieel terugbrengen als afzonderlijke taken met de huidige aflevervoortgang.&#10;&#10;Geforceerd voltooien: een knop «Geforceerd voltooien» in het contractenmenu sluit een bijna voltooid contract af (meer dan 70 %).&#10;&#10;Voortgangsweergave:&#10;0-80 % beslaat het veldwerk, 80-99 % betekent dat het veldwerk klaar is maar de aflevering nog openstaat. Bij 100 % zijn beide klaar — haal het contract op in het missiemenu om je betaling te ontvangen.&#10;&#10;Extra afleverbonus:&#10;de boer verwacht dat de hele oogst wordt afgeleverd — houd niets voor jezelf. Je kunt blijven afleveren nadat het contract 100 % heeft bereikt. Wanneer je het afhaalt, levert elk overschot boven wat er bij voltooiing in de silo zat een relatiebonus van +50 op."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Gesprekken kunnen volledig worden ingesproken. De gesproken audio komt als een apart voicepack, zodat de mod zelf klein blijft.&#10;&#10;Een voicepack installeren: download het voicepack (zie de GitHub-pagina van de mod voor de exacte downloadlocatie: AirFoxTwo/FS25_FieldsOfStories) en pak het zo uit dat de map «conversations» in de modSettings-map van de mod staat (modSettings/FS25_FIELDS_OF_STORIES). Als het pack ontbreekt of verouderd is, verschijnt een waarschuwingsvenster met de knoppen «Opnieuw controleren» en «Negeren». Je kunt zonder blijven spelen; gesprekken tonen dan nog steeds ondertitels, alleen zonder gesproken audio.&#10;&#10;Talen: de mod is volledig vertaald in het Engels en Duits. De weergegeven tekst volgt automatisch de taal van je spel. Voicepacks komen in bijpassende Engelse en Duitse versies, en de mod speelt de audio die past bij het geïnstalleerde pack, anders bij de spel taal.&#10;&#10;Gespreksgeneratie (gevorderd): elk personage heeft eigen gespreksteksten met jou. In totaal komt dit neer op meer dan 10.000 geschreven en ingesproken gespreksdelen. Elk gesprek is handmatig gecontroleerd (ten minste op plausibiliteit). Woord- of grammaticafouten kunnen echter niet worden uitgesloten.&#10;&#10;Stemgeneratie (gevorderd): elk personage heeft een eigen stem, gegenereerd vanuit een text-to-speech stemontwerp. Deze stemmen worden vervolgens voor alle gespreksteksten opgenomen via stemklonen op een lokale NVIDIA RTX 5080. Het plan is om de kwaliteit te verbeteren door verdere optimalisatie of zelfs echte stemacteurs, wat echter aanzienlijke inspanning vergt."/>
             <text name="gui_help_support_title" text="Ondersteuning en feedback"/>
             <text name="gui_help_support_body" text="Een bug gevonden of een idee om de mod te verbeteren? Jouw feedback is zeer welkom.&#10;&#10;Feedback, bugmeldingen en functieverzoeken kun je het beste sturen via de GitHub-pagina van de mod: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Bij het melden van een probleem helpt het enorm om het volgende toe te voegen:&#10;- een korte beschrijving van wat er gebeurde en wat je verwachtte,&#10;- de stappen om het te reproduceren,&#10;- de kaart waarop je speelt,&#10;- je logbestand als je het kunt bijvoegen.&#10;&#10;Duidelijke, gedetailleerde meldingen versnellen oplossingen enorm. Bedankt dat je helpt Fields of Stories te verbeteren."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive-ritten"/>
+            <text name="gui_help_autodrive_body" text="Optioneel: met de AutoDrive-mod rijden buren met hun voertuigen over het AutoDrive-netwerk tussen hun activiteiten, in plaats van gewoon op de volgende plek te verschijnen.&#10;&#10;Vereisten:&#10;- De AutoDrive-mod is geïnstalleerd en actief.&#10;- De kaart heeft een AutoDrive-netwerk met minstens 100 routepunten dat de thuisbases van de buren verbindt met de plekken die ze bezoeken (werkplaats, winkel, velden, ...). Maak een eigen netwerk of laad in AutoDrive een kant-en-klaar routepakket.&#10;- De instelling 'Max. gelijktijdige AutoDrive-ritten' staat niet op 'Uitgeschakeld' (standaard). Je vindt deze in de app Instellingen van de telefoon en in de spelinstellingen.&#10;&#10;Na het laden van een savegame laat een 'FoS:'-melding zien of AutoDrive en een netwerk zijn gevonden.&#10;&#10;Zo werkt het:&#10;- Als de activiteit van een buur eindigt en de volgende ergens anders plaatsvindt, rijdt de buur daar met AutoDrive naartoe.&#10;- Heeft de volgende activiteit een andere machine of ander werktuig nodig, dan rijdt de buur eerst naar huis, wisselt daar de uitrusting en rijdt daarna naar de nieuwe plek.&#10;- 'Max. gelijktijdige AutoDrive-ritten' beperkt hoeveel buren tegelijk onderweg zijn. Hogere waarden voelen levendiger maar kosten meer prestaties.&#10;- Wordt er geen route gevonden of loopt een voertuig vast, dan eindigt de rit en gaat de buur gewoon verder op de volgende plek."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Let op: hierna moet het spel worden opgeslagen."/>
             <text name="gui_mapinit_remove_mod" text="Mod-gegevens verwijderen"/>
             <text name="gui_mapinit_open_construction_menu" text="Bouwmenu openen"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Ophaalpunt geleend materieel"/>
             <text name="ia_mission_borrow_yard_marker" text="Geleend materieel — ophalen en terugbrengen"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Oproepen voor veldwerk per dag"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Dagelijkse limiet voor veldwerkoproepen van alle buren."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Questoproepen per dag"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Dagelijkse limiet voor questaanbiedingen van alle buren."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Max. gelijktijdige AutoDrive-ritten"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Maximaal aantal gelijktijdige AutoDrive-ritten over alle NPC's. Uitgeschakeld = er worden geen ritten gestart. Onbeperkt = geen limiet."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Uitgeschakeld"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Onbeperkt"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Contractoproepen per dag"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Maximaal aantal contractoproepen per speldag over alle buren."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Geen"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Onbeperkt"/>
             <text name="ia_settings_missionOfferMode_title" text="Missieaanbod-modus"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klassiek: vanilla-missies blijven op de kaart, geen contractoproepen. Realistisch: alleen contractoproepen van buren, vanilla-missies verwijderd."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klassiek: standaard veldcontracten blijven op de kaart. Realistisch: buren bellen met aanbiedingen voor veldwerk; standaardcontracten worden uitgeschakeld."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klassiek"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realistisch"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Contractvelden per buur"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100%"/>
             <text name="ia_npc_unavailable" text=" (Niet beschikbaar)"/>
             <text name="gui_language" text="nl"/>
+            <text name="gui_phone_settings_advanced" text="Oud menu openen"/>
+            <text name="gui_phone_call_contact" text="Bel %s"/>
+            <text name="gui_phone_quest_call_hint" text="Druk op de contactknop om %s nu te bellen."/>
+            <text name="gui_phone_contacts_heading" text="Contacten"/>
+            <text name="gui_phone_missed_call" text="Gemiste oproep"/>
+            <text name="gui_phone_idle_greeting" text="Geen oproepen op dit moment. Je buren zijn op het land."/>
+            <text name="gui_phone_idle_contacts_empty" text="Nog geen contacten. Maak eerst kennis met je buren op de kaart."/>
+            <text name="gui_phone_contact_level" text="Niveau %s"/>
+            <text name="gui_phone_list_prev" text="Vorige"/>
+            <text name="gui_phone_list_next" text="Volgende"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Oproep verbinden…"/>
+            <text name="gui_phone_no_answer" text="Geen antwoord"/>
+            <text name="gui_phone_hangup" text="Ophangen"/>
+            <text name="gui_phone_menu_help" text="Waarmee kan ik je helpen?"/>
+            <text name="gui_phone_decline_offer" text="Komt nu niet uit"/>
+            <text name="gui_phone_decline_offer_reply" text="Natuurlijk, geen probleem. Misschien een andere keer."/>
+            <text name="gui_phone_missed_callback_greeting" text="Hoi, probeerde je me te bellen?"/>
+            <text name="gui_phone_app_back" text="Terug"/>
+            <text name="gui_phone_app_phone" text="Telefoon"/>
+            <text name="gui_phone_app_social" text="Sociaal"/>
+            <text name="gui_phone_app_settings" text="Instellingen"/>
+            <text name="gui_phone_app_setup" text="Inrichting"/>
+            <text name="gui_phone_app_map" text="Kaart"/>
+            <text name="gui_phone_map_place_size" text="Plaatsgrootte"/>
+            <text name="gui_phone_map_character" text="Personage (thuisbasis)"/>
+            <text name="gui_phone_map_types_heading" text="Plaatssoorten"/>
+            <text name="gui_phone_map_save" text="Plaats opslaan"/>
+            <text name="gui_phone_map_save_fmt" text="Plaats opslaan: %s"/>
+            <text name="gui_phone_map_generate" text="Plaatsen genereren"/>
+            <text name="gui_phone_map_nudge" text="Voertuig naar links verplaatsen"/>
+            <text name="gui_phone_map_generated" text="Plaatsmarkeringen gegenereerd."/>
+            <text name="gui_phone_map_nudged" text="Voertuig 5 m naar links verplaatst."/>
+            <text name="gui_phone_map_unavailable" text="Kaartgereedschap is momenteel niet beschikbaar."/>
+            <text name="gui_phone_social_heading" text="Buren"/>
+            <text name="gui_phone_social_empty" text="Nog geen buren gevonden."/>
+            <text name="gui_phone_social_relationship" text="Relatie"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Voertuigen"/>
+            <text name="gui_phone_social_situation" text="Huidige situatie"/>
+            <text name="gui_phone_social_schedule" text="Veldwerkplanning"/>
+            <text name="ia_quest_started" text="Opdracht gestart: %s"/>
+            <text name="ia_quest_title" text="Opdracht"/>
+            <text name="ia_quest_exit_vehicle" text="uitstappen"/>
+            <text name="ia_quest_completed" text="Opdracht voltooid: %s"/>
+            <text name="ia_quest_failed" text="Opdracht mislukt: %s"/>
+            <text name="ia_quest_reward" text="Opdrachtbeloning: %s"/>
+            <text name="ia_quest_mission_title" text="Opdracht voor %s"/>
+            <text name="ia_quest_character_fallback" text="Personage %s"/>
+            <text name="ia_quest_unknown_giver" text="Onbekend"/>
+            <text name="ia_quest_mission_not_acceptable" text="Dit contract kan alleen tijdens een gesprek met de buur worden aangenomen."/>
+            <text name="ia_quest_loan_vehicle_label" text="Leenvoertuig"/>
+            <text name="ia_quest_loading_world_objects" text="Objecten zoeken…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="De kaart wordt op de achtergrond gescand — het spel blijft actief."/>
+            <text name="ia_quest_details_steps" text="Voortgang"/>
+            <text name="ia_quest_details_task" text="Huidige taak"/>
+            <text name="ia_quest_details_relationship" text="Relatie"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive is niet gevonden. Er is geen AutoDrive-route/netwerk beschikbaar."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive gevonden. Er is een route/netwerk beschikbaar (%s routepunten)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive gevonden, maar er is geen route/netwerk beschikbaar."/>
 	</texts>
 </l10n>

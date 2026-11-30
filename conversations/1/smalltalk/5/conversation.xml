@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is it true that you talk to your old tractor?" text_de="Stimmt es, dass du mit deinem alten Traktor redest?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Of course I do. Her name is Grete, and she's sensitive about the clutch." text_de="Natürlich. Sie heißt Grete, und sie ist empfindlich, was die Kupplung angeht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And does she answer?" text_de="Und antwortet sie auch?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a bit much, even for you." text_de="Das ist selbst für dich ein bisschen viel."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="She starts every time I ask nicely. That's answer enough." text_de="Sie springt jedes Mal an, wenn ich nett frage. Das ist Antwort genug." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Laugh all you like. You're the one who'll be walking." text_de="Lach du nur. Du bist derjenige, der laufen darf." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fine. I'll greet Grete properly next time." text_de="Gut. Ich grüße Grete das nächste Mal anständig."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You'd better. She remembers who was rude to her." text_de="Das will ich dir geraten haben. Sie merkt sich, wer frech zu ihr war." relationship="plus"/>
+</conversation>

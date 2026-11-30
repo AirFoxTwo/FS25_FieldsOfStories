@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Are you a bad loser?" text_de="Kannst du schlecht verlieren?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Terrible. I once sulked for two days over a lost arm-wrestle." text_de="Furchtbar. Nach einem verlorenen Armdrücken habe ich zwei Tage geschmollt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Two days?" text_de="Zwei Tage?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's not normal." text_de="Das ist nicht normal."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It wasn't normal, it was educational. I've won every rematch since." text_de="Es war nicht normal, es war lehrreich. Seitdem habe ich jeden Rückkampf gewonnen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Normal is boring. Ask anyone who's ever trained with me." text_de="Normal ist langweilig. Frag jeden, der je mit mir trainiert hat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll arm-wrestle you, then." text_de="Dann armdrücke ich mit dir."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Brave. I'll go easy on you. For the first second." text_de="Mutig. Ich lasse dich gewinnen. Die erste Sekunde lang." relationship="plus"/>
+</conversation>

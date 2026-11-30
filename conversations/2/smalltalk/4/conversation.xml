@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Did your father teach you the farming, or did you learn it yourself?" text_de="Hat dein Vater dir die Landwirtschaft beigebracht, oder hast du es selbst gelernt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Both. He had a saying for everything, and half of them were right." text_de="Beides. Er hatte für alles einen Spruch, und die Hälfte davon stimmte."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Which one stuck?" text_de="Welcher ist hängen geblieben?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like he was a character." text_de="Klingt, als wäre er ein Original gewesen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Patience is the only machine you can't buy. That one stuck." text_de="Geduld ist die einzige Maschine, die man nicht kaufen kann. Der ist hängen geblieben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="The rest was mostly about the price of pigs. I'd rather not repeat those." text_de="Der Rest ging meistens um Schweinepreise. Die wiederhole ich lieber nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Patience I can work with." text_de="Mit Geduld kann ich arbeiten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. It's the one thing this place asks for, over and over." text_de="Gut. Es ist das Einzige, was dieser Hof immer wieder verlangt." relationship="plus"/>
+</conversation>

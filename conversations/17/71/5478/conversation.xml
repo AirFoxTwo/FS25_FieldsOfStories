@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good morning, Joe. I'm just refilling the hydraulic oil, the barrel wants more than I thought." text_de="Morgen, Joe. Bin gerade am Hydrauliköl nachfüllen, das Fass will mehr, als ich dachte."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Do you need help, or should I not disturb you?" text_de="Brauchst du Hilfe, oder soll ich dich lieber nicht stören?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I don't need help right now. But since I've been using the thinner oil, I feel like I'm at a gas station when refilling." text_de="Hilfe ist grad nicht nötig. Aber seit ich das dünnere Öl nehme, komm ich mir beim Nachfüllen vor wie bei der Tankstelle."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What's different about the oil?" text_de="Was genau ist anders an dem Öl?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="It's thinner. In winter, it gets everywhere faster, and the vacuum pump starts more easily." text_de="Es ist dünnflüssiger. Im Winter kommt es schneller überall hin, und die Vakuumpumpe dreht leichter an."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Do you really notice a difference in everyday life, just a few seconds?" text_de="Merkst du das im Alltag wirklich, so ein paar Sekunden?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Especially in the morning, when everything is cold, it makes a difference. The tractor doesn't have to work as hard." text_de="Gerade morgens, wenn alles kalt ist, macht das schon was aus. Der Traktor muss nicht so arbeiten." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And in summer? Doesn't it get too thin then?" text_de="Und im Sommer? Wird es dann nicht zu dünn?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I'll keep an eye on it. So far, it's caused no problems, but I want to wait for a season first." text_de="Ich behalt's im Auge. Bisher hat's keine Probleme gemacht, aber ich will erst mal eine Saison abwarten." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Would you use the oil in the other machines as well?" text_de="Würdest du das Öl auch in den anderen Maschinen nehmen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I'm thinking about it. But I need to have some peace first." text_de="Darüber denk ich nach. Dafür müsste ich aber erst mal Ruhe haben." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Isn't that bad for the pump?" text_de="Ist das nicht schlecht für die Pumpe?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Not so far. If it stays that way, I'll stick with it." text_de="Bisher nicht. Wenn das so bleibt, bleib ich dabei." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Sounds like you're satisfied." text_de="Hört sich an, als wärst du zufrieden."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I'd be satisfied if the linkage would fit already. But at least the oil doesn't cause any fuss." text_de="Zufrieden wär ich, wenn das Gestänge schon passen würde. Aber das Öl macht wenigstens keine Sperenzchen." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="What kind of oil are you pouring in there? Is it new?" text_de="Was für Öl kippst du da rein? Ist das ein neues?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It's a new thinner hydraulic oil. Since winter in the barrel." text_de="Das ist ein neues dünnflüssigeres Hydrauliköl. Seit dem Winter im Fass."/>
+  <entry id="18" previousId="17" speaker="player" text_en="And are you satisfied with it?" text_de="Und bist du damit zufrieden?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Mostly, yes. The cold start is better, and the pump doesn't feel as sluggish anymore." text_de="Meistens schon. Der Kaltstart ist besser, und die Pumpe fühlt sich nicht mehr so träge an."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Do you think that saves maintenance costs?" text_de="Denkst du, das spart Wartungskosten?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="It might. If the vanes consume less, I'm fine with that." text_de="Kann sein. Wenn die Lamellen weniger schlucken, ist mir das recht." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Have you talked to the manufacturer?" text_de="Hast du schon mal mit dem Hersteller gesprochen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No time for that. I'm just trying it out." text_de="Keine Zeit für so was. Ich probier das einfach aus." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Why does that stress you out at all?" text_de="Warum stresst dich das überhaupt?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Because I have to not only refill the oil but also adjust the linkage." text_de="Weil ich nicht nur Öl nachkippen muss, sondern auch noch das Gestänge einstellen soll." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="That must be more expensive, right?" text_de="Das ist bestimmt teurer, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="A few euros more. But I'm hoping that the pump lasts longer." text_de="Ein paar Euro mehr. Dafür hoff ich, dass die Pumpe länger hält." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I'm not familiar with that kind of stuff." text_de="Ich kenn mich mit sowas nicht aus."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="You don't have to be. You have your own projects." text_de="Musst du ja auch nicht. Du hast ja deine eigenen Baustellen." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Sounds like you have too much on your plate again." text_de="Klingt, als hättest du mal wieder zu viel um die Ohren."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="More than enough. But the barrel needs oil, otherwise everything will be stalled tomorrow." text_de="Mehr als genug. Aber das Fass braucht Öl, sonst steht morgen alles."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Don't you want to hire someone?" text_de="Willst du nicht mal jemanden einstellen?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I'll manage. It's just that sometimes a second man would be worth his weight in gold." text_de="Ich komm schon klar. Nur manchmal wär ein zweiter Mann Gold wert." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="What do you still have to do today?" text_de="Was musst du heute noch alles machen?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Put in the oil, adjust the rods, then carry on. The day's already gone anyway." text_de="Öl rein, Gestänge einstellen, dann weiter. Der Tag ist eh schon gelaufen." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="When you're done, do you want to grab a drink?" text_de="Wenn du fertig bist, willst du dann was trinken?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Not today. I still have to go somewhere." text_de="Heute nicht. Ich muss noch wohin." relationship="minus"/>
+</conversation>

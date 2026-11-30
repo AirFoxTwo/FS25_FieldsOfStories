@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Wet weather again. Machines hate this." text_de="Wieder nasses Wetter. Die Maschinen hassen das."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They do. Rust never sleeps, as they say." text_de="Das tun sie. Rost schläft bekanntlich nie."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Good thing you keep the spare parts in stock." text_de="Gut, dass du die Ersatzteile auf Lager hast."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Rain always means more repairs and more waiting." text_de="Regen bedeutet immer mehr Reparaturen und mehr Warten."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then bring it in early. We'll get it sorted." text_de="Dann bring sie früh vorbei. Wir kriegen das hin." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Let's not turn today into a work list." text_de="Machen wir aus dem heutigen Tag keine Arbeitsliste." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Agreed. I'll leave the toolbox closed." text_de="Einverstanden. Ich lasse den Werkzeugkasten zu."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Smart man. Even I take a day off now and then." text_de="Kluger Mann. Auch ich habe ab und zu frei." relationship="plus"/>
+</conversation>

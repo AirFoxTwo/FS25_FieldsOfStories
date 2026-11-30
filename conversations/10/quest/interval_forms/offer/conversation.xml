@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The forms for the office are ready at my place." text_de="Bei mir liegen die Formulare für das Amt bereit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to be collected and handed in, and I'm stuck here." text_de="Sie müssen abgeholt und abgegeben werden, und ich sitze hier fest." />
+  <entry id="3" previousId="2" speaker="player" text_en="How many are there?" text_de="Wie viele sind es?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="One delivery, neatly bundled. It's standing on my yard, you can load it straight away." text_de="Eine Lieferung, sauber gebündelt. Sie steht auf meinem Hof, du kannst sie direkt aufladen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll collect the forms and bring them to the office." text_de="Ich hole die Formulare und bringe sie zum Amt." startQuest="interval_forms" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That's one item I can cross off my list." text_de="Danke. Das ist ein Punkt, den ich von meiner Liste streichen kann." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then it stays where it is for the time being." text_de="Verstanden. Dann bleibt es bis auf Weiteres liegen." />
+</conversation>

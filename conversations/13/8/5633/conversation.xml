@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. The rain has really washed a lot away here. I'm just pushing the bigger stuff back." text_de="Hey Joe. Der Regen hat hier ordentlich was ausgespült. Ich schieb nur mal das Gröbste zurück."/>
+  <entry id="2" previousId="1" speaker="player" text_en="That looks like work." text_de="Das sieht nach Arbeit aus."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, it won't get better on its own. I wanted to work in some fresh gravel here anyway." text_de="Ja, das wird nicht von allein besser. Ich wollte hier ohnehin bald frischen Schotter einarbeiten."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What do you think, which grain size fits best?" text_de="Was meinst du, welche Körnung da am besten passt?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I think a coarser grain, so the water drains faster. Finer material just gets washed away again." text_de="Ich denke, eine gröbere Körnung, damit das Wasser schneller abläuft. Feineres Material spült nur wieder weg."/>
+  <entry id="6" previousId="5" speaker="player" text_en="And if you take something finer, won't it compact better?" text_de="Und wenn du was Feineres nimmst, verdichtet sich das nicht besser?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Something finer does compact better, but in heavy rain, it washes away faster. So better something coarser to keep the surface stable." text_de="Etwas Feineres verdichtet sich zwar besser, aber bei starkem Regen spült es schneller weg. Deshalb lieber etwas gröber, da bleibt die Oberfläche stabil." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Do you already have the material or do you need to get it first?" text_de="Hast du das Material schon da oder musst du es erst holen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I need to check what is left from last time. Otherwise, I'll order some." text_de="Ich muss erst schauen, was noch vom letzten Mal übrig ist. Ansonsten bestelle ich was nach." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="That sounds like a plan. The path will thank you for it." text_de="Das klingt nach einem Plan. Der Weg wird's dir danken."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, the path will be grateful. And it saves me work later if I do it right now." text_de="Ja, der Weg ist da dankbar. Und es spart mir spätere Arbeit, wenn ich es gleich richtig mache." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="That's going to be quite a bit of shoveling." text_de="Das wird ordentlich was zu schaufeln geben."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Oh, that's routine. A little exercise doesn't hurt." text_de="Ach, das ist Routine. Ein bisschen Bewegung schadet nicht." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="You could also do something about the water right away." text_de="Da könnte man auch gleich was gegen das Wasser unternehmen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sure, a small cross drain would be best, but that's more effort. Maybe the gravel will be enough for now." text_de="Klar, eine kleine Querrinne wäre am besten, aber das ist mehr Aufwand. Vielleicht reicht der Schotter erst mal."/>
+  <entry id="16" previousId="15" speaker="player" text_en="Such a cross drain would be better permanently." text_de="So eine Querrinne wäre schon dauerhaft besser."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It would be permanent, but first I need to see how much time I can invest in it. All the paths are waiting." text_de="Dauerhaft wäre sie, aber erst mal muss ich sehen, wie viel Zeit ich da reinstecken kann. Die Wege warten ja alle." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Is it a lot of effort to create such a drain?" text_de="Ist das viel Aufwand, so eine Rinne anzulegen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It's manageable. You need a few hours, some gravel, and a slope so the water can drain to the side." text_de="Es geht. Man braucht ein paar Stunden, etwas Schotter und ein Gefälle, damit das Wasser seitlich ablaufen kann." relationship="plus"/>
+  <entry id="20" previousId="15" speaker="player" text_en="You could also just pile the gravel up higher." text_de="Man könnte auch einfach den Schotter höher aufschütten."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Just piling it higher won't last long. The water undermines it from below, and the drain comes back." text_de="Nur höher aufschütten hält nicht lange. Das Wasser untergräbt das dann von unten und die Rinne kommt wieder." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="Your dog doesn't seem to be interested in any of this." text_de="Dein Hund scheint sich für das alles gar nicht zu interessieren."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="He's used to it. For him, it's just a walk." text_de="Der ist das gewohnt. Für ihn ist das nur ein Spaziergang."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Is he actually good on his feet?" text_de="Ist er eigentlich gut zu Fuß?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, he's tough. He keeps up well, even if it takes longer." text_de="Ja, der ist zäh. Der hält gut mit, auch wenn's länger wird." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="He looks like he has experienced quite a bit." text_de="Er sieht aus, als hätte er schon einiges erlebt."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="He's been around for a few years. Accordingly, he has become quite calm." text_de="Er ist schon ein paar Jahre dabei. Entsprechend ruhig ist er geworden." relationship="plus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Does he make sure you don't stand too long?" text_de="Passt er auf, dass du nicht zu lange stehen bleibst?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="He waits patiently until I move on. He knows the drill." text_de="Der wartet geduldig, bis ich weitergehe. Er kennt das schon." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="It looks like a small stream bed." text_de="Sieht ja aus wie ein kleines Bachbett."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="You can say that. The ground is quite soft at that spot, every rain washes deeper there." text_de="Kann man so sagen. Der Boden ist an der Stelle recht weich, da spült jeder Regen tiefer aus."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Was it just the rain or also the drainage?" text_de="Ist das nur der Regen gewesen oder auch der Ablauf?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="The drainage isn't optimal anymore either. The water just seeks other paths." text_de="Der Ablauf ist auch nicht mehr optimal. Das Wasser sucht sich dann halt andere Wege." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The ground here is really sandy." text_de="Der Boden ist hier echt sandig."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, the ground here is quite fine-grained, it doesn't make it any better. The rain easily takes the material with it." text_de="Ja, der Boden ist hier recht feinkörnig, das macht es nicht besser. Der Regen nimmt das Material leicht mit." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="The ditch runs down the path for quite a distance." text_de="Die Rinne zieht sich ja schon ein Stück den Weg runter."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, it goes all the way down. I need to attend to that soon, or it will get worse." text_de="Ja, die zieht sich schon den ganzen Weg runter. Da muss ich demnächst ran, sonst wird's schlimmer." relationship="plus"/>
+</conversation>

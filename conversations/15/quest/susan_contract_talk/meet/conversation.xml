@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Thanks for meeting me at your farm. I'm interested in how you see us working together." text_de="Danke, dass Sie mich auf Ihrem Hof treffen. Mich interessiert, wie Sie sich unsere Zusammenarbeit vorstellen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="For me, the important thing is that deliveries are predictable for both sides." text_de="Mir ist wichtig, dass Lieferungen für beide Seiten planbar bleiben." />
+  <entry id="3" previousId="2" speaker="player" text_en="Then we should start with what each of us can reliably plan around." text_de="Dann sollten wir zuerst klären, womit beide Seiten verlässlich planen können." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. We should agree on how to coordinate and leave room for the work on both farms." text_de="Genau. Wir sollten die Absprachen klären und genug Spielraum für die Arbeit auf beiden Höfen lassen." />
+  <entry id="5" previousId="4" speaker="player" text_en="And if something changes, we tell each other early instead of rushing at the last minute." text_de="Und wenn sich etwas ändert, sagen wir einander rechtzeitig Bescheid, statt alles auf den letzten Drücker zu erledigen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Yes. Clear communication is as important as the terms themselves." text_de="Ja. Klare Absprachen sind genauso wichtig wie die Konditionen selbst." />
+  <entry id="7" previousId="6" speaker="player" text_en="That makes sense. I'll read the draft carefully before I decide." text_de="Das klingt sinnvoll. Ich lese den Entwurf in Ruhe, bevor ich mich entscheide." />
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Take it with you and come back with any questions." text_de="Gut. Nehmen Sie ihn mit und kommen Sie mit Ihren Fragen wieder." relationship="plus" />
+</conversation>

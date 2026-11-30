@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a demo combine at the dealer, and Emma wants to try it for a day before she decides. Pick it up there and park it at her farm." text_de="Ich hab einen Vorführmähdrescher beim Händler stehen, und Emma will ihn einen Tag testen, bevor sie sich entscheidet. Hol ihn beim Händler ab und stell ihn bei Emma auf den Hof." />
+  <entry id="2" previousId="1" speaker="player" text_en="And then I report back to you?" text_de="Und dann melde ich mich bei dir?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, call me once it's standing there. And you tell Emma yourself afterwards, so she knows what to expect." text_de="Genau, ruf mich an, sobald er steht. Und Emma sagst du danach selbst Bescheid, damit sie weiß, was sie erwartet." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, I'll bring the combine to Emma and call you." text_de="Okay, ich bring den Mähdrescher zu Emma und ruf dich an." startQuest="andy_demo_combine" />
+  <entry id="5" previousId="3" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. And tell Emma she should really put it through its paces." text_de="Danke dir. Und sag Emma, sie soll ihn ordentlich ausprobieren." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="All right. Then I'll have to reschedule." text_de="Alles klar. Dann muss ich umplanen." />
+</conversation>

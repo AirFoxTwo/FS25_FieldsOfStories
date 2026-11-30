@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Did you grow up on a farm?" text_de="Bist du auf einem Hof aufgewachsen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="On this one. My mother cooked for whoever turned up, and somebody always turned up." text_de="Auf diesem. Meine Mutter kochte für jeden, der kam, und es kam immer jemand."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds like a good house to grow up in." text_de="Klingt nach einem guten Haus zum Aufwachsen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Family dinners sound like a lot of work." text_de="Familienessen klingen nach viel Arbeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Loud and full. I've been trying to get that back ever since." text_de="Laut und voll. Ich versuche seitdem, das zurückzubekommen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It was work. She never once said so." text_de="Es war Arbeit. Sie hat es nie gesagt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you still cook for a crowd?" text_de="Kochst du noch für viele?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Whenever I can find a crowd. That's the easiest part." text_de="Wann immer ich welche finde. Das ist der leichteste Teil." relationship="plus"/>
+</conversation>

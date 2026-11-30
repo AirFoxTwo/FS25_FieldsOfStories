@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="You're known for your dry remarks. Tell me one." text_de="Du bist ja für deine trockenen Kommentare bekannt. Erzähl einen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I always say: a handshake is a good contract as long as both hands are still attached." text_de="Ich sage immer: Ein Handschlag ist ein guter Vertrag, solange beide Hände noch dran sind."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's actually a good line." text_de="Das ist eigentlich ein guter Satz."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And that's what people around here say too?" text_de="Und das sagen die Leute im Dorf auch?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Mostly quoted by people who haven't understood it." text_de="Es zitieren ihn meistens die, die ihn nicht verstanden haben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Around here they say I'm cold. I say that's being clear." text_de="Im Dorf sagt man, ich sei kühl. Ich nenne es deutlich." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then stay clear. It works." text_de="Dann bleib deutlich. Es funktioniert ja."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It works because nobody has to guess what I mean." text_de="Es funktioniert, weil niemand raten muss, was ich meine." relationship="plus"/>
+</conversation>

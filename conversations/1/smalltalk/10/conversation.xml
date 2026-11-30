@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you remember your first animal on the farm?" text_de="Erinnerst du dich an dein erstes Tier auf dem Hof?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The first calf that was properly mine. I stood in the stall for an hour and did nothing but look at it." text_de="An das erste Kalb, das ganz allein meins war. Ich stand eine Stunde im Stall und habe nur geschaut."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what did you do?" text_de="Und was hast du gemacht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must have been terribly nervous." text_de="Du musst furchtbar nervös gewesen sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Terrified. It was so small, and suddenly the whole farm depended on it." text_de="Todesangst. So klein war das, und plötzlich hing der ganze Hof daran." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't make it into a story. It was a calf, and I was green." text_de="Mach keine Geschichte daraus. Es war ein Kalb, und ich war grün hinter den Ohren." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="It's a good story anyway." text_de="Es ist trotzdem eine gute Geschichte."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It is. I still check the first stall when I walk past it." text_de="Ist es. Ich schaue immer noch in die erste Box, wenn ich vorbeikomme." relationship="plus"/>
+</conversation>

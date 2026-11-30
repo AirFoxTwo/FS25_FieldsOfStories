@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the first cut the best part of the year?" text_de="Ist der erste Schnitt der schönste Teil des Jahres?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It's the loudest. Grass everywhere, in the cab, in the collar, in the sandwiches." text_de="Er ist der lauteste. Gras überall, in der Kabine, im Kragen, in den Broten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And still worth it?" text_de="Und trotzdem lohnt es sich?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="It always sounds like a lot of dust." text_de="Es klingt immer nach einer Menge Staub."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Worth it. A full barn in June is a quiet winter in the head." text_de="Es lohnt sich. Eine volle Scheune im Juni ist ein ruhiger Winter im Kopf." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Dust, noise, and a blade that needs sharpening twice. Nobody said it was elegant." text_de="Staub, Lärm und ein Messer, das zweimal geschärft werden muss. Elegant hat das keiner genannt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll take the noise over the paperwork." text_de="Ich nehme den Lärm lieber als den Papierkram."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then come along. I'll even let you drive the rake." text_de="Dann komm mit. Ich lasse dich sogar den Schwader fahren." relationship="plus"/>
+</conversation>

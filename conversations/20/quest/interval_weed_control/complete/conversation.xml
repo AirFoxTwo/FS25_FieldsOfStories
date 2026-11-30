@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is sprayed. Evenly, nothing missed." text_de="Das Feld ist gespritzt. Gleichmäßig, nichts ausgelassen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You're through already?" text_de="Du bist ja schon durch?" />
+  <entry id="3" previousId="2" speaker="player" text_en="I'm through, the field is clean." text_de="Bin durch, das Feld ist sauber." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the grain can breathe again." text_de="Dann kann das Getreide wieder durchatmen." />
+  <entry id="5" previousId="4" speaker="player" text_en="It looked good afterwards." text_de="Sah gut aus danach." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

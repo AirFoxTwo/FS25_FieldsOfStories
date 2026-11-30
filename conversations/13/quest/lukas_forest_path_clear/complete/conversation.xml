@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The forest path is clear, I got through without a problem." text_de="Der Waldweg ist frei, ich bin ohne Probleme durchgekommen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Then it's done for this winter." text_de="Jetzt schon? Dann ist es für diesen Winter erledigt." />
+  <entry id="3" previousId="2" speaker="player" text_en="There was a lot of snow on it." text_de="War auch ein Haufen Schnee drauf." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And now there's a track again, so you can get through with the trailer." text_de="Und jetzt ist wieder eine Spur drin, dass man mit dem Hänger durchkommt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it worked out." text_de="Dann hat's ja gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. I wouldn't have managed that on my own." text_de="Danke dir. Das hätt ich allein nicht geschafft." relationship="plus" />
+</conversation>

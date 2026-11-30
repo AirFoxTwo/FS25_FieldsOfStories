@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need someone with a vehicle and a little patience." text_de="Ich brauche jemanden mit einem Fahrzeug und etwas Geduld." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two deliveries of documents are at my farm. They have to go to the office, and I won't manage it today." text_de="Zwei Lieferungen Unterlagen liegen bei mir am Hof. Sie müssen ins Amt, und ich schaffe es heute nicht." />
+  <entry id="3" previousId="2" speaker="player" text_en="Both at once?" text_de="Beide auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Both at once. They're packed and labelled, you only have to load them and hand them over." text_de="Beide auf einmal. Sie sind gepackt und beschriftet, du musst nur aufladen und abgeben." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll collect both and bring them to the office." text_de="Ich hole beide und bringe sie ins Amt." startQuest="sharon_documents_office" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today." text_de="Heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That helps me a great deal." text_de="Danke. Das hilft mir sehr." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="A shame. Then I'll look for another solution." text_de="Schade. Dann suche ich eine andere Lösung." />
+</conversation>

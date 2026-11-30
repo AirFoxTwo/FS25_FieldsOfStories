@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I want to get out again. Just drive a bit and see something other than our fields." text_de="Ich will mal wieder raus. Einfach ein Stück fahren und was anderes sehen als unsere Felder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Have you got time today? I'd like to head out with you." text_de="Hast du heute Zeit? Ich würde gern mit dir losfahren." />
+  <entry id="3" previousId="2" speaker="player" text_en="In this weather? Any time." text_de="Bei dem Wetter? Sofort." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Pick me up at home and then we'll set off together. I'll be standing ready the moment you're there." text_de="Gut. Hol mich zu Hause ab, dann fahren wir zusammen los. Ich steh fertig da, sobald du kommst." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly. See you later." text_de="Gern. Bis nachher." startQuest="john_day_trip" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="That really makes me happy. I'd been wondering whether I should even ask." text_de="Das freut mich ehrlich. Ich hab schon überlegt, ob ich überhaupt fragen soll." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's fine. Then I'll stay here and watch the fields grow." text_de="Schon gut. Dann bleib ich hier und schau den Feldern beim Wachsen zu." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The trailer needs to go to the workshop again." text_de="Der Anhänger muss mal wieder in die Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and has to get out of there. I won't get round to hitching it up today." text_de="Er steht bei mir am Hof und muss dort weg. Ich komm heute nicht dazu, ihn anzuhängen." />
+  <entry id="3" previousId="2" speaker="player" text_en="No problem." text_de="Kein Problem." startQuest="interval_trailer_run" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today I can't fit it in." text_de="Heute schaffe ich das nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good, thanks. And don't push it too hard with the empty trailer." text_de="Gut, danke. Und hetz nicht zu sehr mit dem leeren Ding." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then it stays where it is." text_de="Alles klar, dann bleibt er stehen." />
+</conversation>

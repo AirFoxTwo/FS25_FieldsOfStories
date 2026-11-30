@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I have an order that consists of several steps." text_de="Ich hätte einen Auftrag, der aus mehreren Schritten besteht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A sample from my grain field has to be taken. Harvest first, then the goods to the selling point, and at the end you call me." text_de="Eine Probe von meinem Getreidefeld muss her. Erst ernten, dann die Ware zur Verkaufsstelle, und am Ende rufen Sie mich an." />
+  <entry id="3" previousId="2" speaker="player" text_en="Harvest, deliver, call. Correct?" text_de="Ernten, liefern, anrufen. Richtig?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly in that order. The field is ripe, it has to come off now." text_de="Genau in dieser Reihenfolge. Das Feld steht reif, es muss jetzt runter." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take care of all three." text_de="Ich kümmere mich um alle drei Punkte." startQuest="susan_chain_sample_delivery_meet" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much at once for me." text_de="Das ist mir zu viel auf einmal." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'm relying on the order." text_de="Danke. Ich verlasse mich auf die Reihenfolge." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to plan it differently." text_de="Verstehe. Dann muss ich es anders einplanen." />
+</conversation>

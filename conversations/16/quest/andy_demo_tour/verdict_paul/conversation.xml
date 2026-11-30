@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Morning. Machine's standing there, ready to go. I've got ten minutes, then I'm off." text_de="Morgen. Die Maschine steht da, kann weg. Ich hab zehn Minuten, dann muss ich los." />
+  <entry id="2" previousId="1" speaker="player" text_en="Then let's have it - what did you make of it?" text_de="Dann raus damit - was hältst du von ihr?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="For a demo it's solid. Pulls cleanly, brakes are fine, and the hydraulics keep up with my implements." text_de="Für eine Vorführmaschine ist sie solide. Zieht sauber, bremst sauber, und die Hydraulik hält mit meinen Geräten mit." />
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds like a yes." text_de="Das klingt nach einem Ja." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Not that fast. What I'd want to know is service. Who comes when it's standing in the field on a Saturday." text_de="So schnell nicht. Was ich wissen will, ist der Service. Wer kommt, wenn sie am Samstag im Feld steht." />
+  <entry id="6" previousId="5" speaker="player" text_en="So it's the workshop, not the machine?" text_de="Es geht also um die Werkstatt, nicht um die Maschine?" />
+  <entry id="7" previousId="6" speaker="npc" text_en="The machine is the smaller part. If the dealer doesn't move, the best tractor is no use to me." text_de="Die Maschine ist der kleinere Teil. Wenn der Händler sich nicht rührt, nützt mir der beste Traktor nichts." />
+  <entry id="8" previousId="7" speaker="npc" text_en="And she's light on the front. With a heavy implement you'd have to ballast her first." text_de="Und sie ist leicht auf der Vorderachse. Mit einem schweren Gerät müsstest du erst aufballastieren." />
+  <entry id="9" previousId="8" speaker="player" text_en="Would you buy it?" text_de="Würdest du sie kaufen?" />
+  <entry id="10" previousId="9" speaker="npc" text_en="Maybe. She does her job, and that's what counts for me. But I'd want her here for a week, not a day." text_de="Vielleicht. Sie macht ihre Arbeit, und darauf kommt es mir an. Aber ich will sie eine Woche hier haben, nicht einen Tag." />
+  <entry id="11" previousId="10" speaker="player" text_en="Fair. I'll tell Andy, and I'll take her along now." text_de="Fair. Ich sag es Andy, und dann nehm ich sie mit." />
+  <entry id="12" previousId="11" speaker="npc" text_en="Do it. And nothing against the machine - she did what she was supposed to." text_de="Mach das. Und nichts gegen die Maschine - sie hat getan, was sie soll." relationship="plus" />
+</conversation>

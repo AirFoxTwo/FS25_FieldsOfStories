@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm just cleaning up, but my thoughts are constantly with the cows up there." text_de="Hey Joe. Ich bin grad am Aufräumen, aber meine Gedanken sind die ganze Zeit bei den Kühen oben."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's up with the cows?" text_de="Was ist mit den Kühen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="They stayed on the upper pasture surprisingly long this morning, even though it looked like it had been grazed out. I'm wondering if they really found anything there." text_de="Die sind heute Morgen auffallend lange auf der oberen Weide geblieben, obwohl die schon abgegrast aussah. Ich frag mich, ob die da wirklich noch was gefunden haben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe there was still more grass than you thought." text_de="Vielleicht war doch noch mehr Gras da, als du dachtest."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be. But if the area was empty, then there wasn't enough feed. I'm thinking about whether we should divide the movement differently." text_de="Kann sein. Aber wenn die Fläche leer war, dann war's zu wenig Futter. Ich überleg mal, ob wir den Umtrieb anders aufteilen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Maybe we should make the pasture smaller next time." text_de="Vielleicht sollten wir die Weide beim nächsten Mal kleiner machen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That's exactly what I think too. Smaller paddocks, change more often. I will remember that." text_de="Genau das denk ich auch. Kleinere Koppeln, öfter wechseln. Ich werd's mir merken." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Cows can be stubborn sometimes." text_de="Die Kühe sind manchmal einfach stur."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Stubborn? The cows? Well, they just follow the feed. If there's nothing left, they move on. That doesn't match up." text_de="Stur? Die Kühe? Naja, die folgen halt dem Futter. Wenn da nichts mehr ist, gehen sie weiter. Das passt nicht zusammen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Should I help you with the cleaning?" text_de="Soll ich dir beim Aufräumen helfen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Oh, it's just a bit of cleaning. I can manage. But thanks." text_de="Ach, das ist nur ein bisschen Aufräumen. Ich komm schon klar. Aber danke."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Alright, but let me know if you need anything." text_de="Na gut, aber sag Bescheid, wenn du was brauchst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I will. So far it's okay. But still, thanks, Joe." text_de="Mach ich. Bis jetzt geht's ja noch. Aber trotzdem danke, Joe." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I could at least take care of the heavy stuff." text_de="Ich könnte wenigstens die schweren Sachen übernehmen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Oh, I don't want you to strain yourself for me. I also have to make sure I can get something done." text_de="Ach, ich will nicht, dass du dich wegen mir abschuftest. Ich muss auch zusehen, dass ich noch was schaffe." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Why are you even cleaning up? I could have done that." text_de="Warum räumst du überhaupt auf? Das hätte ich machen können."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Because I can. I'm not completely useless." text_de="Weil ich's kann. Ich bin doch nicht ganz nutzlos." relationship="minus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="The pasture looked pretty overgrazed this morning." text_de="Die Weide sah heute Morgen aber ziemlich abgefressen aus."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, exactly. And still, they didn't move on. Something was odd." text_de="Ja, genau. Und trotzdem sind sie nicht weitergezogen. Irgendwas war da komisch."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Maybe there was still something green between the bushes." text_de="Vielleicht war doch noch was Grünes zwischen den Büschen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Between the bushes? They usually don't check there. But it's possible." text_de="Zwischen den Büschen? Da schauen sie sonst nicht. Aber möglich wär's." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe something startled them and that's why they didn't move on." text_de="Vielleicht hat sie was gestört und sie sind deshalb nicht weitergezogen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Startled? Hmm, that could be. But I didn't see anything. Maybe I'm just overthinking things." text_de="Gestört? Hm, könnte sein. Ich hab aber nichts gesehen. Vielleicht mach ich mir auch nur zu viele Gedanken." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I also noticed that the herd was restless today." text_de="Ich hab auch gemerkt, dass die Herde heute unruhig war."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Restless? I didn't notice that at all. But if you say so, then we should take that seriously." text_de="Unruhig? Das hab ich gar nicht mitbekommen. Aber wenn du das sagst, dann sollten wir das ernst nehmen." relationship="plus"/>
+</conversation>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. Good that you made it." text_de="Da bist du ja. Schön, dass du's geschafft hast." />
+  <entry id="2" previousId="1" speaker="player" text_en="So what's the customer about?" text_de="Also, worum geht's bei dem Kunden?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="He wants something new but doesn't know what yet. It helps if someone else listens in." text_de="Er will was Neues, weiß aber noch nicht was. Da hilft es, wenn noch jemand zuhört." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll stay out of it and listen." text_de="Ich halt mich raus und hör zu." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly like that. Great of you." text_de="Genau so. Stark von dir." relationship="plus" />
+</conversation>

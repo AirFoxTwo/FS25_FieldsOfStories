@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, good that you're coming. I'm just doing some lunges here and going through the barley prices." text_de="Joe, gut, dass du kommst. Ich mach hier gerade ein paar Ausfallschritte und geh dabei die Braugerste-Preise durch."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like work. What's going on with the barley right now?" text_de="Klingt nach Arbeit. Was ist denn bei der Braugerste gerade los?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The prices are fluctuating a lot at the moment. Two companies offered me different qualities today." text_de="Die Preise schwanken im Moment stark. Zwei Betriebe haben mir heute unterschiedliche Qualitäten angeboten."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Different qualities? How do you determine that?" text_de="Unterschiedliche Qualitäten? Woran machst du das fest?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Mainly by the protein content. There are significant differences, and the malting has clear requirements." text_de="Vor allem am Eiweißgehalt. Da gibt es deutliche Unterschiede, und die Mälzerei hat klare Vorgaben." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Is a direct contract worthwhile?" text_de="Und lohnt sich da ein Direktabschluss?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'm still calculating that. With the current demands, I have to carefully weigh what is feasible for both sides." text_de="Das rechne ich noch durch. Bei den aktuellen Forderungen muss ich genau abwägen, was für beide Seiten tragbar ist." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I heard the malt houses are being picky right now." text_de="Ich hab gehört, die Mälzereien sind gerade wählerisch."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, the quality requirements have become stricter. As a trader, you have to pay close attention." text_de="Ja, die Qualitätsanforderungen sind strenger geworden. Da muss man als Händler genau hinschauen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I didn't know you were so athletic." text_de="Ich wusste gar nicht, dass du so sportlich bist."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="You have to clear your mind when you're dealing with numbers all day." text_de="Man muss den Kopf frei kriegen, wenn man den ganzen Tag mit Zahlen zu tun hat."/>
+  <entry id="12" previousId="11" speaker="player" text_en="You're right. Movement helps with thinking." text_de="Da hast du recht. Bewegung hilft beim Denken."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, and with all the number chaos, it's good to keep your head clear." text_de="Ja, und bei dem ganzen Zahlensalat ist es gut, wenn der Kopf klar bleibt." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Have you ever thought about another job?" text_de="Hast du schon mal über einen anderen Job nachgedacht?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No, the job is fine. You just can't get too emotional about it." text_de="Nein, der Job ist okay. Man darf halt nicht zu emotional an die Sache rangehen." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I could also do more sports again." text_de="Ich könnte auch mal wieder mehr Sport machen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It never hurts. You don't have to overdo it right away." text_de="Das schadet nie. Man muss ja nicht gleich übertreiben." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Am I bothering you? I can come back later." text_de="Stör ich dich? Ich kann auch später wiederkommen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="No, it's fine. I'm almost done with this round." text_de="Nein, passt schon. Ich bin gleich fertig mit der Runde."/>
+  <entry id="20" previousId="19" speaker="player" text_en="What exactly are you training?" text_de="Was genau trainierst du denn?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Lunges, a few repetitions. You don't need more to get the circulation going." text_de="Ausfallschritte, ein paar Wiederholungen. Mehr braucht es nicht, um den Kreislauf in Schwung zu bringen." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I just wanted to ask something briefly." text_de="Ich wollte sowieso nur kurz was fragen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Then go ahead. I can keep thinking on the side." text_de="Dann schieß los. Ich kann nebenbei weiterdenken." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Then don't let me hold you up." text_de="Dann lass dich nicht aufhalten."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Don't worry, I'm almost through. After that, I'll be fully focused again." text_de="Keine Sorge, ich bin gleich durch. Danach bin ich wieder ganz bei der Sache." relationship="plus"/>
+</conversation>

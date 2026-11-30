@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Both bollards are at the selling point." text_de="Beide Poller stehen an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Both of them?" text_de="Beide?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Both. Heavy as stone, funnily enough." text_de="Beide. Schwer wie Stein, komischerweise." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Ha!" text_de="Ha!" />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't a light job." text_de="War nicht ohne." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you for dealing with them." text_de="Danke, dass du dich drum gekümmert hast." relationship="plus" />
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good morning, Joe. I've been hanging here at the pump for a while." text_de="Morgen, Joe. Ich häng hier schon ne Weile am Zapfhahn."/>
+  <entry id="2" previousId="1" speaker="player" text_en="True, the hoses are old too." text_de="Stimmt, die Schläuche sind auch schon alt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Old is hardly the word. For the price, you'd at least expect working nozzles." text_de="Alt ist gar kein Ausdruck. Für den Preis könnte man wenigstens funktionierende Zapfpistolen erwarten."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That's right, the gas station network here leaves much to be desired." text_de="Stimmt, das Tankstellennetz hier lässt zu wünschen übrig."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="One could say that. But better than nothing when you're out far away." text_de="Kann man wohl sagen. Aber besser als gar nichts, wenn man weit draußen unterwegs ist." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="By the way, will you finish up with the stubble before the rain?" text_de="Sag mal, schaffst du das mit den Stoppeln noch vor dem Regen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I guess I have to. If the ground gets too wet, I can forget the cultivator." text_de="Muss ich wohl. Wenn der Boden zu nass wird, kann ich den Grubber vergessen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="The ground is still dry enough, right?" text_de="Der Boden ist doch noch trocken genug, oder?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="For now, yes, but that can change quickly. I just don't want to risk messing up my schedule." text_de="Noch ja, aber das kann sich schnell ändern. Ich will halt nicht riskieren, dass mir der Zeitplan platzt." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Then better get started early before the rain comes." text_de="Dann lieber früh ran, bevor der Regen kommt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Easier said than done. I have other jobs before that, I can't just push them aside." text_de="Leicht gesagt. Ich hab noch andere Aufträge davor, das lässt sich nicht so einfach schieben." relationship="minus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="I'll keep my fingers crossed that the weather holds." text_de="Ich drück dir die Daumen, dass das Wetter hält."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Thanks. It can't hurt to have someone rooting." text_de="Danke. Kann nicht schaden, wenn jemand mitdrückt." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I'll leave you alone for now, you seem busy." text_de="Ich lass dich mal in Ruhe, du wirkst beschäftigt."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="It's fine. I have to head out soon anyway." text_de="Alles gut. Ich muss eh gleich weiter." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You seem particularly relaxed today." text_de="Du wirkst heute wieder besonders entspannt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Haha. I still have two machines to check and hardly any time for fun." text_de="Haha. Ich hab noch zwei Maschinen zu checken und kaum Zeit für Späße."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Just kidding. What do you still have to check?" text_de="War doch nur Spaß. Was musst du denn noch checken?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The hydraulics on the tractor are making noises. And the cultivator needs new shares." text_de="Die Hydraulik vom Schlepper macht Geräusche. Und der Grubber braucht neue Schare." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Sounds stressful. Do you need help with the machines?" text_de="Klingt stressig. Brauchst du Hilfe bei den Maschinen?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No, I can handle it. Help just confuses people." text_de="Nee, das schaff ich schon. Hilfe bringt nur Leute durcheinander." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="I didn't mean to hold you up, we'll see each other later." text_de="Ich wollte dich nicht aufhalten, wir sehen uns später."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No problem. I still have to wait here anyway." text_de="Kein Problem. Ich muss hier eh noch warten." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Do you already know what you're doing with the corn stubble next week?" text_de="Weißt du schon, was du nächste Woche mit den Maisstoppeln machst?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Cultivating, what else. But I'm still thinking about whether to use the one with the narrow tines." text_de="Grubbern, was sonst. Aber ich überleg noch, ob ich den mit den schmalen Zinken nehme."/>
+  <entry id="26" previousId="25" speaker="player" text_en="The narrow tines are better for earthworms, right?" text_de="Die schmalen Zinken sind doch besser für die Regenwürmer, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I saw that with the neighbor last season. The shallow processing really preserved the worm population." text_de="Hab ich letzte Saison beim Nachbarn gesehen. Die flache Bearbeitung hat den Wurmbesatz echt geschont."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Then try that out on your field." text_de="Dann probier das doch auf deinem Schlag aus."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's exactly what I plan to do. But I want to be sure that the technique can handle it." text_de="Genau das hab ich vor. Aber ich will erst sicher sein, dass die Technik das mitmacht." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="But it could be that the stubble won't be incorporated cleanly." text_de="Könnte aber sein, dass die Stoppeln nicht sauber eingearbeitet werden."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's my biggest concern. If the result isn't right, I'll have double the work." text_de="Das ist mein größtes Bedenken. Wenn das Ergebnis nicht passt, hab ich doppelt Arbeit." relationship="minus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="Earthworms are important for the soil too." text_de="Regenwürmer sind ja auch wichtig für den Boden."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I told you so. Healthy soil brings more in the long run than just quick work." text_de="Sag ich doch. Gesunder Boden bringt langfristig mehr als nur schnelle Arbeit." relationship="plus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="Why are you still thinking about it? That sounds reasonable." text_de="Warum überlegst du noch? Das klingt doch sinnvoll."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Because I'm not sure if the cultivator with the narrow tines will incorporate the stubble cleanly enough." text_de="Weil ich nicht sicher bin, ob der Grubber mit den schmalen Zinken die Stoppeln sauber genug einarbeitet." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="I have no idea about cultivators, but I'm happy to listen to you." text_de="Ich hab keine Ahnung von Grubbern, aber ich hör dir gern zu."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Then hold on tight. I can't postpone the decision any longer." text_de="Dann halt dich fest. Die Entscheidung kann ich nicht auf die lange Bank schieben." relationship="plus"/>
+</conversation>

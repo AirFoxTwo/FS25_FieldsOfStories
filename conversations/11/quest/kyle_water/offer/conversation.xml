@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm standing here and just noticing I've got nothing left to drink." text_de="Ich steh hier und merke gerade, dass ich nichts mehr zu trinken habe." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two canisters are at my farm. They have to go, or I'll be running off in the middle of training." text_de="Zwei Kanister stehen bei mir am Hof. Die müssen weg, sonst muss ich mitten im Training los." />
+  <entry id="3" previousId="2" speaker="player" text_en="So I fetch them?" text_de="Also soll ich sie holen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. Load them and bring them to the sale, then that's done." text_de="Ja, bitte. Aufladen und zum Verkauf bringen, dann ist das erledigt." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring them over." text_de="Ich bringe sie hin." startQuest="kyle_water" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Strong, thanks. You're a buddy." text_de="Stark, danke. Du bist ein Kumpel." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No stress, then I'll drink tap water." text_de="Kein Stress, dann trink ich eben Leitungswasser." />
+</conversation>

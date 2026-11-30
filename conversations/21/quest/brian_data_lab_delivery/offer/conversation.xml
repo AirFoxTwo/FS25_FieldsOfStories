@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got data that has to go out today." text_de="Ich hab Daten, die heute noch rausmüssen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A data stick with the measuring series from the barn. It has to go to the lab, and they work through it this evening. I have twelve hours for it, after that the whole run is useless." text_de="Ein Datenstick mit den Messreihen aus dem Stall. Der muss ins Labor, und die rechnen heute Abend damit. Zwölf Stunden hab ich dafür, danach ist der ganze Durchlauf für die Tonne." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the stick is lying with you?" text_de="Und der Stick liegt bei dir?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="At my yard, together with the rest of the paperwork. I'd take it myself, but I'm tied to the barn system." text_de="Bei mir am Hof, zusammen mit dem Rest vom Papierkram. Ich würde ihn selbst bringen, aber ich bin an die Stallanlage gebunden." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring the stick to the lab." text_de="Ich bring den Stick ins Labor." startQuest="brian_data_lab_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Straight to the lab, not to the selling point." text_de="Danke. Direkt ins Labor, nicht zur Verkaufsstelle." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Then I'll have to explain it to them somehow." text_de="Dann muss ich das irgendwie erklären." />
+</conversation>

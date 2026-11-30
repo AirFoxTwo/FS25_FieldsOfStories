@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I just tried chicken with a yogurt-lemon marinade. It turned out so juicy, I'm really surprised." text_de="Hey Joe, ich hab gerade Hähnchen mit 'ner Joghurt-Zitronen-Marinade ausprobiert. Das Ding ist so saftig geworden, ich bin echt überrascht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yogurt? That sounds a bit strange at first. What exactly did you put in?" text_de="Joghurt? Das klingt erstmal gewöhnungsbedürftig. Was haste denn genau reingetan?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Just yogurt, lemon, a bit of garlic, and spices. The yogurt keeps the meat nice and tender." text_de="Nur Joghurt, Zitrone, bisschen Knoblauch und Gewürze. Der Joghurt hält das Fleisch einfach schön zart."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That actually sounds doable. Did you let the chicken marinate for a long time?" text_de="Das klingt tatsächlich machbar. Hast du das Hähnchen lange einlegen lassen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="About half an hour was enough. Maybe next time I'll let it sit longer." text_de="So 'ne halbe Stunde hat gereicht. Beim nächsten Mal lass ich's vielleicht länger ziehen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="And it doesn't taste too much like yogurt?" text_de="Und das schmeckt nicht zu sehr nach Joghurt?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Barely, the lemon is stronger. But you can always use less yogurt if you want." text_de="Kaum, die Zitrone ist da stärker. Aber du kannst ja weniger Joghurt nehmen, wenn du willst."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Then I could try the marinade for my next barbecue." text_de="Dann könnte ich die Marinade mal für meinen nächsten Grillabend ausprobieren."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Do it. Let me know how it turns out." text_de="Mach das. Sag mir dann, wie's angekommen ist." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Maybe I'll use lime instead of lemon. Do you think that would work?" text_de="Vielleicht nehm ich statt Zitrone mal Limette. Meinst du, das geht?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Lime should definitely work too, it gives a fresher note." text_de="Limette passt bestimmt auch, gibt 'ne frischere Note." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="As long as it doesn't taste too sour." text_de="Hauptsache, es schmeckt nicht zu säuerlich."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Then use less lemon, the yogurt already mitigates the acidity." text_de="Dann nimm weniger Zitrone, der Joghurt mildert die Säure eh ab." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Sounds almost like what you would use for gyros." text_de="Klingt fast wie das, was man für Gyros nimmt."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="True, there's something to that. Maybe next I'll make chicken gyros." text_de="Stimmt, da ist was dran. Vielleicht mach ich als Nächstes mal Hähnchen-Gyros draus." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Sounds good! I'm always looking for new ideas for meal prep." text_de="Klingt gut! Ich suche auch immer nach neuen Ideen fürs Meal-Prep."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, exactly. You don't want to eat the same thing every day, and this way it stays juicy." text_de="Ja, genau. Man will ja nicht jeden Tag das Gleiche essen, und so bleibt's wenigstens saftig."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Do you do that often? I mean, experiment with marinades?" text_de="Hast du das öfter? Ich meine, mit Marinaden experimentieren?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Now and then. If I have the time, I like to try something new." text_de="Ab und zu. Wenn ich mal Zeit hab, probier ich gern was Neues aus." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I've only ever made dry marinades so far, with spices. Is this better?" text_de="Ich hab bisher immer nur trockene Marinaden gemacht, so mit Gewürzen. Ist das besser?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Definitely. I think the wet marinade penetrates better." text_de="Auf jeden Fall. Die feuchte Marinade zieht besser ein, finde ich."/>
+  <entry id="22" previousId="21" speaker="player" text_en="I'm always worried the meat will get mushy from too much liquid." text_de="Ich hab immer Bedenken, dass das Fleisch matschig wird von zu viel Flüssigkeit."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Nonsense, it won't. Just don't leave it in too long." text_de="Quatsch, wird's nicht. Einfach nicht zu lange drin lassen." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="How long do you let it sit then?" text_de="Wie lange lässt du das dann einwirken?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="About 30 minutes is totally sufficient. I wouldn't do it overnight." text_de="So 30 Minuten reichen völlig. Über Nacht würde ich's nicht machen." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Maybe I'll try that with turkey." text_de="Vielleicht probier ich das mal mit Pute."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Turkey is even drier, so the marinade will definitely help." text_de="Pute ist noch trockener, da hilft die Marinade bestimmt." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="You could also use the marinade for fish. That should fit." text_de="Du könntest die Marinade ja auch für Fisch nehmen. Das müsste doch passen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Exactly what I was thinking. It should actually work great with fish." text_de="Genau das hab ich mir auch überlegt. Mit Fisch sollte das eigentlich super klappen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Which fish do you have in mind?" text_de="Welcher Fisch würde dir da vorschweben?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Maybe salmon or cod, they're nice and firm." text_de="Vielleicht Lachs oder Kabeljau, die sind schön fest." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="I'm not a big fish fan, but with the marinade, I could imagine it." text_de="Ich bin kein großer Fischfan, aber mit der Marinade könnte ich's mir vorstellen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Then start with salmon, it has enough flavor of its own." text_de="Dann fang mit Lachs an, der hat genug Eigengeschmack." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Then you'd have a direct protein source with omega-3." text_de="Dann hättest du direkt 'ne Proteinquelle mit Omega-3."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="That's true, and the yogurt makes it nice and juicy." text_de="Stimmt, und der Joghurt macht's schön saftig." relationship="plus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="Chicken? I thought you were more of a beef person." text_de="Hähnchen? Ich dachte, du bist eher der Rindfleisch-Typ."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Beef is good too, but chicken is lighter and really not dry with the marinade." text_de="Rind ist auch gut, aber Hähnchen ist leichter und mit der Marinade echt nicht trocken."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Your meals are always so well thought out. I should plan more too." text_de="Deine Mahlzeiten sind ja immer so durchdacht. Ich sollte auch mal mehr planen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="It's not that hard, you just have to get into the swing of things." text_de="Ist gar nicht so schwer, man muss nur einmal in Schwung kommen." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Chicken is good, but at some point, it gets old." text_de="Hähnchen ist schon gut, aber irgendwann hängt's einem zum Hals raus."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yeah, but with a good marinade, it's fine again. Variety is everything." text_de="Ja, aber mit 'ner guten Marinade geht's wieder. Abwechslung ist alles." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="What spices did you use?" text_de="Was für Gewürze hast du genommen?"/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Mainly paprika, cumin, and a bit of chili." text_de="Hauptsächlich Paprika, Kreuzkümmel und 'n bisschen Chili." relationship="plus"/>
+</conversation>

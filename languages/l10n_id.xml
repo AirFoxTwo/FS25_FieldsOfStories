@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Tampilkan target peta relatif"/>
+            <text name="input_IAMapNodeFocus" text="Fokus ke target berikutnya"/>
+            <text name="input_IAMapNodeFocusBack" text="Fokus ke target sebelumnya"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Fokus ke target berikutnya dengan entri i3d"/>
             <text name="gui_dialog_title" text="Percakapan dengan"/>
             <text name="gui_dialog_answerlabel" text="Kamu:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Batal"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Percakapan / Telepon"/>
+            <text name="input_IAStartConversation" text="Bicara / Buka telepon"/>
             <text name="input_IAUsePhone" text="Gunakan Telepon"/>
             <text name="gui_hud_start_conversation" text="Mulai Percakapan"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Paket suara"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Tetangga, Petani)"/>
             <text name="fos_char_homebase_desc_21" text="Rumah Brian Winter."/>
             <text name="gui_phone_message" text="Panggilan masuk"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Jawab"/>
             <text name="gui_phone_decline" text="Tolak"/>
             <text name="gui_phone_close" text="Tutup"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Pertemuan dan percakapan"/>
             <text name="gui_help_conversations_body" text="Tetangga tersebar di seluruh peta menjalani hidup mereka. Bertemu dan berbicara dengan mereka, bersama pola perilaku realistis, adalah bagian inti dari mod.&#10;&#10;Cara memulai percakapan:&#10;1. Berjalanlah ke arah karakter. Saat cukup dekat (sekitar 5 meter), kamu bisa melakukan aksi «Mulai Percakapan».&#10;2. Tekan Shift+R untuk memulai percakapan.&#10;3. Dengarkan percakapan atau baca subtitelnya.&#10;4. Saat beberapa baris muncul, pilih yang ingin kamu katakan. Pilihanmu membentuk percakapan dan bagaimana hubungan berubah.&#10;5. Di masa depan, kamu akan bisa membicarakan obrolan ringan dan tindakan nyata (mis. meminjam mesin).&#10;&#10;Menemukan orang: karakter muncul di seluruh peta. Petani dalam kendaraan biasanya sulit didekati, tetapi jika kamu berjalan mendekat sekitar 20 meter, ia akan berhenti, mematikan mesin, dan turun setelah beberapa saat agar kamu bisa berbicara dengannya.&#10;&#10;Percakapan bersuara diputar saat paket suara terpasang; jika tidak, kamu cukup membaca teksnya."/>
             <text name="gui_help_controls_title" text="Kontrol"/>
-            <text name="gui_help_controls_body" text="Shift+R: Mulai percakapan dengan orang di dekatmu. Jika tidak ada orang di sekitar, telepon akan terbuka sebagai gantinya.&#10;Shift+F3: Buka menu cerita dan pengaturan Fields of Stories.&#10;&#10;Di menu konstruksi (saat menempatkan penanda Fields of Stories):&#10;Shift+Q: Ubah ukuran tempat.&#10;Shift+Delete: Hapus semua tempat dari jenis yang dipilih."/>
+            <text name="gui_help_controls_body" text="Shift+R: Mulai percakapan dengan orang di dekatmu. Jika tidak ada orang di sekitar, telepon akan terbuka sebagai gantinya.&#10;SHIFT+F3 membuka telepon (aplikasi Telepon, Social, Pengaturan, dan Setup).&#10;&#10;Di menu konstruksi (saat menempatkan penanda Fields of Stories):&#10;Shift+Q: Ubah ukuran tempat.&#10;Shift+Delete: Hapus semua tempat dari jenis yang dipilih."/>
             <text name="gui_help_relationships_title" text="Hubungan"/>
             <text name="gui_help_relationships_body" text="Setiap tetangga mengingat apa yang mereka rasakan tentangmu. Pertemuan baik membangun kepercayaan seiring waktu; pertemuan buruk merugikanmu.&#10;&#10;Cara kerjanya:&#10;- Setiap karakter punya tingkat hubungan (mulai dari 1) dan poin yang terisi menuju tingkat berikutnya.&#10;- Percakapan ramah memberi poin (dan hadiah uang kecil yang sesuai).&#10;- Saat bar poin penuh, tingkat hubungan naik, dan poin diatur ulang untuk tingkat berikutnya. Tingkat yang lebih tinggi membutuhkan lebih banyak poin, tetapi juga memberi bonus lebih besar saat dicapai.&#10;- Balasan kasar atau merendahkan bisa memakan poin. Kadang balasan yang tampak ramah pun bisa memicu perasaan negatif dan memperburuk hubunganmu. Poin tidak pernah turun di bawah nol dan tidak pernah menurunkan tingkat yang sudah dicapai.&#10;&#10;Kontrak ladang juga diperhitungkan: kontrak selesai meningkatkan hubunganmu dengan petani itu, sementara kegagalan, pembatalan, atau kedaluwarsa menurunkannya dengan jumlah yang sama.&#10;&#10;Di akhir percakapan, pesan seperti «Hubungan meningkat» atau «Tingkat hubungan naik» muncul."/>
             <text name="gui_help_story_title" text="Tab Cerita"/>
             <text name="gui_help_story_body" text="Tab Cerita memberimu gambaran singkat setiap karakter dan hubunganmu dengan mereka. Buka menu dengan Shift+F3 dan pilih tab Cerita.&#10;&#10;Di kiri ada daftar gulir semua tetangga – klik nama untuk memilih. Di kanan kamu melihat potret karakter terpilih, hubunganmu saat ini (seperti Kenal, Teman, atau Keluarga), tingkat hubungan, dan bilah kemajuan yang menunjukkan berapa poin hubungan yang telah kamu peroleh menuju tingkat berikutnya.&#10;&#10;Gunakan untuk melihat sekilas siapa yang sudah kamu kenal baik dan siapa yang perlu lebih sering dikunjungi. Lihat topik Hubungan untuk cara poin dan tingkat diperoleh serta hilang."/>
-            <text name="gui_help_contracts_title" text="Kontrak ladang dan panggilan"/>
+                        <text name="gui_help_quests_title" text="Misi"/>
+            <text name="gui_help_quests_body" text="Misi adalah tugas pribadi dari tetangga dan karakter lain. Tawaran diterima melalui telepon jika tersedia; beberapa misi juga dapat dimulai saat percakapan. Terima atau tolak dalam percakapan. Tawaran bergantung pada karakter, hubungan Anda, dan persyaratan misi, jadi tidak semua misi selalu tersedia.&#10;&#10;Setelah diterima, temukan misi di daftar Kontrak/Misi dalam game. Pantau sasaran saat ini dan kemajuan di sana serta di HUD. Tahap misi dapat mencakup pekerjaan ladang, pengiriman, pertemuan, atau penggunaan/pengembalian peralatan pinjaman; ikuti sasaran untuk melihat persyaratan tepatnya. Beberapa misi memiliki batas waktu.&#10;&#10;Menyelesaikan misi memberikan hadiah yang tercantum, seperti uang, poin hubungan, barang, atau kendaraan. Membatalkan melalui daftar kontrak atau melewati tenggat dapat menggagalkan misi dan mengurangi hubungan dengan pemberi misi. Peralatan yang dipinjam atau dipesan akan dikembalikan atau dilepas."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 membuka telepon (aplikasi Telepon, Social, Pengaturan, dan Setup). Instruksi lama di bawah yang menyebut membuka menu merujuk ke menu klasik: buka melalui Pengaturan &gt; Buka menu lama. Social menampilkan info tetangga, hubungan, dan jadwal harian; Setup membuka menu konstruksi."/>
+            <text name="gui_help_call_limits_note" text="Gunakan Pengaturan di telepon atau pengaturan game untuk menetapkan batas harian terpisah bagi panggilan kerja ladang dan tawaran misi."/>
+<text name="gui_help_contracts_title" text="Kontrak ladang dan panggilan"/>
             <text name="gui_help_contracts_body" text="Para petani terkadang punya lebih banyak pekerjaan ladang daripada yang bisa mereka tangani, dan mereka meneleponmu untuk minta bantuan. Tawaran ini adalah pekerjaan nyata berbayar di ladang mereka. Mereka bisa memberimu serangkaian ladang untuk diselesaikan.&#10;&#10;Panggilannya:&#10;1. Seorang petani bisa menelepon di siang hari (kira-kira antara 08:00 dan 15:00). Kamu mendengar dering dan melihat notifikasi panggilan.&#10;2. Buka teleponmu dan tekan Jawab untuk mendengar tawaran, atau Tolak / Esc untuk menolaknya.&#10;3. Petani yang sama bisa mencoba lagi nanti. Ada batas harian panggilan kontrak (dapat dikonfigurasi di pengaturan permainan). Jika kamu tidak menjawab sama sekali, akan ada total tiga upaya tambahan untuk menghubungimu.&#10;&#10;Memilih pekerjaan: dalam percakapan telepon, biasanya kamu bisa menerima seluruh area ladang atau hanya paruh pertama, dan memilih apakah menggunakan peralatan sendiri atau meminjam mesin tetangga. Ini mengharuskan petani mampu melepas mesinnya. Tentu saja, kamu juga bisa langsung menolak permintaan.&#10;&#10;Tanpa meminjam: kamu menyelesaikan kontrak dengan mesinmu sendiri. Pekerjaan dibayar per hektar dan dianggap selesai begitu ladang mencapai kondisi yang diperlukan. Ladang diperiksa dengan titik sampel, dan ambang penyelesaian dapat dikonfigurasi di pengaturan permainan.&#10;&#10;Kontrak ini selalu diminta lewat telepon dan akan terlihat di menu misi biasa hanya setelah diterima.&#10;&#10;Hadiah dan reputasi: kontrak yang selesai membayarmu dan meningkatkan hubunganmu dengan petani. Kegagalan, pembatalan, atau kedaluwarsa melakukan sebaliknya."/>
             <text name="gui_help_contracts_body2" text="Dengan meminjam: tetangga meminjamimu persis peralatan yang dibutuhkan (namun beban pemberat dan traktor tidak dipinjamkan). Jika perlu, mesin pinjaman mulai dalam keadaan terisi benih, cairan semprot, pupuk, pupuk kandang, atau bubur, yang dapat diisi ulang di pertanian tetangga.&#10;Meminjam berarti bayaran sedikit lebih kecil daripada menggunakan peralatan sendiri. Penting: kontrak dengan peralatan pinjaman tetap di 99 persen sampai kamu mengembalikan setiap mesin pinjaman ke pertanian tetangga dan melepasnya di sana. Baru setelah itu kontrak dianggap selesai.&#10;&#10;Jika kamu meminjam peralatan, kamu akan menemukan penanda di peta yang menunjukkan di mana mesin bisa diambil. Di sana kamu bisa mengisi ulang bahan habis pakai (mis. bubur, benih, atau herbisida) dan, di akhir kontrak, memarkir mesin kembali."/>
             <text name="gui_help_contracts_body3" text="Kontrak panen dan pengiriman&#10;&#10;Beberapa kontrak pekerjaan ladang juga mengharuskan pengiriman hasil panen:&#10;&#10;Pengiriman panen: panen tanaman (mis. jagung, gandum, kanola) dan kirim bulirnya ke silo petani. Permainan melacak apa yang dikumpulkan pemanenmu dan membandingkannya dengan yang kamu kirim. Kamu harus mengirim setidaknya 99 % dari yang kamu panen.&#10;&#10;Pengiriman pemotongan rumput: potong rumput dan kirim (sebagai bal atau curah) ke silo petani.&#10;&#10;Pengambilan dan pengiriman: panen atau potong tanaman dan bawa ke silo petani, yang ditandai di peta dengan lingkaran merah. Silo dapat diakses sementara olehmu selama kontrak – membuang di tempat lain (mis. menjual hasil panen) tidak dihitung.&#10;&#10;Pekerjaan bahan habis pakai (kapur, pupuk, bubur, penyemprotan, benih, pupuk kandang): silo petani diisi dengan bahan yang diperlukan sehingga kamu bisa mengisi ulang peralatan di sana alih-alih membelinya.&#10;&#10;Jika beberapa kontrak pengiriman berbagi silo dan jenis tanaman yang sama, pengiriman dibagi proporsional di antara mereka.&#10;&#10;Daftar tugas: detail misi menunjukkan Pekerjaan Ladang, Pengiriman, dan (jika kamu meminjam mesin) Pengembalian Peralatan sebagai tugas terpisah dengan progres pengiriman saat ini.&#10;&#10;Penyelesaian paksa: tombol «Selesaikan Paksa» di menu kontrak menutup kontrak yang hampir selesai (di atas 70 %).&#10;&#10;Tampilan progres:&#10;0-80 % mencakup pekerjaan ladang, 80-99 % berarti pekerjaan ladang selesai tetapi pengiriman masih menunggu. Pada 100 % keduanya selesai – ambil kontrak di menu misi untuk menerima bayaran.&#10;&#10;Bonus pengiriman ekstra:&#10;petani mengharapkan seluruh panen dikirim – jangan simpan apa pun untuk dirimu sendiri. Kamu bisa terus mengirim setelah kontrak mencapai 100 %. Saat diambil, kelebihan apa pun di atas yang ada di silo saat selesai memberi bonus hubungan +50."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Percakapan bisa sepenuhnya bersuara. Suara ucapan datang sebagai paket suara terpisah agar mod itu sendiri tetap kecil.&#10;&#10;Memasang paket suara: unduh paket suara (lihat halaman GitHub mod untuk lokasi unduhan tepat: AirFoxTwo/FS25_FieldsOfStories), lalu ekstrak sehingga folder «conversations»-nya berada di folder modSettings mod (modSettings/FS25_FIELDS_OF_STORIES). Jika paket hilang atau usang, dialog peringatan muncul dengan tombol «Periksa lagi» dan «Abaikan». Kamu bisa terus bermain tanpanya; percakapan tetap menampilkan subtitel, hanya tanpa suara ucapan.&#10;&#10;Bahasa: mod sepenuhnya diterjemahkan ke bahasa Inggris dan Jerman. Teks yang ditampilkan otomatis mengikuti bahasa permainanmu. Paket suara tersedia dalam versi Inggris dan Jerman yang sesuai, dan mod memutar suara yang cocok dengan paket terpasang, jika tidak cocok dengan bahasa permainan.&#10;&#10;Pembuatan percakapan (lanjutan): setiap karakter punya teks percakapan sendiri denganmu. Totalnya mencapai lebih dari 10.000 bagian percakapan tertulis dan bersuara. Setiap percakapan telah diperiksa manual (setidaknya dari segi masuk akal). Namun kesalahan ungkapan atau tata bahasa tidak bisa dikesampingkan.&#10;&#10;Pembuatan suara (lanjutan): setiap karakter punya suara sendiri, dihasilkan dari desain suara text-to-speech. Suara-suara ini lalu direkam untuk semua teks percakapan melalui kloning suara pada NVIDIA RTX 5080 lokal. Rencananya adalah meningkatkan kualitas lewat optimasi lebih lanjut atau bahkan pengisi suara asli, yang tentu butuh upaya besar."/>
             <text name="gui_help_support_title" text="Dukungan dan umpan balik"/>
             <text name="gui_help_support_body" text="Menemukan bug atau punya ide untuk membuat mod lebih baik? Umpan balikmu sangat disambut.&#10;&#10;Umpan balik, laporan bug, dan permintaan fitur paling baik dikirim lewat halaman GitHub mod: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Saat melaporkan masalah, sangat membantu untuk menyertakan:&#10;- deskripsi singkat tentang apa yang terjadi dan apa yang kamu harapkan,&#10;- langkah-langkah untuk mereproduksinya,&#10;- peta yang kamu mainkan,&#10;- file log jika bisa kamu lampirkan.&#10;&#10;Laporan yang jelas dan rinci sangat mempercepat perbaikan. Terima kasih telah membantu meningkatkan Fields of Stories."/>
+            <text name="gui_help_autodrive_title" text="Perjalanan AutoDrive"/>
+            <text name="gui_help_autodrive_body" text="Opsional: dengan mod AutoDrive, para tetangga mengemudikan kendaraan mereka melalui jaringan AutoDrive di antara aktivitas mereka, alih-alih langsung muncul di tempat berikutnya.&#10;&#10;Persyaratan:&#10;- Mod AutoDrive terpasang dan aktif.&#10;- Peta memiliki jaringan AutoDrive dengan minimal 100 titik jalan yang menghubungkan markas para tetangga dengan tempat yang mereka kunjungi (bengkel, toko, ladang, ...). Buat jaringan sendiri atau muat paket rute siap pakai di AutoDrive.&#10;- Pengaturan 'Maks. perjalanan AutoDrive bersamaan' tidak disetel ke 'Nonaktif' (bawaan). Pengaturan ini ada di aplikasi Pengaturan pada ponsel dan di pengaturan game.&#10;&#10;Setelah memuat simpanan, notifikasi 'FoS:' memberi tahu apakah AutoDrive dan jaringan terdeteksi.&#10;&#10;Cara kerjanya:&#10;- Saat aktivitas seorang tetangga berakhir dan aktivitas berikutnya berada di tempat lain, tetangga itu mengemudi ke sana dengan AutoDrive.&#10;- Jika aktivitas berikutnya membutuhkan mesin atau alat lain, tetangga pulang dulu, menukar peralatan di markas, lalu mengemudi ke tempat baru.&#10;- 'Maks. perjalanan AutoDrive bersamaan' membatasi berapa banyak tetangga yang berada di jalan pada waktu yang sama. Nilai lebih tinggi terasa lebih hidup, tetapi butuh performa lebih.&#10;- Jika rute tidak ditemukan atau kendaraan terjebak, perjalanan berakhir dan tetangga cukup melanjutkan di tempat berikutnya."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Catatan: Setelah ini, permainan harus disimpan."/>
             <text name="gui_mapinit_remove_mod" text="Hapus data mod"/>
             <text name="gui_mapinit_open_construction_menu" text="Buka menu konstruksi"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Pengambilan peralatan pinjaman"/>
             <text name="ia_mission_borrow_yard_marker" text="Peralatan pinjaman — pengambilan dan pengembalian"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Panggilan kerja ladang per hari"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Batas harian panggilan kerja ladang dari semua tetangga."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Panggilan misi per hari"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Batas harian panggilan tawaran misi dari semua tetangga."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Maks. perjalanan AutoDrive bersamaan"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Jumlah maksimum perjalanan AutoDrive yang berjalan bersamaan untuk semua NPC. Nonaktif = tidak ada perjalanan yang dimulai. Tanpa batas = tidak ada batas."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Nonaktif"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Tanpa batas"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Panggilan kontrak per hari"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Jumlah maksimum panggilan kontrak per hari permainan di semua tetangga."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Tidak ada"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Tak terbatas"/>
             <text name="ia_settings_missionOfferMode_title" text="Mode penawaran misi"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klasik: misi vanilla tetap di peta, tanpa panggilan kontrak. Realistis: hanya panggilan kontrak tetangga, misi vanilla dihapus."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klasik: kontrak kerja ladang standar tetap tersedia di peta. Realistis: tetangga menelepon menawarkan pekerjaan ladang; kontrak standar dinonaktifkan."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klasik"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realistis"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Ladang kontrak per tetangga"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Tidak tersedia)"/>
             <text name="gui_language" text="id"/>
+            <text name="gui_phone_settings_advanced" text="Buka menu lama"/>
+            <text name="ia_quest_started" text="Misi dimulai: %s"/>
+            <text name="ia_quest_title" text="Misi"/>
+            <text name="ia_quest_exit_vehicle" text="keluar"/>
+            <text name="ia_quest_completed" text="Misi selesai: %s"/>
+            <text name="ia_quest_failed" text="Misi gagal: %s"/>
+            <text name="ia_quest_reward" text="Hadiah misi: %s"/>
+            <text name="ia_quest_mission_title" text="Misi untuk %s"/>
+            <text name="ia_quest_character_fallback" text="Karakter %s"/>
+            <text name="ia_quest_unknown_giver" text="Tidak diketahui"/>
+            <text name="ia_quest_mission_not_acceptable" text="Kontrak ini hanya dapat diterima saat berbicara dengan tetangga."/>
+            <text name="ia_quest_loan_vehicle_label" text="Kendaraan pinjaman"/>
+            <text name="ia_quest_loading_world_objects" text="Mencari objek …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Peta sedang dipindai di latar belakang — permainan tetap berjalan."/>
+            <text name="ia_quest_details_steps" text="Kemajuan"/>
+            <text name="ia_quest_details_task" text="Tugas saat ini"/>
+            <text name="ia_quest_details_relationship" text="Hubungan"/>
+            <text name="gui_phone_call_contact" text="Telepon %s"/>
+            <text name="gui_phone_quest_call_hint" text="Tekan tombol kontak untuk menelepon %s sekarang."/>
+            <text name="gui_phone_contacts_heading" text="Kontak"/>
+            <text name="gui_phone_missed_call" text="Panggilan tak terjawab"/>
+            <text name="gui_phone_idle_greeting" text="Belum ada panggilan. Para tetangga sedang berada di ladang."/>
+            <text name="gui_phone_idle_contacts_empty" text="Belum ada kontak. Temui tetangga terlebih dahulu di peta."/>
+            <text name="gui_phone_contact_level" text="Level %s"/>
+            <text name="gui_phone_list_prev" text="Sebelumnya"/>
+            <text name="gui_phone_list_next" text="Berikutnya"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Menyambungkan panggilan …"/>
+            <text name="gui_phone_no_answer" text="Tidak dijawab"/>
+            <text name="gui_phone_hangup" text="Akhiri panggilan"/>
+            <text name="gui_phone_menu_help" text="Ada yang bisa saya bantu?"/>
+            <text name="gui_phone_decline_offer" text="Sekarang belum cocok"/>
+            <text name="gui_phone_decline_offer_reply" text="Tentu, tidak masalah. Mungkin lain kali."/>
+            <text name="gui_phone_missed_callback_greeting" text="Hai, tadi kamu meneleponku?"/>
+            <text name="gui_phone_app_back" text="Kembali"/>
+            <text name="gui_phone_app_phone" text="Telepon"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="Pengaturan"/>
+            <text name="gui_phone_app_setup" text="Setup"/>
+            <text name="gui_phone_app_map" text="Peta"/>
+            <text name="gui_phone_map_place_size" text="Ukuran tempat"/>
+            <text name="gui_phone_map_character" text="Karakter (markas)"/>
+            <text name="gui_phone_map_types_heading" text="Jenis tempat"/>
+            <text name="gui_phone_map_save" text="Simpan tempat"/>
+            <text name="gui_phone_map_save_fmt" text="Simpan tempat: %s"/>
+            <text name="gui_phone_map_generate" text="Buat tempat"/>
+            <text name="gui_phone_map_nudge" text="Geser kendaraan ke kiri"/>
+            <text name="gui_phone_map_generated" text="Penanda tempat berhasil dibuat."/>
+            <text name="gui_phone_map_nudged" text="Kendaraan digeser 5 m ke kiri."/>
+            <text name="gui_phone_map_unavailable" text="Alat peta tidak tersedia saat ini."/>
+            <text name="gui_phone_social_heading" text="Tetangga"/>
+            <text name="gui_phone_social_empty" text="Belum ada tetangga yang ditemukan."/>
+            <text name="gui_phone_social_relationship" text="Hubungan"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Kendaraan"/>
+            <text name="gui_phone_social_situation" text="Situasi saat ini"/>
+            <text name="gui_phone_social_schedule" text="Rencana kerja ladang"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive tidak terdeteksi. Tidak ada rute/jaringan AutoDrive yang tersedia."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive terdeteksi. Rute/jaringan tersedia (%s titik jalan)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive terdeteksi, tetapi tidak ada rute/jaringan yang tersedia."/>
 	</texts>
 </l10n>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Huh? I just nodded off. What's up?" text_de="Häh? Ich war gerade weggedöst. Was gibt's?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sorry, didn't mean to wake you. Everything okay with you?" text_de="Sorry, wollt dich nicht wecken. Alles klar bei dir?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Everything's fine so far. Just tired, the last few days were tough." text_de="Alles gut soweit. Nur müde, die letzten Tage waren hart."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I can understand that. Was the last manure application that exhausting?" text_de="Kann ich verstehen. War der letzte Gülleeinsatz so anstrengend?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, it was quite tough. But this time the distribution went better, I had the drag hose on." text_de="Ja, der war ganz schön zäh. Aber diesmal lief die Verteilung besser, hab den Schleppschlauch dran gehabt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="I'm glad to hear that. Do you think that will be your new standard?" text_de="Das freut mich zu hören. Glaubst du, das wird dein neuer Standard?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="We'll see, maybe. It would be worthwhile for grassland." text_de="Mal sehen, vielleicht. Bei Grünland würde es sich lohnen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="But the drag hose is also more expensive to buy, right?" text_de="Der Schleppschlauch ist aber auch teurer in der Anschaffung, oder?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, but the work is better, that's what counts." text_de="Ja, aber die Arbeit wird besser, das zählt." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Was the difference really that big?" text_de="War der Unterschied wirklich so groß?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, definitely. The old broadcast spreader was just too uneven." text_de="Ja, deutlich. Der alte Breitverteiler war einfach zu ungleichmäßig." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Just wanted to chat for a bit. Is the operation running well otherwise?" text_de="Wollt nur kurz quatschen. Läuft der Betrieb sonst?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The operation is running, but the last few days were full. The manure application really took it out of me." text_de="Der Betrieb läuft, aber die letzten Tage waren voll. Der Gülleeinsatz hat mich echt geschlaucht."/>
+  <entry id="14" previousId="13" speaker="player" text_en="But were you satisfied with the work? I heard you tried something new." text_de="Aber warst du mit der Arbeit zufrieden? Ich hörte, du hattest was Neues ausprobiert."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, the drag hose proved itself. Maybe I'll do that more often now." text_de="Ja, der Schleppschlauch hat sich bewährt. Vielleicht mach ich das jetzt öfter." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="So the drag hose was a good decision then?" text_de="Dann war der Schleppschlauch also eine gute Entscheidung?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Definitely. The old broadcast spreader just isn't good anymore." text_de="Auf jeden Fall. Der alte Breitverteiler taugt einfach nicht mehr." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Hopefully it gets quieter for you soon." text_de="Hoffentlich wird's bald ruhiger für dich."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It'll be fine. But the new drag hose makes things easier." text_de="Wird schon. Aber der neue Schleppschlauch macht die Sache einfacher." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="You should treat yourself to a break." text_de="Du solltest dir mal ne Pause gönnen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="A break is good if the weather holds up. But the last application was okay, the drag hose worked well." text_de="Pause ist gut, wenn's Wetter mitspielt. Aber der letzte Einsatz war okay, der Schleppschlauch hat gut funktioniert."/>
+  <entry id="22" previousId="21" speaker="player" text_en="So you're satisfied with the drag hose?" text_de="Also bist du mit dem Schleppschlauch zufrieden?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, the distribution is much more even. It really makes a difference." text_de="Ja, die Verteilung ist viel gleichmäßiger. Das bringt wirklich was." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Do you plan to do that for all areas?" text_de="Hast du vor, das bei allen Flächen zu machen?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Not everywhere, but it's worthwhile for grassland." text_de="Nicht überall, aber bei Grünland lohnt es sich." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Sounds like you've finally found the right technique." text_de="Klingt, als hättest du endlich die richtige Technik gefunden."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="You could say that. The old broadcast spreader was really junk." text_de="Kann man so sagen. Der alte Breitverteiler war echt Murks." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="You're lying around in the middle of the day. Did something happen?" text_de="Du liegst ja mitten am Tag rum. Ist was passiert?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Nothing happened. One should be allowed to close their eyes for a bit." text_de="Nix passiert. Man wird ja wohl mal kurz die Augen zumachen dürfen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Sorry, I thought you were awake." text_de="Entschuldige, ich dachte, du wärst wach."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's fine. I just have to be on call all the time. The last manure application was better than usual, in case you're interested." text_de="Schon gut. Ich muss halt immer auf Abruf sein. Der letzte Gülleeinsatz war besser als sonst, falls es dich interessiert."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Sure, I'm interested. What was different?" text_de="Klar interessiert mich das. Was war anders?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="The trailing hose applies the manure directly to the ground, it distributes much better." text_de="Der Schleppschlauch bringt die Gülle direkt an den Boden, das verteilt sich viel besser." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The trailing hose, right? I've heard about that." text_de="Der Schleppschlauch, oder? Ich hab davon gehört."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, exactly. The old broadcast spreader always blew everything away." text_de="Ja, genau. Der alte Breitverteiler hat immer alles verweht." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="So you're satisfied then?" text_de="Dann bist du also zufrieden?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Satisfied is good. It was definitely the right choice." text_de="Zufrieden ist gut. Es war auf jeden Fall die richtige Wahl." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="No need to get snappy right away." text_de="Kein Grund, gleich pampig zu werden."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I'm not being snappy, I'm tired. But since you're asking, the new trailing hose was really better than the old broadcast spreader." text_de="Ich bin nicht pampig, ich bin müde. Aber wenn du schon fragst, der neue Schleppschlauch war echt besser als der alte Breitverteiler."/>
+  <entry id="40" previousId="39" speaker="player" text_en="Okay, okay. I didn't mean to annoy you. Tell me what exactly was better." text_de="Okay, okay. Ich wollte nicht nerven. Erzähl doch mal, was genau besser war."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="The distribution is more even, and it doesn't smell as bad. That's good enough for me." text_de="Die Verteilung ist gleichmäßiger, und es stinkt nicht so. Das reicht mir." relationship="plus"/>
+  <entry id="42" previousId="39" speaker="player" text_en="At least you found something that makes your work easier." text_de="Immerhin hast du was gefunden, das dir die Arbeit erleichtert."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Yes, you could say that. The trailing hose does a proper job." text_de="Ja, das kann man so sagen. Der Schleppschlauch macht das ordentlich." relationship="plus"/>
+  <entry id="44" previousId="39" speaker="player" text_en="So the investment was worth it." text_de="Dann hat sich die Investition ja gelohnt."/>
+  <entry id="45" previousId="44" speaker="npc" text_en="It was. The old broadcast spreader was just too unreliable." text_de="Hat sie. Der alte Breitverteiler war einfach zu unzuverlässig." relationship="plus"/>
+  <entry id="46" previousId="29" speaker="player" text_en="I'll leave you alone soon. Quickly tell me, how did the manure application go?" text_de="Ich lass dich gleich in Ruhe. Erzähl kurz, wie lief der Gülleeinsatz?"/>
+  <entry id="47" previousId="46" speaker="npc" text_en="Yes, the manure application was quite acceptable. I tested the trailing hose, and it worked out well." text_de="Ja, der Gülleeinsatz war ganz brauchbar. Ich hab den Schleppschlauch getestet, das hat gut geklappt."/>
+  <entry id="48" previousId="47" speaker="player" text_en="And how was the distribution? Better than before?" text_de="Und wie lief die Verteilung? Besser als früher?"/>
+  <entry id="49" previousId="48" speaker="npc" text_en="Significantly better. The old broadcast spreader was just too uneven." text_de="Deutlich besser. Der alte Breitverteiler war einfach zu ungleichmäßig." relationship="plus"/>
+  <entry id="50" previousId="47" speaker="player" text_en="Do you think this could become standard for you?" text_de="Meinst du, das könnte bei dir Standard werden?"/>
+  <entry id="51" previousId="50" speaker="npc" text_en="Definitely for grassland. It's worth it there." text_de="Bei Grünland auf jeden Fall. Da lohnt sich das." relationship="plus"/>
+  <entry id="52" previousId="47" speaker="player" text_en="I'm glad to hear it went well." text_de="Das freut mich, dass es gut lief."/>
+  <entry id="53" previousId="52" speaker="npc" text_en="Yes, it was nice not having to constantly make adjustments." text_de="Ja, war mal angenehm, nicht ständig nachbessern zu müssen." relationship="plus"/>
+  <entry id="54" previousId="1" speaker="player" text_en="I wanted to ask you something about the manure application the other day." text_de="Ich wollt dich was fragen wegen dem Gülleeinsatz neulich."/>
+  <entry id="55" previousId="54" speaker="npc" text_en="What do you want to know? It went quite okay." text_de="Was willst du wissen? Der lief ganz okay."/>
+  <entry id="56" previousId="55" speaker="player" text_en="I heard you used the trailing hose. How was it?" text_de="Ich hab gehört, du hast den Schleppschlauch genommen. Wie war's?"/>
+  <entry id="57" previousId="56" speaker="npc" text_en="Yes, finally even. The old broadcast spreader always blew half the load into the air." text_de="Ja, endlich mal gleichmäßig. Der alte Breitverteiler hat immer die halbe Ladung in die Luft gepustet."/>
+  <entry id="58" previousId="57" speaker="player" text_en="That sounds great. So the change was worth it?" text_de="Das klingt ja super. Dann hat sich die Umstellung gelohnt?"/>
+  <entry id="59" previousId="58" speaker="npc" text_en="Yes, definitely. I wonder why I didn't do this earlier." text_de="Ja, auf jeden Fall. Ich frag mich, warum ich das nicht schon früher gemacht hab." relationship="plus"/>
+  <entry id="60" previousId="57" speaker="player" text_en="What exactly is the difference? Explained for laypeople." text_de="Was ist der Unterschied genau? Für Laien erklärt."/>
+  <entry id="61" previousId="60" speaker="npc" text_en="The trailing hose lays the manure directly down instead of spraying it. That's much more efficient." text_de="Der Schleppschlauch legt die Gülle direkt ab, statt sie zu versprühen. Das ist viel effizienter." relationship="plus"/>
+  <entry id="62" previousId="57" speaker="player" text_en="So you probably won't use the old broadcaster anymore?" text_de="Also wirst du den alten Breitverteiler wohl nicht mehr nutzen?"/>
+  <entry id="63" previousId="62" speaker="npc" text_en="No, it's just sitting there." text_de="Nee, der steht nur noch rum." relationship="plus"/>
+  <entry id="64" previousId="55" speaker="player" text_en="Just out of curiosity, were you satisfied?" text_de="Nur so aus Interesse, ob du zufrieden warst."/>
+  <entry id="65" previousId="64" speaker="npc" text_en="Satisfied? Yes, the trailing hose is really something else. The manure goes directly to the ground, it spreads much better." text_de="Zufrieden? Ja, der Schleppschlauch ist schon was anderes. Die Gülle kommt direkt an den Boden, das verteilt sich viel besser."/>
+  <entry id="66" previousId="65" speaker="player" text_en="That sounds like a good decision." text_de="Das hört sich nach einer guten Entscheidung an."/>
+  <entry id="67" previousId="66" speaker="npc" text_en="Yes, I don't regret it. The work is faster and cleaner." text_de="Ja, ich bereue es nicht. Die Arbeit geht schneller und sauberer." relationship="plus"/>
+  <entry id="68" previousId="65" speaker="player" text_en="And how about the application rate? Is that better too?" text_de="Und wie ist das mit der Ausbringmenge? Ist die auch besser?"/>
+  <entry id="69" previousId="68" speaker="npc" text_en="The amount is the same, but the distribution is much more uniform. That's the point." text_de="Die Menge ist gleich, aber die Verteilung ist viel gleichmäßiger. Das ist der Punkt." relationship="plus"/>
+  <entry id="70" previousId="65" speaker="player" text_en="Well then, congratulations on the new technology." text_de="Na dann, herzlichen Glückwunsch zur neuen Technik."/>
+  <entry id="71" previousId="70" speaker="npc" text_en="Thank you. The old broadcaster was really a relic." text_de="Danke. Der alte Breitverteiler war echt ein Relikt." relationship="plus"/>
+  <entry id="72" previousId="55" speaker="player" text_en="I wanted to ask if you would do that again soon." text_de="Wollt fragen, ob du das demnächst wieder so machst."/>
+  <entry id="73" previousId="72" speaker="npc" text_en="It's quite possible that I will do it more often. I'm considering whether to offer it as standard for grassland." text_de="Gut möglich, dass ich das öfter mache. Ich überleg gerade, ob ich das bei Grünland standardmäßig anbiete."/>
+  <entry id="74" previousId="73" speaker="player" text_en="That would definitely be a good idea. Many would appreciate it." text_de="Das wäre bestimmt eine gute Idee. Viele würden das schätzen."/>
+  <entry id="75" previousId="74" speaker="npc" text_en="Yes, I think so too. It really makes a difference for grassland." text_de="Ja, ich denke auch. Bei Grünland bringt das echt was." relationship="plus"/>
+  <entry id="76" previousId="73" speaker="player" text_en="What speaks against it? Costs?" text_de="Was spricht dagegen? Kosten?"/>
+  <entry id="77" previousId="76" speaker="npc" text_en="A bit more expensive to purchase, but it pays off in the long run." text_de="Ein bisschen teurer in der Anschaffung, aber auf Dauer lohnt es sich." relationship="plus"/>
+  <entry id="78" previousId="73" speaker="player" text_en="Go ahead, the trailing hose has proven itself." text_de="Mach das ruhig, der Schleppschlauch hat sich ja bewährt."/>
+  <entry id="79" previousId="78" speaker="npc" text_en="It's probably going to come to that. The old broadcaster is just not good anymore." text_de="Wahrscheinlich wird es darauf hinauslaufen. Der alte Breitverteiler taugt einfach nicht mehr." relationship="plus"/>
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is spring planting time in the forest?" text_de="Ist der Frühling Pflanzzeit im Wald?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. Small trees go in when the ground has thawed and the mud lets you work." text_de="Ja. Die kleinen Bäume kommen in die Erde, wenn der Boden aufgetaut ist und der Matsch die Arbeit zulässt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And most of them survive?" text_de="Und die meisten überleben?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a lot of effort for small trees." text_de="Das klingt nach viel Mühe für kleine Bäume."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Most survive. The ones that don't teach you where the water stands." text_de="Die meisten überleben. Die anderen zeigen dir, wo das Wasser steht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Small trees become the forest. There's no shortcut, and that's fine." text_de="Kleine Bäume werden der Wald. Es gibt keine Abkürzung, und das ist in Ordnung." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll plant a row with you." text_de="Ich pflanze eine Reihe mit dir."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then bring boots. The mud is the price of the season." text_de="Dann bring Stiefel mit. Der Matsch ist der Preis der Saison." relationship="plus"/>
+</conversation>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Phew, I need to catch my breath for a moment. I can't stop thinking about something from this morning's feeding." text_de="Puh, ich muss mal kurz verschnaufen. Mir geht da was vom Füttern heute Morgen nicht aus dem Kopf."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's bothering you?" text_de="Was beschäftigt dich denn?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The young hens took to the flour feed much faster in the afternoon than the pelleted feed. I find that striking." text_de="Die jungen Hennen haben das Mehlfutter am Nachmittag viel schneller aufgenommen als das pelletierte Futter. Das finde ich auffällig."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe they just like the taste better." text_de="Vielleicht schmeckt es ihnen einfach besser."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="It might be that they prefer to peck at the flour. I'm considering changing the feeding in the afternoon." text_de="Kann gut sein, dass sie das Mehl lieber aufpicken. Ich überleg, ob ich die Fütterung am Nachmittag umstelle." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Do you have any idea why that is?" text_de="Hast du eine Idee, warum das so ist?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I suspect it's because the flour is more easily digestible. But I'm not sure." text_de="Ich vermute, es liegt daran, dass das Mehl schneller verdaulich ist. Aber sicher bin ich nicht."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Could we test that?" text_de="Könnte man das mal testen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Sure, I can just offer both separately during feeding tomorrow and see what happens." text_de="Klar, ich kann morgen beim Füttern einfach beides getrennt anbieten und schauen, was passiert." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Maybe ask the veterinarian?" text_de="Vielleicht mal den Tierarzt fragen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="He's coming next week anyway, I can ask him casually." text_de="Der ist nächste Woche eh da, da kann ich ihn mal beiläufig fragen." relationship="plus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="It's not a big deal if they prefer it." text_de="Ist ja auch nicht schlimm, wenn sie es lieber mögen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That's true, what matters in the end is that they eat enough and stay healthy." text_de="Stimmt, am Ende zählt, dass sie genug fressen und fit bleiben." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Then we should perhaps give them flour feed more often." text_de="Dann sollten wir vielleicht öfter Mehlfutter geben."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's worth considering. But I don't want to change too much; the mixture is balanced." text_de="Das wäre eine Überlegung wert. Aber ich will nicht zu viel ändern, die Mischung ist ja ausgewogen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Does the workout make you think this much too?" text_de="Macht dich das Workout auch so nachdenklich?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, during squats you tend to reflect. The hens devoured the flour feed today." text_de="Ja, beim Kniebeugen kommt man auf Gedanken. Die Hennen haben heute das Mehlfutter regelrecht verschlungen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Maybe it's due to the consistency." text_de="Vielleicht liegt's an der Konsistenz."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, that could be. Pellets are harder, it takes longer." text_de="Ja, das könnte sein. Pellets sind härter, das dauert länger." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Has it always been like that?" text_de="War das schon immer so?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Not really. Until a few weeks ago, they liked both equally." text_de="Eigentlich nicht. Bis vor ein paar Wochen haben sie beides gleich gern gefressen." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Then it's worth switching the feed." text_de="Dann lohnt es sich, das Futter umzustellen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I don't want to switch it right away, but maybe adjust the timing." text_de="Umstellen will ich nicht gleich, aber vielleicht die Zeiten anpassen." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Is it about the hens? They were a bit peculiar this morning." text_de="Geht's um die Hennen? Die waren heute Morgen ja etwas eigen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Exactly, the hens. I observed that they prefer the flour feed much more than the pelleted feed." text_de="Genau, die Hennen. Ich hab beobachtet, dass sie das Mehlfutter viel lieber mögen als das pelletierte."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Flour feed is probably easier to eat." text_de="Mehlfutter ist wahrscheinlich leichter zu fressen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Definitely. The little ones peck up the flour faster." text_de="Auf jeden Fall. Die kleinen picken das Mehl schneller auf." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Maybe they are just getting used to it." text_de="Vielleicht gewöhnen sie sich gerade um."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It could be that they are growing and need more energy." text_de="Könnte sein, dass sie gerade im Wachstum sind und mehr Energie brauchen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Then we should perhaps give them more flour." text_de="Dann sollten wir ihnen vielleicht mehr Mehl geben."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, I will increase the flour ration a bit and keep an eye on it." text_de="Ja, ich erhöhe die Mehlration ein bisschen und beobachte das weiter." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Did you only observe that with the young hens?" text_de="Hast du das nur bei den jungen Hennen beobachtet?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, only with the young ones. The older ones eat both evenly." text_de="Ja, nur bei den jungen. Die älteren fressen beides gleichmäßig." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Maybe it's just a phase." text_de="Vielleicht ist es auch nur eine Phase."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="It's quite possible that it will resolve itself. I'll keep an eye on it." text_de="Gut möglich, dass sich das von selbst wieder gibt. Ich behalte es mal im Auge." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="Then let's just adjust the feeding times." text_de="Dann passen wir die Fütterungszeiten doch einfach an."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I'm considering that too. Maybe I'll move the flour to the morning." text_de="Das überlege ich auch. Vielleicht verschiebe ich das Mehl auf den Morgen." relationship="plus"/>
+</conversation>

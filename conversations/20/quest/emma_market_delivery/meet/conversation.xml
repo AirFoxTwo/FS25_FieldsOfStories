@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are! Thank you for coming on such short notice." text_de="Da bist du ja! Danke, dass du so kurzfristig gekommen bist." />
+  <entry id="2" previousId="1" speaker="player" text_en="So what about the delivery?" text_de="Was ist mit der Lieferung?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="The pallets will be at my farm in the morning, six of them. Today I'm only showing you where they have to go." text_de="Die Paletten stehen morgen früh bei mir am Hof, sechs Stück. Heute zeige ich dir nur, wo sie hinmüssen." />
+  <entry id="4" previousId="3" speaker="player" text_en="Then I know what to do." text_de="Dann weiß ich Bescheid." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Thank you! Then I know the market is in good hands." text_de="Danke dir! Dann weiß ich, dass der Markt in guten Händen ist." relationship="plus" />
+</conversation>

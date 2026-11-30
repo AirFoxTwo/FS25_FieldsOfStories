@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grass areas along the road are growing over my head." text_de="Die Grasflächen an der Straße wachsen mir über den Kopf." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to be mowed. I won't get to it in the near future, and the longer I wait the more work it becomes." text_de="Sie müssen gemäht werden. Ich komme in der nächsten Zeit nicht dazu, und je länger ich warte, desto mehr Arbeit wird es." />
+  <entry id="3" previousId="2" speaker="player" text_en="So just mow the area?" text_de="Also einfach die Fläche mähen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. The area belongs to my farm and I want it in order." text_de="Genau. Die Fläche gehört zu meinem Betrieb, und ich möchte sie in Ordnung haben." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll mow the area." text_de="Ich mähe die Fläche." startQuest="interval_hedge_mowing" />
+  <entry id="6" previousId="4" speaker="player" text_en="That doesn't suit me right now." text_de="Das passt mir gerade nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That's proper work." text_de="Danke. Das ist ordentlich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. I'll ask again later." text_de="Verstanden. Ich frage dann später noch einmal." />
+</conversation>

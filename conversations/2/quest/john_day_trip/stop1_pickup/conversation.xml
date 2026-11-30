@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. I'm ready to go." text_de="Da bist du ja. Ich bin startklar." />
+  <entry id="2" previousId="1" speaker="player" text_en="Then let's set off and make the most of the good weather." text_de="Dann lass uns losfahren und das gute Wetter nutzen." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Gladly. I haven't gone on a trip like this in ages." text_de="Sehr gern. Ich hab ewig nicht mehr einfach so einen Ausflug gemacht." />
+  <entry id="4" previousId="3" speaker="player" text_en="High time, if you ask me." text_de="Wird höchste Zeit, finde ich." />
+  <entry id="5" previousId="4" speaker="npc" text_en="I don't want to be a burden to you. If something comes up, just say so." text_de="Ich will dir auch nicht zur Last fallen. Wenn dir etwas dazwischenkommt, sag einfach Bescheid." />
+  <entry id="6" previousId="5" speaker="player" text_en="Nothing will come up today. Get in." text_de="Heute kommt nichts dazwischen. Steig ein." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Thank you. That puts my mind at ease." text_de="Danke dir. Das beruhigt mich." relationship="plus" />
+  <entry id="8" previousId="7" speaker="player" text_en="Then buckle up." text_de="Dann schnall dich an." />
+  <entry id="9" previousId="8" speaker="npc" text_en="I will. Let's go." text_de="Mach ich. Los geht's." relationship="plus" />
+</conversation>

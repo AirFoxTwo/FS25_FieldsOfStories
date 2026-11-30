@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my canola to the grain dealer. Could you take the loan truck and semi-trailer and haul about 15,000 litres from my silo to the official unloading station?" text_de="Einen Teil meines Rapses habe ich an den Getreidehändler verkauft. Kannst du den Leih-LKW samt Sattelauflieger nehmen und rund 15.000 Liter von meinem Silo zur offiziellen Annahmestelle bringen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like you already have plenty on your plate today." text_de="Das klingt, als hättest du heute schon genug auf dem Zettel." />
+  <entry id="3" previousId="2" speaker="npc" text_en="That's how it feels. I won't promise more than I can deliver: you'll be paid for your time; the sale goes through my books." text_de="So fühlt's sich an. Ich verspreche nicht mehr, als ich halten kann: Für deine Zeit gibt's Geld; der Verkauf läuft über meine Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="All right, count me in." text_de="Na gut, ich bin dabei." startQuest="interval_silo_canola_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="I'm afraid I can't do it this time." text_de="Diesmal schaffe ich's leider nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="That really helps. Thanks for pitching in." text_de="Das hilft mir wirklich weiter. Danke, dass du mit anpackst." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No problem. I'll find another way." text_de="Kein Problem. Ich finde schon eine andere Lösung." />
+</conversation>

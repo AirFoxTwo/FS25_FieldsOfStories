@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The canisters are delivered at the sale, all of them." text_de="Die Kanister sind am Verkauf abgeliefert, alle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Strong! Then I don't have to think about water the whole time I'm training." text_de="Stark! Dann muss ich beim Training nicht dauernd an Wasser denken." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="They all arrived, nothing broken." text_de="Sind alle angekommen, nichts kaputt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Perfect. I was almost expecting another trip." text_de="Perfekt. Ich hab fast mit noch einer Fahrt gerechnet." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then everything's fine." text_de="Dann ist ja gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="More than fine. Thanks, buddy." text_de="Mehr als gut. Danke, Kumpel." relationship="plus" />
+</conversation>

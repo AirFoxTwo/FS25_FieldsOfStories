@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's a pallet of crates at the yard that has to get to the workshop." text_de="Da steht eine Palette mit Kisten beim Hof, die muss in die Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Tools inside, all of it doubled up. I won't get to it, I'm stuck on the timber today." text_de="Werkzeug ist drin, alles doppelt vorhanden. Ich schaff's nicht, ich häng heut am Holz." />
+  <entry id="3" previousId="2" speaker="player" text_en="Just the one pallet?" text_de="Nur die eine Palette?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's right, just the one. Nothing loose on it." text_de="Genau, nur die eine. Da liegt nichts lose drauf." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive by and take the pallet over." text_de="Ich fahr bei dir vorbei und bring die Palette weg." startQuest="lukas_tools" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't get to it today." text_de="Heute schaff ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="That helps. I can stay on the timber, then." text_de="Das hilft. Dann kann ich mich weiter ums Holz kümmern." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. Then it'll stand there a few more days." text_de="Kein Ding. Dann steht sie noch ein paar Tage." />
+</conversation>

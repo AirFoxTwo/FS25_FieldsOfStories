@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you time the first cut with the numbers?" text_de="Legst du den ersten Schnitt nach den Zahlen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I try. Grass doesn't read spreadsheets, so it's a negotiation." text_de="Ich versuche es. Gras liest keine Tabellen, also ist es eine Verhandlung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least you know what the crop is doing." text_de="Immerhin weißt du, was der Bestand macht."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't schedule grass. It's ready when it's ready." text_de="Gras kann man nicht planen. Es ist so weit, wenn es so weit ist."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Agreed. The numbers only say how ready. The rest is looking at it." text_de="Einverstanden. Die Zahlen sagen nur, wie weit. Der Rest ist Hinschauen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I know. That's why I check twice and still walk out to look." text_de="Ich weiß. Deshalb prüfe ich zweimal und gehe trotzdem raus und schaue." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And if the numbers and your eyes disagree?" text_de="Und wenn die Zahlen und deine Augen sich widersprechen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I trust the eyes and write down why. That's how the notes get better." text_de="Ich vertraue den Augen und schreibe auf, warum. So werden die Aufzeichnungen besser." relationship="plus"/>
+</conversation>

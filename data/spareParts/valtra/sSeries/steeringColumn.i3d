@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="steeringColumn" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="6" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="8" filename="$data/shared/detailLibrary/flat_normal.png"/>
+    <File fileId="15" filename="$data/shared/detailLibrary/metallic/scratched_diffuse.png"/>
+    <File fileId="14" filename="$data/shared/detailLibrary/metallic/scratched_specular.png"/>
+    <File fileId="9" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticGraniteGrainSmall_diffuse.png"/>
+    <File fileId="7" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticGraniteGrainSmall_specular.png"/>
+    <File fileId="18" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubberBlack_diffuse.png"/>
+    <File fileId="17" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_normal.png"/>
+    <File fileId="16" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_specular.png"/>
+    <File fileId="3" filename="$data/shared/white_diffuse.dds"/>
+    <File fileId="4" filename="$data/vehicles/valtra/sSeries/sSeriesInterior_normal.dds"/>
+    <File fileId="5" filename="$data/vehicles/valtra/sSeries/sSeriesInterior_vmask.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert_col" materialId="1" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
+    </Material>
+    <Material name="sSeriesInterior_plasticGraniteGrainSmallBlack_mat.009" materialId="2" customShaderId="6">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+      <Custommap name="detailSpecular" fileId="7"/>
+      <Custommap name="detailNormal" fileId="8"/>
+      <Custommap name="detailDiffuse" fileId="9"/>
+      <CustomParameter name="colorScale" value="0.012 0.012 0.012"/>
+    </Material>
+    <Material name="sSeriesInterior_rubberBlackHoses_mat.009" materialId="4" customShaderId="6">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+      <Custommap name="detailSpecular" fileId="16"/>
+      <Custommap name="detailNormal" fileId="17"/>
+      <Custommap name="detailDiffuse" fileId="18"/>
+      <CustomParameter name="colorScale" value="0.01 0.01 0.01"/>
+      <CustomParameter name="porosity" value="0.5"/>
+    </Material>
+    <Material name="sSeriesInterior_silverScratchedShiny_mat.009" materialId="3" customShaderId="6">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+      <Custommap name="detailSpecular" fileId="14"/>
+      <Custommap name="detailNormal" fileId="8"/>
+      <Custommap name="detailDiffuse" fileId="15"/>
+      <CustomParameter name="colorScale" value="0.7379 0.7454 0.7529"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="steeringColumn.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="steeringColumn_col" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" restitution="0.1" staticFriction="1.3" dynamicFriction="1.1" density="0.489791" nodeId="8" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1">
+      <Shape name="steeringBasePart" translation="0.0224806 0.0776887 0.0482894" rotation="38.7338 0.060811 -0.023579" shapeId="2" clipDistance="300" nodeId="9" castsShadows="true" receiveShadows="true" skinBindNodeIds="9" materialIds="2,3,4"/>
+    </Shape>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="9">
+      <Attribute name="originalNodeId" type="integer" value="41"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

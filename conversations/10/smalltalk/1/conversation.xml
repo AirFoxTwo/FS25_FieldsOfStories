@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Nice weather. A good day to be out and about." text_de="Schönes Wetter. Ein guter Tag, um draußen zu sein."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. I was thinking of taking a walk later, away from the office." text_de="In der Tat. Ich wollte später noch spazieren gehen, weg vom Büro."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You've earned a quiet afternoon." text_de="Du hast dir einen ruhigen Nachmittag verdient."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Still, on a day like this someone always has a complaint to file." text_de="Trotzdem hat an so einem Tag immer jemand eine Beschwerde dabei."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Let's not talk about that. Out here I'm off duty." text_de="Reden wir nicht darüber. Hier draußen habe ich frei." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I like to keep work and private life separate. You understand." text_de="Ich trenne Beruf und Privatleben lieber. Du verstehst das." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Of course. Let's just enjoy the sun." text_de="Natürlich. Genießen wir einfach die Sonne."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Now that I can agree with." text_de="Dem kann ich nur zustimmen." relationship="plus"/>
+</conversation>

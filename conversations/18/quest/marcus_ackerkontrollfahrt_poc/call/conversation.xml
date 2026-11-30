@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="How did the inspection go? I am a bit on edge because I need to know what is happening in the fields." text_de="Wie lief die Kontrolle? Ich bin ziemlich angespannt, weil ich wissen muss, was auf den Feldern los ist." />
+  <entry id="2" previousId="1" speaker="player" text_en="I recorded the field, crop and growth values that were actually shown." text_de="Ich habe die tatsächlich angezeigten Feld-, Pflanzen- und Wachstumswerte aufgenommen." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Good. That gives me observations to work from instead of making assumptions." text_de="Gut. So kann ich mich auf die Beobachtungen stützen, statt etwas hineinzuinterpretieren." relationship="plus" />
+  <entry id="4" previousId="3" speaker="player" text_en="The notes reflect what was visible at the marked points." text_de="Die Einträge geben wieder, was an den markierten Punkten zu sehen war." />
+  <entry id="5" previousId="4" speaker="npc" text_en="That is enough for now. I can go through the results carefully." text_de="Das reicht mir erst einmal. Ich kann die Ergebnisse jetzt in Ruhe durchgehen." />
+</conversation>

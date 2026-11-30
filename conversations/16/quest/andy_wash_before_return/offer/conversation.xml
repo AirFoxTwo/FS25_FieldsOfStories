@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The demo tractor is standing at Brian's farm and it's covered in dirt. Collect it there, wash it properly and bring it to the workshop." text_de="Der Vorführtraktor steht bei Brian auf dem Hof und ist voller Dreck. Hol ihn dort ab, wasch ihn ordentlich und bring ihn zur Werkstatt." />
+  <entry id="2" previousId="1" speaker="player" text_en="To the workshop and not to your yard?" text_de="Zur Werkstatt und nicht zu dir auf den Hof?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="To the workshop, that's where it gets looked over. I don't want to hand it over dirty." text_de="Zur Werkstatt, da wird er durchgeschaut. Dreckig will ich ihn da nicht abgeben." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, I'll collect it at Brian's, wash it and take it to the workshop." text_de="Okay, ich hol ihn bei Brian, wasch ihn und bring ihn zur Werkstatt." startQuest="andy_wash_before_return" />
+  <entry id="5" previousId="3" speaker="player" text_en="Cleaning isn't really my thing." text_de="Putzen ist nicht so mein Ding." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Great. Clean means clean, you know that." text_de="Stark. Sauber heißt sauber, das weißt du." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No worries. Then I'll do it myself." text_de="Kein Ding. Dann mach ich's eben selbst." />
+</conversation>

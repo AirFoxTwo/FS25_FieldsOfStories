@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Part of my soybean harvest is sold. Take the loan truck and semi-trailer, load about 15,000 litres at my silo, and unload everything at the official unloading station." text_de="Ein Teil meiner Sojaernte ist verkauft. Nimm den Leih-LKW samt Sattelauflieger, lade rund 15.000 Liter an meinem Silo und entlade alles an der offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="And who gets the proceeds from the grain dealer?" text_de="Und wer bekommt den Erlös vom Getreidehändler?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="They go through my books. I'll pay for your time, of course." text_de="Der läuft über meine Abrechnung. Deine Zeit bezahle ich natürlich." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, that suits me." text_de="Okay, das passt für mich." startQuest="interval_silo_soybean_brian" />
+  <entry id="5" previousId="3" speaker="player" text_en="That doesn't work today." text_de="Heute geht das nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's a relief, thanks." text_de="Das ist eine Erleichterung, danke." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="Then I'll have to find another solution." text_de="Dann muss ich eine andere Lösung finden." />
+</conversation>

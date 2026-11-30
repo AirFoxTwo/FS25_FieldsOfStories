@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Can you keep a secret?" text_de="Kannst du ein Geheimnis für dich behalten?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Badly. My face is quicker than my mouth." text_de="Schlecht. Mein Gesicht ist schneller als mein Mund."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So no surprises for anyone." text_de="Also keine Überraschungen für irgendwen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That must be inconvenient." text_de="Das ist bestimmt unpraktisch."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Terrible. Mary knows before I've finished the sentence and then she pretends to be surprised." text_de="Furchtbar. Mary weiß es, bevor ich den Satz zu Ende habe, und dann tut sie überrascht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Why, do you need me to keep one? I'd rather not." text_de="Wieso, soll ich etwa eins behalten? Lieber nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Nothing serious. I just like knowing who can." text_de="Nichts Ernstes. Ich wollte nur wissen, wer es kann."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then you know. Ask me for practical help instead, I'm better at that." text_de="Dann weißt du es. Bitte mich lieber um praktische Hilfe, darin bin ich besser." relationship="plus"/>
+</conversation>

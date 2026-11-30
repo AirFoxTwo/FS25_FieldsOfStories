@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The old bench is rotten." text_de="Die alte Bank ist morsch." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Before it gives way under someone, it really should go." text_de="Bevor sie unter jemandem nachgibt, sollte sie wirklich weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Can nobody repair it?" text_de="Kann die niemand reparieren?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'm afraid it's past that. If you'd take it apart, the council will put out a container for the pieces." text_de="Ich fürchte, dafür ist sie zu weit. Wenn du sie abbauen würdest, stellt die Gemeinde einen Container für die Teile hin." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Would you do that for me? I don't want to push it on you." text_de="Würdest du das für mich übernehmen? Ich will dir das nicht aufdrängen." />
+  <entry id="6" previousId="5" speaker="player" text_en="No problem, I'll take it apart and bring the pieces to the container." text_de="Kein Problem, ich bau sie ab und bring die Teile zum Container." startQuest="martin_dismantle_object" />
+  <entry id="7" previousId="5" speaker="player" text_en="That's not really possible for me right now, sorry." text_de="Das ist gerade nicht drin bei mir, sorry." />
+  <entry id="8" previousId="6" speaker="npc" text_en="Thank you! That is really kind of you." text_de="Danke dir! Das ist wirklich nett von dir." relationship="plus" />
+  <entry id="9" previousId="7" speaker="npc" text_en="That's quite all right. I'll ask again later, carefully." text_de="Völlig in Ordnung. Ich frag später noch mal vorsichtig nach." />
+</conversation>

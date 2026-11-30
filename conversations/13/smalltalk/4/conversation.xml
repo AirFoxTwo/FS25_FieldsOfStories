@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you ever get lonely out in the forest?" text_de="Wirst du im Wald manchmal einsam?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No. The forest doesn't interrupt, and I like that in a conversation partner." text_de="Nein. Der Wald unterbricht nicht, und das schätze ich an einem Gesprächspartner."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So people talk too much." text_de="Die Leute reden also zu viel."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a bit harsh." text_de="Das ist ein bisschen hart."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="People talk too much and listen too little. A deer listens properly." text_de="Die Leute reden zu viel und hören zu wenig. Ein Reh hört richtig zu." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Harsh? I said I like it quiet. That's not an insult to anyone." text_de="Hart? Ich habe gesagt, ich mag es ruhig. Das ist keine Beleidigung." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep it short when I visit." text_de="Dann mache ich es kurz, wenn ich vorbeikomme."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You can stay as long as you like. Just don't fill every gap." text_de="Du kannst bleiben, so lange du willst. Füll nur nicht jede Lücke." relationship="plus"/>
+</conversation>

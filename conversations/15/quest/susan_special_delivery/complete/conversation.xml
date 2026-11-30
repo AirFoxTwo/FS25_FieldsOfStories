@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The delivery arrived with the customer, three pallets, all there." text_de="Die Lieferung ist beim Kunden angekommen, drei Paletten, alles dabei." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. The customer has already thanked me. That goes back to you." text_de="Keller. Der Kunde hat sich bereits bedankt. Das läuft auf Sie zurück." />
+  <entry id="3" previousId="2" speaker="player" text_en="Glad to hear it." text_de="Freut mich." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Me too. That's how I picture the whole thing." text_de="Mich auch. So stelle ich mir das vor." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the matter is through." text_de="Dann ist die Sache ja durch." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. You saved my day." text_de="Danke. Sie haben mir den Tag gerettet." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need to get the barn technology moving today." text_de="Ich muss die Stalltechnik heute voranbringen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Four pallets of parts are waiting for me at the shop and have to get to the barn. On my own I'd be hauling until the evening." text_de="Vier Paletten Teile stehen im Laden für mich bereit und müssen zum Stall. Allein würde ich bis zum Abend schleppen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Big parts?" text_de="Große Teile?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Bulky enough that a loader makes sense. And I can't get away to collect them myself." text_de="Sperrig genug, dass ein Frontlader Sinn macht. Und ich komm hier nicht weg, um sie selbst zu holen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine, I'll pick up the parts and move them to the barn." text_de="Gut, ich hol die Teile und bring sie zum Stall." startQuest="brian_stable_tech" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Put them down inside, then I can carry on straight away." text_de="Danke. Stell sie drinnen ab, dann kann ich gleich weitermachen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay. Then they stay at the shop for now." text_de="Okay. Dann bleiben sie erst mal im Laden stehen." />
+</conversation>

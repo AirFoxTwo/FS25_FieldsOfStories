@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The pasture fence needs checking and I can't get away." text_de="Der Weidezaun muss geprüft werden, und ich komm nicht los." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you drive along it and call me afterwards?" text_de="Fährst du die Weide ab und rufst mich danach an?" />
+  <entry id="3" previousId="2" speaker="player" text_en="What exactly should I look at?" text_de="Worauf soll ich genau schauen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Whether the fence holds and whether anything is hanging loose anywhere. A quick call is all I need." text_de="Ob der Zaun hält und ob irgendwo was lose hängt. Ein kurzer Anruf reicht mir dann." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll drive along the fence and call you." text_de="In Ordnung, ich fahre den Zaun ab und ruf dich an." startQuest="jacob_fence_check" />
+  <entry id="6" previousId="4" speaker="player" text_en="I don't have time for that today." text_de="Dafür hab ich heute keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And do call, I'll be sitting here on pins and needles otherwise." text_de="Danke dir. Und ruf wirklich an, sonst sitze ich hier auf heißen Kohlen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right. Then I'll go myself later." text_de="Schon gut. Dann gehe ich später selbst." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The storm did a proper job, and the road is blocked." text_de="Der Sturm hat ganze Arbeit geleistet, und der Weg ist dicht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six logs are lying across the windbreak. If they don't go soon, nobody gets through there anymore." text_de="Sechs Stämme liegen quer im Windbruch. Wenn die nicht bald weg sind, kommt da keiner mehr durch." />
+  <entry id="3" previousId="2" speaker="player" text_en="Are they still by the path?" text_de="Liegen sie noch am Weg?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="On the forest road. You just have to load them and drive them to the selling point." text_de="Auf dem Waldweg. Du musst sie nur aufladen und zur Verkaufsstelle fahren." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll clear that out." text_de="Ich räum das weg." startQuest="lukas_windbreak" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that, sorry." text_de="Das schaff ich nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="That'll get the road clear again." text_de="Gut, dann ist der Waldweg bald wieder frei." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. I'll ask again next time." text_de="Schon gut. Ich frag beim nächsten Mal wieder." />
+</conversation>

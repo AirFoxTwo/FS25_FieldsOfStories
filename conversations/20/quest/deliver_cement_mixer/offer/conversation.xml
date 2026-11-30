@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's an old thing standing in my yard that I keep tripping over." text_de="Ich hab da so ein altes Ding im Hof stehen, über das ich ständig stolpere." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A retired cement mixer has to go to the selling point. It's in my way whenever I need to manoeuvre." text_de="Ein ausgedienter Betonmischer muss zur Verkaufsstelle. Der steht mir beim Rangieren ständig im Weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load it up and bring it over." text_de="Ich verlade ihn und bring ihn rüber." startQuest="deliver_cement_mixer" />
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't fit in my day today." text_de="Das passt heute nicht in meinen Tag." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! It's heavy, take something to lift with." text_de="Danke dir! Er ist schwer, nimm dir was zum Heben mit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No stress, then it keeps standing in the way." text_de="Kein Stress, dann steht er eben weiter im Weg." />
+</conversation>

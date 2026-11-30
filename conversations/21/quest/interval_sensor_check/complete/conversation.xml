@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The check is done. Both spots looked fine." text_de="Der Check ist durch. Beide Stellen sahen gut aus." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And the data?" text_de="Und die Daten?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Back to normal, nothing jumping out." text_de="Wieder normal, kein Ausschlag." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can stop staring at the warning screen." text_de="Dann kann ich aufhören, auf den Warnbildschirm zu starren." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was done quickly." text_de="War ja schnell gemacht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still, thank you. That saved me half the day." text_de="Trotzdem danke. Das hat mir den halben Tag gerettet." relationship="plus" />
+</conversation>

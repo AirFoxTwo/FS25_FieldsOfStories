@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There she is. The calf is breathing well." text_de="Da ist es. Das Kalb atmet gut." />
+  <entry id="2" previousId="1" speaker="player" text_en="You handled that well." text_de="Du hast das gut gemacht." />
+  <entry id="3" previousId="2" speaker="npc" text_en="We got through it. Thanks for staying with me." text_de="Wir haben es geschafft. Danke, dass du bei mir geblieben bist." relationship="plus" />
+</conversation>

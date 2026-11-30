@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What was your worst machine breakdown?" text_de="Was war dein schlimmster Maschinenschaden?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A gearbox in the middle of a job. Two days of standing still, and I lost three jobs at once." text_de="Ein Getriebe mitten im Einsatz. Zwei Tage Stillstand, und ich habe drei Aufträge gleichzeitig verloren."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And how did you solve that?" text_de="Und wie hast du das gelöst?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like an expensive mistake." text_de="Das klingt nach einem teuren Fehler."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="With a replacement vehicle and a lot of apologies. Since then there's always a machine in reserve." text_de="Mit einem Ersatzfahrzeug und vielen Entschuldigungen. Seitdem steht immer eine Maschine in Reserve." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Nobody solved it. I pushed through and did my sums better afterwards." text_de="Gelöst hat das niemand. Ich habe es durchgezogen und danach besser gerechnet." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you have one in reserve now." text_de="Dann hast du jetzt eine in Reserve."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Always. A machine standing idle costs less than a job that falls through." text_de="Immer. Eine Maschine, die steht, kostet weniger als ein Auftrag, der platzt." relationship="plus"/>
+</conversation>

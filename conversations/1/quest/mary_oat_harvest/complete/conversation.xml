@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is harvested and the combine is back where I got it." text_de="Das Feld ist abgeerntet und der Drescher ist wieder zurückgebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Bare, all of it gone? And the barn full? I've never seen that." text_de="Kahl, alles weg? Und die Scheune voll? Das hab ich ja noch nie erlebt." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It's all in, the grain is lying inside." text_de="Ist alles gefahren, das Korn liegt drinnen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And so tidy, as if it had been swept in." text_de="Und so ordentlich, als wäre es reingefegt worden." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was a long day, but it worked out." text_de="War ein langer Tag, aber es hat gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="You saved my harvest. Thank you, sweetheart, with all my heart." text_de="Du hast mir die Ernte gerettet. Danke, Schatz, von ganzem Herzen." relationship="plus" />
+</conversation>

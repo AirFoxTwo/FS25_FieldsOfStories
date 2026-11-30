@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's something about a shop like this. I keep thinking about what I'd pick." text_de="So ein Laden hat was. Ich überleg die ganze Zeit, was ich mir aussuchen würde." />
+  <entry id="2" previousId="1" speaker="player" text_en="And what appeals to you?" text_de="Und was spricht dich an?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Something cold with a bit of flavour. A soda, nothing complicated." text_de="Etwas Kühles mit Geschmack. Eine Limo, nichts Kompliziertes." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'm more of a water or juice person." text_de="Ich steh eher auf Wasser oder Saft." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Water is sensible. But on a day trip, a soda is quite alright." text_de="Wasser ist vernünftig. Aber beim Ausflug darf es ruhig mal Limo sein." />
+  <entry id="6" previousId="5" speaker="player" text_en="True. Soda would be my choice today." text_de="Stimmt. Limo wäre heute meine Wahl." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Then we agree. But first let's have a calm look around, the shop won't run away." text_de="Dann sind wir uns einig. Aber erstmal in Ruhe umschauen, der Laden läuft uns nicht weg." />
+  <entry id="8" previousId="7" speaker="player" text_en="Exactly. We have time, after all." text_de="Genau. Wir haben ja Zeit." />
+  <entry id="9" previousId="8" speaker="npc" text_en="The main thing is that we enjoy the day together." text_de="Das Wichtigste ist eh, dass wir den Tag zusammen genießen." relationship="plus" />
+</conversation>

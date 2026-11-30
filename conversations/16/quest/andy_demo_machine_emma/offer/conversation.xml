@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A demo tractor is waiting at the dealer, and Emma wants to try it at her farm. Could you bring it over and park it in her yard?" text_de="Beim Händler steht ein Vorführtraktor, und Emma möchte ihn auf ihrem Hof testen. Kannst du ihn hinbringen und bei ihr abstellen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="And how does the hand-over work?" text_de="Und wie läuft das mit der Übergabe?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="You call me once it's parked, and then you pass the details on to Emma. The dealer collects the tractor later, she doesn't have to worry about anything." text_de="Du rufst mich an, wenn er steht, und gibst Emma danach die Infos durch. Der Händler holt den Traktor später wieder ab, sie muss sich um nichts kümmern." />
+  <entry id="4" previousId="3" speaker="player" text_en="All right, I'll bring the tractor to Emma." text_de="In Ordnung, ich bring den Traktor zu Emma." startQuest="andy_demo_machine_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="Today's not going to work for me." text_de="Heute wird das nichts bei mir." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Great, thanks. Emma is already looking forward to it." text_de="Super, danke. Emma freut sich schon drauf." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No problem, then I'll do it myself." text_de="Kein Problem, dann mach ich es selbst." />
+  <entry id="8" previousId="6" speaker="player" text_en="I'll drive to the dealer right away." text_de="Ich fahr dann gleich zum Händler." />
+</conversation>

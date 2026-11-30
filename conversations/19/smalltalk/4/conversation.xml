@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the milking really set your whole day?" text_de="Richtet sich dein ganzer Tag nach dem Melken?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Twice a day, no exceptions. Everything else gets planned around it." text_de="Zweimal am Tag, ohne Ausnahme. Alles andere wird drumherum geplant."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a lot of discipline." text_de="Das ist viel Disziplin."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Couldn't someone else take a shift?" text_de="Könnte nicht jemand anders eine Schicht übernehmen?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="You get used to it. The herd is calmer when the times stay the same." text_de="Man gewöhnt sich daran. Die Herde ist ruhiger, wenn die Zeiten gleich bleiben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Someone else did once. Never again." text_de="Hat mal jemand anders gemacht. Nie wieder." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I won't keep you talking." text_de="Dann halte ich dich nicht auf."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You aren't. The cows won't wait for you, though." text_de="Tust du nicht. Die Kühe warten aber nicht auf dich." relationship="plus"/>
+</conversation>

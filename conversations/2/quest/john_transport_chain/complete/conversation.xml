@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The tractor is back with you and the dealer has seen it." text_de="Der Traktor steht wieder bei dir und der Händler hat ihn gesehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'm so relieved you're telling me. I've been waiting for that the whole time." text_de="Ich bin so erleichtert, dass du es sagst. Ich hab die ganze Zeit darauf gewartet." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It all went the way you wanted." text_de="Ist alles gefahren, wie du es wolltest." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It's standing even better than before. I'd never have managed that on my own." text_de="Er steht sogar besser als vorher. Ich hätte das nie allein hinbekommen." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was a long way, but gladly." text_de="War ein langer Weg, aber gern." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. Simply thank you." text_de="Danke. Einfach nur danke." relationship="plus" />
+</conversation>

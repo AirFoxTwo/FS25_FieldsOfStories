@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What do you make of farmers who do everything themselves?" text_de="Was hältst du von Landwirten, die alles selbst machen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Let them. Until it stops working. Then they come to me, and then it's usually tight." text_de="Sollen sie. Bis es nicht mehr geht. Dann kommen sie zu mir, und dann ist es meistens knapp."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you help anyway." text_de="Und du hilfst trotzdem."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like you don't take them seriously." text_de="Das klingt, als würdest du sie nicht ernst nehmen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Always. And I tell them beforehand what it costs to come too late. Then they're prepared." text_de="Immer. Und ich sage ihnen vorher, was es kostet, zu spät zu kommen. Dann sind sie vorbereitet." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I take anyone seriously who does their own work. I just make no allowances for schedules that were already too tight." text_de="Ich nehme jeden ernst, der seine Arbeit selbst macht. Ich nehme nur keine Rücksicht auf verplante Termine." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll get in touch early enough." text_de="Dann melde ich mich früh genug."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Early enough is the magic word. One day's notice saves you a week." text_de="Früh genug ist das Zauberwort. Ein Tag Vorlauf spart dir eine Woche." relationship="plus"/>
+</conversation>

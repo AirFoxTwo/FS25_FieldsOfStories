@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my sunflower harvest to the grain dealer. Take the loan truck and semi-trailer and bring about 15,000 litres from my silo to the official unloading station." text_de="Einen Teil meiner Sonnenblumenernte habe ich an den Getreidehändler verkauft. Nimm den Leih-LKW samt Sattelauflieger und bring rund 15.000 Liter von meinem Silo zur offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="You're not wasting words today." text_de="Du sparst heute wirklich nicht mit Klartext." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Keeping it short means I'm less likely to tie myself in knots. I'll pay for your time; the sale proceeds are handled through my books." text_de="Wenn ich's kurz halte, verhedder ich mich wenigstens nicht. Für deine Zeit zahl ich; der Verkaufserlös läuft über meine Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'm in." text_de="Ich bin dabei." startQuest="interval_silo_sunflower_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="I'd better leave it for today." text_de="Ich lass das heute lieber aus." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. That takes some pressure off, and I needed that." text_de="Danke. Das nimmt mir etwas Druck ab, und das kann ich brauchen." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="All right. I'll find another way." text_de="Alles gut. Ich finde schon einen anderen Weg." />
+</conversation>

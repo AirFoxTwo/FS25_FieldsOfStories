@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Part of my barley has been sold to the grain dealer. Take the loan truck and semi-trailer and haul about 15,000 litres from my silo to the official unloading station." text_de="Ein Teil meiner Gerste ist an den Getreidehändler verkauft. Nimm den Leih-LKW samt Sattelauflieger und fahr rund 15.000 Liter von meinem Silo zur offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="No long wind-up. I appreciate that." text_de="Kein großes Drumherum, das ist angenehm." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Dressing it up won't make the work any smaller. I'll pay for your time; the sale goes through my books." text_de="Wenn ich's ausschmücke, wird die Arbeit nicht weniger. Deine Zeit bezahle ich; der Verkauf läuft über meine Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll take care of it." text_de="Ich kümmere mich drum." startQuest="interval_silo_barley_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="I can't fit it in today." text_de="Heute krieg ich das nicht unter." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. A straight answer saves me a bit of overthinking." text_de="Danke dir. Klare Ansagen sparen mir wenigstens ein paar Grübeleien." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="Understood. I'll have to rethink it for now." text_de="Verstanden. Dann muss ich fürs Erste umplanen." />
+</conversation>

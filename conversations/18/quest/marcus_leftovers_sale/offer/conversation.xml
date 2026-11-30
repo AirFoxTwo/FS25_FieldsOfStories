@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Six pallets of grain are piling up in my yard." text_de="Bei mir stapeln sich sechs Paletten Getreide im Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to go to the selling point or I can't get through here anymore." text_de="Die müssen zur Verkaufsstelle, sonst komm ich hier nicht mehr durch." />
+  <entry id="3" previousId="2" speaker="player" text_en="Six pallets at once?" text_de="Sechs Paletten auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Six. I've already put them out ready, I just can't get away from the yard." text_de="Sechs. Ich hab sie schon bereitgestellt, ich komm nur nicht weg vom Hof." />
+  <entry id="5" previousId="4" speaker="player" text_en="Okay, I'll load them up and take them over." text_de="Okay, ich lade sie auf und bring sie rüber." startQuest="marcus_leftovers_sale" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today I really can't." text_de="Heute geht das wirklich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. If they're gone, I can finally move again here." text_de="Danke. Wenn die weg sind, kann ich mich hier endlich wieder bewegen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right. Then I'll keep climbing over the pallets." text_de="In Ordnung. Dann kletter ich weiter über die Paletten." />
+</conversation>

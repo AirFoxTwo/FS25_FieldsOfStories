@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A street lamp is broken, and it's urgent." text_de="Eine Straßenlaterne ist defekt, und es ist dringend." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to be taken down and replaced before somebody stumbles around in the dark because of it." text_de="Sie muss abgebaut und ersetzt werden, bevor jemand im Dunkeln darüber stolpert." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm supposed to take that on?" text_de="Und das soll ich übernehmen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. The old one out, the new one in, and done properly. I can't do it myself, I have neither the tools nor the time for it." text_de="Ja. Die alte raus, die neue rein, und zwar ordentlich. Ich kann das nicht selbst machen, ich habe weder Werkzeug noch Zeit dafür." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it down and fit the new one." text_de="Ich baue sie ab und setze die neue ein." startQuest="sharon_street_lamp" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Das schaffe ich heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. One lamp fewer for me to worry about." text_de="Danke. Eine Laterne weniger, um die ich mir Sorgen machen muss." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then it stays dark there for a while longer." text_de="Verstanden. Dann bleibt sie eben noch eine Weile dunkel." />
+</conversation>

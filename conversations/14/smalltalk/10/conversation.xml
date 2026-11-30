@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Are some things here weighing on you more than others?" text_de="Sorgen dich manche Dinge im Dorf mehr als andere?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="That the young ones move away. Not all of them, but enough. And once they're gone they rarely come back." text_de="Dass die Jungen wegziehen. Nicht alle, aber genug. Und wenn sie weg sind, kommen sie selten zurück."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Can that even be stopped?" text_de="Kann man das überhaupt aufhalten?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like something no office can fix." text_de="Das klingt nach einer Sache, die kein Amt lösen kann."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe not stop. But there's work here, and work keeps some of them. That's my whole plan." text_de="Vielleicht nicht aufhalten. Aber es gibt Arbeit hier, und Arbeit hält manche. Das ist mein ganzer Plan." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="An office can do more than you think. You just have to take it seriously." text_de="Ein Amt kann mehr, als du denkst. Man muss es nur ernst nehmen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then every farm that stays counts." text_de="Dann zählt jeder Hof, der bleibt."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's exactly how I see it. And that's why I talk to everyone who wants to stay." text_de="Genau so sehe ich das auch. Und deshalb rede ich mit jedem, der bleiben will." relationship="plus"/>
+</conversation>

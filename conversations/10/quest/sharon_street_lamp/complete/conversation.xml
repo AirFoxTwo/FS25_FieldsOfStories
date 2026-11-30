@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The lamp is replaced and burning again." text_de="Die Laterne ist ausgetauscht und brennt wieder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good that you call. I saw it this evening." text_de="Gut, dass du anrufst. Ich habe es heute Abend gesehen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="The old one is gone, the new one stands straight." text_de="Die alte ist weg, die neue steht gerade." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Not pressed in crooked. That's not a matter of course." text_de="Nicht schief reingedrückt. Das ist nicht selbstverständlich." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was a bit of fiddling, but it holds." text_de="War ein bisschen Fummelei, aber es hält." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Well done. Thank you." text_de="Gut gemacht. Danke." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The wheat has to come off, and I can't manage it any more." text_de="Der Weizen muss runter, und ich schaffe es nicht mehr." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My combine doesn't run any more. There's one waiting for me at the dealer, with header and trailer." text_de="Mein Drescher läuft nicht mehr. Beim Händler steht einer für mich bereit, mit Mähwerk und Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm meant to do the field?" text_de="Und ich soll das Feld machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Harvest it, bring the grain to our farm and take the combine back afterwards. And I need the figures for my paperwork — by tomorrow, otherwise I can't settle the harvest." text_de="Ernten, das Korn zu uns auf den Hof und den Drescher danach zurück. Und ich brauche die Zahlen für meine Unterlagen — bis morgen, sonst kann ich die Ernte nicht abrechnen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll fetch the combine and harvest the field." text_de="Ich hole den Drescher und ernte das Feld." startQuest="john_harvest_documentation" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that right now." text_de="Das schaffe ich gerade nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="I thank you. That means a great deal to me." text_de="Ich danke dir. Das bedeutet mir wirklich viel." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. It was a lot to ask." text_de="Ich verstehe. Es war auch viel verlangt." />
+</conversation>

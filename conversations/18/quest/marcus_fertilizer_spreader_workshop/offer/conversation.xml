@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My fertiliser spreader needs a repair, and I am juggling enough already." text_de="Mein Düngerstreuer braucht eine Reparatur, und ich jongliere gerade schon genug." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Collect the spreader, hitch it up and take it to the workshop. Once repaired, wash it, return it to my yard and unhitch it there." text_de="Hol den Düngerstreuer, kupple ihn an und bring ihn zur Werkstatt. Nach der Reparatur wäschst du ihn, stellst ihn auf meinem Hof ab und hängst ihn dort ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the fertiliser spreader in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme den Düngerstreuer." startQuest="marcus_fertilizer_spreader_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the fertiliser spreader as well right now." text_de="Ich kann den Düngerstreuer gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the fertiliser spreader." text_de="Danke, das nimmt bei dem Düngerstreuer gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the fertiliser spreader up again later myself." text_de="Na gut, dann muss ich den Düngerstreuer später selbst wieder aufgreifen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people shout at you often?" text_de="Schreien dich die Leute oft an?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Regularly. Usually about a decision that was made before I started." text_de="Regelmäßig. Meistens wegen einer Entscheidung, die getroffen wurde, bevor ich angefangen habe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you just take it?" text_de="Und du nimmst das einfach hin?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That would wear me down." text_de="Das würde mich zermürben."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I take it, I write it down, and I pass it on with the date on top." text_de="Ich nehme es hin, ich schreibe es auf, und ich gebe es weiter, mit dem Datum oben drauf." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Worn down is not the same as finished. I'm not finished." text_de="Zermürbt ist nicht dasselbe wie fertig. Ich bin nicht fertig." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="You've got a thick skin." text_de="Du hast ein dickes Fell."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I've got a good chair and a drawer full of forms. It comes to the same thing." text_de="Ich habe einen guten Stuhl und eine Schublade voller Formulare. Das kommt aufs Gleiche hinaus." relationship="plus"/>
+</conversation>

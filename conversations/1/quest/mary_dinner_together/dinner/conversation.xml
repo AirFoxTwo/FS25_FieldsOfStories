@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I'm here before dinner's ready. Can I come in anyway?" text_de="Ich bin schon da, bevor das Essen fertig ist. Kann ich trotzdem schon reinkommen?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Of course, come in. Dinner needs another moment." text_de="Natürlich, komm rein. Das Essen braucht noch einen Moment." />
+  <entry id="3" previousId="2" speaker="player" text_en="Then I can settle in before we sit down." text_de="Dann kann ich erst mal in Ruhe ankommen, bevor wir uns hinsetzen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. I didn't want to squeeze the whole evening in between other things." text_de="Genau. Ich wollte den Abend nicht zwischen alles andere quetschen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'm glad we can start the evening without rushing." text_de="Ich freu mich, dass wir den Abend ohne Eile anfangen können." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Me too. Once everything's ready, we can just enjoy the evening." text_de="Ich mich auch. Wenn alles fertig ist, können wir den Abend einfach genießen." relationship="plus" />
+</conversation>

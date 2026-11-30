@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out shopping too? I'm currently gathering a few things for the week." text_de="Hey Joe, na auch am Einkaufen? Ich such grad ein paar Sachen für die Woche zusammen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yeah, I just wanted to grab something quickly. How's it going in the forest?" text_de="Ja, ich wollte schnell was holen. Wie läuft's im Wald?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, the forest is doing quite well. I was up at the south slope last week checking on the young oaks." text_de="Ach, im Wald läuft's ganz gut. War letzte Woche oben am Südhang und hab die jungen Eichen kontrolliert."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And? Do they look good?" text_de="Und? Sehen die gut aus?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, really good. Despite the dry weeks, the young oaks have pushed strong shoots." text_de="Ja, richtig gut. Trotz der trockenen Wochen haben die jungen Eichen kräftige Triebe geschoben."/>
+  <entry id="6" previousId="5" speaker="player" text_en="You really got lucky there." text_de="Da hast du ja echt Glück gehabt."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yeah, you could say that. But it also has to do with the good care." text_de="Ja, das kann man so sagen. Aber es liegt auch an der guten Pflege." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And what's next? Do you want to plant something else there?" text_de="Und wie geht's weiter? Willst du da noch was anderes pflanzen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I'm considering adding white firs in the fall. That would strengthen the mixed forest." text_de="Ich überleg, im Herbst noch Weißtannen zu ergänzen. Das würde den Mischwald stärken." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Sounds like a good year for the forest." text_de="Klingt nach einem guten Jahr für den Wald."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Definitely. If the next few weeks aren't too extreme, it could be a good year." text_de="Auf jeden Fall. Wenn die nächsten Wochen nicht zu extrem werden, könnte es ein gutes Jahr werden." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="With the drought? I thought they would have problems." text_de="Bei der Trockenheit? Ich dachte, die hätten Probleme."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Surprisingly, right? But they are remarkably resilient. The moisture in the soil seems to be sufficient." text_de="Überraschend, ne? Aber die sind erstaunlich robust. Die Feuchtigkeit im Boden reicht wohl noch." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Then the work was worth it." text_de="Dann hat sich die Arbeit ja gelohnt."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Absolutely. It's really encouraging when you see that things are progressing." text_de="Auf jeden Fall. Es macht echt Mut, wenn man sieht, dass es vorangeht." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Shopping isn't really my thing either. You seem content, what's up?" text_de="Einkaufen ist auch nicht so meins. Du wirkst zufrieden, was gibt's?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, I'm quite satisfied. The trees are doing better than expected." text_de="Ja, ich bin ganz zufrieden. Die Bäume machen sich besser als erwartet."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What exactly is doing better than expected?" text_de="Was genau macht sich besser als erwartet?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The oaks on the south slope have developed strong shoots. I hadn't anticipated that." text_de="Die Eichen am Südhang haben kräftige Triebe entwickelt. Damit hätte ich nicht gerechnet." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="That sounds good. No failures?" text_de="Das klingt gut. Keine Ausfälle?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Almost no failures. Just a few weak specimens, but that's normal." text_de="Fast keine Ausfälle. Nur ein paar schwache Exemplare, aber das ist normal."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That's reassuring. So you have everything under control." text_de="Das ist ja beruhigend. Dann hast du ja alles im Griff."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="As good as. But one should never be too sure, the forest has its own rules." text_de="So gut wie. Aber man darf nie zu sicher sein, der Wald hat seine eigenen Regeln." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="What are you doing with the weak specimens?" text_de="Was machst du mit den schwachen Exemplaren?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I'll keep an eye on them. Maybe a few will need to be replaced, we'll see." text_de="Die werd ich im Auge behalten. Vielleicht müssen ein paar ersetzt werden, mal sehen." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="And in the fall? Is there still something to do?" text_de="Und im Herbst? Gibt's da noch was zu tun?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="In the fall I want to see if I can add some white firs in between. That will make the stock more stable." text_de="Im Herbst will ich schauen, ob ich noch Weißtannen dazwischensetze. Dann wird der Bestand stabiler." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Well then you can be satisfied." text_de="Na dann kannst du ja zufrieden sein."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, you could say that. The forest can also forgive a dry summer." text_de="Ja, das kann man wohl sagen. Der Wald verzeiht einem auch mal einen trockenen Sommer." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="So, everything good with you? You look like you're in a good mood." text_de="Na, alles klar bei dir? Du siehst aus, als hättest du gute Laune."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Good mood? That could be the case. The work in the forest is slowly paying off." text_de="Gute Laune? Kann schon sein. Die Arbeit im Wald zahlt sich langsam aus."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What has happened?" text_de="Was hat sich denn getan?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I was up on the southern slope last week and checked the reforestation." text_de="Ich war letzte Woche oben am Südhang und hab die Wiederaufforstung kontrolliert." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The young trees?" text_de="Die jungen Bäume?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Exactly, the young oaks. Despite the drought, they've really grown well." text_de="Genau, die jungen Eichen. Die haben trotz der Trockenheit ordentlich zugelegt." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="I'm happy for you." text_de="Das freut mich für dich."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Thank you. It's nice to see success firsthand." text_de="Danke. Es ist schön, wenn man den Erfolg direkt sieht." relationship="plus"/>
+</conversation>

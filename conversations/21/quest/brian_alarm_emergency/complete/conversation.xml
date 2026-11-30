@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The two feed pallets are standing at the barn." text_de="Die beiden Futterpaletten stehen am Stall." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Both of them? And you didn't just put them down somewhere?" text_de="Beide? Und du hast sie nicht einfach irgendwo abgestellt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Both of them, right at the barn." text_de="Beide, direkt am Stall." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can see to the animals. That takes a real weight off me right now." text_de="Dann kann ich die Tiere versorgen. Das nimmt mir gerade wirklich was ab." />
+  <entry id="5" previousId="4" speaker="player" text_en="What's the alarm doing?" text_de="Was macht der Alarm?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="It's still beeping, but now I can get to the system. Thanks for getting here so fast." text_de="Der piept noch, aber jetzt komm ich an die Anlage. Danke, dass du so schnell da warst." relationship="plus" />
+</conversation>

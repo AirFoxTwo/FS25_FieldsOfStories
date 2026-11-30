@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm completely tied up today, and of course that's when the harvest is on." text_de="Ich bin heute völlig eingespannt, und natürlich ist jetzt die Ernte dran." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've got a loaned combine with header and trailer waiting at the dealer. Would you harvest the field for me?" text_de="Beim Händler steht eine Leihmaschine mit Mähwerk und Anhänger für mich bereit. Würdest du das Feld für mich ernten?" />
+  <entry id="3" previousId="2" speaker="player" text_en="And the machine goes back to the dealer afterwards?" text_de="Und die Maschine geht danach zurück zum Händler?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. I wouldn't ask if I could manage it today, but I really can't." text_de="Ja, bitte. Ich würde nicht fragen, wenn ich es heute schaffen könnte, aber ich kann wirklich nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="So I just have to collect the machine?" text_de="Dann brauch ich nur die Maschine abzuholen?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly. Pick it up at the dealer lot, harvest the field and bring it back." text_de="Genau. Hol sie am Händlerplatz ab, ernte das Feld und bring sie zurück." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll harvest the field and return the machine." text_de="Ich ernte das Feld und bring die Maschine zurück." startQuest="emma_field_help" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you! And take the machine back properly, yes?" text_de="Danke dir! Und bring die Maschine ordentlich zurück, ja?" relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="That's all right. Then I'll have to see how I fit it in." text_de="Schon gut. Dann muss ich sehen, wie ich es dazwischen schiebe." />
+</conversation>

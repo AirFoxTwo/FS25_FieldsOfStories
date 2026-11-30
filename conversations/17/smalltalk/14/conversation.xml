@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Your season kicks off in spring." text_de="Im Frühling geht bei dir die Saison los."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Everyone at once, every year. And everyone waited until it couldn't wait any longer." text_de="Alle auf einmal, jedes Jahr. Und jeder hat gewartet, bis es nicht mehr ging."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then you sort them." text_de="Und dann sortierst du sie."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That can be planned, though." text_de="Das kann man doch planen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Yes. Whoever asked early goes first. That's not arbitrary, that's a sequence." text_de="Ja. Wer früh gefragt hat, kommt zuerst dran. Das ist keine Willkür, das ist Reihenfolge." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Plan yes, foresee no. The soil decides, not the calendar." text_de="Planen ja, voraussehen nicht. Der Boden entscheidet, nicht der Kalender." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll ask early." text_de="Dann frage ich früh."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Early is good. Early and specific is better." text_de="Früh ist gut. Früh und konkret ist besser." relationship="plus"/>
+</conversation>

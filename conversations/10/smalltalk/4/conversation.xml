@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is your desk as tidy as everyone assumes?" text_de="Ist dein Schreibtisch so ordentlich, wie alle annehmen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="My files are spotless. My desk is a battlefield." text_de="Meine Akten sind tadellos. Mein Schreibtisch ist ein Schlachtfeld."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a relief, somehow." text_de="Das ist irgendwie beruhigend."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I don't believe you." text_de="Das glaube ich dir nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Believe it. Order belongs in the files. The desk is where the thinking happens." text_de="Glaube es ruhig. Ordnung gehört in die Akten. Am Schreibtisch wird gedacht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And no, you may not tidy it. I know where everything is, roughly." text_de="Und nein, du darfst ihn nicht aufräumen. Ich weiß ungefähr, wo alles liegt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Roughly is a brave word in an office." text_de="Ungefähr ist im Amt ein mutiges Wort."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Roughly is how the whole village runs. I merely write it down." text_de="Ungefähr läuft das ganze Dorf. Ich schreibe es nur auf." relationship="plus"/>
+</conversation>

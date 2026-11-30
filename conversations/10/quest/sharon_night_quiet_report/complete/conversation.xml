@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="My report on the night. It was quiet, no incidents." text_de="Meine Meldung zur Nacht. Es war ruhig, keine Vorkommnisse." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. Then I'll note it down like that." text_de="Gut. Dann notiere ich das so." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="There was nothing else to see." text_de="Sonst war nichts zu sehen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And that's now in my records, because you drove out there at night." text_de="Und das steht jetzt so in meinen Unterlagen, weil du nachts rausgefahren bist." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was quick enough." text_de="War ja schnell erledigt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Not a matter of course. Thank you." text_de="Nicht selbstverständlich. Danke." relationship="plus" />
+</conversation>

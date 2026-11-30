@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you never take money for helping people move?" text_de="Warum nimmst du nie Geld dafür, dass du Leuten beim Umziehen hilfst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because it's not work. It's lifting with company." text_de="Weil das keine Arbeit ist. Das ist Heben in Gesellschaft."/>
+  <entry id="3" previousId="2" speaker="player" text_en="But it costs you a whole day." text_de="Aber es kostet dich einen ganzen Tag."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could at least take fuel money." text_de="Du könntest wenigstens das Benzingeld nehmen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I take the food. That's the proper currency for moving a sofa." text_de="Ich nehme das Essen. Das ist die richtige Währung für einen Sofatransport." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="And then people feel they owe me. I'd rather they ask me again." text_de="Und dann glauben die Leute, sie schulden mir was. Ich habe lieber, dass sie mich wieder fragen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then consider me owing you one sofa." text_de="Dann schulde ich dir eben ein Sofa."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Careful. I've got a sofa that won't fit through the door and no lift." text_de="Vorsicht. Ich habe ein Sofa, das nicht durch die Tür passt, und keinen Aufzug." relationship="plus"/>
+</conversation>

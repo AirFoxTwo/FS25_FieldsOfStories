@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My training equipment is at my farm." text_de="Mein Trainingsgerät steht bei mir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the meeting point, otherwise I can't train today. I'll send you the spot." text_de="Das muss zum Treffpunkt, sonst kann ich heute nicht trainieren. Ich schick dir die Stelle." />
+  <entry id="3" previousId="2" speaker="player" text_en="One piece of equipment, right?" text_de="Ein Gerät, oder?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Just one. You can load it and put it down there, that's all it is." text_de="Nur eins. Du kannst es aufladen und hinstellen, mehr ist es nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring it to the meeting point." text_de="Ich bringe es zum Treffpunkt." startQuest="kyle_training_equipment" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Strong, thanks!" text_de="Stark, danke dir!" relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All good, then I'll have to haul it myself." text_de="Alles gut, dann muss ich es eben selbst schleppen." />
+</conversation>

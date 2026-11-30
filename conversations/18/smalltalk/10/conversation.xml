@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Be honest: does hitting it ever help?" text_de="Hand aufs Herz: hilft draufhauen manchmal?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Sometimes. Then it's a repair. Other times it's a bill." text_de="Manchmal. Dann ist es eine Reparatur. Sonst ist es eine Rechnung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="I've done that with a starter motor." text_de="Bei einem Anlasser habe ich das auch schon gemacht."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's not a method, that's luck." text_de="Das ist keine Methode, das ist Glück."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Luck that worked four times. I'll take it." text_de="Glück, das viermal funktioniert hat. Nehme ich." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't hit machines. I tap them. There's a difference." text_de="Ich haue nicht auf Maschinen. Ich klopfe. Das ist ein Unterschied." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And the difference is how hard, right?" text_de="Der Unterschied ist, wie fest, richtig?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Now you're learning." text_de="Du lernst dazu." relationship="plus"/>
+</conversation>

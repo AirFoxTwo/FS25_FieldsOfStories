@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my soybean harvest to the grain dealer. About 15,000 litres remain in my farm silo; would you take the loan truck and semi-trailer, load the beans there and unload the full load at the official unloading station?" text_de="Ich habe einen Teil meiner Sojaernte an den Getreidehändler verkauft. Rund 15.000 Liter sind noch in meinem Hofsilo; würdest du den Leih-LKW samt Sattelauflieger nehmen, die Bohnen dort laden und die ganze Ladung an der offiziellen Annahmestelle abladen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="I appreciate how plainly you lay things out." text_de="Ich mag, dass du so offen und klar bist." />
+  <entry id="3" previousId="2" speaker="npc" text_en="That's how I like things between neighbours. The sale stays on my account, and I'll cover your time." text_de="So ist es mir unter Nachbarn am liebsten. Der Verkauf läuft über meine Abrechnung, und für deine Zeit komme ich auf." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll gladly do that." text_de="Das mache ich gern." startQuest="interval_silo_soybean_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="Not today, sorry." text_de="Heute leider nicht, sorry." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks, that's good neighbourliness in action." text_de="Danke, das ist gute Nachbarschaft in der Praxis." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="It's all right; we'll find another occasion." text_de="Alles in Ordnung; es ergibt sich bestimmt ein andermal." />
+</conversation>

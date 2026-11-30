@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The cement bricks and the planks are standing at your farm." text_de="Die Zementsteine und die Bretter stehen bei dir auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Well? Did it all arrive in one piece?" text_de="Und? Ist alles heil angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All in one piece, neither pallet is damaged." text_de="Alles heil, keine der Paletten ist beschädigt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then that's off my plate and I can get back to the building site." text_de="Gut. Dann ist das vom Tisch und ich kann mich wieder um die Baustelle kümmern." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good luck with it." text_de="Viel Erfolg dabei." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks, and thanks for driving it over!" text_de="Danke, und danke fürs Fahren!" relationship="plus" />
+</conversation>

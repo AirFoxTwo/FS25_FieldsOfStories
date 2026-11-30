@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Six pallets are at the yard and have to go to the selling point." text_de="Sechs Paletten stehen am Hof und müssen zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Within a day, otherwise the deadline won't be held." text_de="Innerhalb eines Tages, sonst wird der Termin nicht gehalten." />
+  <entry id="3" previousId="2" speaker="player" text_en="Six pallets, that's a lot." text_de="Sechs Paletten, das ist eine Menge." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It is a lot. That's why I'm asking you and not just anyone." text_de="Es ist eine Menge. Deshalb frage ich Sie und nicht irgendwen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll manage that." text_de="Ich bekomme das hin." startQuest="susan_large_special_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't do six pallets." text_de="Sechs Paletten schaffe ich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'm relying on that." text_de="Danke. Ich verlasse mich darauf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to reschedule." text_de="Verstehe. Dann muss ich umplanen." />
+</conversation>

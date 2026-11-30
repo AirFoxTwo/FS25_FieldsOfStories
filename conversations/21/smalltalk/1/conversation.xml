@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Great weather. Should be good for the fields." text_de="Tolles Wetter. Sollte den Feldern guttun."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. Though I'd rather trust the sensors than the sky." text_de="Das ist es. Wobei ich lieber den Sensoren traue als dem Himmel."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Sometimes the old ways are right too." text_de="Manchmal haben auch die alten Methoden recht."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sunshine doesn't tell you anything about soil moisture." text_de="Sonnenschein sagt nichts über die Bodenfeuchte aus."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Exactly. That's why I log everything. Guessing costs money." text_de="Genau. Deshalb protokolliere ich alles. Raten kostet Geld." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Let's not turn this into a lecture about methods." text_de="Machen wir daraus keine Grundsatzdebatte über Methoden." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Agreed. Let's just enjoy the good weather." text_de="Einverstanden. Genießen wir einfach das gute Wetter."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Fine. Even I can switch off for a moment." text_de="In Ordnung. Auch ich kann mal abschalten." relationship="plus"/>
+</conversation>

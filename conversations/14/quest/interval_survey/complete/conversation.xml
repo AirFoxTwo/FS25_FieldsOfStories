@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your survey is filled in and handed in." text_de="Deine Umfrage ist ausgefüllt und abgegeben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. And your answer was one of the few honest ones." text_de="Ah, wunderbar. Und deine Antwort war eine der wenigen ehrlichen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I only said what I think." text_de="Ich hab nur gesagt, was ich denke." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Most people talk around the subject." text_de="Eben. Die meisten reden um den heißen Brei." />
+  <entry id="5" previousId="4" speaker="player" text_en="And what are you doing with it now?" text_de="Und was machst du jetzt damit?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Sort it out first. Thank you, really." text_de="Erst mal sortieren. Danke dir, wirklich." relationship="plus" />
+</conversation>

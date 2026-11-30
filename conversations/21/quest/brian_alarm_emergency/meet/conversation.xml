@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. Sorry for dragging you out here tonight." text_de="Da bist du ja. Sorry, dass ich dich heute Nacht hier rausgezogen habe." />
+  <entry id="2" previousId="1" speaker="player" text_en="What is the alarm about?" text_de="Was hat der Alarm zu bedeuten?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Still beeping and I don't know yet. Feed first, then I can get to the control unit." text_de="Piept immer noch und ich weiß es noch nicht. Erst das Futter, dann komm ich an die Steuerung." />
+  <entry id="4" previousId="3" speaker="player" text_en="Then I'll go and fetch it." text_de="Dann hol ich das Futter." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Thanks. That really helps me tonight." text_de="Danke. Das hilft mir heute Nacht wirklich." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My feed store is empty and I'm stuck in the barn." text_de="Mein Futterlager ist leer, und ich häng hier im Stall fest." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three pallets of mineral feed are waiting for me at the shop. Would you fetch them and drive them to my farm?" text_de="Drei Paletten Mineralfutter stehen im Laden für mich bereit. Würdest du sie holen und zu mir auf den Hof fahren?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Three pallets, all at once?" text_de="Drei Paletten, alle auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="All three. They're stacked and full, you only have to load them and drive them over. And don't put anything on top." text_de="Alle drei. Sie sind gestapelt und voll, du musst sie nur aufladen und hinfahren. Und stell nichts oben drauf." />
+  <entry id="5" previousId="4" speaker="player" text_en="Okay, I'll fetch them and bring them over." text_de="Okay, ich hol sie und bring sie rüber." startQuest="brian_feed_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today's not good for me." text_de="Heute passt es mir nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Once those three are here I have feed again and nothing nagging at me." text_de="Danke. Wenn die drei da sind, hab ich wieder Futter und nichts mehr im Nacken." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right, then the pallets stay at the shop for now." text_de="Alles klar, dann bleiben die Paletten eben erst mal im Laden." />
+</conversation>

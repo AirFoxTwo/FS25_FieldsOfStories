@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The loan car is finished and back on its spot." text_de="Der Leihwagen ist fertig und steht wieder auf seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. I can keep using it while my own car is still at the dealer." text_de="Gut. Dann kann ich ihn weiter nutzen, solange mein eigenes Auto noch beim Händler steht." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="And now it's ready for winter, too." text_de="Und jetzt ist er auch für den Winter vorbereitet." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's what I wanted. Winter can come when it likes." text_de="Genau das wollte ich. Der Winter kann meinetwegen kommen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then you can count on it for now." text_de="Dann kannst du dich erst mal auf ihn verlassen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I can. Thanks for getting it sorted." text_de="Das kann ich. Danke, dass du dich darum gekümmert hast." relationship="plus" />
+</conversation>

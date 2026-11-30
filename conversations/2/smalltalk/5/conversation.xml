@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you actually like the field edges, or is that just where the work is?" text_de="Magst du die Feldränder eigentlich, oder ist das einfach da, wo die Arbeit ist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I like them. The middle of the field feeds us, the edge keeps it alive." text_de="Ich mag sie. Die Mitte des Feldes ernährt uns, der Rand hält es am Leben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a nicer way of looking at a hedge than most people have." text_de="Das ist eine schönere Sicht auf eine Hecke als die meisten haben."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Most people only see the middle." text_de="Die meisten sehen nur die Mitte."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Most people don't have to fix the fence on the edge either." text_de="Die meisten müssen am Rand auch keinen Zaun flicken." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Careful, don't make me sound like a poet. It's a hedge, not a sermon." text_de="Vorsichtig, mach mich nicht zum Dichter. Es ist eine Hecke, keine Predigt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="A hedge with a job, then." text_de="Dann eine Hecke mit Aufgabe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. And a job it does well, without being asked." text_de="Genau. Und die erledigt sie gut, ohne dass man sie bittet." relationship="plus"/>
+</conversation>

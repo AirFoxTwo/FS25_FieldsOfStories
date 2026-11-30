@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The machine is at the workshop, but the wheel is still lying at my farm." text_de="Die Maschine steht in der Werkstatt, aber das Rad liegt noch bei mir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Without it nothing moves forward over there, and I've only got six hours before I'm at the back of the queue." text_de="Ohne das Teil geht dort nichts weiter, und ich hab nur sechs Stunden, sonst hänge ich hinten in der Reihe." />
+  <entry id="3" previousId="2" speaker="player" text_en="Do you already have the part?" text_de="Hast du das Teil denn schon?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It's paid for and lying ready, just at the wrong end. Sixty kilos, so take something to load with. And I can't leave here today." text_de="Es ist bezahlt und liegt bereit, nur am falschen Ende. Sechzig Kilo, nimm also was zum Laden mit. Und ich komm heute hier nicht los." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get it at the farm and bring it to the workshop." text_de="Ich hol es am Hof und bring es zur Werkstatt." startQuest="paul_spare_part_field_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Once it's there, they can keep working." text_de="Gut. Wenn es dort ist, können die weiterarbeiten." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll be stuck a little longer." text_de="Verstehe. Dann steh ich eben länger." />
+</conversation>

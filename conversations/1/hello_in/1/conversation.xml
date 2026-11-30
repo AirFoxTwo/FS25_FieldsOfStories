@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hi, it's Mary. Got a minute?" text_de="Hallo, hier ist Mary. Hast du eine Minute?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sure, what's up?" text_de="Klar, was gibt's?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I wanted to ask you something, nothing bad." text_de="Ich wollte dich etwas fragen, nichts Schlimmes."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I'm listening." text_de="Ich höre."/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is parked in your yard." text_de="Die Maschine ist in deinem Hof abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've already checked it over. Everything fine with it." text_de="Ich hab sie schon abgecheckt. Alles in Ordnung mit ihr." />
+  <entry id="3" previousId="2" speaker="player" text_en="No scratch, and parked neatly." text_de="Kein Kratzer, und ordentlich hingestellt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly like that." text_de="Genau so." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good." text_de="Gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Good. Great of you, as always." text_de="Gut. Stark von dir, wie immer." relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The demo tractor is standing in Jacob's yard. I've just parked it." text_de="Der Vorführtraktor steht bei Jakob im Hof. Ich hab ihn gerade abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. And nothing happened on the way?" text_de="Gut. Und es ist nichts unterwegs passiert?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing. It's standing there neatly, and the key is in it." text_de="Nichts. Er steht sauber da, und der Schlüssel steckt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then give Jacob the hand-over, please: demo tractor, standing in his yard, key in it." text_de="Dann gib Jakob bitte die Übergabe durch: Vorführtraktor, steht in seinem Hof, Schlüssel steckt." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do that. The dealer collects it later, right?" text_de="Mach ich. Der Händler holt ihn später, richtig?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Right. Tell Jacob he can try it out in peace until then. Thanks!" text_de="Richtig. Sag Jakob, er kann ihn bis dahin in Ruhe testen. Danke dir!" relationship="plus" />
+</conversation>

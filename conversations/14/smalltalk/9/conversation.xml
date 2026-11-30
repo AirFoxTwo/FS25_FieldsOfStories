@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you have any little quirks nobody knows about?" text_de="Hast du eigentlich irgendeine Marotte, die keiner kennt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I only drink tea from one cup. It's chipped, and it's the only one that tastes right." text_de="Ich trinke Tee nur aus einer Tasse. Sie hat einen Sprung, und sie ist die einzige, die richtig schmeckt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's superstition." text_de="Das ist Aberglaube."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And if it breaks?" text_de="Und wenn sie zerbricht?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Of course it's superstition. The best thing about holding office is that you can afford a few of them." text_de="Natürlich ist das Aberglaube. Das Beste an einem Amt ist, dass man sich ein paar davon leisten kann." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Say what you like. The cup stays." text_de="Nenn es, wie du willst. Die Tasse bleibt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll be careful not to knock it over." text_de="Ich pass auf, dass ich sie nicht umwerfe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you. I'd be inconsolable about the cup, not the desk." text_de="Danke. Um die Tasse wäre ich untröstlich, um den Schreibtisch nicht." relationship="plus"/>
+</conversation>

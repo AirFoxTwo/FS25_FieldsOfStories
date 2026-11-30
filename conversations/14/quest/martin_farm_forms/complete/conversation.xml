@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The forms are handed in at the office, all of them." text_de="Die Formulare sind im Amt abgegeben, alle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. And all accepted?" text_de="Ah, wunderbar. Und alle angenommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="That was quite a stack." text_de="War ja ein ordentlicher Stapel." />
+  <entry id="4" previousId="3" speaker="npc" text_en="But complete. That's rare, believe me." text_de="Aber vollständig. Das ist selten, glaub mir." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then things can move on." text_de="Dann kann's ja weitergehen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! You saved me a lot of running around." text_de="Danke dir! Du hast mir einen Haufen Lauferei erspart." relationship="plus" />
+</conversation>

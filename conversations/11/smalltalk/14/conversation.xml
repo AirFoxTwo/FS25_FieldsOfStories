@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is it finally warm enough to train outside?" text_de="Ist es endlich warm genug, um draußen zu trainieren?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Warm enough and dry enough are two different things. The track is mud up to the knee." text_de="Warm genug und trocken genug sind zwei verschiedene Dinge. Die Bahn ist knietief im Matsch."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you run in the mud anyway." text_de="Du läufst also trotzdem im Matsch."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds miserable." text_de="Das klingt grauenhaft."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Mud is the best surface there is. Soft on the knees and you look heroic afterwards." text_de="Matsch ist der beste Untergrund, den es gibt. Weich für die Knie, und danach sieht man heldenhaft aus." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Miserable is what people say when they've never tried it." text_de="Grauenhaft sagt man, wenn man es noch nie probiert hat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll try it once." text_de="Ich probiere es einmal."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Once is enough to decide. Bring old shoes." text_de="Einmal reicht für eine Entscheidung. Bring alte Schuhe mit." relationship="plus"/>
+</conversation>

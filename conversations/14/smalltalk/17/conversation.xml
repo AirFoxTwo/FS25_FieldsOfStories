@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In autumn the meetings suddenly get serious." text_de="Im Herbst wird es in den Sitzungen plötzlich ernst."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The budget. Same thing every year: the number has to add up at the end, and everyone wants their project in it." text_de="Der Haushalt. Jedes Jahr dasselbe: Am Ende muss die Zahl stimmen, und jeder will sein Projekt darin sehen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what gets cut?" text_de="Und was fliegt raus?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like the least pleasant time of the year." text_de="Das klingt nach der unangenehmsten Zeit im Jahr."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Usually the things nobody sees. A ditch, a roof, a heating system. Afterwards nobody mentions them for two years." text_de="Meistens das, was keiner sieht. Ein Graben, ein Dach, eine Heizung. Danach ist es zwei Jahre lang still." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's only unpleasant for those who can't do arithmetic. I've been counting for weeks." text_de="Unangenehm ist es nur für die, die nicht rechnen können. Ich rechne seit Wochen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll stick to the numbers that survive." text_de="Dann halte ich mich an die Zahlen, die übrig bleiben."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good attitude. Numbers usually outlive speeches." text_de="Gute Haltung. Zahlen überleben meistens länger als Reden." relationship="plus"/>
+</conversation>

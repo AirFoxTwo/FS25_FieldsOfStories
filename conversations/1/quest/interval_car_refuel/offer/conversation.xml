@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The loan car is nearly dry again, and I was staring at the gauge like an idiot this morning." text_de="Der Leihwagen ist wieder fast trocken, und ich hab heute Morgen doof auf die Anzeige geschaut." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Same thing every week, and this week I lost track of it. Bring it back to me full?" text_de="Jede Woche dasselbe, und diese Woche hab ich es verplant. Bringst du ihn mir voll zurück?" />
+  <entry id="3" previousId="2" speaker="player" text_en="How empty is it, really?" text_de="Wie leer ist er denn wirklich?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The needle is in the red. That gets me to the junction, and then it's over." text_de="Die Nadel liegt im roten Bereich. Das reicht noch bis zur Kreuzung, und dann hört es auf." />
+  <entry id="5" previousId="4" speaker="player" text_en="Right, I'll drive it to the fuel station." text_de="Gut, ich fahr ihn zur Tankstelle." startQuest="interval_car_refuel" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today's no good." text_de="Heute wird das nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll write it down this time." text_de="Danke dir. Ich schreib es mir diesmal auf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No drama. If it comes to it I'll drive on the reserve, I brought it on myself." text_de="Kein Drama. Ich fahr zur Not auf Reserve, eingebrockt hab ich mir das selbst." />
+</conversation>

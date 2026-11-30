@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The whole thing is settled and nobody noticed a thing." text_de="Die Sache ist erledigt, und kein Mensch hat was gemerkt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, that's good to hear. Perfect, if you ask me." text_de="Ah, das hört man gern. Perfekt, wenn du mich fragst." />
+  <entry id="3" previousId="2" speaker="player" text_en="I told you I'd handle it." text_de="Ich hab dir ja gesagt, ich kümmere mich drum." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, and I trusted you with it. That's not a given." text_de="Ja, und ich hab dir vertraut. Ist nicht selbstverständlich." />
+  <entry id="5" previousId="4" speaker="player" text_en="It's fine." text_de="Schon gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. If I need you again, I'll get in touch." text_de="Danke dir. Wenn ich dich wieder brauche, melde ich mich." relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tank is full again." text_de="Der Behälter ist wieder voll." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The slurry has to go onto the grass field or I'm running out of space. And I can't get away from here." text_de="Die Gülle muss auf die Grasfläche, sonst komm ich mit dem Platz nicht hin. Und ich komm hier nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll spread it for you." text_de="Ich bring sie für dich aus." startQuest="interval_slurry_spreading" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today I don't have the time." text_de="Heute hab ich keine Zeit." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. Take it steady, the field doesn't need everything at once." text_de="Danke dir. Mach es ruhig, die Fläche braucht nicht alles auf einmal." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right. Then it stays in the tank a while longer." text_de="Alles gut. Dann bleibt es noch etwas im Behälter." />
+</conversation>

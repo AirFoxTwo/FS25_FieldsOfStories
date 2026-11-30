@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="All eight pallets are delivered." text_de="Alle acht Paletten sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All eight? I'll have to count twice." text_de="Alle acht? Ich muss gleich zweimal nachzählen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Every single one, nothing left standing." text_de="Jede einzelne, nichts stehen geblieben." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I was afraid that would take two days." text_de="Ich hatte schon Sorge, das wird zwei Tage." />
+  <entry id="5" previousId="4" speaker="player" text_en="It took one." text_de="War ein Tag." />
+  <entry id="6" previousId="5" speaker="npc" text_en="You're a treasure. And my yard is finally free again. Thank you so much!" text_de="Du bist ein Schatz. Und mein Hof ist endlich wieder frei. Danke dir vielmals!" relationship="plus" />
+</conversation>

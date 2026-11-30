@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What a beautiful day." text_de="Was für ein schöner Tag."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It really is. Perfect for the market run later." text_de="Das ist er wirklich. Perfekt für den Marktbesuch später."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The vegetables must be loving this." text_de="Das Gemüse wird es lieben."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I just hope we get a bit of rain soon as well." text_de="Ich hoffe nur, dass wir bald auch etwas Regen bekommen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A little of both is what we want. Today we'll take the sun." text_de="Von beidem etwas wäre ideal. Heute nehmen wir die Sonne." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Let's not worry about tomorrow's weather today." text_de="Sorgen wir uns heute nicht schon um das Wetter von morgen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="You're right, let's enjoy today." text_de="Du hast recht, genießen wir heute."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the spirit. Good weather is meant to be shared." text_de="So sieht es aus. Gutes Wetter sollte man teilen." relationship="plus"/>
+</conversation>

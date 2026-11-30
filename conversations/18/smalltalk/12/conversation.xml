@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people bring you everything that rattles?" text_de="Bringen dir die Leute alles, was rattert?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Everything that rattles, squeaks or smells of diesel." text_de="Alles, was rattert, quietscht oder nach Diesel riecht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least they trust you." text_de="Immerhin vertrauen sie dir."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could just say no sometimes." text_de="Du könntest auch einfach mal nein sagen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Trust is fine. It's the queue at the door I could do without." text_de="Vertrauen ist gut. Die Schlange an der Tür könnte ich missen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do say no. Nobody listens." text_de="Ich sage nein. Nur hört keiner zu." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll knock before I drag anything over." text_de="Ich klopfe an, bevor ich was anschleppe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Knock, then wait. I'll get there." text_de="Klopf und warte. Ich komme dann." relationship="plus"/>
+</conversation>

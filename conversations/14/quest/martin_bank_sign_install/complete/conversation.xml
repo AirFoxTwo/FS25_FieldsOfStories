@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The bench is standing at the marked spot, straight and firm." text_de="Die Bank steht an der markierten Stelle, gerade und fest." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. Then the old spot is free and the bench stands much better." text_de="Ah, wunderbar. Dann ist die alte Stelle frei und die Bank steht viel besser." />
+  <entry id="3" previousId="2" speaker="player" text_en="It came apart and went back together nicely." text_de="Sie ließ sich gut abbauen und wieder einsetzen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's good to hear. People will wonder who did that so neatly." text_de="Das höre ich gern. Die Leute werden sich fragen, wer das so ordentlich gemacht hat." />
+  <entry id="5" previousId="4" speaker="player" text_en="As long as it stands." text_de="Hauptsache, sie steht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly. Thank you!" text_de="Ganz genau. Danke dir!" relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wool pallet is at the selling point." text_de="Die Wollpalette ist an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Set down nice and clean?" text_de="Sauber abgesetzt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Set down cleanly, nothing slipped." text_de="Sauber abgesetzt, nichts verrutscht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then that was the last of the pallets." text_de="Dann war das die letzte von den Paletten." />
+  <entry id="5" previousId="4" speaker="player" text_en="All through now." text_de="Alle durch." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

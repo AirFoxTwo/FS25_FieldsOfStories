@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you keep everyone fed during harvest?" text_de="Wie bekommst du bei der Ernte alle satt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Sandwiches in a basket, a jug of coffee, and no discussion." text_de="Brote in einem Korb, eine Kanne Kaffee, und keine Diskussion."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And they eat standing up?" text_de="Und sie essen im Stehen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must be run off your feet." text_de="Du bist bestimmt den ganzen Tag auf den Beinen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Standing up, on the trailer, doesn't matter. Hungry people work badly." text_de="Im Stehen, auf dem Anhänger, egal. Hungrige Leute arbeiten schlecht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't tell me to rest. Nobody rests while the grain is still out there." text_de="Sag mir nicht, ich soll mich ausruhen. Niemand ruht sich aus, solange das Korn noch draußen ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring the basket next time." text_de="Dann bringe ich das nächste Mal den Korb."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You will, and you'll stay for a plate. That's not a request." text_de="Das wirst du, und du bleibst zum Essen. Das ist keine Bitte." relationship="plus"/>
+</conversation>

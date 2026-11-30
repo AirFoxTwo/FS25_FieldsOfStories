@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How much do you actually eat?" text_de="Wie viel isst du eigentlich?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="More than I earn. My grocery bill is the most honest number I've got." text_de="Mehr, als ich verdiene. Meine Lebensmittelrechnung ist die ehrlichste Zahl, die ich habe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you still look like that?" text_de="Und du siehst trotzdem so aus?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That can't be healthy." text_de="Das kann nicht gesund sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's healthy, it's just expensive. Food is the cheapest equipment there is." text_de="Es ist gesund, nur teuer. Essen ist die billigste Ausrüstung, die es gibt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Healthy enough. I'm not asking a doctor to approve my groceries." text_de="Gesund genug. Ich lasse mir meinen Einkauf nicht vom Arzt genehmigen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll stop counting your portions." text_de="Dann höre ich auf, deine Portionen zu zählen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Counting is bad for morale." text_de="Gut. Zählen ist schlecht für die Moral." relationship="plus"/>
+</conversation>

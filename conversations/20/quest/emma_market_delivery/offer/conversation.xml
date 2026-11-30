@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need you for the market delivery." text_de="Ich brauche dich für die Marktlieferung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six vegetable pallets will be standing at my farm in the morning and have to go to the selling point. We'll meet beforehand today, I'll send you the meeting point." text_de="Sechs Gemüsepaletten stehen morgen früh bei mir am Hof und müssen zur Verkaufsstelle. Heute treffen wir uns vorher, ich schick dir den Treffpunkt." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why beforehand?" text_de="Warum denn vorher?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because I have to show you something before you drive off. It'll be quick, I promise." text_de="Weil ich dir noch was zeigen muss, bevor du losfährst. Es geht schnell, versprochen." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll come to the meeting point and take the pallets away in the morning." text_de="In Ordnung, ich komm zum Treffpunkt und bring die Paletten am Morgen weg." startQuest="emma_market_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! Six pallets, all at once." text_de="Danke dir! Sechs Paletten, alle auf einmal." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's a shame. Then the market has to wait." text_de="Schade. Dann muss der Markt warten." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The two logs are gone from the forest edge." text_de="Die zwei Stämme sind vom Waldrand weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good, then the way is clear again." text_de="Gut, dann ist der Weg wieder frei." />
+  <entry id="3" previousId="2" speaker="player" text_en="They were on the trailer quickly enough." text_de="Lagen ja schnell auf dem Hänger." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's what I mean. A small thing, but it had to go." text_de="Sag ich ja. Kleinigkeit, aber sie musste weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="Any time." text_de="Gern." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. That was quick work." text_de="Danke dir. Das war schnell gemacht." relationship="plus" />
+</conversation>

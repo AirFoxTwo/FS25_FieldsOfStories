@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sorry about the hour." text_de="Sorry für die Uhrzeit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The machine has quit on me and has to be at the workshop before daylight. I'm standing here with a full load and can't move." text_de="Die Maschine hat mich im Stich gelassen und muss vor dem Hellwerden zur Werkstatt. Ich steh hier mit einer vollen Fuhre und komm nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="What does quit mean exactly?" text_de="Was heißt im Stich gelassen genau?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It won't take throttle properly anymore. I'm not leaving it out in the field until sunrise." text_de="Sie nimmt kein Gas mehr richtig an. Ich lass sie nicht im Feld stehen, bis die Sonne aufgeht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get it and bring it to the workshop now." text_de="Ich hol sie und bring sie jetzt zur Werkstatt." startQuest="paul_emergency_mission" />
+  <entry id="6" previousId="4" speaker="player" text_en="In the middle of the night I can't do that." text_de="Mitten in der Nacht schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Drive carefully, those lanes are black as tar right now." text_de="Gut. Fahr vorsichtig, die Wege sind gerade stockdunkel." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All right. Then I'll try it another way." text_de="In Ordnung. Dann versuch ich es anders." />
+</conversation>

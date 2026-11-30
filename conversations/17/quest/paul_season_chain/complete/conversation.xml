@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It's all through: washed, repaired and parked." text_de="Alles durch: gewaschen, repariert und abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="In that order?" text_de="In der Reihenfolge?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Exactly in that order." text_de="Genau in der Reihenfolge." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then that's one worry less for the season." text_de="Dann ist das eine Sorge weniger für die Saison." />
+  <entry id="5" previousId="4" speaker="player" text_en="It dragged on, but it's standing." text_de="Hat sich gezogen, aber es steht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="These things always drag. That works for me." text_de="Zieht sich immer. Das passt so." relationship="plus" />
+</conversation>

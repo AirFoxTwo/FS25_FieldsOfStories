@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wheat is in the neighbour's silo. The tractor and trailer are back at the dealer." text_de="Der Weizen ist beim Nachbarn im Silo. Traktor und Anhänger stehen wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you, sweetheart. Then the stock is safe for now, and I don't have to worry about it any more." text_de="Danke, Schatz. Dann ist der Vorrat erst mal gesichert, und ich muss mir keine Gedanken mehr machen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It all ended up in the silo, the trailer was empty afterwards." text_de="Es ist alles im Silo gelandet, der Anhänger war danach leer." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And the tractor and trailer are back at the dealer where they belong. You think of everything." text_de="Und Traktor und Anhänger stehen wieder beim Händler, wo sie hingehören. Du denkst auch an alles." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was nothing special." text_de="War doch nichts Besonderes." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. Thank you." text_de="Für mich schon. Danke dir." relationship="plus" />
+</conversation>

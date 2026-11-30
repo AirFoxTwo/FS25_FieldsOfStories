@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I just thought about the wheat stubble... The new front cultivator really incorporated the straw cleanly and flat this time." text_de="Hab gerade noch an den Weizenschlag gedacht... Der neue Frontgrubber hat das Stroh diesmal wirklich sauber flach eingearbeitet."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like the purchase was worth it." text_de="Klingt, als hätte sich die Anschaffung gelohnt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, otherwise I wouldn't have bought the thing. It saves me a whole trip when plowing." text_de="Ja, sonst hätte ich das Ding nicht gekauft. Spart mir ne ganze Überfahrt beim Pflügen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="How much time do you save per field approximately?" text_de="Wie viel Zeit sparst du da ungefähr pro Schlag?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Maybe an hour, depending on the size of the field. That's not bad." text_de="Ne Stunde vielleicht, je nach Schlaggröße. Ist schon nicht schlecht."/>
+  <entry id="6" previousId="5" speaker="player" text_en="It adds up over the season." text_de="Das summiert sich über die Saison."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly, and with the narrow time window in autumn, every day gained is worth its weight in gold." text_de="Genau, und bei dem engen Zeitfenster im Herbst ist jeder gewonnene Tag Gold wert." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Have you compared the time gain with the old one?" text_de="Hast du den Zeitgewinn schon mal mit dem alten verglichen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I haven't timed it directly, but after the first use it was clear that it's faster." text_de="Nicht direkt gestoppt, aber nach dem ersten Einsatz war klar, dass es schneller geht." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Then the cultivator is worth it just for the working time alone." text_de="Dann lohnt sich der Grubber ja allein durch die Arbeitszeit."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="If everything runs smoothly, yes. But now I have to drop off the pickup first." text_de="Wenn alles läuft, ja. Aber jetzt muss ich erstmal den Pickup hier abgeben." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="The old one just laid the straw over, right?" text_de="Der alte hat das Stroh wohl eher nur umgelegt, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yeah, the old one left more straw standing. I had to deal with it more often when plowing." text_de="Ja, der alte hat mehr Stroh stehen lassen. Musste dann beim Pflügen öfter ran." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="So the switch to the new one was really sensible." text_de="Dann war die Umstellung auf den neuen ja echt sinnvoll."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="It was overdue, but of course it cost money again." text_de="War überfällig, aber hat halt auch wieder Geld gekostet." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Was it much faster than the old one?" text_de="War das viel schneller als mit dem alten?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It was definitely quicker. The straw is better incorporated now, which makes the rest easier." text_de="Ging schon flotter. Das Stroh liegt jetzt besser drin, das macht den Rest einfacher."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Better incorporated means you go deeper when plowing?" text_de="Besser drin heißt, du kommst beim Pflügen direkt tiefer?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Not necessarily deeper, but the soil is prepared more evenly." text_de="Nicht unbedingt tiefer, aber der Boden ist gleichmäßiger vorbereitet." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="So the difference is really noticeable." text_de="Der Unterschied ist also wirklich spürbar."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yes, especially with heavy soil you can feel it. The new one incorporates the straw deeper." text_de="Ja, gerade bei schwerem Boden merkt man das. Der Neue arbeitet das Stroh tiefer ein."/>
+  <entry id="22" previousId="21" speaker="player" text_en="So the old one did more work." text_de="Der alte hat also mehr Arbeit gemacht."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="The old one often left the straw half-laying. The plow was constantly clogged." text_de="Der alte hat das Stroh oft halb liegen lassen. Da war der Pflug ständig verstopft." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="And the new one pulls the straw all the way in?" text_de="Und der neue zieht das Stroh komplett rein?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, it works with different tines. It catches the straw better." text_de="Ja, der arbeitet mit anderen Zinken. Greift das Stroh besser." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Sounds like the difference is not just small." text_de="Hört sich an, als wäre der Unterschied nicht nur klein."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It's a completely different machine. But the fine-tuning took a while." text_de="Ist auch ne ganz andere Maschine. Aber die Feinjustierung hat gedauert." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Did you have to adjust anything on the front cultivator?" text_de="Musstest du am Frontgrubber noch was nachstellen?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="No, it ran pretty well from the factory. I just adjusted the working depth." text_de="Ne, lief ab Werk ganz ordentlich. Nur die Arbeitstiefe hab ich angepasst." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Hopefully you don't have to plow so often now." text_de="Hoffentlich musst du jetzt nicht so oft pflügen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="No, I save a pass when plowing. It pays off." text_de="Ne, beim Pflügen spare ich mir einen Durchgang. Das rechnet sich."/>
+  <entry id="32" previousId="31" speaker="player" text_en="And the diesel consumption goes down as well." text_de="Und der Dieselverbrauch geht dann auch runter."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Hard to say, but time is the most important thing for the contracting business anyway." text_de="Schwer zu sagen, aber Zeit ist beim Lohnunternehmen eh das Wichtigste." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="The new one surely requires more power, right?" text_de="Der neue hat sicher mehr Kraftbedarf, oder?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="The tractor has enough reserves. It's fine." text_de="Der Schlepper hat genug Reserven. Das passt schon." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="With fuel prices like that, it's definitely significant." text_de="Das ist bei den Spritpreisen ja nicht zu verachten."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, every pass less counts. But the purchase has to be paid off first." text_de="Ja, jeder Durchgang weniger zählt. Aber die Anschaffung will erst mal bezahlt werden." relationship="plus"/>
+</conversation>

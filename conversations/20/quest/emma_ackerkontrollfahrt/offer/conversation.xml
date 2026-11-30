@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Would you walk through three of my fields for a field inspection? Give me a call when you’re done; I’d really appreciate it." text_de="Würdest du für eine Ackerkontrollfahrt drei meiner Felder zu Fuß abgehen? Ruf mich an, wenn du fertig bist; das wäre eine große Hilfe." />
+  <entry id="2" previousId="1" speaker="player" text_en="Of course. I’ll call you afterward." text_de="Gern. Ich rufe dich danach an." startQuest="emma_ackerkontrollfahrt" />
+  <entry id="3" previousId="1" speaker="player" text_en="I’d like to help, but I can’t fit it in right now." text_de="Ich würde gern helfen, aber gerade schaffe ich es leider nicht." />
+  <entry id="4" previousId="2" speaker="npc" text_en="Thanks so much. I really appreciate you helping out." text_de="Vielen Dank. Es bedeutet mir viel, dass du hilfst." relationship="plus" />
+  <entry id="5" previousId="3" speaker="npc" text_en="No problem. We can find another time." text_de="Kein Problem. Wir finden ein anderes Mal dafür." />
+</conversation>

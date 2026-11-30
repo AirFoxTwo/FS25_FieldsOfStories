@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How does the village always know everything before I do?" text_de="Wie schafft es das Dorf eigentlich, alles vor mir zu wissen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because a word doesn't need a tractor. It walks, and it walks fast." text_de="Weil ein Wort keinen Traktor braucht. Es geht zu Fuß, und es geht schnell."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So I can't keep anything quiet." text_de="Also kann ich nichts geheim halten."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a bit unsettling, honestly." text_de="Das ist ehrlich gesagt ein bisschen unheimlich."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="You can't. So tell me first, and at least the version gets better on the way." text_de="Kannst du nicht. Also erzähl es zuerst mir, dann wird die Version unterwegs wenigstens besser." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Now you sound like you've got something to hide." text_de="Jetzt klingst du, als hättest du was zu verbergen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Nothing to hide. I just like being the one who tells you." text_de="Nichts zu verbergen. Ich bin nur gern derjenige, der es dir erzählt."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then we'll get along fine. I'm the best listener in the village and the worst at keeping quiet." text_de="Dann verstehen wir uns. Ich höre am besten zu im ganzen Dorf und behalte am wenigsten für mich." relationship="plus"/>
+</conversation>

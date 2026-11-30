@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It's standing in your yard again, full." text_de="Er steht wieder bei dir im Hof, voll." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then I can drive this week without doing sums in my head first." text_de="Dann kann ich diese Woche fahren, ohne vorher im Kopf nachzurechnen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You do sums in your head? I just drive until the light comes on." text_de="Du rechnest im Kopf? Ich fahr einfach, bis die Lampe angeht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And then you're stuck somewhere with an empty tank. No thanks, I'd rather do the sums." text_de="Und dann stehst du irgendwo mit leerem Tank. Nein danke, dann rechne ich lieber." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then don't do the sums today." text_de="Dann rechne heute nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. And if I forget again: you know the picture with the needle in the red by now." text_de="Mach ich. Und falls ich es vergesse: du kennst inzwischen das Bild mit der Nadel im roten Bereich." relationship="plus" />
+</conversation>

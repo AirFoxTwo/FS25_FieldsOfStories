@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The log store is standing at the selling point." text_de="Der Holzunterstand steht an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Upright and in one piece?" text_de="Aufrecht und heil?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Upright and in one piece. It was more awkward than I thought." text_de="Aufrecht und heil. War sperriger als gedacht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I almost expected that." text_de="Das hab ich mir fast gedacht." />
+  <entry id="5" previousId="4" speaker="player" text_en="But it worked out." text_de="Hat aber geklappt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

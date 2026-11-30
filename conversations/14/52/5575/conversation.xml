@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm currently looking at the statements regarding the new development plan." text_de="Hey Joe. Ich schau mir gerade die Stellungnahmen zum neuen Bebauungsplan an."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Statements? I thought that was all settled." text_de="Stellungnahmen? Ich dachte, das wäre längst durch."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Almost. A few objections from residents and a farmer have come in, and we need to check those." text_de="Fast. Ein paar Einwände von Anwohnern und einem Landwirt sind eingegangen, die müssen wir noch prüfen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What kind of objections? The plan has already been approved." text_de="Was für Einwände denn? Der Plan ist doch schon beschlossen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="It has been approved, but a few points like access to the fields are still open. The farmer wants to make sure he can get out during the construction phase." text_de="Beschlossen ist er, aber ein paar Punkte wie die Zufahrt zu den Feldern sind noch offen. Der Landwirt will sicherstellen, dass er auch während der Bauphase rauskommt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="The farmer has a point. Without access, he can't work." text_de="Der Landwirt hat aber auch einen Punkt. Ohne Zufahrt kann er nicht arbeiten."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly. It's not just about the construction phase, but also about the long-term accessibility of the fields." text_de="Genau. Es geht nicht nur um die Bauphase, sondern auch um die langfristige Erreichbarkeit der Felder." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="That sounds like you have quite a bit to weigh." text_de="Das klingt, als müsstest du noch einiges abwägen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, but it is manageable. You just have to bring all interests together." text_de="Ja, aber das ist machbar. Man muss nur alle Interessen unter einen Hut bringen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I hope you find a reasonable solution." text_de="Ich hoffe, ihr findet eine vernünftige Lösung."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I assume so. The administration is already working on proposals." text_de="Davon gehe ich aus. Die Verwaltung arbeitet bereits an Vorschlägen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Well then, have fun with that. I'm glad I don't have to do it." text_de="Na dann viel Spaß dabei. Ich bin froh, dass ich das nicht machen muss."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Thanks. It's a bit of a grind, but that's part of it." text_de="Danke. Es ist schon ein bisschen Knochenarbeit, aber das gehört dazu."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Sounds exhausting. But someone has to do it." text_de="Klingt anstrengend. Aber jemand muss es ja machen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's right. The community relies on people who care." text_de="So ist es. Die Gemeinde lebt von Leuten, die sich kümmern." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="At least you're not alone in the office anymore." text_de="Wenigstens bist du nicht mehr allein im Büro."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="True, the fresh air is nice. Just the phone is small, but it's enough." text_de="Stimmt, die frische Luft tut gut. Nur das Handy ist klein, aber es reicht." relationship="plus"/>
+  <entry id="18" previousId="3" speaker="player" text_en="Can't you just ignore the objections?" text_de="Kannst du die Einwände nicht einfach ignorieren?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="No, that would be the wrong way. We have to take the objections seriously; otherwise, there will be lawsuits later." text_de="Nein, das wäre der falsche Weg. Wir müssen die Einwände ernst nehmen, sonst gibt es später Klagen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I hope you take the time and review everything properly." text_de="Ich hoffe, du nimmst dir die Zeit und prüfst alles ordentlich."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I will. Order is the most important thing." text_de="Das mache ich. Ordnung ist das A und O." relationship="minus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Sounds like a lot of paperwork." text_de="Hört sich nach viel Papierkram an."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="A bit, but that shouldn't be taken lightly." text_de="Ein bisschen, aber das darf nicht auf die leichte Schulter genommen werden." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="You'll find a solution." text_de="Du wirst schon eine Lösung finden."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Thanks. I'm optimistic." text_de="Danke. Ich bin zuversichtlich." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="More trouble with the commercial area again?" text_de="Schon wieder Ärger wegen dem Gewerbegebiet?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Trouble is a bit much to say. But there are always a few open points." text_de="Ärger ist zu viel gesagt. Aber ein paar offene Punkte gibt es immer."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Open points? What else needs to be clarified?" text_de="Offene Punkte? Was gibt's denn noch zu klären?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Mainly the access to the field during the construction phase. It needs to be resolved properly; otherwise, operations will come to a halt." text_de="Vor allem die Zufahrt zum Feld während der Bauphase. Das muss vernünftig gelöst werden, sonst steht der Betrieb still."/>
+  <entry id="30" previousId="29" speaker="player" text_en="And what about the residents? Do they have objections too?" text_de="Und was ist mit den Anwohnern? Haben die auch Einwände?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="There are a few points regarding traffic management. But that's solvable." text_de="Es gibt ein paar Punkte zur Verkehrsführung. Aber das ist lösbar." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Such projects are always complicated." text_de="Solche Projekte sind immer kompliziert."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Complicated, but not unsolvable. You just have to keep at it." text_de="Kompliziert, aber nicht unlösbar. Man muss nur dranbleiben." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="I'm curious to see how it looks in the end." text_de="Ich bin gespannt, wie es am Ende aussieht."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Me too. But first, the open questions need to be clarified." text_de="Ich auch. Aber zuerst müssen die offenen Fragen geklärt werden." relationship="plus"/>
+  <entry id="36" previousId="27" speaker="player" text_en="Sounds like the usual paperwork, right?" text_de="Klingt nach dem üblichen Papierkram, oder?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, but with the development plan, you have to pay attention to every detail. Otherwise, it will catch up with you later." text_de="Ja, aber beim Bebauungsplan muss man jedes Detail beachten. Sonst holt dich das später ein."/>
+  <entry id="38" previousId="37" speaker="player" text_en="The paperwork is really an art in itself." text_de="Der Papierkram ist echt eine Kunst für sich."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Oh yes. But the more precise you work, the less trouble you have later." text_de="Oh ja. Aber je genauer man arbeitet, desto weniger Ärger hat man später." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Hopefully, it won't take forever." text_de="Hoffentlich dauert das nicht ewig."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="No, we want to complete this quickly but thoroughly." text_de="Nein, wir wollen das zügig abschließen, aber gründlich." relationship="plus"/>
+  <entry id="42" previousId="27" speaker="player" text_en="As long as it works in the end, it will be fine." text_de="Solange es am Ende funktioniert, wird's schon passen."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="I hope so too. But I want to make sure there are no nasty surprises." text_de="Das hoffe ich auch. Aber ich will sichergehen, dass es keine bösen Überraschungen gibt."/>
+  <entry id="44" previousId="43" speaker="player" text_en="The main thing is that the farmers can access their fields." text_de="Hauptsache, die Landwirte kommen zu ihren Feldern."/>
+  <entry id="45" previousId="44" speaker="npc" text_en="That's the basic requirement. There's no way around that." text_de="Das ist die Grundvoraussetzung. Daran führt kein Weg vorbei." relationship="plus"/>
+  <entry id="46" previousId="43" speaker="player" text_en="As long as there is no standstill, everything is fine." text_de="Solange es keinen Stillstand gibt, ist alles gut."/>
+  <entry id="47" previousId="46" speaker="npc" text_en="Right. We need to maintain operations." text_de="Richtig. Wir müssen den Betrieb aufrechterhalten." relationship="plus"/>
+  <entry id="48" previousId="43" speaker="player" text_en="I hope there are no delays." text_de="Ich hoffe, es gibt keine Verzögerungen."/>
+  <entry id="49" previousId="48" speaker="npc" text_en="I'm working to ensure it runs on schedule." text_de="Ich arbeite daran, dass es planmäßig läuft." relationship="plus"/>
+  <entry id="50" previousId="1" speaker="player" text_en="Everything okay with you? You just suddenly stood by the roadside." text_de="Alles klar bei dir? Du stehst hier so plötzlich am Straßenrand."/>
+  <entry id="51" previousId="50" speaker="npc" text_en="Yes, all good. I just wanted to stop briefly and read this in peace." text_de="Ja, alles gut. Ich wollte nur kurz anhalten und das in Ruhe lesen."/>
+  <entry id="52" previousId="51" speaker="player" text_en="So the development plan brought you here?" text_de="Dann hat dich also der Bebauungsplan hierher getrieben?"/>
+  <entry id="53" previousId="52" speaker="npc" text_en="Sort of. I wanted to go through the documents again calmly before I meet with the farmer." text_de="Sozusagen. Ich wollte die Unterlagen noch mal in Ruhe durchgehen, bevor ich mich mit dem Landwirt treffe."/>
+  <entry id="54" previousId="53" speaker="player" text_en="A meeting with the farmer? That sounds serious." text_de="Ein Treffen mit dem Landwirt? Das klingt ernst."/>
+  <entry id="55" previousId="54" speaker="npc" text_en="It's a normal conversation to clarify the open points." text_de="Es ist ein normales Gespräch, um die offenen Punkte zu klären." relationship="plus"/>
+  <entry id="56" previousId="53" speaker="player" text_en="So you're really right in the thick of it." text_de="Dann bist du also wirklich mitten in der Sache."/>
+  <entry id="57" previousId="56" speaker="npc" text_en="Yes, but that's my job." text_de="Ja, aber das ist mein Job." relationship="plus"/>
+  <entry id="58" previousId="53" speaker="player" text_en="Hopefully, you'll reach an agreement quickly." text_de="Hoffentlich kommt ihr schnell zu einer Einigung."/>
+  <entry id="59" previousId="58" speaker="npc" text_en="I hope so too. We are on a good path." text_de="Das hoffe ich auch. Wir sind auf einem guten Weg." relationship="plus"/>
+  <entry id="60" previousId="51" speaker="player" text_en="Always working, huh?" text_de="Immer am Arbeiten, was?"/>
+  <entry id="61" previousId="60" speaker="npc" text_en="Sometimes you have to use the quiet to clear your head." text_de="Manchmal muss man die Ruhe nutzen, um den Kopf frei zu bekommen."/>
+  <entry id="62" previousId="61" speaker="player" text_en="Sometimes you just need a moment of peace." text_de="Manchmal braucht man einfach einen Moment Ruhe."/>
+  <entry id="63" previousId="62" speaker="npc" text_en="Exactly. Then you see things more clearly." text_de="Genau. Dann sieht man die Dinge klarer." relationship="plus"/>
+  <entry id="64" previousId="61" speaker="player" text_en="You've been doing this for years. You know the processes." text_de="Du machst das schon seit Jahren. Da kennt man die Abläufe."/>
+  <entry id="65" previousId="64" speaker="npc" text_en="Experience helps, but every case is different." text_de="Erfahrung hilft, aber jeder Fall ist anders." relationship="plus"/>
+  <entry id="66" previousId="61" speaker="player" text_en="I'll let you continue working in peace." text_de="Ich lass dich mal in Ruhe weiterarbeiten."/>
+  <entry id="67" previousId="66" speaker="npc" text_en="No problem, I'm busy here." text_de="Kein Problem, ich bin hier gut beschäftigt." relationship="plus"/>
+  <entry id="68" previousId="51" speaker="player" text_en="I don't want to disturb you further, you're busy." text_de="Ich will dich nicht weiter stören, du bist ja beschäftigt."/>
+  <entry id="69" previousId="68" speaker="npc" text_en="No problem. A short break is nice to sort your thoughts." text_de="Kein Problem. Ein kurzer Stopp tut ganz gut, um die Gedanken zu sortieren."/>
+  <entry id="70" previousId="69" speaker="player" text_en="If you need help, just let me know." text_de="Wenn du Hilfe brauchst, sag Bescheid."/>
+  <entry id="71" previousId="70" speaker="npc" text_en="Thanks, Joe. I'll reach out if necessary." text_de="Danke, Joe. Ich melde mich, falls es nötig ist." relationship="plus"/>
+  <entry id="72" previousId="69" speaker="player" text_en="Then see you later, Martin." text_de="Dann bis später, Martin."/>
+  <entry id="73" previousId="72" speaker="npc" text_en="Yes, I still have a few documents to review." text_de="Ja, ich hab noch ein paar Unterlagen durchzusehen." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a bigger project on my hands." text_de="Ich hab ein größeres Projekt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="We're redesigning the square. A bench has to be dismantled and put back in at the new spot." text_de="Wir bauen den Platz um. Eine Bank muss abgebaut und an der neuen Stelle wieder eingesetzt werden." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm supposed to do that?" text_de="Und das soll ich machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="You've got the gear for it. Take it down, move it, put it back in. Two days' time, that's plenty." text_de="Du hast doch das Gerät dafür. Ab, transportieren, neu einsetzen. Zwei Tage Zeit, das reicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take that on." text_de="Ich übernehm das." startQuest="martin_infrastructure_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="Two days? No, that won't work." text_de="Zwei Tage? Nein, das wird nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That's a piece of the whole village." text_de="Danke dir! Das ist ein Baustein fürs ganze Dorf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Pity though, you'd have been the right one." text_de="Verstehe. Aber schade, du wärst der Richtige gewesen." />
+</conversation>

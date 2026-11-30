@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The plough is washed and back in its spot." text_de="Der Pflug ist gewaschen und steht wieder an seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then it can go out again next time." text_de="Dann kann er beim nächsten Mal wieder raus." />
+  <entry id="3" previousId="2" speaker="player" text_en="The dirt was pretty stubborn." text_de="Der Dreck war ganz schön hartnäckig." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was to be expected. You can't see any of it now." text_de="Das war zu erwarten. Sieht man jetzt nichts mehr von." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it fits." text_de="Dann passt es." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It fits. Thanks." text_de="Passt so. Danke." relationship="plus" />
+</conversation>

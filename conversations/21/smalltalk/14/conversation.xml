@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you decide when to start sowing?" text_de="Wie entscheidest du, wann du mit der Aussaat anfängst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Soil temperature first, then the forecast, then the last ten years of my own notes." text_de="Erst die Bodentemperatur, dann die Vorhersage, dann die letzten zehn Jahre meiner eigenen Aufzeichnungen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's more careful than most." text_de="Das ist sorgfältiger als bei den meisten."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't schedule a field. You go when it's time." text_de="Ein Feld kann man nicht terminieren. Du fährst, wenn es so weit ist."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Careful is cheaper than resowing. That's the whole calculation." text_de="Sorgfalt ist billiger als eine Nachsaat. Das ist die ganze Rechnung." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do go when it's time. I just want to know when that is before I'm in the tractor." text_de="Ich fahre, wenn es so weit ist. Ich will nur vorher wissen, wann das ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And the sensors go in after drilling?" text_de="Und die Sensoren kommen nach der Saat rein?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="A day after, when the soil has settled. Earlier and the readings lie." text_de="Einen Tag später, wenn sich der Boden gesetzt hat. Früher lügen die Werte." relationship="plus"/>
+</conversation>

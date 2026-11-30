@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Yeah, Brian." text_de="Ja, Brian."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Hi Brian, does this suit you?" text_de="Hallo Brian, passt es gerade?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It does. Nothing open right now. Go ahead." text_de="Es passt. Grad nichts offen. Leg los." relationship="plus"/>
+</conversation>

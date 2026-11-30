@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you get angry at foxes and the like?" text_de="Ärgerst du dich über Füchse und so?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No. They're doing their job. I do mine and count what's left." text_de="Nein. Die machen ihre Arbeit. Ich mache meine und zähle, was übrig bleibt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a calm way to lose a chicken." text_de="Das ist eine gelassene Art, ein Huhn zu verlieren."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd want to shoot something." text_de="Ich hätte Lust, auf irgendwas zu schießen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'd rather fix the fence. That way the fox learns and I keep the birds." text_de="Ich repariere lieber den Zaun. Dann lernt der Fuchs, und ich behalte die Hühner." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Being angry at a fox is like being angry at the river." text_de="Sich über einen Fuchs zu ärgern ist, als würde man sich über den Fluss ärgern." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll fix my fence and stop complaining." text_de="Dann repariere ich meinen Zaun und höre auf zu jammern."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. A good fence is cheaper than a bad temper." text_de="Gut. Ein guter Zaun ist billiger als schlechte Laune." relationship="plus"/>
+</conversation>

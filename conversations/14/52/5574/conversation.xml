@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Ah, Joe. I had to stop for a moment to check the request regarding the new dirt road." text_de="Ah, Joe. Ich musste kurz anhalten, um die Anfrage wegen dem neuen Feldweg zu prüfen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is everything alright with you? You seem busy." text_de="Alles klar bei dir? Du wirkst beschäftigt."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, it's fine. It's just that time is pressing; the farmer wants to be able to drive over the road before the harvest." text_de="Ja, passt schon. Nur die Zeit drängt, der Bauer will vor der Ernte über den Weg fahren können."/>
+  <entry id="4" previousId="3" speaker="player" text_en="I understand, the harvest is coming up soon." text_de="Verstehe, die Ernte steht ja bald an."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly, if the road isn't finished, the machines will have to go around. That costs time and nerves." text_de="Genau, wenn der Weg nicht fertig ist, müssen die Maschinen außenrum. Das kostet Zeit und Nerven." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Can you speed that up?" text_de="Kannst du das beschleunigen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'm trying to get the process done as quickly as possible. But regulations are regulations." text_de="Ich versuche, das Verfahren so zügig wie möglich durchzubekommen. Aber Vorschriften sind Vorschriften." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="You sound like you're not sure if it will work out." text_de="Du klingst, als wärst du nicht sicher, ob es klappt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It's tight. I want to be honest that there are still a few open points." text_de="Es ist knapp. Ich will ehrlich sagen, dass es noch ein paar offene Punkte gibt." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I've already heard about the dirt road. Is it complicated?" text_de="Ich hab schon von dem Feldweg gehört. Ist das kompliziert?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The process is ongoing, but the approval still has to go through. It would be annoying if the operation had to take long detours." text_de="Das Verfahren läuft, aber die Genehmigung muss noch durch. Es wäre ärgerlich, wenn der Betrieb weite Umwege fahren müsste."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Long detours are really a problem for agriculture." text_de="Weite Umwege sind für die Landwirtschaft echt ein Problem."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, especially during the harvest. Every hour counts in the field." text_de="Ja, vor allem während der Ernte. Jede Stunde zählt auf dem Feld." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Is there an alternative if it doesn't work out in time?" text_de="Gibt es denn eine Alternative, falls es nicht rechtzeitig klappt?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I'm thinking about a temporary solution, but it needs to be watertight." text_de="Ich denke über eine Übergangslösung nach, aber das muss wasserdicht sein."/>
+  <entry id="16" previousId="15" speaker="player" text_en="What kind of temporary solution are you envisioning?" text_de="Was für eine Übergangslösung schwebt dir vor?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Maybe a provisional surface, but that has to be coordinated with the district office." text_de="Vielleicht eine provisorische Befestigung, aber das muss mit dem Landratsamt abgestimmt sein." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="And what if the district office doesn't cooperate?" text_de="Und wenn das Landratsamt nicht mitzieht?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Then it stays with the official procedure. I don't want to take any risks there." text_de="Dann bleibt es beim offiziellen Verfahren. Ich will da kein Risiko eingehen." relationship="plus"/>
+  <entry id="20" previousId="15" speaker="player" text_en="Sounds like a plan. Hopefully, it works out." text_de="Klingt nach einem Plan. Hoffentlich klappt es."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I'm cautiously optimistic. But first, the documents need to be complete." text_de="Ich bin vorsichtig optimistisch. Aber erstmal müssen die Unterlagen vollständig sein." relationship="plus"/>
+  <entry id="22" previousId="11" speaker="player" text_en="Bureaucracy sometimes makes life difficult." text_de="Die Bürokratie macht einem das Leben manchmal schwer."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="There must be order, but sometimes you wish for more leeway." text_de="Ordnung muss sein, aber manchmal wünscht man sich mehr Spielraum." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="It's practical that you can check such things on the go." text_de="Praktisch, dass man sowas unterwegs prüfen kann."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="The phone helps, but the right documents are in the office. I'm just checking if I can estimate something." text_de="Das Handy hilft, aber die richtigen Unterlagen liegen im Büro. Ich schaue nur, ob ich schon was einschätzen kann."/>
+  <entry id="26" previousId="25" speaker="player" text_en="At least you can take a look at it on the go." text_de="Immerhin kann man unterwegs schon mal einen Blick drauf werfen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's true, but I need to check the details calmly. Such a decision needs to be well thought out." text_de="Stimmt, aber die Details muss ich in Ruhe prüfen. So eine Entscheidung will gut überlegt sein." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Do you have all the info you need?" text_de="Hast du denn alle Infos, die du brauchst?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Not quite yet. A few measurements of the terrain are still missing." text_de="Noch nicht ganz. Es fehlen noch ein paar Messungen vom Gelände."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Who is doing the measurements?" text_de="Wer macht die Messungen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's the surveyor's job. He still has to make an appointment available." text_de="Das ist Sache des Vermessers. Er muss noch einen Termin frei machen." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Does that take a long time?" text_de="Dauert das lange?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Usually a few days, but there is a lot to do at the moment." text_de="Normalerweise ein paar Tage, aber zurzeit ist viel zu tun." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Hopefully, that won't delay everything." text_de="Hoffentlich verzögert das nicht alles."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I hope not. But it has to be done properly, otherwise there will be trouble later." text_de="Ich hoffe nicht. Aber es muss sauber sein, sonst gibt es später Ärger." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="Wouldn't it be easier to do that from home?" text_de="Wäre es nicht einfacher, das von zu Hause aus zu machen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Sometimes you have to go out and see for yourself. But today I only stopped briefly." text_de="Manchmal muss man raus und sich selbst ein Bild machen. Aber heute habe ich nur kurz angehalten." relationship="plus"/>
+</conversation>

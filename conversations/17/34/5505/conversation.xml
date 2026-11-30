@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. I'm just thinking whether I should ask the workshop about a rearview camera for the GX." text_de="Na, Joe. Ich überleg grad, ob ich die Werkstatt wegen einer Rückfahrkamera für den GX ansprechen soll."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Rearview camera? That would be really handy in the tight yards." text_de="Rückfahrkamera? Das wär echt praktisch bei den engen Höfen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It would be handy. But whether they can install it quickly is another question." text_de="Praktisch wär's. Aber ob die das so schnell einbauen können, ist die andere Sache."/>
+  <entry id="4" previousId="3" speaker="player" text_en="If you don't have to constantly wait for a guide, you save time." text_de="Wenn du nicht dauernd auf einen Einweiser warten musst, sparst du Zeit."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Saving time would be something. Otherwise, people just stand around waving." text_de="Zeit sparen wär schon was. Die Leute stehen sonst nur dumm rum und winken."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then you're also better off in the dark." text_de="Dann bist du auch bei Dunkelheit besser dran."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, maneuvering at night is always a gamble." text_de="Ja, nachts ist das Rangieren immer Glückssache." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="But the camera is only worth it if it's good." text_de="Die Kamera lohnt sich aber nur, wenn sie was taugt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That's why I'm asking the workshop what they install." text_de="Deswegen frag ich ja in der Werkstatt nach, was die verbauen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="But you could also attach a second mirror, that's cheaper." text_de="Du könntest aber auch einen zweiten Spiegel anbringen, das ist billiger."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Mirrors don't help in the back if the trailer is high." text_de="Spiegel helfen hinten nicht, wenn der Anhänger hoch ist." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="And you get fewer scratches on gates and posts." text_de="Und du fängst dir weniger Schrammen an Toren und Pfosten ein."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly. I don't want to check the paint every time after maneuvering." text_de="Genau das ist es. Ich hab keine Lust, jedes Mal nach dem Rangieren den Lack zu kontrollieren." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Do they even have the part in stock at the workshop?" text_de="Ob die in der Werkstatt das Teil überhaupt auf Lager haben?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No idea. Otherwise it'll take even longer for them to order it." text_de="Keine Ahnung. Sonst dauert's noch länger, bis die das bestellt haben." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You usually have someone to guide you. Why the technology now?" text_de="Du hast doch sonst immer jemanden zum Einweisen. Warum jetzt die Technik?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Because I don't want to wait for someone who is available. It's annoying." text_de="Weil ich nicht immer auf jemanden warten will, der grad Zeit hat. Das nervt."/>
+  <entry id="18" previousId="17" speaker="player" text_en="True, you're faster and more independent alone." text_de="Stimmt, allein bist du schneller und unabhängiger."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Exactly. And if it gets tight, such a thing helps more than any talk." text_de="Eben. Und wenn's mal eng wird, hilft so ein Ding mehr als jedes Gerede."/>
+  <entry id="20" previousId="19" speaker="player" text_en="And if you need a guide, you can always get someone." text_de="Und wenn du mal einen Einweiser brauchst, kannst du immer noch jemanden holen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Sure, but at least then I know I'm not completely blind." text_de="Klar, aber dann weiß ich wenigstens, dass ich nicht komplett blind bin." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="The camera only helps if you actually look at it." text_de="Die Kamera bringt aber nur was, wenn du auch draufschaust."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I'm not completely stupid, I know how to use it." text_de="Ich bin ja nicht ganz blöd, ich weiß, wie man die nutzt." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Maybe you should practice with someone who knows what they're doing first." text_de="Vielleicht solltest du erstmal mit jemandem üben, der Ahnung hat."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I have enough experience, that's not the problem." text_de="Ich hab genug Erfahrung, das ist nicht das Problem." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="But a guide can switch sides better than a camera." text_de="Aber so ein Einweiser kann schon mal besser die Seite wechseln als eine Kamera."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Maybe. But he's just in the way if he doesn't know what he's doing." text_de="Vielleicht. Aber der steht auch nur im Weg, wenn er nicht weiß, was er tut." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="If you have it installed, the trailer is out for now." text_de="Wenn du das einbauen lässt, fällt der Anhänger erstmal aus."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's true. Maybe I'll wait until after the season." text_de="Das stimmt. Vielleicht warte ich bis nach der Saison." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Before you plan something new again, finish the other thing first." text_de="Bevor du wieder was Neues planst, lass erstmal die andere Sache fertigmachen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="What other thing? I don't have anything else open right now." text_de="Welche andere Sache? Ich hab grad nichts anderes offen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Well, the inspection of the tractor. You shouldn't postpone that." text_de="Na, die Inspektion vom Traktor. Die solltest du nicht verschieben."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Oh, that. That's running in the background, it can wait." text_de="Ach, die. Die läuft nebenher, das hat Zeit."/>
+  <entry id="34" previousId="33" speaker="player" text_en="The main thing is you don't forget the camera when you're already here." text_de="Hauptsache, du vergisst die Kamera nicht, wenn du schon mal hier bist."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I won't forget anything. I'm just waiting for the workshop guy." text_de="Ich vergess schon nichts. Ich warte nur auf den Werkstattmenschen." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="You can also come back later for the camera." text_de="Wegen der Kamera kannst du auch später nochmal kommen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No, I want to clarify this now, otherwise it will keep bothering me." text_de="Ne, ich will das jetzt klären, sonst nervt es mich weiter." relationship="plus"/>
+  <entry id="38" previousId="33" speaker="player" text_en="You are really hard to slow down when you have something on your mind." text_de="Du bist echt schwer zu bremsen, wenn du was im Kopf hast."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Slow down? I don't have time for that." text_de="Bremse? Ich hab dafür keine Zeit." relationship="minus"/>
+  <entry id="40" previousId="31" speaker="player" text_en="I'm just saying, you're already under pressure." text_de="Ich mein ja nur, du bist eh schon unter Druck."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="I always have pressure. That's nothing new." text_de="Druck hab ich immer. Das ist nichts Neues." relationship="minus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="It would be stupid if you order the camera and then the tractor is sitting." text_de="Wär doch blöd, wenn du die Kamera bestellst und dann der Traktor steht."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="It would be stupid. But I can take care of both." text_de="Blöd wär's. Aber ich kann mich um beides kümmern." relationship="plus"/>
+</conversation>

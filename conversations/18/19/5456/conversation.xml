@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The thistles there on the edge are already pushing out blossoms. I wanted to wait until after the first cut to spray them." text_de="Die Disteln da am Rand schieben schon Blüten. Ich wollte doch erst nach dem ersten Schnitt mit der Spritze rüber."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Maybe you'll catch them before they fully open." text_de="Vielleicht erwischst du sie ja noch, bevor sie ganz aufgehen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Too late. Once the heads are open, the chemical just burns the leaves. The root keeps growing happily." text_de="Zu spät. Wenn die Köpfe erst mal offen sind, verbrennt das Mittel nur das Kraut. Die Wurzel treibt munter weiter."/>
+  <entry id="4" previousId="3" speaker="player" text_en="So there's no point in a quick re-spraying now?" text_de="Dann hilft jetzt auch kein schnelles Nachspritzen mehr?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, the root is laughing at you. You can spray until the tank is empty." text_de="Nein, die Wurzel lacht sich eins. Da kannst du spritzen, bis der Tank leer ist."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then your only option is to dig out the thistles by hand." text_de="Dann bleibt dir wohl nur, die Disteln per Hand auszustechen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, that's probably how it's going to go. But not today." text_de="Ja, das wird wahrscheinlich drauf hinauslaufen. Aber nicht heute." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe change the chemical?" text_de="Vielleicht mal das Mittel wechseln?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I've thought about that too. But that's another issue." text_de="Das hab ich mir auch schon überlegt. Aber das ist auch wieder so eine Sache." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I had the same problem last year. It didn't work for me either." text_de="Ich hatte letztes Jahr dasselbe Problem. Bei mir hat's auch nicht richtig gewirkt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Then you know how it is. It doesn't really help you when it just doesn't work." text_de="Dann weißt du ja, wie das ist. Hilft einem auch nicht wirklich weiter, wenn's einfach nicht wirkt." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe it will be enough for the upper parts, then at least they won't keep blooming." text_de="Vielleicht reicht's ja für die oberen Teile, dann blühen sie wenigstens nicht weiter."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That doesn't help me if the root keeps sprouting. I'll be back in the same situation soon." text_de="Das bringt mir nichts, wenn die Wurzel weiter austreibt. Dann steh ich bald wieder da." relationship="minus"/>
+  <entry id="14" previousId="1" speaker="player" text_en="Wasn't the plan to cut first, then spray?" text_de="War das nicht der Plan? Erst Schnitt, dann spritzen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That was exactly the plan. But the first cut is taking its time, and the thistles don't stick to my schedule." text_de="Genau das war der Plan. Aber der erste Schnitt lässt auf sich warten, und die Disteln halten sich nicht an meinen Zeitplan."/>
+  <entry id="16" previousId="15" speaker="player" text_en="When would you have been done with the cut?" text_de="Wann wärst du denn mit dem Schnitt durch gewesen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Actually soon, but the old FIAT has been acting up again. Now everything is delayed." text_de="Eigentlich bald, aber der alte FIAT hat wieder rumgezickt. Jetzt hängt alles hinterher."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What was wrong with the FIAT?" text_de="Was war denn mit dem FIAT los?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The turbocharger was spitting, at least it was making strange noises. I couldn't take the risk." text_de="Der Turbolader hat gespuckt, zumindest hat er komische Geräusche gemacht. Ich konnte das nicht riskieren." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="The old tractor also constantly gives you new worries." text_de="Der alte Traktor macht dir auch ständig neue Sorgen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yes, all the time. Sooner or later the mill will need replacing, but that costs money." text_de="Ja, ständig. Irgendwann ist die Mühle fällig, aber das kostet." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Maybe you should assign the sprayer to someone else?" text_de="Vielleicht solltest du die Spritze an einen anderen hängen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="The other person is currently doing the front loader maintenance. There's nothing to be done." text_de="Der andere hat gerade die Frontlader-Wartung. Da ist nichts zu machen." relationship="minus"/>
+  <entry id="24" previousId="15" speaker="player" text_en="Can't you bring the cut forward?" text_de="Kannst du den Schnitt nicht vorziehen?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I can't be everywhere at once. The cut has its own order." text_de="Ich kann nicht überall gleichzeitig sein. Der Schnitt hat seine eigene Reihenfolge." relationship="minus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="They really look early this year." text_de="Die sehen dieses Jahr wirklich früh dran aus."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Early? They're just persistent. And blooming is a whole different problem." text_de="Früh? Die sind einfach nur hartnäckig. Und blühend sind sie nochmal ein anderes Problem."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Blooming thistles are really hard to get rid of, that's true." text_de="Blühende Disteln sind echt schwer kleinzukriegen, das stimmt."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I said that. We should have tackled it earlier, but the schedule was different." text_de="Sag ich ja. Man hätte früher rangehen müssen, aber der Zeitplan war ein anderer."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Sometimes you just don't stand a chance against nature." text_de="Manchmal hat man einfach keine Chance gegen die Natur."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's true. Nature always wins anyway." text_de="Stimmt. Die Natur gewinnt eh immer." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Maybe it'll go better next year." text_de="Vielleicht klappt's nächstes Jahr besser."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Hopefully. But I'm not thinking about next year yet." text_de="Hoffentlich. Aber ich denke jetzt noch nicht an nächstes Jahr." relationship="plus"/>
+  <entry id="34" previousId="27" speaker="player" text_en="Maybe it helps if you drive with more water and slower." text_de="Vielleicht hilft es, wenn du mit mehr Wasser fährst und langsamer."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="More water doesn't change anything at the root, that's too deep. But driving slower is always better, that's true." text_de="Mehr Wasser ändert nichts an der Wurzel, die sitzt zu tief. Aber langsamer fahren ist immer besser, das stimmt schon."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Driving slower isn't always your thing either, right?" text_de="Langsamer fahren ist bei dir sonst auch nicht immer drin, oder?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That's true, I'm always in a hurry. But with the syringe, patience pays off." text_de="Stimmt, ich hab's immer eilig. Aber bei der Spritze lohnt sich Geduld." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="At least you're somewhat satisfied with the technology." text_de="Wenigstens bist du mit der Technik halbwegs zufrieden."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Satisfied? The HARDI does its job, but I'm worried about the FIAT." text_de="Zufrieden? Die HARDI macht ihren Job, aber der FIAT macht mir Sorgen." relationship="minus"/>
+</conversation>

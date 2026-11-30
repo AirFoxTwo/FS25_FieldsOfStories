@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="workLightRoof" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="6" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="8" filename="$data/shared/detailLibrary/flat_normal.png"/>
+    <File fileId="9" filename="$data/shared/detailLibrary/metallic/clear_diffuse.png"/>
+    <File fileId="7" filename="$data/shared/detailLibrary/metallic/clear_specular.png"/>
+    <File fileId="16" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticGraniteGrainSmall_diffuse.png"/>
+    <File fileId="15" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticGraniteGrainSmall_specular.png"/>
+    <File fileId="14" filename="$data/vehicles/valtra/sSeries/sSeriesLight_emissive.png"/>
+    <File fileId="3" filename="$data/shared/white_diffuse.dds"/>
+    <File fileId="4" filename="$data/vehicles/valtra/sSeries/sSeriesLight_normal.dds"/>
+    <File fileId="5" filename="$data/vehicles/valtra/sSeries/sSeriesLight_vmask.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert_col" materialId="1" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
+    </Material>
+    <Material name="sSeriesLight_chrome_mat.008" materialId="2" customShaderId="6" customShaderVariation="staticLight">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+      <Custommap name="detailSpecular" fileId="7"/>
+      <Custommap name="detailNormal" fileId="8"/>
+      <Custommap name="detailDiffuse" fileId="9"/>
+      <Custommap name="lightsIntensity" fileId="14"/>
+    </Material>
+    <Material name="sSeriesLight_plasticGraniteGrainSmallBlack_mat.008" materialId="3" customShaderId="6" customShaderVariation="staticLight">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+      <Custommap name="detailSpecular" fileId="15"/>
+      <Custommap name="detailNormal" fileId="8"/>
+      <Custommap name="detailDiffuse" fileId="16"/>
+      <Custommap name="lightsIntensity" fileId="14"/>
+      <CustomParameter name="colorScale" value="0.012 0.012 0.012"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="workLightRoof.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="workLightRoof_col" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" restitution="0.1" staticFriction="1.3" dynamicFriction="1.1" density="0.205097" nodeId="7" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1">
+      <Shape name="roofDefaultLights_static" translation="-0.614891 0.161993 -0.773893" shapeId="2" clipDistance="300" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="2,3"/>
+    </Shape>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="8">
+      <Attribute name="originalNodeId" type="integer" value="184"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>

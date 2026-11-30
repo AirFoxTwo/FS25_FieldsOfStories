@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A big bag of fertilizer has to go over to Jacob." text_de="Ein Bigbag mit Dünger muss zu Jakob rüber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and I can't get it onto the trailer alone." text_de="Er steht bei mir am Hof, und ich bekomme ihn allein nicht auf den Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take the big bag over." text_de="Ich bring den Bigbag rüber." startQuest="deliver_fertilizer_bigbag" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today I can't manage it." text_de="Heute schaffe ich das nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! With a loader or telehandler you'll be through in no time." text_de="Danke dir! Mit dem Frontlader oder Teleskoplader bist du in Windeseile durch." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's all right, then it stays standing." text_de="Alles gut, dann bleibt er stehen." />
+</conversation>

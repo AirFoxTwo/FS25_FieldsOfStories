@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I finally took the time this afternoon to sharpen my scythes again. The hammering is so calming." text_de="Ich hab mir heute Nachmittag endlich mal wieder die Zeit genommen, meine Sensen zu dengeln. Das Hämmern beruhigt total."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sharpening? I haven't seen that in ages. How do you actually do it?" text_de="Dengeln? Das hab ich ewig nicht mehr gesehen. Wie geht das eigentlich?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It's really calming. You tap the blade finely, it takes a while, but afterwards the grass almost cuts itself." text_de="Das ist echt beruhigend. Man klopft die Schneide ganz fein aus, das dauert, aber danach schneidet das Gras fast wie von selbst."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds like a test of patience. I wouldn't have the nerve for that." text_de="Das klingt nach Geduldsarbeit. Ich hätte da keinen Nerv für."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Patience is key. And afterwards you know why it was worth it." text_de="Geduld ist das A und O. Und hinterher weißt du, warum es sich gelohnt hat."/>
+  <entry id="6" previousId="5" speaker="player" text_en="I can understand that. But I think I would miss the quiet." text_de="Kann ich nachvollziehen. Aber ich glaube, mir würde die Ruhe fehlen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Not everyone needs to be able to do that. But for me, it's just right." text_de="Das muss nicht jeder können. Aber für mich ist es genau richtig." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="And why not just use the tractor? It gets the job done faster." text_de="Und warum nicht einfach den Schlepper nehmen? Der macht das schneller."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The tractor has its place, but for fine work, the scythe is better. And it doesn't need diesel." text_de="Der Schlepper hat seine Berechtigung, aber für die Feinarbeit ist die Sense besser. Und außerdem braucht die keinen Diesel."/>
+  <entry id="10" previousId="9" speaker="player" text_en="That's true. And it's quieter than the tractor." text_de="Das stimmt. Und es ist leiser als der Schlepper."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Right. And the sound of sharpening has its own charm." text_de="Stimmt. Und der Sound vom Dengeln hat was Eigenes." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I didn't even know you could still do that. That's almost an art." text_de="Ich wusste gar nicht, dass du das noch kannst. Das ist ja fast eine Kunst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Well, art is an exaggeration. But it's a craft that hardly anyone can do anymore." text_de="Na ja, Kunst ist übertrieben. Aber es ist ein Handwerk, das kaum noch einer kann."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Yes, it has become rare. Maybe you should pass it on." text_de="Ja, es ist schon selten geworden. Vielleicht solltest du es weitergeben."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Maybe someday. But for now, I need to get better myself." text_de="Vielleicht irgendwann. Aber erst mal muss ich selbst noch besser werden." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="That sounds like work. I thought you wanted to unwind today." text_de="Das klingt nach Arbeit. Ich dachte, du wolltest heute mal abschalten."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="This is my way of unwinding. Better than sitting still; I just think of all the projects." text_de="Das ist für mich Abschalten. Besser als stillzusitzen, da kommen mir nur die ganzen Baustellen in den Kopf."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I can understand that. Sometimes monotonous work is better than any vacation." text_de="Kann ich verstehen. Manchmal ist so monotone Arbeit besser als jeder Urlaub."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Exactly. You relax and see what you've accomplished." text_de="Genau. Man kommt runter und sieht, was man geschafft hat."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Seen in that way, it's almost meditative." text_de="So gesehen ist es fast meditativ."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Call it whatever you want. It feels good anyway." text_de="Nenn es, wie du willst. Es tut jedenfalls gut." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="But your hands must suffer, right?" text_de="Aber die Hände leiden doch bestimmt, oder?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Oh, you get used to it. And when the scythe is sharp, it's easier." text_de="Ach, man gewöhnt sich dran. Und wenn die Sense scharf ist, geht es leichter."/>
+  <entry id="24" previousId="23" speaker="player" text_en="I believe you. But I would still have respect." text_de="Das glaube ich dir. Aber ich hätte trotzdem Respekt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Respect is good, but trying is better than studying." text_de="Respekt ist gut, aber Probieren geht über Studieren." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="If you unwind while doing it, why are you always so stressed?" text_de="Wenn du dabei abschaltest, warum bist du dann sonst immer so gestresst?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Because there's not always time to sharpen. Most of the time, work is pressing." text_de="Weil nicht immer Zeit zum Dengeln ist. Meistens drängt die Arbeit."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Sounds like you need more breaks like that." text_de="Klingt, als bräuchtest du öfter so eine Pause."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, I tell myself that too. Let's see if I can manage it." text_de="Ja, das sag ich mir auch. Mal sehen, ob ich das schaffe." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Scythes? That's totally old-fashioned. Why do you bother with that?" text_de="Sensen? Das ist doch total altmodisch. Warum tust du dir das an?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="It may be old-fashioned, but it works. And it keeps me grounded." text_de="Altmodisch mag es sein, aber es funktioniert. Und es hält mich auf dem Boden."/>
+  <entry id="32" previousId="31" speaker="player" text_en="There's something to that. Old things often last longer than the new stuff." text_de="Da ist was dran. Alte Sachen halten oft länger als der neue Kram."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That's right. If you take care of them, they work forever." text_de="So ist es. Wenn man sie pflegt, funktionieren sie ewig."/>
+  <entry id="34" previousId="33" speaker="player" text_en="You're right. Old devices are often more robust." text_de="Da hast du recht. Alte Geräte sind oft robuster."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Often they are simpler in design and you can repair them yourself." text_de="Oft sind sie einfacher gebaut und man kann sie selbst reparieren." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="But at some point, you reach a point where you can't keep up anymore." text_de="Aber irgendwann kommt doch der Punkt, wo du nicht mehr hinterherkommst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That may be true, but so far it has been enough. And when I buy something new, it breaks right away anyway." text_de="Mag sein, aber bis jetzt hat es gereicht. Und wenn ich was Neues kaufe, geht es doch auch gleich kaputt."/>
+  <entry id="38" previousId="37" speaker="player" text_en="As long as it works, everything is good." text_de="Solange es klappt, ist doch alles gut."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly. And until then, I'll continue as I have been." text_de="Genau. Und bis dahin mach ich weiter wie bisher." relationship="plus"/>
+  <entry id="40" previousId="31" speaker="player" text_en="It's great if you know what works for you." text_de="Ist doch gut, wenn du weißt, was für dich funktioniert."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Exactly. I'll stick with what I know." text_de="Eben. Ich bleib bei dem, was ich kenne." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you get the same faces at your stall?" text_de="Siehst du am Stand immer dieselben Gesichter?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Half of them are regulars and the other half pretend not to be." text_de="Die Hälfte sind Stammkunden, die andere Hälfte tut so, als wären sie keine."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The ones who pretend are the best customers." text_de="Die, die so tun, sind die besten Kunden."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd find standing at a stall exhausting." text_de="Ich fände Stehen am Stand anstrengend."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They come for the talk as much as the carrots. I don't mind which." text_de="Sie kommen wegen des Gesprächs genauso wie wegen der Möhren. Mir ist beides recht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Exhausting is standing in a field with nobody to talk to." text_de="Anstrengend ist, im Feld zu stehen und niemanden zum Reden zu haben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="What sells best?" text_de="Was geht am besten?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Whatever I have the least of. That's the whole law of the stall." text_de="Das, wovon ich am wenigsten habe. Das ist das ganze Gesetz des Standes." relationship="plus"/>
+</conversation>

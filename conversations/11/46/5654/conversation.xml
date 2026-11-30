@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I tried something at training yesterday that I initially thought was a complete waste of time." text_de="Ich hab gestern beim Training was ausprobiert, das ich erst für totale Zeitverschwendung hielt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What was it? Sounds mysterious." text_de="Was war das denn? Klingt ja geheimnisvoll."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, some weird mobility exercise. I thought it wouldn't do anything, but afterwards I actually moved better." text_de="Ja, so ne komische Mobilitätsübung. Ich dachte, das bringt doch nichts, aber nachher hab ich mich echt besser bewegt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What exactly did you do?" text_de="Was genau hast du gemacht?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="A mix of deep squats and shoulder circles. At first, I thought it was just for warm-up, but it really released something." text_de="So ne Mischung aus tiefer Hocke und Schulterkreisen. Erst dachte ich, das ist nur was fürs Warm-up, aber es hat echt was gelöst."/>
+  <entry id="6" previousId="5" speaker="player" text_en="And it really helped that much?" text_de="Und das hat wirklich so viel gebracht?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, totally. I was surprised myself. You shouldn't underestimate something like that." text_de="Ja, total. Ich war selbst überrascht. Man sollte so was nicht unterschätzen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Sounds exhausting. How long did you do it?" text_de="Klingt anstrengend. Wie lange hast du das gemacht?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="No, it wasn't that bad. Just a few minutes, but the effect was immediate." text_de="Nee, war gar nicht so wild. Nur ein paar Minuten, aber der Effekt war direkt da." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I could use that too, to be honest." text_de="Könnte ich auch mal gebrauchen, ehrlich gesagt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Many people feel the same way. If you're interested, I can show you the exercise sometime." text_de="Das geht vielen so. Wenn du Interesse hast, kann ich dir die Übung irgendwann zeigen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Mobility? That's that trendy stuff, right?" text_de="Mobilität? Das ist doch dieses neumodische Zeug, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It sounds that way at first, but it's actually quite simple. People just forget how good it feels when they sit a lot." text_de="Klingt erst so, aber es ist eigentlich ganz simpel. Man vergisst nur zu leicht, wie gut sich das anfühlt, wenn man viel sitzt." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="And now you want to teach us that, or what?" text_de="Und jetzt willst du uns das beibringen, oder was?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Not directly, but if you want, I can show you. It's really good for quick breaks." text_de="Nicht direkt, aber wenn du magst, zeig ich sie dir mal. Für zwischendurch ist sie echt gut." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="A waste of time? That sounds like one of those typical trainer exercises." text_de="Zeitverschwendung? Das klingt nach so einer typischen Trainerübung."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Ha, exactly. But this time it really wasn't like that. It was totally worth it in the end." text_de="Ha, genau. Aber diesmal war es echt nicht so. Hat sich am Ende richtig gelohnt."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What kind of exercise was that?" text_de="Was war das denn für eine Übung?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="One for mobilizing the hip. I thought it was just a pastime, but my mobility was actually better afterwards." text_de="Eine zum Mobilisieren der Hüfte. Ich dachte, das wäre nur Zeitvertreib, aber meine Beweglichkeit war danach echt besser." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="You and stretching? That doesn't match at all." text_de="Du und Dehnen? Das passt ja gar nicht."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, I know. That's why I was so surprised. Maybe I should do it more often." text_de="Ja, ich weiß. Deshalb war ich ja so überrascht. Vielleicht sollte ich das öfter machen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That would definitely do you good." text_de="Das würde dir bestimmt guttun."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I'm saying that. You just don't get any younger. But better late than never." text_de="Sag ich ja. Man wird halt auch nicht jünger. Aber besser spät als nie." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="I think you've just gotten older." text_de="Ich glaub, du bist einfach nur älter geworden."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Ha, possible. But hey, if it helps, I'm all for it." text_de="Ha, möglich. Aber hey, wenn's hilft, soll's mir recht sein." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Show me the exercise." text_de="Zeig mal her, die Übung."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Sure, we can do that whenever you want. But now let's put our feet up first." text_de="Klar, können wir gerne mal machen, wenn du willst. Jetzt lass uns erst mal die Füße hochlegen." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="And now you're telling us about it because you want us to do it too?" text_de="Und jetzt erzählst du uns davon, weil du uns auch dazu bringen willst?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Not forcefully, but it really helped me. If you want, I can show you the exercise." text_de="Nicht zwingen, aber es hat mir echt was gebracht. Wenn du willst, kann ich dir die Übung zeigen." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Did you finally stretch or what?" text_de="Hast du dich endlich mal gedehnt oder was?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, somewhat. I'm usually more the type for strength, but that was really good." text_de="Ja, so ähnlich. Ich bin ja sonst eher der Typ für Kraft, aber das war echt gut."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What exactly did you do?" text_de="Was genau hast du denn gemacht?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="An exercise for the shoulders and upper back. At first, I thought it was unnecessary, but afterwards everything felt looser." text_de="Eine Übung für die Schultern und den oberen Rücken. Am Anfang dachte ich, das wäre überflüssig, aber danach fühlte sich alles lockerer an." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Stretching is only for people who sit too much." text_de="Dehnen ist doch nur was für Leute, die zu viel sitzen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="You're not entirely wrong there. But as a trainer, I notice that many people actually lack that. Apparently me too." text_de="Da hast du nicht ganz unrecht. Aber als Trainer merke ich, dass vielen genau das fehlt. Mir offenbar auch." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="And I thought for you it's only about lifting weights." text_de="Und ich dachte, für dich zählt nur Eisen stemmen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Mostly yes, but sometimes you surprise yourself. It was quite pleasant, I have to admit." text_de="Meistens schon, aber manchmal überrascht man sich selbst. War ganz angenehm, muss ich zugeben." relationship="plus"/>
+</conversation>

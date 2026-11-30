@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My cultivator is parked on one of my fields." text_de="Auf einem meiner Felder steht noch mein Kultivator." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you fetch it, wash it and take it back to my homebase? It needs to be unhitched there." text_de="Würdest du ihn holen, waschen und zu meiner Homebase bringen? Dort muss er abgekoppelt werden." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can do that." text_de="Ja, das kann ich machen." startQuest="jacob_cultivator_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, not today." text_de="Tut mir leid, heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I appreciate you taking it on." text_de="Danke. Ich weiß es zu schätzen, dass du das übernimmst." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's okay. Maybe another time." text_de="Das ist in Ordnung. Vielleicht ein anderes Mal." />
+</conversation>

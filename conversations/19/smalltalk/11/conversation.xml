@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you ever get a day off?" text_de="Hast du überhaupt mal frei?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The herd doesn't take days off, so neither do I. Not properly." text_de="Die Herde macht keine freien Tage, also ich auch nicht. Nicht richtig."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds exhausting." text_de="Das klingt anstrengend."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should just hire someone." text_de="Du solltest einfach jemanden einstellen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is exhausting. It's also the only work I've ever wanted to do." text_de="Es ist anstrengend. Es ist auch die einzige Arbeit, die ich je machen wollte." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Hiring someone costs more than the day is worth." text_de="Jemanden einstellen kostet mehr, als der Tag wert ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I won't keep you standing about." text_de="Dann will ich dich nicht länger aufhalten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You're not. Standing still is the closest I get to a break." text_de="Tust du nicht. Stillstehen ist das, was einer Pause am nächsten kommt." relationship="plus"/>
+</conversation>

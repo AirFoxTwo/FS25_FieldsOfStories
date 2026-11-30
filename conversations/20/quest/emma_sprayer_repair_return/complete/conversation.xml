@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The sprayer is repaired and washed, it's back on its spot at the yard." text_de="Die Spritze ist repariert und gewaschen, sie steht wieder auf ihrem Platz am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And does it build up pressure again?" text_de="Und sie baut wieder Druck auf?" />
+  <entry id="3" previousId="2" speaker="player" text_en="The pump is done, it runs again. It's washed too." text_de="Die Pumpe ist gemacht, sie läuft wieder. Gewaschen ist sie auch." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thank you! Then I can get on with the spraying." text_de="Danke dir! Dann kann ich mit dem Spritzen weitermachen." relationship="plus" />
+</conversation>

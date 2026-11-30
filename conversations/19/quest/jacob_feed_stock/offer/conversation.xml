@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Five pallets of feed are waiting for me at the shop." text_de="Fünf Paletten Futter stehen im Laden für mich bereit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I want the supply topped up before it gets tight." text_de="Ich will den Vorrat auffüllen, bevor es knapp wird." />
+  <entry id="3" previousId="2" speaker="player" text_en="Five at once?" text_de="Fünf auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Five. I've already placed the order, I just can't get away from here." text_de="Fünf. Ich hab die Bestellung schon aufgegeben, ich komm hier nur nicht weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll fetch them from the shop and bring them over." text_de="Ich hol sie im Laden und bring sie rüber." startQuest="jacob_feed_stock" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Then I'll have some peace of mind for a while." text_de="Danke dir. Dann hab ich eine Weile meine Ruhe." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right. Then it stays at the shop." text_de="Schon gut. Dann bleibt es im Laden." />
+</conversation>

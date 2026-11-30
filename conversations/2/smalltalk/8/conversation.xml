@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Would you ever buy one of those new machines with all the computers in it?" text_de="Würdest du dir je so eine neue Maschine mit all den Computern darin kaufen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd look at it. Then I'd ask what happens when the screen stops working." text_de="Ich würde sie mir anschauen. Und dann fragen, was passiert, wenn der Bildschirm aufhört zu arbeiten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what's the answer?" text_de="Und was ist die Antwort?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't stop progress forever." text_de="Du kannst den Fortschritt nicht ewig aufhalten."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The answer is usually a mechanic with a laptop. That's the part nobody mentions." text_de="Die Antwort ist meistens ein Mechaniker mit Laptop. Das erzählt nur keiner." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Progress is fine. I just don't want to be the one testing it in the middle of harvest." text_de="Fortschritt ist gut. Ich will nur nicht derjenige sein, der ihn mitten in der Ernte testet." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair. Somebody has to be first though." text_de="Schon gut. Irgendwer muss aber der Erste sein."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Somebody does. And I'm grateful to them, from a safe distance." text_de="Das gibt es auch. Und ich bin ihnen dankbar, aus sicherer Entfernung." relationship="plus"/>
+</conversation>

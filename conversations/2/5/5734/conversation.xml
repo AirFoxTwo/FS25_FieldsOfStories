@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Can't you sleep either? I'm lying here and thinking about tomorrow the whole time." text_de="Kannst du auch nicht schlafen? Ich lieg hier und denk die ganze Zeit an morgen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's happening tomorrow?" text_de="Was ist morgen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, the calves are supposed to go out to the pasture for the first time tomorrow. I've been thinking whether the ground is dry enough." text_de="Ach, die Kälber sollen morgen zum ersten Mal auf die Weide. Ich überleg die ganze Zeit, ob der Boden trocken genug ist."/>
+  <entry id="4" previousId="3" speaker="player" text_en="The ground should be fine." text_de="Der Boden ist doch bestimmt in Ordnung."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, you're probably right. But I don't want to take any risks; the little ones should be okay." text_de="Ja, wahrscheinlich hast du recht. Aber ich will kein Risiko eingehen, die Kleinen sollen es gut haben."/>
+  <entry id="6" previousId="5" speaker="player" text_en="The ground really isn't muddy anymore; I was outside today." text_de="Der Boden ist wirklich nicht mehr matschig, ich war heute draußen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Okay, then I'm relieved. The calves can really get going tomorrow." text_de="Okay, dann bin ich beruhigt. Dann können die Kälber morgen ja richtig loslegen." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="You used to always be there for the first grazing." text_de="Früher warst du doch immer dabei beim ersten Weidegang."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That's true. I was always right at the front when they went out. Now I'm just sitting here and can only watch." text_de="Das stimmt. Ich war immer vorne mit dabei, wenn sie raus sind. Jetzt sitz ich hier und kann nur zuschauen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="You can still go out tomorrow and watch; that's something too." text_de="Du kannst morgen ja trotzdem mit raus und zuschauen, das ist doch auch was."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, that's true. Better than lying here and pondering." text_de="Ja, das stimmt. Besser als hier drin zu liegen und zu grübeln." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe I can check on the calves tomorrow if you can't." text_de="Vielleicht kann ich morgen nach den Kälbern schauen, wenn du nicht kannst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That would be nice, but actually I want to do it myself. Even if it doesn't go as well as before." text_de="Das wäre nett, aber eigentlich will ich das selbst machen. Auch wenn's nicht mehr so geht wie früher."/>
+  <entry id="14" previousId="13" speaker="player" text_en="You do what you can. That's completely enough." text_de="Du machst doch, was du kannst. Das reicht völlig."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I know, but sometimes it doesn't feel that way. Still, thank you." text_de="Ich weiß, aber manchmal fühlt es sich nicht so an. Trotzdem danke." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I heard you sigh; is everything okay?" text_de="Ich hab dich seufzen hören, alles okay?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, all good. I'm even looking forward to tomorrow, even if I can't help." text_de="Ja, alles gut. Ich freu mich sogar auf morgen, auch wenn ich nicht helfen kann."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Can't you really go out?" text_de="Kannst du wirklich nicht mit raus?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Well, I can help a little. But the heavy stuff needs to be done by others, which is annoying." text_de="Doch, ein bisschen kann ich schon helfen. Aber die schweren Sachen müssen andere machen, das nervt."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Maybe you can watch the calves tomorrow and make sure nothing happens." text_de="Vielleicht kannst du morgen die Kälber beobachten und aufpassen, dass nichts passiert."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's a good idea. At least I'll have a task." text_de="Das ist eine gute Idee. Dann hab ich wenigstens eine Aufgabe." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="What do you think the calves will do?" text_de="Was glaubst du, wie die Kälber reagieren?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Oh, the young ones will first sniff around cautiously and then start running around. That's always the best part." text_de="Ach, die jungen Dinger werden erst mal vorsichtig schnuppern und dann lostollen. Das ist immer das Schönste."/>
+  <entry id="24" previousId="23" speaker="player" text_en="It will definitely be fun to watch." text_de="Das wird bestimmt lustig zuzusehen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, and I've been waiting so long to see that again." text_de="Ja, und ich hab schon so lange darauf gewartet, das mal wieder zu sehen." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="You don't seem stressed at all, more excited." text_de="Du wirkst gar nicht gestresst, eher aufgeregt."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's true; I'm more excited than stressed. But there's a little worry too." text_de="Stimmt, ich bin eher aufgeregt als gestresst. Aber ein bisschen Sorge ist schon dabei."/>
+  <entry id="28" previousId="27" speaker="player" text_en="What worries you the most?" text_de="Was macht dir denn am meisten Sorgen?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That one might slip or get hurt when they play too wildly. I can't help fast enough then." text_de="Dass eins ausrutscht oder sich verletzt, wenn sie zu wild toben. Ich kann dann nicht schnell genug helfen." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I just wanted to check on you." text_de="Ich wollte nur kurz nach dir schauen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's sweet. I'm only awake because I'm thinking about the calves. You know, tomorrow they'll go outside." text_de="Das ist lieb. Ich bin nur wach, weil ich an die Kälber denk. Du weißt schon, morgen geht's raus."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I couldn't sleep either, I was thinking about tomorrow." text_de="Ich konnte auch nicht schlafen, ich hab an morgen gedacht."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Really? Then you feel the same way. Somehow that reassures me right now." text_de="Echt? Dann geht's dir ja genauso. Irgendwie beruhigt mich das gerade." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Do you want some more water or something?" text_de="Willst du noch etwas Wasser oder so?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Thanks, but I'm lying here quite comfortably. Only my mind won't calm down." text_de="Danke, aber ich lieg hier ganz gut. Nur der Kopf will nicht zur Ruhe kommen."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Maybe it helps if you just think of something nice." text_de="Vielleicht hilft es, wenn du einfach an was Schönes denkst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I'm trying. But my mind goes crazy when you're lying still." text_de="Ich versuch's ja. Aber der Kopf spielt verrückt, wenn man still liegt." relationship="plus"/>
+  <entry id="38" previousId="31" speaker="player" text_en="You don't have to help tomorrow, we can manage it." text_de="Du musst morgen nicht helfen, das schaffen wir schon."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I know you can do it. But I would love to be there to see them go outside for the first time." text_de="Ich weiß, dass ihr das schafft. Aber ich wär so gern dabei, wie sie zum ersten Mal rauslaufen."/>
+  <entry id="40" previousId="39" speaker="player" text_en="You're definitely going to be the first one awake tomorrow morning. So you won't miss anything." text_de="Du bist doch morgen früh bestimmt als Erster wach. Dann verpasst du nichts."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="You're right. I'll be up early and watch everything." text_de="Da hast du recht. Ich werd schon früh raus sein und alles beobachten." relationship="plus"/>
+</conversation>

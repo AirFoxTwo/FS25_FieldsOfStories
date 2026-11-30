@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does it bother you that everyone here knows everything?" text_de="Stört es dich, dass im Dorf alle alles wissen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It saves me three quarters of my questions. I hear it anyway, just sometimes too late." text_de="Es spart mir drei Viertel meiner Fragen. Ich erfahre es sowieso, nur manchmal zu spät."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And when it's not true?" text_de="Und wenn es nicht stimmt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="So you have nothing to hide." text_de="Dann hast du also nichts zu verbergen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then the fault lies with whoever tells it. And I tell him, not the whole street." text_de="Dann liegt der Fehler bei dem, der es erzählt. Und ich sage es ihm, nicht der ganzen Straße." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Having nothing to hide is different from having nothing to say. People like to mix that up." text_de="Nichts zu verbergen ist etwas anderes als nichts zu erzählen. Das verwechseln die Leute gern." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep mine to myself." text_de="Dann behalte ich meins für mich."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Keep it. But tell me if someone's accused unfairly." text_de="Behalt es. Aber erzähl mir, wenn jemand zu Unrecht beschuldigt wird." relationship="plus"/>
+</conversation>

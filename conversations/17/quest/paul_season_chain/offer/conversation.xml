@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tractor is dirty and due for the workshop." text_de="Der Traktor ist dreckig und fällig für die Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Washed, repaired and parked there, then I'm sorted for the season." text_de="Gewaschen, repariert und dort abgestellt, dann hab ich für die Saison Ruhe." />
+  <entry id="3" previousId="2" speaker="player" text_en="All in one go?" text_de="Alles in einem Rutsch?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="All in one go. Three separate appointments cost me more time than I have." text_de="Alles in einem Rutsch. Drei einzelne Termine kosten mich mehr Zeit, als ich habe." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do it in one pass: get it, wash it, have it repaired, park it." text_de="Ich mach das in einem Gang: holen, waschen, reparieren lassen, abstellen." startQuest="paul_season_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="All of that at once is too much for me." text_de="So viel auf einmal schaffe ich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And wash it first, otherwise they're spannering on a lump of dirt." text_de="Gut. Und erst waschen, sonst schrauben die an einem Dreckklumpen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Then I'll have to split it up somehow." text_de="Dann muss ich das anders legen." />
+</conversation>

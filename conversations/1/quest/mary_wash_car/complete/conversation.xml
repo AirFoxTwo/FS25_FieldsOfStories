@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It's washed and standing on its spot again." text_de="Er ist gewaschen und steht wieder auf seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I haven't seen it this clean in two years." text_de="So sauber hab ich ihn seit zwei Jahren nicht gesehen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="That mud really was in every crack." text_de="Der Schlamm saß wirklich in jeder Ritze." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And I stood right next to it this morning thinking I'd almost had it." text_de="Und ich stand heute Morgen daneben und dachte, ich hätte es fast." />
+  <entry id="5" previousId="4" speaker="player" text_en="Almost." text_de="Fast." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Almost. Thank you. And when it gets dirty again, I know who I'll be thinking of." text_de="Fast. Danke. Und wenn er wieder dreckig wird, weiß ich jetzt, an wen ich denke." relationship="plus" />
+</conversation>

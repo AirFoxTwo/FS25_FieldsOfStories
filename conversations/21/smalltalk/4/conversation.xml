@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How many alerts does your setup send you?" text_de="Wie viele Meldungen schickt dir dein System?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Too many. I've muted the ones that only tell me what I already know." text_de="Zu viele. Ich habe die stumm geschaltet, die mir nur sagen, was ich schon weiß."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds like a full-time job on its own." text_de="Das klingt nach einem Vollzeitjob für sich."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Why not just switch the whole thing off?" text_de="Warum schaltest du nicht einfach alles ab?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Because one of those alerts saved a machine last season. I'll take the noise." text_de="Weil eine dieser Meldungen letzte Saison eine Maschine gerettet hat. Den Lärm nehme ich in Kauf." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Switch it off and I'm guessing again. I don't guess well." text_de="Schalte ich es ab, rate ich wieder. Raten kann ich nicht gut." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you read them all?" text_de="Du liest also alle?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The important ones. The rest wait until I've had something to eat." text_de="Die wichtigen. Der Rest wartet, bis ich was gegessen habe." relationship="plus"/>
+</conversation>

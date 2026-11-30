@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is it true that you keep notes about the village?" text_de="Stimmt es, dass du Notizen über das Dorf machst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A notebook. Who built what, when, and why the lane behind the church bends." text_de="Ein Heft. Wer was gebaut hat, wann, und warum der Weg hinter der Kirche einen Bogen macht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Why the lane bends?" text_de="Warum der Weg einen Bogen macht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's an odd thing to collect." text_de="Das ist eine seltsame Sammlung."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Because somebody once moved a wall two metres, and now three farms argue about a ditch." text_de="Weil jemand irgendwann eine Mauer zwei Meter versetzt hat, und jetzt streiten sich drei Höfe um einen Graben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Odd is the word people use when they'd rather not answer." text_de="Seltsam sagt man, wenn man lieber nicht antwortet." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd like to read that notebook someday." text_de="Das Heft würde ich irgendwann gern lesen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You may. Bring a pencil, there are gaps I'd like filled." text_de="Darfst du. Bring einen Stift mit, es gibt Lücken, die ich gern gefüllt hätte." relationship="plus"/>
+</conversation>

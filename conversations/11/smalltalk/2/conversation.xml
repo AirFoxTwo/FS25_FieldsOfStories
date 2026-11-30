@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Rain again. Hard to get motivated in this." text_de="Wieder Regen. Da fällt Motivation schwer."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Indoor day. Perfect for a workout in the dry." text_de="Ein Hallentag. Perfekt für ein Training im Trockenen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You always find the bright side." text_de="Du findest immer die gute Seite."/>
+  <entry id="4" previousId="2" speaker="player" text_en="For me the rain just kills my mood." text_de="Bei mir schlägt der Regen einfach auf die Stimmung."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then let's do something about it. Even ten minutes helps." text_de="Dann unternehmen wir etwas dagegen. Schon zehn Minuten helfen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Alright, I won't push. Just say the word." text_de="Schon gut, ich dränge nicht. Sag einfach Bescheid." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Give me a minute to think about it." text_de="Gib mir einen Moment, um darüber nachzudenken."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Take your time. I'll be around." text_de="Lass dir Zeit. Ich bin in der Nähe." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's a custom build, wide and long." text_de="Das ist eine Sonderanfertigung, breit und lang." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the dealer lot, and you'll need a proper spot to park it." text_de="Die muss zum Händlerplatz, und da brauchst du eine ordentliche Stelle zum Abstellen." />
+  <entry id="3" previousId="2" speaker="player" text_en="How wide is the thing?" text_de="Wie breit ist das Ding?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Wide enough that you have to be careful. Drive slowly and park it where there's space." text_de="Breit genug, dass du aufpassen musst. Fahr langsam und stell sie dort ab, wo Platz ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive it over." text_de="Ich fahr sie hin." startQuest="andy_oversize_transport" />
+  <entry id="6" previousId="4" speaker="player" text_en="I've got nothing for a load that wide." text_de="Für so eine breite Fuhre hab ich nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. And drive really slowly." text_de="Stark. Und fahr wirklich langsam." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. Then I'll ask elsewhere." text_de="Kein Ding. Dann frag ich anderswo." />
+</conversation>

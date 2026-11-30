@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good that you're here. I've got everything ready, I just didn't want to be alone." text_de="Gut, dass du da bist. Ich hab alles vorbereitet, ich wollte nur nicht allein sein." />
+  <entry id="2" previousId="1" speaker="player" text_en="What do you need me to do?" text_de="Was soll ich tun?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Stay close and help when I say where it's stuck. That alone calms me down." text_de="Bleib in der Nähe und hilf mir, wenn ich sage, wo es klemmt. Das allein beruhigt mich schon." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll stay until it's done." text_de="Ich bleib, bis es durch ist." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Thank you. That means a lot to me right now." text_de="Danke. Das bedeutet mir gerade viel." relationship="plus" />
+</conversation>

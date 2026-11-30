@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Trade must be quiet in winter." text_de="Im Winter ist der Handel doch ruhig."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It's quiet because I don't see anyone. The accounts keep running, and the stock figures rarely add up first time." text_de="Ruhig ist es, weil ich keinen sehe. Die Buchhaltung läuft weiter, und die Lagerbestände stimmen selten auf Anhieb."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you count everything through." text_de="Dann zählst du also alles durch."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And the customers?" text_de="Und die Kunden?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Everything, twice. And it still doesn't add up, because two sacks are sitting miscounted on the shelf." text_de="Alles, zweimal. Und dann stimmt es immer noch nicht, weil zwei Säcke falsch gezählt im Regal stehen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Customers come to me when they need something. I don't have to look for them." text_de="Die Kunden melden sich von selbst, wenn sie etwas brauchen. Ich muss sie nicht suchen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll start with the first shelf." text_de="Dann fange ich mit dem ersten Regal an."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. And count out loud, then I can hear whether it's right." text_de="Gut. Und zähl laut mit, dann höre ich, ob es stimmt." relationship="plus"/>
+</conversation>

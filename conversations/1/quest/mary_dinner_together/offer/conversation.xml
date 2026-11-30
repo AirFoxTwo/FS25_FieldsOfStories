@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'd like to have a proper dinner with you again tonight." text_de="Ich möchte heute Abend mal wieder richtig mit dir essen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Not a quick bite in between. Are you up for it?" text_de="Kein Schnell-zwischendurch. Hast du Lust?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Sounds good. What time?" text_de="Klingt gut. Wann denn?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Come by this evening; I'll be at the farm from six and I'll make us something nice." text_de="Komm heute Abend vorbei; ab sechs bin ich am Hof und koche uns was Schönes." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come by this evening." text_de="Ich komm heute Abend vorbei." startQuest="mary_dinner_together" />
+  <entry id="6" previousId="4" speaker="player" text_en="Tonight doesn't work for me, sorry." text_de="Heute Abend passt es bei mir leider nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Wonderful. I'm looking forward to the evening." text_de="Wunderbar. Ich freu mich auf den Abend." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's a shame. Then we'll move it to another evening, alright?" text_de="Schade. Dann verschieben wir es auf einen anderen Abend, ja?" />
+</conversation>

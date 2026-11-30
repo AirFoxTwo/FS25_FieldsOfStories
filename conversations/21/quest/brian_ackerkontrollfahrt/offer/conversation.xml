@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need a field inspection on three of my fields. Please check them on foot and call me when you’re done." text_de="Ich brauche eine Ackerkontrollfahrt auf drei meiner Felder. Geh sie bitte zu Fuß ab und ruf mich an, wenn du fertig bist." />
+  <entry id="2" previousId="1" speaker="player" text_en="Agreed. I’ll take care of it and call when I’m done." text_de="Einverstanden. Ich kümmere mich darum und rufe an, wenn ich fertig bin." startQuest="brian_ackerkontrollfahrt" />
+  <entry id="3" previousId="1" speaker="player" text_en="I have to decline; I can’t fit this in right now." text_de="Ich muss ablehnen; gerade bekomme ich das nicht unter." />
+  <entry id="4" previousId="2" speaker="npc" text_en="Good. Thanks for taking it on." text_de="Gut. Danke, dass du das übernimmst." relationship="plus" />
+  <entry id="5" previousId="3" speaker="npc" text_en="Understood. I’ll make another plan." text_de="Verstanden. Ich plane um." />
+</conversation>

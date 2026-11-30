@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My stores are pretty low." text_de="Meine Vorräte sind ziemlich runter." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've ordered two pallets at the shop: one with grain, one with mineral feed." text_de="Ich hab im Laden zwei Paletten bestellt: eine mit Getreide, eine mit Mineralfutter." />
+  <entry id="3" previousId="2" speaker="npc" text_en="They're waiting there for me to collect, and I just don't get round to it." text_de="Die stehen dort zur Abholung bereit, und ich komm einfach nicht dazu." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll pick up the two pallets at the shop and bring them to your farm." text_de="Ich hol die zwei Paletten im Laden und bring sie dir auf den Hof." startQuest="emma_grain_supply" />
+  <entry id="5" previousId="3" speaker="player" text_en="Today's not going to work, unfortunately." text_de="Heute wird das leider nichts." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you! Then I can tick the list off and stop thinking about it." text_de="Danke dir! Dann kann ich die Liste abhaken und muss nicht dauernd dran denken." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="That's all right. Then the list will just stay as it is for now." text_de="Schon gut. Dann bleibt die Liste eben noch stehen." />
+</conversation>

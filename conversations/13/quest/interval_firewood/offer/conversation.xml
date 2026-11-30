@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The firewood is ready." text_de="Das Brennholz ist fertig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three logs are at the forest edge, they're meant for the selling point." text_de="Drei Stämme liegen am Waldrand, die sollen zur Verkaufsstelle." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I take them along?" text_de="Soll ich sie gleich mitnehmen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="If it suits you. Load them, drive over, drop them off. That's all there is to it." text_de="Wenn's dir passt. Aufladen, hinfahren, abgeben — mehr ist es nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take them along." text_de="Ich nehm sie mit." startQuest="interval_firewood" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. Next time then." text_de="Kein Problem. Dann beim nächsten Mal." />
+</conversation>

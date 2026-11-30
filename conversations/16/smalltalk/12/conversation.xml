@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What do people around here talk about when you're around?" text_de="Worüber reden die Leute im Ort eigentlich, wenn du dabei bist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Machines. And whose machine is louder. Lately it's a combine with a broken exhaust." text_de="Maschinen. Und darüber, wessen Maschine lauter ist. Neuerdings geht es um einen Drescher mit kaputtem Auspuff."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And of course you hear it too." text_de="Und du hörst ihn natürlich auch."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That'd be easy to repair." text_de="Das wäre doch leicht zu reparieren."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I've been hearing it for weeks. He doesn't come because he knows what it costs, and because secretly he likes it." text_de="Ich höre ihn seit Wochen. Er kommt nicht, weil er weiß, was es kostet, und weil es ihm heimlich gefällt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Easy, yes. But he doesn't ask, and I don't push." text_de="Leicht, ja. Aber er fragt nicht, und ich dränge mich nicht auf." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll ask him." text_de="Dann frage ich ihn mal."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Tell him I've got an exhaust in stock. Then he'll come by himself." text_de="Sag ihm, ich hätte einen Auspuff da. Dann kommt er von selbst." relationship="plus"/>
+</conversation>

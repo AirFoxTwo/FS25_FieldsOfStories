@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My two pallets are ready at the shop, and I only realised earlier that I can't get them into the car." text_de="Meine zwei Paletten stehen im Laden bereit, und ich hab vorhin gemerkt, dass ich sie nicht ins Auto kriege." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you collect them and bring them home to our farm? It's all paid, you only have to load them." text_de="Würdest du sie abholen und zu uns auf den Hof bringen? Bezahlt ist alles, du musst nur aufladen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Two pallets? What have you got planned?" text_de="Zwei Paletten? Was hast du denn vor?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I've planned the whole week out. Good at planning, bad at arithmetic — two pallets simply don't fit in a car boot." text_de="Ich hab die Woche komplett durchgeplant. Beim Planen war ich gut, beim Rechnen nicht — zwei Paletten passen einfach nicht in einen Kofferraum." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll fetch them. But only if that plan has something in it for me." text_de="Ich hol sie ab. Aber nur, wenn der Plan auch was für mich abgibt." startQuest="mary_shopping_run" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt es bei mir nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Then I can stay in the kitchen where I'm standing." text_de="Danke dir. Dann kann ich in der Küche bleiben, wo ich gerade stehe." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's fine. The pallets won't walk off, only my plan wobbles." text_de="Schon gut. Die Paletten laufen nicht weg, nur mein Plan wackelt." />
+</conversation>

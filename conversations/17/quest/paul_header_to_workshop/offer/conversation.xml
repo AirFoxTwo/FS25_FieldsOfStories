@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The header needs to get to the workshop clean." text_de="Das Schneidwerk muss sauber zur Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to my header, collect it and wash it. Then take it to the workshop and park it there." text_de="Fahr zu meinem Schneidwerk, hol es ab und wasch es. Bring es dann zur Werkstatt und park es dort." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the header." text_de="Gut, das Schneidwerk nehme ich mir vor." startQuest="paul_header_to_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the header today." text_de="Heute schaffe ich das Schneidwerk nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the header is being handled." text_de="Gut. Dann ist das Schneidwerk in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the header will have to wait for now." text_de="Alles klar, dann bleibt das Schneidwerk erst einmal offen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="New machines or old ones? What's honestly better?" text_de="Neue Maschinen oder alte? Was ist ehrlich besser?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Depends whether you want to work with it or show off with it." text_de="Kommt drauf an, ob du damit arbeiten oder angeben willst."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you'd rather have old." text_de="Also lieber alt."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And the electronics? They make everything easier." text_de="Und die Elektronik? Die macht doch alles leichter."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Old machines need a good driver. New ones need one who can read." text_de="Alte Maschinen brauchen einen guten Fahrer. Neue brauchen einen, der lesen kann." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Easier, yes, but not cheaper. When a circuit board gives up, the whole machine stops." text_de="Leichter ja, aber nicht billiger. Wenn eine Platine streikt, steht die ganze Maschine." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'd rather read the manual." text_de="Dann lese ich lieber die Anleitung."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's exactly what I wanted to hear. Most people only read it once nothing works." text_de="Genau das wollte ich hören. Die meisten lesen sie erst, wenn nichts mehr geht." relationship="plus"/>
+</conversation>

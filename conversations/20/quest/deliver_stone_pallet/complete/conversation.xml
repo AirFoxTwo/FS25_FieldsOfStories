@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The stone pallet is delivered." text_de="Die Steinpalette ist abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And everything intact?" text_de="Und alles heil?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All intact. Properly heavy, that one." text_de="Alles heil. Ordentlich schwer." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Now I have space in the yard again." text_de="Jetzt hab ich wieder Platz im Hof." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was full enough." text_de="Der war ja auch voll." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

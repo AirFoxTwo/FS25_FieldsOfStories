@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Would you ever go bigger with the herd?" text_de="Würdest du die Herde irgendwann vergrößern?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Bigger means more of everything. More feed, more help, more worry." text_de="Größer heißt mehr von allem. Mehr Futter, mehr Hilfe, mehr Sorgen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="But more income too." text_de="Aber auch mehr Einnahmen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Everyone else is growing. You'd get left behind." text_de="Alle anderen wachsen. Du bleibst zurück."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'd rather have forty cows I know than a hundred I count." text_de="Lieber vierzig Kühe, die ich kenne, als hundert, die ich zähle." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Left behind by whom? The bank?" text_de="Zurückgeblieben gegenüber wem? Der Bank?" relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="That's a fair way to look at it." text_de="So kann man es sehen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It's the only way I can look at it and still sleep." text_de="Anders kann ich es nicht sehen und trotzdem schlafen." relationship="plus"/>
+</conversation>

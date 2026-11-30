@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Lukas is doing slow squats and breathing calmly. 'Hey Joe, nice to see you. I'm trying to strengthen my legs for the steep slopes.'" text_de="Lukas macht langsame Kniebeugen und atmet ruhig. 'Hey Joe, schön dich zu sehen. Ich versuche gerade, meine Beine für die steilen Hänge zu stärken.'"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Why are you doing squats?" text_de="Warum machst du Kniebeugen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I'm training my stability for the steep forest paths." text_de="Ich trainiere meine Standfestigkeit für die steilen Waldwege."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you need help with that?" text_de="Brauchst du dabei Hilfe?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Thanks, but I'm managing. If you want, you can watch." text_de="Danke, aber ich komme klar. Wenn du willst, kannst du zuschauen."/>
+  <entry id="6" previousId="3" speaker="player" text_en="I also do squats sometimes." text_de="Ich mache auch manchmal Kniebeugen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Really? Then you know how important the heels are." text_de="Wirklich? Dann weißt du ja, wie wichtig die Fersen sind."/>
+  <entry id="8" previousId="1" speaker="player" text_en="Are you training for something specific?" text_de="Trainierst du für etwas Bestimmtes?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, I want to stand more securely on uneven ground, especially when measuring young plants." text_de="Ja, ich will auf unebenem Boden sicherer stehen, besonders beim Ausmessen von Jungpflanzen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Sounds reasonable. How often do you train?" text_de="Klingt vernünftig. Wie oft trainierst du?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="A few times a week. Today I'm focusing on heel contact." text_de="Ein paar Mal pro Woche. Heute konzentriere ich mich auf den Fersenkontakt."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Show me your technique." text_de="Zeig mir mal deine Technik."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Watch: shoulders over the feet, heels firmly on the ground, and go down slowly." text_de="Pass auf: Schultern über den Füßen, Fersen fest am Boden und langsam runter."/>
+  <entry id="14" previousId="11" speaker="player" text_en="I'll let you train in peace." text_de="Ich lasse dich mal in Ruhe trainieren."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Thanks for understanding. See you later!" text_de="Danke fürs Verständnis. Bis später!"/>
+  <entry id="16" previousId="9" speaker="player" text_en="Have you noticed any improvements?" text_de="Hast du schon Verbesserungen gemerkt?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, I feel more stable on the steep sections." text_de="Ja, auf den steilen Abschnitten fühle ich mich stabiler."/>
+  <entry id="18" previousId="1" speaker="player" text_en="I wanted to ask you something about the forest, but I see you're busy." text_de="Ich wollte dich etwas zum Wald fragen, aber ich sehe, du bist beschäftigt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="No problem, I can pause briefly. What is it?" text_de="Kein Problem, ich kann kurz pausieren. Was gibt es?"/>
+</conversation>

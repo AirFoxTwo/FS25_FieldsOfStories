@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The vegetable crates are delivered, all three." text_de="Die Gemüsekisten sind abgeliefert, alle drei." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And nothing squashed?" text_de="Und ist nichts zerquetscht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing squashed, I had a look." text_de="Nichts zerquetscht, ich hab nachgeschaut." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You're a treasure." text_de="Du bist ein Schatz." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't far." text_de="War ja nicht weit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

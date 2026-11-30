@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Fine weather for the forest." text_de="Schönes Wetter für den Wald."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. Dry ground makes the work a lot easier." text_de="In der Tat. Trockener Boden macht die Arbeit deutlich leichter."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Ideal for getting the timber out." text_de="Ideal, um das Holz herauszuholen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sun like this makes the paths dusty and the work harder." text_de="Bei so einer Sonne werden die Wege staubig und die Arbeit mühsamer."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A little dust is nothing. The forest dries out properly." text_de="Ein bisschen Staub ist nichts. Der Wald trocknet richtig durch." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="You see it differently, then. Fine." text_de="Du siehst es also anders. Von mir aus." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Let's make good use of the dry spell." text_de="Nutzen wir die trockene Phase."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Agreed. The weather does half the work for us." text_de="Einverstanden. Das Wetter erledigt die halbe Arbeit." relationship="plus"/>
+</conversation>

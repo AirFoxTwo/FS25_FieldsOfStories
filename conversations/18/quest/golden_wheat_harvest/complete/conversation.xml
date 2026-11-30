@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wheat is in your yard and the loaned machine is back with the dealer." text_de="Der Weizen liegt in deinem Hof und die Leihmaschine steht wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The wheat is in? Really?" text_de="Der Weizen ist drin? Wirklich?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All of it in, clean run." text_de="Alles drin, sauberer Durchlauf." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I've been waiting for exactly this call all week." text_de="Ich hab die ganze Woche auf genau diesen Anruf gewartet." />
+  <entry id="5" previousId="4" speaker="player" text_en="Went right through, front to back." text_de="Hat von vorne bis hinten gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="You have no idea what that means to me this year. Thank you, really." text_de="Du weißt nicht, was das dieses Jahr für mich bedeutet. Danke, wirklich." relationship="plus" />
+</conversation>

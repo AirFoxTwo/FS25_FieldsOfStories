@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do the cows notice when you're in a hurry?" text_de="Merken die Kühe, wenn du es eilig hast?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every time. That's when they decide the gate is interesting." text_de="Jedes Mal. Genau dann finden sie das Tor interessant."/>
+  <entry id="3" previousId="2" speaker="player" text_en="I've seen dogs do the same." text_de="Bei Hunden habe ich das auch schon gesehen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You're imagining it." text_de="Das bildest du dir ein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe. But I've never been late without a cow involved." text_de="Vielleicht. Aber ich war noch nie zu spät, ohne dass eine Kuh beteiligt war." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'm not. Hurry changes your voice. They hear it." text_de="Bilde ich mir nicht ein. Eile verändert die Stimme. Sie hören das." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So the trick is to walk slowly." text_de="Der Trick ist also, langsam zu gehen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Walk slowly and mean it. They can tell the difference." text_de="Geh langsam und mein es ernst. Sie merken den Unterschied." relationship="plus"/>
+</conversation>

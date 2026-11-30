@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Three six-metre logs are lying by the dirt road. That's an oversized load, not a job for just any trailer." text_de="Am Feldweg liegen drei sechs Meter lange Stämme. Das ist Überlänge, nicht jeder Anhänger ist dafür geeignet." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They need to go to the selling point. Use transport suited to long logs and secure them so they can't shift." text_de="Sie müssen zur Verkaufsstelle. Nimm ein für lange Stämme geeignetes Gespann und sichere sie gut, damit nichts verrutscht." />
+  <entry id="3" previousId="2" speaker="player" text_en="At that length, I'll choose the right transport and secure them properly." text_de="Bei der Länge nehme ich den passenden Transport und sichere sie ordentlich." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. I want all three there in one piece." text_de="Gut. Die drei sollen heil dort ankommen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll sort out the right transport, load them and take them to the selling point." text_de="Ich kümmere mich um den passenden Transport, lade sie auf und bring sie zur Verkaufsstelle." startQuest="lukas_log_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Maybe tomorrow, but not today." text_de="Vielleicht morgen, heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good, those three logs are in good hands with you." text_de="Gut, bei dir sind die drei Stämme in guten Händen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I get it. Then I'll have to see how I get it done myself." text_de="Versteh ich. Dann muss ich schauen, wie ich's selber hinbekomm." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a lamp left over that still has to go." text_de="Eine Laterne hab ich übrig, die muss noch weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The street lamp has to go to the selling point. It's slim, but made of metal." text_de="Die Straßenlaterne muss zur Verkaufsstelle. Sie ist schmal, aber aus Metall." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it over." text_de="Ich bring sie rüber." startQuest="deliver_street_lamp" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Carry it carefully, the top is heavier than the bottom." text_de="Danke dir! Trag sie vorsichtig, oben ist sie schwerer als unten." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it stays standing." text_de="Kein Problem, dann bleibt sie stehen." />
+</conversation>

@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Göreli harita hedeflerini göster"/>
+            <text name="input_IAMapNodeFocus" text="Sonraki hedefe odaklan"/>
+            <text name="input_IAMapNodeFocusBack" text="Önceki hedefe odaklan"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="i3d girdisi olan sonraki hedefe odaklan"/>
             <text name="gui_dialog_title" text="Sohbet"/>
             <text name="gui_dialog_answerlabel" text="Sen:"/>
             <text name="gui_dialog_button_ok" text="Tamam"/>
             <text name="gui_dialog_button_cancel" text="İptal"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Sohbet / Telefon"/>
+            <text name="input_IAStartConversation" text="Konuş / Telefonu aç"/>
             <text name="input_IAUsePhone" text="Telefonu Kullan"/>
             <text name="gui_hud_start_conversation" text="Sohbeti Başlat"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Ses paketi"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Komşu, Çiftçi)"/>
             <text name="fos_char_homebase_desc_21" text="Brian Winter'ın evi."/>
             <text name="gui_phone_message" text="Gelen arama"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Cevapla"/>
             <text name="gui_phone_decline" text="Reddet"/>
             <text name="gui_phone_close" text="Kapat"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Buluşmalar ve sohbetler"/>
             <text name="gui_help_conversations_body" text="Komşular haritaya dağılmış halde hayatlarını yaşarlar. Onlarla tanışmak ve konuşmak, gerçekçi davranış kalıplarıyla birlikte modun merkezi bir parçasıdır.&#10;&#10;Sohbet nasıl başlatılır:&#10;1. Bir karaktere yaya olarak yaklaş. Yeterince yaklaştığında (yaklaşık 5 metre), «Sohbeti Başlat» eylemini gerçekleştirebilirsin.&#10;2. Sohbete başlamak için Shift+R tuşuna bas.&#10;3. Sohbeti dinle veya altyazıları oku.&#10;4. Birden fazla yanıt göründüğünde söylemek istediğin cümleyi seç. Seçimin sohbeti ve ilişkinin nasıl değişeceğini şekillendirir.&#10;5. Gelecekte hem günlük sohbet hem de gerçek eylemler (örn. makine ödünç alma) hakkında konuşabileceksin.&#10;&#10;İnsanları bulma: karakterler haritanın her yerinde belirir. Araçtaki bir çiftçiye ulaşmak genellikle zordur; ancak yaya olarak yaklaşık 20 metreye yaklaşırsan durur, makineyi kapatır ve kısa bir süre sonra iner, böylece onunla konuşabilirsin.&#10;&#10;Sesli sohbetler, bir ses paketi yüklüyken oynatılır; yoksa metni sadece okuyabilirsin."/>
             <text name="gui_help_controls_title" text="Kontroller"/>
-            <text name="gui_help_controls_body" text="Shift+R: Yakındaki bir kişiyle sohbet başlat. Yakında kimse yoksa bunun yerine telefonun açılır.&#10;Shift+F3: Fields of Stories hikâye ve ayarlar menüsünü aç.&#10;&#10;İnşaat menüsünde (bir Fields of Stories işareti yerleştirirken):&#10;Shift+Q: Yer boyutunu değiştir.&#10;Shift+Delete: Seçilen türdeki tüm yerleri kaldır."/>
+            <text name="gui_help_controls_body" text="Shift+R: Yakındaki bir kişiyle sohbet başlat. Yakında kimse yoksa bunun yerine telefonun açılır.&#10;SHIFT+F3 telefonu açar (Telefon, Social, Ayarlar ve Setup uygulamaları).&#10;&#10;İnşaat menüsünde (bir Fields of Stories işareti yerleştirirken):&#10;Shift+Q: Yer boyutunu değiştir.&#10;Shift+Delete: Seçilen türdeki tüm yerleri kaldır."/>
             <text name="gui_help_relationships_title" text="İlişkiler"/>
             <text name="gui_help_relationships_body" text="Her komşu senin hakkında ne hissettiğini hatırlar. İyi karşılaşmalar zamanla güven inşa eder; kötüleri sana pahalıya mal olur.&#10;&#10;Nasıl çalışır:&#10;- Her karakterin bir ilişki seviyesi (1'den başlar) ve bir sonraki seviyeye doğru dolan puanları vardır.&#10;- Arkadaşça bir sohbet puan kazandırır (ve küçük, karşılık gelen bir nakit ödül).&#10;- Puan çubuğu dolduğunda ilişki seviyesi yükselir ve puanlar bir sonraki seviye için sıfırlanır. Daha yüksek seviyeler daha fazla puan gerektirir, ancak seviyeye ulaştığında daha büyük bonuslar da verir.&#10;- Kaba veya küçümseyici yanıtlar puana mal olabilir. Bazen görünüşte arkadaşça bir yanıt bile olumsuz bir duygu tetikleyip ilişkini kötüleştirebilir. Puanlar asla sıfırın altına düşmez ve zaten ulaştığın bir seviyeyi asla düşürmez.&#10;&#10;Tarla sözleşmeleri de sayılır: tamamlanan bir sözleşme o çiftçiyle ilişkini iyileştirir; başarısızlık, iptal veya sürenin dolması aynı miktarda düşürür.&#10;&#10;Bir sohbetin sonunda «İlişki gelişti» veya «İlişki seviyesi yükseldi» gibi mesajlar görünür."/>
             <text name="gui_help_story_title" text="Hikâye sekmesi"/>
             <text name="gui_help_story_body" text="Hikâye sekmesi, her karaktere ve onlarla olan ilişkine hızlı bir genel bakış sağlar. Menüyü Shift+F3 ile aç ve Hikâye sekmesini seç.&#10;&#10;Solda tüm komşuların kaydırılabilir bir listesi bulunur – seçmek için bir isme tıkla. Sağda seçili karakterin portresini, mevcut ilişkini (Tanıdık, Arkadaş veya Aile gibi), ilişki seviyesini ve bir sonraki seviyeye doğru kaç ilişki puanı kazandığını gösteren bir ilerleme çubuğunu görürsün.&#10;&#10;Kimleri zaten iyi tanıdığını ve kimleri daha sık ziyaret etmen gerektiğini bir bakışta görmek için kullan. Puanların ve seviyelerin nasıl kazanılıp kaybedildiği için İlişkiler konusuna bak."/>
-            <text name="gui_help_contracts_title" text="Tarla sözleşmeleri ve aramalar"/>
+                        <text name="gui_help_quests_title" text="Görevler"/>
+            <text name="gui_help_quests_body" text="Görevler, komşuların ve diğer karakterlerin verdiği kişisel işlerdir. Uygun olduğunda teklifler telefonla gelir; bazı görevler bir konuşma sırasında da başlayabilir. Konuşmada kabul edin veya reddedin. Teklifler karaktere, ilişkinize ve görev koşullarına bağlıdır; bu nedenle her görev her zaman mevcut olmayabilir.&#10;&#10;Kabul ettikten sonra görevi oyunun sözleşme/görev listesinde bulabilirsiniz. Mevcut hedefi ve ilerlemeyi listeden ve HUD’dan takip edin. Aşamalar tarla işlerini, teslimatları, buluşmaları veya ödünç ekipmanın kullanılmasını/iade edilmesini içerebilir; kesin koşullar için mevcut hedefi izleyin. Bazı görevlerin süre sınırı vardır.&#10;&#10;Görevi tamamlamak, para, ilişki puanı, eşya veya araç içerebilen belirtilmiş ödülleri kazandırır. Sözleşme listesinden iptal etmek ya da süreyi kaçırmak görevin başarısız olmasına ve görevi verene karşı ilişkinizin düşmesine neden olabilir. Ödünç alınan veya rezerve edilen ekipman iade edilir ya da serbest bırakılır."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 telefonu açar (Telefon, Social, Ayarlar ve Setup uygulamaları). Aşağıdaki eski menü açma yönergeleri klasik menüyü belirtir: Ayarlar &gt; Eski menüyü aç yolunu izleyin. Social komşu bilgilerini, ilişkileri ve günlük planları gösterir; Setup inşaat menüsünü açar."/>
+            <text name="gui_help_call_limits_note" text="Telefon Ayarları veya oyun ayarlarından tarla işi aramaları ve görev teklifleri için ayrı günlük sınırlar belirleyebilirsiniz."/>
+<text name="gui_help_contracts_title" text="Tarla sözleşmeleri ve aramalar"/>
             <text name="gui_help_contracts_body" text="Çiftçiler bazen yapabileceklerinden daha fazla tarla işine sahip olur ve yardım için seni ararlar. Bu teklifler, tarlalarında gerçek, ücretli işlerdir. Sana tamamlanacak bir dizi tarla verebilirler.&#10;&#10;Arama:&#10;1. Bir çiftçi gün içinde seni arayabilir (yaklaşık 08:00 ile 15:00 arası). Bir zil sesi duyar ve arama bildirimi görürsün.&#10;2. Teklifi duymak için telefonunu açıp Cevapla'ya, ya da reddetmek için Reddet / Esc'ye bas.&#10;3. Aynı çiftçi daha sonra tekrar deneyebilir. Sözleşme aramaları için günlük bir sınır vardır (oyun ayarlarından yapılandırılabilir). Bir aramayı hiç yanıtlamazsan, seni aramak için toplam üç ek deneme daha olur.&#10;&#10;İşi seçme: telefon görüşmesinde genellikle tüm tarla alanını veya yalnızca ilk yarısını kabul edebilir, kendi ekipmanını kullanmayı veya komşunun makinelerini ödünç almayı seçebilirsin. Bu, çiftçinin makinelerinden vazgeçebilmesini gerektirir. Elbette talebi basitçe de reddedebilirsin.&#10;&#10;Ödünç almadan: sözleşmeyi kendi makinelerinle tamamlarsın. İş hektar başına ödenir ve tarla gerekli duruma ulaşır ulaşmaz tamamlanmış olur. Tarla sondaj noktalarıyla kontrol edilir ve tamamlama eşiği oyun ayarlarından yapılandırılabilir.&#10;&#10;Bu sözleşmeler her zaman telefonla talep edilir ve yalnızca kabul edildikten sonra normal görev menüsünde görünür.&#10;&#10;Ödül ve itibar: tamamlanan bir sözleşme sana ödeme yapar ve çiftçiyle ilişkini iyileştirir. Başarısızlık, iptal veya sürenin dolması tersini yapar."/>
             <text name="gui_help_contracts_body2" text="Ödünç almayla: komşu sana tam olarak gereken ekipmanları ödünç verir (ancak ağırlıklar ve traktör ödünç verilmez). Gerektiğinde ödünç makineler tohum, ilaç, gübre, katı gübre veya sıvı gübre ile dolu başlar; bunlar gerektiğinde komşunun çiftliğinde yeniden doldurulabilir.&#10;Ödünç almak, kendi ekipmanını kullanmaktan biraz daha az ödeme anlamına gelir. Önemli: ödünç ekipmanlı bir sözleşme, ödünç aldığın her makineyi komşunun çiftliğine geri sürüp orada sökene kadar yüzde 99'da kalır. Ancak o zaman sözleşme tamamlanmış sayılır.&#10;&#10;Ekipmanı ödünç alırsan, haritada makinelerin nereden alınabileceğini gösteren bir işaret bulursun. Orada sarf malzemelerini (örn. sıvı gübre, tohum veya herbisit) doldurabilir ve sözleşmenin sonunda makineleri yeniden park edebilirsin."/>
             <text name="gui_help_contracts_body3" text="Hasat ve teslimat sözleşmeleri&#10;&#10;Bazı tarla işi sözleşmeleri ayrıca hasadı teslim etmeni gerektirir:&#10;&#10;Hasat teslimatı: bir ürünü hasat et (örn. mısır, buğday, kanola) ve tahılı çiftçinin silosuna teslim et. Oyun, biçerdöverinin ne topladığını izler ve teslim ettiğinle karşılaştırır. Hasat ettiğinin en az %99'unu teslim etmelisin.&#10;&#10;Çim biçme teslimatı: çimi biç ve çiftçinin silosuna teslim et (balya veya dökme olarak).&#10;&#10;Alma ve teslim: ürünü hasat et veya biç ve haritada kırmızı daireyle işaretli çiftçinin silosuna götür. Silo, sözleşme süresince sana geçici olarak erişilebilir – başka bir yere boşaltma (örn. ürünü satma) sayılmaz.&#10;&#10;Sarf malzemesi işleri (kireç, gübre, sıvı gübre, ilaç, tohum, katı gübre): çiftçinin silosu gerekli sarf malzemesiyle doldurulur; böylece ekipmanını satın almak yerine orada doldurabilirsin.&#10;&#10;Birden fazla teslimat sözleşmesi aynı siloyu ve ürün türünü paylaşıyorsa, teslimatlar aralarında orantılı olarak paylaştırılır.&#10;&#10;Görev listesi: görev ayrıntıları Tarla işi, Teslimat ve (makineleri ödünç aldıysan) Ekipmanı iade et öğelerini ayrı görevler olarak, güncel teslimat ilerlemesiyle gösterir.&#10;&#10;Zorla tamamla: sözleşme menüsündeki bir «Zorla Tamamla» düğmesi neredeyse tamamlanmış bir sözleşmeyi (%70 üzeri) bitirir.&#10;&#10;İlerleme gösterimi:&#10;%0-80 tarla işini kapsar, %80-99 tarla işinin bittiği ancak teslimatın hâlâ beklemede olduğu anlamına gelir. %100'de ikisi de bitmiştir – ödemeni almak için sözleşmeyi görev menüsünden topla.&#10;&#10;Ekstra teslimat bonusu:&#10;çiftçi tüm hasadın teslim edilmesini bekler – kendine hiçbir şey ayırma. Sözleşme %100'e ulaştıktan sonra da teslim etmeye devam edebilirsin. Topladığında, tamamlanma anında siloda olandan fazla olan her artık +50 ilişki bonusu kazandırır."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Sohbetler tamamen sesli olabilir. Konuşma sesi, modun kendisinin küçük kalması için ayrı bir ses paketi olarak gelir.&#10;&#10;Ses paketi kurma: ses paketini indir (tam indirme konumu için modun GitHub sayfasına bak: AirFoxTwo/FS25_FieldsOfStories), ardından «conversations» klasörü modun modSettings klasöründe (modSettings/FS25_FIELDS_OF_STORIES) olacak şekilde aç. Paket eksik veya güncel değilse, «Tekrar kontrol et» ve «Yoksay» düğmeleriyle bir uyarı penceresi görünür. Onsuz oynamaya devam edebilirsin; sohbetler yine altyazı gösterir, yalnızca konuşma sesi olmadan.&#10;&#10;Diller: mod tamamen İngilizce ve Almancaya çevrilmiştir. Görüntülenen metin otomatik olarak oyununun dilini izler. Ses paketleri eşleşen İngilizce ve Almanca sürümlerde gelir ve mod, kurulu pakete uyan sesi, aksi takdirde oyun diline uyanı oynatır.&#10;&#10;Sohbet üretimi (gelişmiş): her karakterin seninle kendi sohbet metinleri vardır. Toplamda bu, 10.000'den fazla yazılı ve sesli sohbet bölümüne denk gelir. Her sohbet manuel olarak kontrol edilmiştir (en azından makullük açısından). Yine de ifade veya dilbilgisi hataları göz ardı edilemez.&#10;&#10;Ses üretimi (gelişmiş): her karakterin, metinden sese bir ses tasarımından üretilen kendi sesi vardır. Bu sesler daha sonra yerel bir NVIDIA RTX 5080 üzerinde ses klonlama yoluyla tüm sohbet metinleri için kaydedilir. Plan, daha fazla optimizasyon veya gerçek seslendirme sanatçılarıyla kaliteyi artırmaktır; bu da önemli bir çaba gerektirir."/>
             <text name="gui_help_support_title" text="Destek ve geri bildirim"/>
             <text name="gui_help_support_body" text="Bir hata mı buldun ya da modu daha iyi hale getirmek için bir fikrin mi var? Geri bildirimin çok memnuniyetle karşılanır.&#10;&#10;Geri bildirim, hata raporları ve özellik istekleri en iyi modun GitHub sayfası üzerinden gönderilir: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Bir sorun bildirirken şunları eklemek çok yardımcı olur:&#10;- ne olduğuna ve ne beklediğine dair kısa bir açıklama,&#10;- yeniden oluşturma adımları,&#10;- oynadığın harita,&#10;- ekleyebiliyorsan günlük dosyan.&#10;&#10;Açık, ayrıntılı raporlar düzeltmeleri büyük ölçüde hızlandırır. Fields of Stories'i geliştirmeye yardımcı olduğun için teşekkürler."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive sürüşleri"/>
+            <text name="gui_help_autodrive_body" text="İsteğe bağlı: AutoDrive moduyla komşular, bir sonraki yerde aniden belirmek yerine etkinlikleri arasında araçlarını AutoDrive ağı üzerinde sürer.&#10;&#10;Gereksinimler:&#10;- AutoDrive modu kurulu ve etkin.&#10;- Haritada, komşuların üslerini ziyaret ettikleri yerlere (atölye, mağaza, tarlalar, ...) bağlayan en az 100 yol noktalı bir AutoDrive ağı var. Kendi ağını oluştur ya da AutoDrive'da hazır bir rota paketi yükle.&#10;- 'Maks. eşzamanlı AutoDrive sürüşü' ayarı 'Devre dışı' (varsayılan) değerinde değil. Bu ayarı telefonun Ayarlar uygulamasında ve oyun ayarlarında bulabilirsin.&#10;&#10;Bir kayıt yüklendikten sonra 'FoS:' bildirimi, AutoDrive'ın ve bir ağın algılanıp algılanmadığını gösterir.&#10;&#10;Nasıl çalışır:&#10;- Bir komşunun etkinliği bittiğinde ve sonraki başka bir yerdeyse, komşu oraya AutoDrive ile gider.&#10;- Sonraki etkinlik başka bir makine veya ekipman gerektiriyorsa, komşu önce eve gider, üste ekipmanı değiştirir ve sonra yeni yere gider.&#10;- 'Maks. eşzamanlı AutoDrive sürüşü', aynı anda kaç komşunun yolda olacağını sınırlar. Yüksek değerler daha canlı hissettirir ama daha fazla performans gerektirir.&#10;- Rota bulunamazsa veya bir araç sıkışırsa sürüş biter ve komşu bir sonraki yerde devam eder."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Not: Bundan sonra oyun kaydedilmelidir."/>
             <text name="gui_mapinit_remove_mod" text="Mod verilerini kaldır"/>
             <text name="gui_mapinit_open_construction_menu" text="İnşaat menüsünü aç"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Ödünç ekipman teslim alma"/>
             <text name="ia_mission_borrow_yard_marker" text="Ödünç ekipman — teslim alma ve iade"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Günlük tarla işi araması"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Tüm komşulardan gelen tarla işi aramaları için günlük sınır."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Günlük görev araması"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Tüm komşulardan gelen görev teklifi aramaları için günlük sınır."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Maks. eşzamanlı AutoDrive sürüşü"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Tüm NPC'ler genelinde eşzamanlı AutoDrive sürüşlerinin azami sayısı. Devre dışı = hiçbir sürüş başlatılmaz. Sınırsız = sınır yok."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Devre dışı"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Sınırsız"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Günlük sözleşme araması"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Tüm komşular arasında oyun günü başına maksimum sözleşme araması sayısı."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Yok"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Sınırsız"/>
             <text name="ia_settings_missionOfferMode_title" text="Görev teklifi modu"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klasik: vanilla görevler haritada kalır, sözleşme araması yok. Gerçekçi: yalnızca komşu sözleşme aramaları, vanilla görevler kaldırılır."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klasik: standart tarla sözleşmeleri haritada kalır. Gerçekçi: komşular tarla işi teklifleri için arar; standart sözleşmeler kapatılır."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klasik"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Gerçekçi"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Komşu başına sözleşme tarlası"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="%100"/>
             <text name="ia_npc_unavailable" text=" (Müsait değil)"/>
             <text name="gui_language" text="tr"/>
+            <text name="ia_quest_started" text="Görev başladı: %s"/>
+            <text name="ia_quest_title" text="Görev"/>
+            <text name="ia_quest_exit_vehicle" text="araçtan in"/>
+            <text name="ia_quest_completed" text="Görev tamamlandı: %s"/>
+            <text name="ia_quest_failed" text="Görev başarısız oldu: %s"/>
+            <text name="ia_quest_reward" text="Görev ödülü: %s"/>
+            <text name="ia_quest_mission_title" text="%s için görev"/>
+            <text name="ia_quest_character_fallback" text="%s karakteri"/>
+            <text name="ia_quest_unknown_giver" text="Bilinmiyor"/>
+            <text name="ia_quest_mission_not_acceptable" text="Bu sözleşme yalnızca komşuyla konuşurken kabul edilebilir."/>
+            <text name="ia_quest_loan_vehicle_label" text="Ödünç araç"/>
+            <text name="ia_quest_loading_world_objects" text="Nesneler aranıyor …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Harita arka planda taranıyor — oyun çalışmaya devam ediyor."/>
+            <text name="ia_quest_details_steps" text="İlerleme"/>
+            <text name="ia_quest_details_task" text="Mevcut görev"/>
+            <text name="ia_quest_details_relationship" text="İlişki"/>
+            <text name="gui_phone_call_contact" text="%s'i ara"/>
+            <text name="gui_phone_quest_call_hint" text="%s'i hemen aramak için kişi düğmesine bas."/>
+            <text name="gui_phone_contacts_heading" text="Kişiler"/>
+            <text name="gui_phone_missed_call" text="Cevapsız arama"/>
+            <text name="gui_phone_idle_greeting" text="Şu anda arama yok. Komşuların tarlalarda çalışıyor."/>
+            <text name="gui_phone_idle_contacts_empty" text="Henüz kişi yok. Önce haritada komşularınla tanış."/>
+            <text name="gui_phone_contact_level" text="Seviye %s"/>
+            <text name="gui_phone_list_prev" text="Önceki"/>
+            <text name="gui_phone_list_next" text="Sonraki"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Arama bağlanıyor …"/>
+            <text name="gui_phone_no_answer" text="Yanıt yok"/>
+            <text name="gui_phone_hangup" text="Aramayı bitir"/>
+            <text name="gui_phone_menu_help" text="Size nasıl yardımcı olabilirim?"/>
+            <text name="gui_phone_decline_offer" text="Şu an uygun değil"/>
+            <text name="gui_phone_decline_offer_reply" text="Tabii, sorun değil. Belki başka zaman."/>
+            <text name="gui_phone_missed_callback_greeting" text="Merhaba, beni mi aramıştın?"/>
+            <text name="gui_phone_app_back" text="Geri"/>
+            <text name="gui_phone_app_phone" text="Telefon"/>
+            <text name="gui_phone_app_social" text="Sosyal"/>
+            <text name="gui_phone_app_settings" text="Ayarlar"/>
+            <text name="gui_phone_app_setup" text="Kurulum"/>
+            <text name="gui_phone_app_map" text="Harita"/>
+            <text name="gui_phone_map_place_size" text="Yer boyutu"/>
+            <text name="gui_phone_map_character" text="Karakter (ana üs)"/>
+            <text name="gui_phone_map_types_heading" text="Yer türleri"/>
+            <text name="gui_phone_map_save" text="Yeri kaydet"/>
+            <text name="gui_phone_map_save_fmt" text="Yeri kaydet: %s"/>
+            <text name="gui_phone_map_generate" text="Yerleri oluştur"/>
+            <text name="gui_phone_map_nudge" text="Aracı sola kaydır"/>
+            <text name="gui_phone_map_generated" text="Yer işaretleri oluşturuldu."/>
+            <text name="gui_phone_map_nudged" text="Araç 5 m sola kaydırıldı."/>
+            <text name="gui_phone_map_unavailable" text="Harita araçları şu anda kullanılamıyor."/>
+            <text name="gui_phone_social_heading" text="Komşular"/>
+            <text name="gui_phone_social_empty" text="Henüz komşu bulunamadı."/>
+            <text name="gui_phone_social_relationship" text="İlişki"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Araçlar"/>
+            <text name="gui_phone_social_situation" text="Mevcut durum"/>
+            <text name="gui_phone_social_schedule" text="Tarla çalışma planı"/>
+            <text name="gui_phone_settings_advanced" text="Eski menüyü aç"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive algılanmadı. Kullanılabilir bir AutoDrive rotası/ağı yok."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive algılandı. Kullanılabilir bir rota/ağ var (%s yol noktası)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive algılandı, ancak kullanılabilir bir rota/ağ yok."/>
 	</texts>
 </l10n>

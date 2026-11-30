@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sweetheart, good that you're here. The folder is ready." text_de="Schatz, gut dass du da bist. Die Mappe liegt schon bereit." />
+  <entry id="2" previousId="1" speaker="player" text_en="Let me see." text_de="Zeig mal." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Everything's in there, everything's signed. Just bring it in and have them confirm it arrived." text_de="Alles drin, alles unterschrieben. Bring sie einfach hin und lass dir bestätigen, dass sie angekommen sind." />
+  <entry id="4" previousId="3" speaker="player" text_en="Will do. Anything else I need to say?" text_de="Mach ich. Muss ich sonst noch was sagen?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="No. Just hand it over. And thank you for taking this on." text_de="Nein. Nur abgeben. Und danke, dass du das übernimmst." relationship="plus" />
+</conversation>

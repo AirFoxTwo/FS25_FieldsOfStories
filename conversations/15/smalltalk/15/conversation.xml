@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Everything changes for you at once in June." text_de="Im Juni ändert sich bei dir alles auf einmal."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The first cut, and with it the first volumes that aren't mine. I sell what I've seen beforehand." text_de="Der erste Schnitt, und damit die ersten Mengen, die nicht von mir sind. Ich verkaufe, was ich vorher gesehen habe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the prices pick up." text_de="Und die Preise ziehen an."/>
+  <entry id="4" previousId="2" speaker="player" text_en="So you've got more to do now than you can handle." text_de="Dann hast du jetzt mehr zu tun, als du schaffst."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They do, and everyone wants to deliver at exactly that moment. That's why I have two people doing the arithmetic with me." text_de="Sie ziehen an, und jeder will genau dann liefern. Deshalb habe ich zwei Leute, die mitrechnen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="More to do doesn't mean more than I can do. I only take orders I can serve." text_de="Mehr zu tun heißt nicht mehr zu können. Ich nehme nur Aufträge an, die ich bedienen kann." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then sell me something from the first load." text_de="Dann verkauf mir was von der ersten Ladung."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Once you've seen it, yes." text_de="Nachdem du sie gesehen hast, ja." relationship="plus"/>
+</conversation>

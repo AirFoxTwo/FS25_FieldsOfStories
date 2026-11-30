@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Not now, I need to check something here. What's up?" text_de="Nicht jetzt, ich muss hier was nachsehen. Was gibt's?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="All right, I just wanted to ask if you need help." text_de="Alles klar, ich wollte nur fragen, ob du Hilfe brauchst."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="No, it's fine. I know my car; it's just the fender." text_de="Nee, passt schon. Ich kenn mein Auto, das ist nur das Schutzblech."/>
+  <entry id="4" previousId="3" speaker="player" text_en="If you say so. I have tools with me in case you need something." text_de="Wenn du meinst. Ich hab Werkzeug dabei, falls du was brauchst."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Thanks, but I have everything in the car. If it were something serious, I'd notice it." text_de="Danke, aber ich hab alles im Wagen. Wenn's was Ernstes wär, würd ich's merken."/>
+  <entry id="6" previousId="5" speaker="player" text_en="By the way, for the slurry - the trailing shoe is better for grassland, less smell." text_de="Übrigens, bei der Gülle - der Schleppschuh ist besser fürs Grünland, weniger Gestank."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, the trailing shoe works better on grassland. But I have to make sure the hose doesn't clog too quickly." text_de="Ja, auf Grünland bringt der mehr. Aber ich muss schauen, dass der Schlauch nicht zu schnell verstopft." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Speaking of slurry - I thought you swore by the broadcast spreader?" text_de="Apropos Gülle - ich dachte, du schwörst auf den Breitverteiler?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I do, but the trailing shoe is more even. I'll give it a try." text_de="Schon, aber der Schleppschuh ist gleichmäßiger. Ich probier's mal." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Do you have a lot planned for today? I don't want to interrupt." text_de="Hast du heute noch viel vor? Dann will ich nicht stören."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, still quite a bit. So if you don't have anything else, let me continue." text_de="Ja, noch einiges. Also wenn du nichts weiter hast, lass mich weitermachen." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Are you sure? Such a noise can get worse if you keep driving." text_de="Bist du sicher? So ein Geräusch kann schlimmer werden, wenn du weiterfährst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The fender only rattles when I drive over bumps. It's not a drama." text_de="Das Schutzblech rappelt nur, wenn ich über Unebenheiten fahr. Ist kein Drama." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Should I take a look from the front to see if I notice anything loose?" text_de="Soll ich mal von vorne schauen, ob ich was Lockeres sehe?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Go ahead, take a look. But don't touch anything; I don't want anything to get adjusted." text_de="Meinetwegen, schau mal. Aber fass nichts an, ich will nicht, dass was verstellt wird." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="What's rattling up there? Sounds unhealthy." text_de="Was klappert da vorne? Klingt nicht gesund."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Something with the suspension, maybe a loose bolt. I need to check it out." text_de="Irgendwas mit der Aufhängung, vielleicht ein loser Bolzen. Muss ich mir ansehen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Have you had this before? Maybe it's something familiar." text_de="Hast du das schon öfter gehabt? Vielleicht ist es was Bekanntes."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="No, this is new. But at this age, something can be loose." text_de="Nee, das ist neu. Aber bei dem Alter kann schon mal was locker sein." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="If you want, I can take a look with you. Four eyes see more." text_de="Wenn du willst, kann ich mit draufschauen. Vier Augen sehen mehr."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I'll manage. I've done this a hundred times." text_de="Ich komm schon klar. Ich hab das schon hundertmal gemacht."/>
+  <entry id="22" previousId="21" speaker="player" text_en="For the slurry spreading, I would take the trailing shoe - it's better for the sward." text_de="Bei der Gülle würde ich den Schleppschuh nehmen - ist besser für die Narben."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, the sward is important to me too. I don't want it to suffer." text_de="Ja, die Narben sind mir auch wichtig. Ich will nicht, dass der Bestand leidet." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="As for the spreading - it depends on how much you need to spread." text_de="Was das Ausbringen angeht - kommt drauf an, wie viel du ausbringen musst."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I have a few larger areas; every pass counts." text_de="Ich hab ein paar größere Flächen, da zählt jeder Durchgang." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="I have no idea; I don't do this kind of stuff." text_de="Ich hab keine Ahnung, ich mach sowas nicht."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Well then, you're not very helpful." text_de="Na dann, hilfreich bist du nicht." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Sounds expensive. I hope it's not the axle itself." text_de="Klingt teuer. Hoffentlich ist es nicht die Achse selbst."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="The axle is stable. More likely a sensor or a loose part." text_de="Die Achse ist stabil. Eher ein Sensor oder ein loses Teil." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I just wanted to quickly ask something about later." text_de="Ich wollte nur kurz was wegen später fragen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Later? I have quite a bit to do today. That's not going to work out." text_de="Später? Ich hab heut noch einiges vor. Da wird das nichts."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Okay, then when would be better? Tomorrow morning?" text_de="Okay, dann wann wäre es besser? Morgen früh?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Tomorrow? I'm completely booked then too. Call me next week." text_de="Morgen? Da bin ich auch komplett verplant. Ruf mich nächste Woche an." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I thought you might have a moment for a question about manure spreading." text_de="Ich dachte, du hast vielleicht kurz Zeit für eine Frage zur Gülleausbringung."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="If it's about an order, then say it now. But make it brief." text_de="Wenn's um einen Auftrag geht, dann sag's jetzt. Aber mach's kurz." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="No problem, I'll see you more often. It's not urgent." text_de="Kein Problem, ich seh dich ja öfter. Eilt nicht."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, then let me continue. I still have something to finish." text_de="Ja, dann lass mich mal weiter. Ich muss noch was fertig machen."/>
+  <entry id="38" previousId="37" speaker="player" text_en="One more thing about the slurry - I would take the trailing shoe if you have grassland." text_de="Noch was zur Gülle - ich würd den Schleppschuh nehmen, wenn du Grünland hast."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Hmm, maybe you're right. I'll think about it." text_de="Hm, vielleicht hast du recht. Ich werd's mir überlegen." relationship="plus"/>
+</conversation>

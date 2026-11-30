@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm currently reading something about drones for fertilization. Come over here." text_de="Hey Joe. Ich lese gerade was über Drohnen für die Düngung. Komm mal her."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Drones? I thought you didn't care much for high-tech toys." text_de="Drohnen? Ich dachte, du machst dir nicht viel aus so Hightech-Spielzeug."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Normally not, but if it makes the work easier, I consider it." text_de="Normalerweise nicht, aber wenn es die Arbeit erleichtert, überleg ich mir das schon."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And who is it for? One of your clients?" text_de="Und für wen soll das sein? Einer deiner Kunden?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, a client with very uneven soils. Fertilization could be done more targeted." text_de="Ja, ein Kunde mit sehr ungleichen Böden. Da könnte man gezielter düngen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I thought drones were more for large operations." text_de="Ich dachte, Drohnen wären mehr was für große Betriebe."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That's true, but there are also smaller models. The technology is getting cheaper." text_de="Stimmt, aber es gibt auch kleinere Modelle. Die Technik wird günstiger." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Have you ever seen one of those drones in action?" text_de="Hast du schon mal so eine Drohne in Aktion gesehen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Only at trade shows. I haven't seen one in practice yet." text_de="Nur auf Messen. In der Praxis hab ich noch keine gesehen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="That sounds expensive. Do you want to buy something like that?" text_de="Das klingt teuer. Willst du dir so was anschaffen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It could pay off if the soils are different. But the initial purchase is quite a chunk." text_de="Könnte sich lohnen, wenn die Böden unterschiedlich sind. Aber die Anschaffung ist erstmal ein Brocken."/>
+  <entry id="12" previousId="11" speaker="player" text_en="How much does one of those cost approximately?" text_de="Was kostet denn so ein Teil ungefähr?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It's a few thousand euros, depending on the equipment." text_de="Das sind schon ein paar tausend Euro, je nach Ausstattung."/>
+  <entry id="14" previousId="13" speaker="player" text_en="That's a lot of money. Are you thinking that through carefully?" text_de="Das ist ja ein Haufen Geld. Überlegst du dir das gut?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Of course, I'm calculating it. But it has to be worth it in daily use." text_de="Klar, ich rechne das durch. Aber es muss sich im Alltag rechnen." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="If you offer it as a paid service, you could market it." text_de="Wenn du das als Lohnleistung anbietest, könntest du es vermarkten."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that would be one approach. I just need to weigh whether the demand is there." text_de="Ja, das wäre ein Ansatz. Ich muss nur abwägen, ob die Nachfrage da ist." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Maybe there are subsidies for something like this?" text_de="Vielleicht gibt es Förderungen für so was?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Possible, but I have no time for paperwork." text_de="Möglich, aber ich hab keine Zeit für Papierkram." relationship="minus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="Could it really be worth it with only a few hectares?" text_de="Könnte sich das wirklich rechnen bei den paar Hektar?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="It depends on how much fertilizer can be saved. For uneven soils, it could be beneficial." text_de="Kommt drauf an, was man einspart an Dünger. Bei ungleichen Böden kann das was bringen." relationship="plus"/>
+  <entry id="22" previousId="11" speaker="player" text_en="Maybe there are contractors who offer this instead of buying it yourself?" text_de="Vielleicht gibt es ja auch Lohnunternehmer, die das anbieten, statt selbst zu kaufen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="There are, but then you don't have control over the data." text_de="Gibt es, aber dann hat man nicht die Kontrolle über die Daten." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="You read technical articles in your spare time? That's rare." text_de="Du liest Fachartikel in deiner Freizeit? Das ist ja selten."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="You have to stay updated. But I actually wanted to switch off." text_de="Man muss ja dranbleiben. Aber eigentlich wollte ich abschalten."/>
+  <entry id="26" previousId="25" speaker="player" text_en="So, did you find anything useful?" text_de="Und, hast du was Brauchbares gefunden?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="A bit. There are drones that can measure nitrogen needs." text_de="Ein bisschen. Es gibt Drohnen, die den Stickstoffbedarf messen können."/>
+  <entry id="28" previousId="27" speaker="player" text_en="That sounds like science fiction. Does that work reliably?" text_de="Das klingt nach Science-Fiction. Funktioniert das zuverlässig?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="The technology is still young, but the results are promising." text_de="Die Technik ist noch jung, aber die Ergebnisse sind vielversprechend." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="And the drone then flies automatically over the field?" text_de="Und die Drohne fliegt dann automatisch übers Feld?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="You can program them, but you have to be present while doing so." text_de="Man kann sie programmieren, aber man muss schon dabei sein." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="That would be really something for you, especially since you're under time pressure." text_de="Das wäre echt was für dich, wo du doch unter Zeitdruck stehst."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, but it's just another new project." text_de="Ja, aber es ist halt wieder eine neue Baustelle." relationship="minus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="You should really take a break, even if the topic is exciting." text_de="Du solltest echt mal Pause machen, auch wenn das Thema spannend ist."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I know, but sometimes it just doesn't let go of you." text_de="Ich weiß, aber manchmal lässt es einen nicht los." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="I thought you only work for others and don't have your own fields?" text_de="Ich dachte, du arbeitest nur für andere und hast keine eigenen Felder?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I also do consulting on the side. And when I invest, I can offer that as a service." text_de="Ich mach ja auch Beratung nebenbei. Und wenn ich investiere, kann ich das als Dienstleistung anbieten." relationship="plus"/>
+</conversation>

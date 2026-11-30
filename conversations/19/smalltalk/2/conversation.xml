@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="The rain has settled in for the day." text_de="Der Regen hat sich für den Tag festgesetzt."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The grass will grow well after this. It always does." text_de="Das Gras wächst danach gut. Das tut es immer."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then the cows will be happy later." text_de="Dann freuen sich die Kühe später."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd rather have dry weather than fast grass." text_de="Mir wäre trockenes Wetter lieber als schnelles Gras."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Patience. We need the rain now, the sun will come later." text_de="Geduld. Den Regen brauchen wir jetzt, die Sonne kommt später." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="You're free to think so. I'll stick with the proven way." text_de="Das kannst du gern so sehen. Ich bleibe bei der bewährten Methode." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I wouldn't expect anything else from you." text_de="Etwas anderes hätte ich von dir auch nicht erwartet."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Slow and steady. It's kept this farm going." text_de="Langsam und stetig. Das hat diesen Hof am Laufen gehalten." relationship="plus"/>
+</conversation>

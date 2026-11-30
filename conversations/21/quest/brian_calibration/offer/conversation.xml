@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need you for a calibration run." text_de="Ich brauche dich für einen Kalibrierlauf." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two sensors have to be calibrated on site, and the values have to settle until midday. Then I need a call from you." text_de="Zwei Sensoren müssen vor Ort kalibriert werden, und die Werte müssen bis Mittag stehen. Danach brauche ich einen Anruf von dir." />
+  <entry id="3" previousId="2" speaker="player" text_en="Exactly at midday?" text_de="Genau um Mittag?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Until twelve, so the measurement sits. Anything earlier is useless to me." text_de="Bis zwölf, damit die Messung sitzt. Alles Frühere ist für mich wertlos." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll drive both spots and call you." text_de="In Ordnung, ich fahre beide Stellen an und ruf dich an." startQuest="brian_calibration" />
+  <entry id="6" previousId="4" speaker="player" text_en="That doesn't fit into my day." text_de="Das passt nicht in meinen Tag." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. And call when you're done, I'll be waiting on those values." text_de="Danke. Und ruf an, wenn du durch bist, ich warte auf die Werte." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay, then I'll have to shift the measurement." text_de="Okay, dann muss ich die Messung verschieben." />
+</conversation>

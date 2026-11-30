@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Paul. Can you talk? It's quick." text_de="Paul. Kannst du reden? Ist schnell."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sure, what's up?" text_de="Klar, was gibt's?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It's about something I need to ask you." text_de="Es geht um etwas, das ich dich fragen muss." relationship="plus"/>
+</conversation>

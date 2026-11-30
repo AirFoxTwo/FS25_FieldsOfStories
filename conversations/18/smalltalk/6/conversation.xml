@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Who taught you to fix machines?" text_de="Wer hat dir das Schrauben beigebracht?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="My father. Mostly by standing behind me and saying nothing." text_de="Mein Vater. Meistens, indem er hinter mir stand und nichts sagte."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds like a good way to learn." text_de="Klingt nach einer guten Art zu lernen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="So you were self-taught, really." text_de="Dann hast du es dir also selbst beigebracht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="He said nothing, but he handed me the right spanner before I asked. That's teaching." text_de="Er sagte nichts, aber er gab mir den richtigen Schlüssel, bevor ich fragte. Das ist Unterricht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Self-taught is what people say when nobody taught them. He taught me. He just never praised me." text_de="Selbst beigebracht sagt man, wenn es keiner getan hat. Er hat es getan. Gelobt hat er nie." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Did you ever fix something he couldn't?" text_de="Hast du mal was repariert, was er nicht konnte?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Once. A pump. He never mentioned it again. I took that as applause." text_de="Einmal. Eine Pumpe. Er hat es nie wieder erwähnt. Ich habe das als Applaus genommen." relationship="plus"/>
+</conversation>

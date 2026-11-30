@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does a stamp really settle an argument?" text_de="Klärt ein Stempel wirklich einen Streit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A stamp and a date settle more than a long conversation." text_de="Ein Stempel und ein Datum klären mehr als ein langes Gespräch."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds efficient." text_de="Das klingt effizient."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And rather heartless." text_de="Und ziemlich herzlos."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Efficient is the point. If it's written down, nobody has to remember it the same way." text_de="Effizient ist der Sinn der Sache. Was geschrieben steht, muss sich keiner mehr merken." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Heartless? It's the friendliest thing in the building. It means a decision has been made." text_de="Herzlos? Es ist das Freundlichste im ganzen Haus. Es heißt, dass eine Entscheidung gefallen ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring my papers and my best manners." text_de="Dann bringe ich meine Unterlagen mit und meine besten Manieren."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Manners are free. Papers need to be complete." text_de="Manieren sind kostenlos. Unterlagen müssen vollständig sein." relationship="plus"/>
+</conversation>

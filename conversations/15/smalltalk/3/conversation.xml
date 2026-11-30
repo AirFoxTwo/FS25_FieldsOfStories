@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you really read every contract twice?" text_de="Liest du wirklich jeden Vertrag zweimal?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Twice, and the second half with a ruler. Mistakes rarely sit in the first paragraph." text_de="Zweimal, und die zweite Hälfte mit dem Lineal. Die Fehler sitzen selten im ersten Absatz."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That sounds like experience." text_de="Das klingt nach Erfahrung."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And when the other side is in a hurry?" text_de="Und wenn der andere es eilig hat?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Experience, yes. Once I signed off a tonnage with one zero missing. The ruler has been there since." text_de="Erfahrung, ja. Einmal habe ich eine Tonnage mit einer Null zu wenig unterschrieben. Seitdem das Lineal." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then that's his problem. I don't sign anything I haven't read." text_de="Dann hat er Pech. Ich unterschreibe nichts, was ich nicht gelesen habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then read my next one too." text_de="Dann lies meinen nächsten auch."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Gladly. And bring a ruler." text_de="Gern. Und bring ein Lineal mit." relationship="plus"/>
+</conversation>

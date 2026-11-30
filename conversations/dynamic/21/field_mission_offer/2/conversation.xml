@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<conversation>
+<conversation characterId="21">
 	<entry id="1" previousId="0" speaker="npc"
-		text_en="Hey, I need to ask you a favor. I could use some help with {jobType} on about {totalHectares} hectares. I'm a bit behind schedule and won't be able to manage it on my own. Could you give me a hand?"
-		text_de="Hey, ich muss dich um einen gefallen bitten. Ich bräuchte Hilfe beim {jobType} auf etwa {totalHectares} Hektar. Ich bin etwas im Rückstand und schaffe das nicht. könntest du mir aushelfen?">
+		text_en="I need to ask you a favor. I could use some help with {jobType} on about {totalHectares} hectares. I'm a bit behind schedule and won't be able to manage it on my own. Could you give me a hand?"
+		text_de="Ich muss dich um einen gefallen bitten. Ich bräuchte Hilfe beim {jobType} auf etwa {totalHectares} Hektar. Ich bin etwas im Rückstand und schaffe das nicht. könntest du mir aushelfen?">
 		<voiceSegments>
 			<segment type="named" id="dm2_1_1"/>
 			<segment type="variable" name="jobType"/>

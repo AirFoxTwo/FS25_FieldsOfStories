@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your pallets are at the farm, all arrived in one piece." text_de="Deine Paletten stehen im Hof, alles heil angekommen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Clean. I was already working out how to explain the boot thing to you without you laughing." text_de="Sauber. Ich hab schon überlegt, wie ich dir das mit dem Kofferraum erkläre, ohne dass du lachst." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="I'm not laughing. Not out loud." text_de="Ich lach doch nicht. Nicht laut." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then today I'm cooking something that needs more room than the boot had." text_de="Gut. Dann koch ich heute was, das mehr Platz braucht als der Kofferraum hatte." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's about a delivery that shouldn't go through the office." text_de="Es geht um eine Lieferung, die nicht durchs Amt laufen soll." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two parcels, and you don't talk to anyone about it." text_de="Zwei Pakete, und du redest mit niemandem darüber." />
+  <entry id="3" previousId="2" speaker="player" text_en="What's on them?" text_de="Was ist da drauf?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Nothing illegal, I assure you. But some things are better settled without a written note." text_de="Nichts Verbotenes, das versichere ich dir. Aber manche Dinge klärt man besser ohne Aktenvermerk." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do it, and I'll keep it to myself." text_de="Ich mach das, und ich behalte es für mich." startQuest="martin_shady_deal" />
+  <entry id="6" previousId="4" speaker="player" text_en="No, I'm not getting dragged into that." text_de="Nein, in sowas lass ich mich nicht reinziehen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I knew I could trust you." text_de="Danke. Ich wusste, dass ich dir vertrauen kann." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Forget I asked." text_de="Verstehe ich. Vergiss, dass ich gefragt habe." />
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the heat bother the herd?" text_de="Macht die Hitze der Herde zu schaffen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Cows don't sweat like we do. On a hot day they'd rather stand than eat." text_de="Kühe schwitzen nicht wie wir. An einem heißen Tag stehen sie lieber, als zu fressen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you move the work to the cooler hours." text_de="Dann verlegst du die Arbeit in die kühleren Stunden."/>
+  <entry id="4" previousId="2" speaker="player" text_en="They can find shade, can't they?" text_de="Sie finden doch Schatten, oder?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Shade and moving air. That's half the work of a hot summer." text_de="Schatten und Luftbewegung. Das ist die halbe Arbeit eines heißen Sommers." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Shade isn't enough when there's no wind at all." text_de="Schatten reicht nicht, wenn gar kein Wind geht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And the straw for bedding?" text_de="Und das Stroh für die Einstreu?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Bought in from the arable farms. Everyone's busy, so I ask early." text_de="Zugekauft von den Ackerbaubetrieben. Alle haben zu tun, also frage ich früh." relationship="plus"/>
+</conversation>

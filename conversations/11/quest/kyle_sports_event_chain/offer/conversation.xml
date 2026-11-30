@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm putting on a sports event and need someone to carry the equipment for me — will you do it?" text_de="Ich veranstalte ein Sport-Event und brauche jemanden, der mir die Ausrüstung trägt — machst du das?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's lying at my yard. Come to me first, I have to explain something to you beforehand." text_de="Sie liegt bei mir am Hof. Komm erst zu mir, ich muss dir vorher was erklären." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you've got a plan for everything except the carrying?" text_de="Und für alles hast du einen Plan, außer fürs Tragen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. And because I don't want this for free: a thousand is ready when the equipment arrives." text_de="Genau. Und weil ich das nicht umsonst haben will: eintausend liegen bereit, wenn die Ausrüstung ankommt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good. But I want to hear the plan before I carry anything." text_de="Gut. Aber ich will den Plan hören, bevor ich trage." startQuest="kyle_sports_event_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's not happening for me right now." text_de="Bei mir wird das gerade nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Then see you at my yard — and bring time, the explanation takes a while." text_de="Gut. Dann bis bei mir — und bring Zeit mit, die Erklärung dauert." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Pity. Then I'll carry it myself, and by the third ball I'll be flat on my back." text_de="Schade. Dann trag ich eben selbst, und beim dritten Ball liege ich." />
+</conversation>

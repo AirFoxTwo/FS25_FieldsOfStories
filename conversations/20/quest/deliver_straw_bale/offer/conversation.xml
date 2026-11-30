@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A square straw bale has to get out of my yard." text_de="Ein Quaderballen Stroh muss raus aus meinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's lying at my farm and has to go to the selling point. I can't move it on my own." text_de="Er liegt bei mir am Hof und muss zur Verkaufsstelle. Allein bewegt bekomme ich ihn nicht." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take the bale over." text_de="Ich bring den Ballen rüber." startQuest="deliver_straw_bale" />
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't fit in today." text_de="Das passt heute nicht rein." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! With a bale spike or loader you'll be quick." text_de="Danke dir! Mit Ballenspieß oder Frontlader bist du schnell." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then it stays lying there." text_de="Alles gut, dann bleibt er liegen." />
+</conversation>

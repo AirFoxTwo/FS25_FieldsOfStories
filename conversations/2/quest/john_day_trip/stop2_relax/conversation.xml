@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's really peaceful here. Just what I needed." text_de="Hier ist es wirklich schön ruhig. Genau das habe ich gebraucht." />
+  <entry id="2" previousId="1" speaker="player" text_en="You're quieter than usual today." text_de="Du bist heute ruhiger als sonst." />
+  <entry id="3" previousId="2" speaker="npc" text_en="You know, I've been carrying a few things around with me lately." text_de="Weißt du, ich hab in letzter Zeit einiges mit mir rumgetragen." />
+  <entry id="4" previousId="3" speaker="player" text_en="What do you mean?" text_de="Was meinst du?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="The day before yesterday I wanted to lift the crate of screws off the ground. I couldn't even get it up, so I left it standing there." text_de="Vorgestern wollte ich die Kiste mit den Schrauben vom Boden heben. Ich hab sie nicht mal hochbekommen und hab sie dann stehen lassen." />
+  <entry id="6" previousId="5" speaker="player" text_en="And then you say nothing, right?" text_de="Und dann sagst du nichts, oder?" />
+  <entry id="7" previousId="6" speaker="npc" text_en="I'm saying it now. But it's hard to stand there and say: I can't lift the crate." text_de="Ich sag es ja jetzt. Aber es ist schwer, sich hinzustellen und zu sagen: Ich kriege die Kiste nicht hoch." />
+  <entry id="8" previousId="7" speaker="player" text_en="I didn't bring you along because of the crate." text_de="Ich hab dich nicht wegen der Kiste mitgenommen." />
+  <entry id="9" previousId="8" speaker="npc" text_en="Don't say that too loudly, or I might believe it." text_de="Sag das nicht zu laut, sonst glaube ich es noch." relationship="plus" />
+</conversation>

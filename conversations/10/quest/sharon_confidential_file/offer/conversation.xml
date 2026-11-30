@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's a file at my place that has to go to the office tonight." text_de="Bei mir liegt eine Akte, die noch heute ins Amt muss." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It must not sit there, and I can't leave my farm right now." text_de="Sie darf nicht liegen bleiben, und ich kann meinen Hof jetzt nicht verlassen." />
+  <entry id="3" previousId="2" speaker="player" text_en="What's so special about it?" text_de="Was ist so besonders daran?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="That it arrives complete and unopened. Collect it from me where I am now. The rest we discuss in person." text_de="Dass sie vollständig und ungeöffnet ankommt. Hol sie bei mir, wo ich jetzt bin. Den Rest besprechen wir persönlich." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come to you and take the file to the office." text_de="Ich komme zu dir und bringe die Akte ins Amt." startQuest="sharon_confidential_file" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't be able to do that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I don't forget things like this." text_de="Danke. Ich vergesse so etwas nicht." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I have to solve it another way." text_de="Verstanden. Ich muss es dann anders lösen." />
+</conversation>

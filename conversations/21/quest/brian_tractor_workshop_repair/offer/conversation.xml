@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The workshop needs to repair the tractor." text_de="Die Werkstatt muss den Traktor reparieren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Collect the tractor, have it repaired at the workshop and park it back at my yard." text_de="Bitte Traktor abholen, in der Werkstatt reparieren lassen und auf meinem Hof parken." />
+  <entry id="3" previousId="2" speaker="player" text_en="Agreed. I will take responsibility for the tractor." text_de="Einverstanden. Ich kümmere mich um den Traktor." startQuest="brian_tractor_workshop_repair" />
+  <entry id="4" previousId="2" speaker="player" text_en="I have to decline; I cannot fit the tractor in today." text_de="Ich muss ablehnen; den Traktor bekomme ich heute nicht unter." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I will mark the tractor as taken care of." text_de="Danke. So kann ich den Traktor als übernommen einplanen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Understood. I will make a new plan for the tractor." text_de="Verstanden. Ich plane für den Traktor neu." />
+</conversation>

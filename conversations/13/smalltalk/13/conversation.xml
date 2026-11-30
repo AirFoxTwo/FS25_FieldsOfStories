@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is winter a good time for forestry?" text_de="Ist der Winter eine gute Zeit für die Forstarbeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The best. Frozen ground carries the machine, and the wood is dry and light." text_de="Die beste. Gefrorener Boden trägt die Maschine, und das Holz ist trocken und leicht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the cold?" text_de="Und die Kälte?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd rather be inside by the stove." text_de="Ich wäre lieber drinnen am Ofen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The stove is where the wood ends up. Somebody has to bring it in, and I like the frost on my collar." text_de="Der Ofen ist da, wo das Holz landet. Jemand muss es hereinbringen, und ich mag den Frost im Kragen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Cold is a matter of clothes. Boredom is the real problem." text_de="Kälte ist eine Frage der Kleidung. Langeweile ist das eigentliche Problem." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring the flask and stay out of the way." text_de="Dann bringe ich die Thermoskanne und bleibe aus dem Weg."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Stay where I can see you and keep your hands off the winch." text_de="Bleib da, wo ich dich sehe, und lass die Hände von der Winde." relationship="plus"/>
+</conversation>

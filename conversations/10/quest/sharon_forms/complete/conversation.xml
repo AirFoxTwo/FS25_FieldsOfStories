@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The forms are handed in, all together." text_de="Die Formulare sind abgegeben, alle zusammen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then the process is running again. I hate it when things stall over something like this." text_de="Dann läuft der Vorgang wieder. Ich hasse es, wenn Vorgänge wegen so etwas stillstehen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="They're not stalling any more." text_de="Jetzt stehen sie ja nicht mehr still." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Correct. And that's down to you." text_de="Richtig. Und das hast du zu verantworten." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't much work." text_de="War nicht viel Arbeit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was. Thank you." text_de="Für mich war es welche. Danke." relationship="plus" />
+</conversation>

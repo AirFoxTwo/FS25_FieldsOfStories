@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sorry about the hour." text_de="Entschuldige die Uhrzeit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="There's a birth due in my barn and I need someone to help me calm the cow. Can you come to the farm?" text_de="Bei mir im Stall steht eine Geburt an, und ich brauche jemanden, der mir hilft, die Kuh zu beruhigen. Kannst du zum Hof kommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Is it bad?" text_de="Ist es schlimm?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Not yet. But I don't want to be standing there alone if it takes longer." text_de="Noch nicht. Aber ich will nicht allein dastehen, wenn es länger dauert." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'm on my way to the farm." text_de="Ich bin auf dem Weg zum Hof." startQuest="jacob_birth_emergency" />
+  <entry id="6" previousId="4" speaker="player" text_en="In the middle of the night I can't." text_de="Mitten in der Nacht kann ich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Please hurry, I'm out in the barn." text_de="Danke dir. Beeil dich bitte, ich bin im Stall." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then I'll manage somehow." text_de="Verstehe. Dann schaffe ich es irgendwie allein." />
+</conversation>

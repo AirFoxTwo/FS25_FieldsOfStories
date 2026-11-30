@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. I was already waving." text_de="Da bist du ja. Ich hab schon gewunken." />
+  <entry id="2" previousId="1" speaker="player" text_en="Here I am. What do you want to know?" text_de="Bin ich. Was willst du wissen?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Just two things: how happy are you here, and what would you change first?" text_de="Nur zwei Sachen: Wie zufrieden bist du hier, und was würdest du zuerst ändern?" />
+  <entry id="4" previousId="3" speaker="player" text_en="I'm happy. I wouldn't change much." text_de="Zufrieden bin ich. Ändern würde ich nicht viel." />
+  <entry id="5" previousId="4" speaker="npc" text_en="I'll write that down. Thank you!" text_de="Das schreib ich so mit. Danke dir!" relationship="plus" />
+</conversation>

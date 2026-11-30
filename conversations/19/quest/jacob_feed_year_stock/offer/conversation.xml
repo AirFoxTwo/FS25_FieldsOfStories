@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Eight pallets of feed are waiting for me at the shop." text_de="Acht Paletten Futter stehen im Laden für mich bereit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Once they're at my farm, I have the yearly supply together." text_de="Wenn die bei mir auf dem Hof stehen, hab ich den Jahresvorrat zusammen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Eight pallets, that'll take a while." text_de="Acht Paletten, das dauert." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I know. But when it's done, I won't have to think about it for months." text_de="Ich weiß. Aber wenn das durch ist, muss ich monatelang nicht mehr daran denken." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll fetch them from the shop and bring them over." text_de="In Ordnung, ich hol sie im Laden und bring sie rüber." startQuest="jacob_feed_year_stock" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Take your time, the barn isn't running away from me." text_de="Danke dir. Lass dir Zeit, der Stall läuft mir nicht weg." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then I'll do it in smaller loads." text_de="Verstehe. Dann mach ich es in kleineren Ladungen." />
+</conversation>

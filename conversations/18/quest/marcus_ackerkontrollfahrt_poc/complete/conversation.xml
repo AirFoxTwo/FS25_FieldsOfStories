@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I have finished the field inspection and recorded the values that were shown." text_de="Ich bin mit der Feldkontrolle fertig und habe die angezeigten Werte aufgenommen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you. The actual field, crop and growth data will help me assess the situation." text_de="Danke. Mit den tatsächlichen Feld-, Pflanzen- und Wachstumsdaten kann ich die Lage besser einschätzen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="I recorded only what the game showed me." text_de="Ich habe nur festgehalten, was mir im Spiel angezeigt wurde." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That is exactly what I needed. This helps me plan what comes next." text_de="Genau so sollte es sein. Das bringt mich bei der Planung weiter." />
+</conversation>

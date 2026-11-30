@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe! Good to see you. I'm standing here at the gas pump and thinking about the shoulder exercise from earlier." text_de="Hey Joe! Gut dich zu sehen. Ich steh hier grad an der Zapfsäule und denk über die Schulterübung von vorhin nach."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Which exercise do you mean? The one with the mini band?" text_de="Welche Übung meinst du? Die mit dem Miniband?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, I showed the client the external rotation with the mini band today. It was really impressive how quickly he felt more stable." text_de="Genau, ich hab dem Kunden heute die Außenrotation mit dem Miniband gezeigt. War echt beeindruckend, wie schnell er sich stabiler gefühlt hat."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds good. I sometimes have tension in my shoulders too." text_de="Klingt gut. Ich hab auch manchmal Verspannungen in den Schultern."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly, it's great for stabilization. I could show you that if you like." text_de="Genau, das ist super für die Stabilisierung. Ich könnte dir das mal zeigen, wenn du magst."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Sounds good, maybe I'll drop by." text_de="Klingt gut, vielleicht komm ich mal vorbei."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Do that, we can easily integrate it into your training." text_de="Mach das, wir kriegen das locker in dein Training integriert." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I find it amazing what a small band can do." text_de="Ich find's erstaunlich, wie so ein kleines Band was ausmachen kann."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, totally. External rotation is often neglected, but it helps with many pressing movements." text_de="Ja, total. Die Außenrotation wird oft vernachlässigt, dabei hilft sie bei vielen Drückbewegungen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Makes sense, I should pay more attention to that too." text_de="Macht Sinn, ich sollte da auch mal mehr drauf achten."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Small steps, big impact. That's exactly what I like about such exercises." text_de="Kleine Schritte, große Wirkung. Genau das mag ich an solchen Übungen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="How often do you want to incorporate that?" text_de="Wie oft willst du das einbauen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I think as a fixed part of the warm-up before each session. It doesn't take more than two minutes." text_de="Ich denke, als fester Teil vom Aufwärmen vor jeder Einheit. Dauert keine zwei Minuten."/>
+  <entry id="14" previousId="13" speaker="player" text_en="That sounds manageable, even for people with little time." text_de="Das klingt machbar, auch für Leute mit wenig Zeit."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Exactly, and that's why I'm considering making it standard." text_de="Eben, und genau deshalb überleg ich, das standardmäßig zu machen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Well, you're already thinking about work again." text_de="Na, du bist ja gedanklich schon wieder bei der Arbeit."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="True, I find it hard to switch off. But it felt good, the client really benefited from it." text_de="Stimmt, ich kann das schwer abschalten. Aber es war ein gutes Gefühl, der Kunde hat richtig davon profitiert."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I know that, sometimes you get stuck in your thoughts even after work." text_de="Das kenn ich, manchmal hängt man auch nach Feierabend noch in Gedanken fest."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, but it's more of a positive thing. When something works well, I want to hold onto it." text_de="Ja, aber es ist eher was Positives. Wenn was gut funktioniert, will ich das festhalten."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I can understand that, you want to repeat success experiences." text_de="Das kann ich verstehen, Erfolgserlebnisse will man wiederholen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly, and if the client feels better after just one exercise, that's a good sign." text_de="Genau, und wenn der Kunde schon nach einer Übung ein besseres Gefühl hat, ist das ein gutes Zeichen." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Do you have a new client, or why the consideration?" text_de="Hast du einen neuen Kunden, oder warum die Überlegung?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No, it's a client I've been training for a while. He often has shoulder issues when pressing." text_de="Nein, ist ein Kunde, den ich schon länger trainiere. Er hat oft Schulterprobleme beim Drücken."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Ah, then the exercise is really suitable for him." text_de="Ah, dann ist die Übung für ihn echt passend."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Definitely. He was surprised at how quickly it helped." text_de="Auf jeden Fall. Er war selbst überrascht, wie schnell das geholfen hat." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="You take training really seriously, don't you?" text_de="Du nimmst das echt ernst mit dem Training, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Of course, you want people to stay healthy and make progress." text_de="Klar, man will ja, dass die Leute gesund bleiben und Fortschritte machen."/>
+  <entry id="28" previousId="27" speaker="player" text_en="You can tell, you're really passionate about it." text_de="Das merkt man, du bist mit Herz dabei."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Thank you. It's just fun when you see that it works." text_de="Danke. Es macht einfach Spaß, wenn man sieht, dass es wirkt." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Everything okay with you? You seem deep in thought." text_de="Alles klar bei dir? Du wirkst vertieft."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, all good. I'm just thinking about whether the exercise would be good for general warming up." text_de="Ja, alles gut. Ich denk nur drüber nach, ob die Übung was fürs generelle Aufwärmen wäre."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Sounds like one of those little things that brings a lot." text_de="Klingt nach einer dieser Kleinigkeiten, die viel bringen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Absolutely, especially since it's quick. Many people have little time for warming up." text_de="Absolut, vor allem weil es schnell geht. Viele haben wenig Zeit fürs Aufwärmen."/>
+  <entry id="34" previousId="33" speaker="player" text_en="Saving time is always good, I can confirm that." text_de="Zeitersparnis ist immer gut, das kann ich bestätigen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Then the exercise fits perfectly into everyday life, without much effort." text_de="Dann passt die Übung ja perfekt in den Alltag, ohne großen Aufwand." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Do you have much on your plate otherwise?" text_de="Hast du sonst noch viel um die Ohren?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Today is actually quiet, just a few sessions. But my mind is still working." text_de="Heute ist eigentlich ruhig, nur ein paar Einheiten. Aber der Kopf arbeitet trotzdem." relationship="plus"/>
+  <entry id="38" previousId="31" speaker="player" text_en="I don't want to keep you from refueling, but that sounds interesting." text_de="Ich will dich nicht vom Tanken abhalten, aber das hört sich interessant an."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="No problem, I'll be done soon. Talking distracts me well from waiting." text_de="Kein Ding, ich bin gleich fertig. Das Reden lenkt mich gut ab vom Warten." relationship="plus"/>
+</conversation>

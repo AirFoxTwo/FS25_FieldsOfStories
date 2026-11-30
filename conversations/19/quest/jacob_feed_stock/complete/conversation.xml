@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The store is filled up again. Five loads, all in." text_de="Der Vorrat ist wieder aufgefüllt. Fünf Ladungen, alles drin." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Five? You were busy." text_de="Fünf? Du warst ja fleißig." />
+  <entry id="3" previousId="2" speaker="player" text_en="Five, and none of them tipped over." text_de="Fünf, und keine ist umgefallen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Now I can look after the animals without thinking about it all the time." text_de="Jetzt kann ich mich um die Tiere kümmern, ohne dauernd daran zu denken." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was worth it." text_de="Hat sich gelohnt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it definitely was. Thank you for that." text_de="Für mich auf jeden Fall. Danke dafür." relationship="plus" />
+</conversation>

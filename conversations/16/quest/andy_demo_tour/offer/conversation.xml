@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I want to send the demo tractor on tour for two days: first to Brian, then to Paul. Pick it up at the dealer and bring it to Brian's farm." text_de="Ich will den Vorführtraktor zwei Tage auf Tour schicken: erst zu Brian, dann zu Paul. Hol ihn beim Händler ab und bring ihn zu Brians Hof." />
+  <entry id="2" previousId="1" speaker="player" text_en="And I do the whole round on my own?" text_de="Und ich fahr die ganze Runde allein?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, both of them should test it in everyday work, not just for an hour. At the end you bring it back to the dealer and report to me." text_de="Genau, beide sollen ihn im Alltag testen, nicht nur eine Stunde. Am Ende bringst du ihn zum Händler zurück und meldest dich bei mir." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, I'll pick it up at the dealer and do the round." text_de="Okay, ich hol ihn beim Händler und fahr die Runde." startQuest="andy_demo_tour" />
+  <entry id="5" previousId="3" speaker="player" text_en="Two farms is too much for me today." text_de="Zwei Höfe schaffe ich heute nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Great. And listen to the two of them properly, I want to know what they really think." text_de="Stark. Und hör den beiden gut zu, ich will wissen, was sie wirklich denken." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="Pity. Then I'll have to postpone the tour." text_de="Schade. Dann muss ich die Tour verschieben." />
+</conversation>

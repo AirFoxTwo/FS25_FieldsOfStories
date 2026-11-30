@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is on the dealer's yard." text_de="Die Maschine steht beim Händler auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Parked where there was space?" text_de="Abgestellt, wo Platz war?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Exactly where there was space." text_de="Genau da, wo Platz war." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then that chapter is closed. Clean handover, that's all I wanted." text_de="Dann ist das Kapitel zu. Saubere Übergabe, mehr wollte ich nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="Went smoothly." text_de="Hat gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Good to hear. That works." text_de="Hört man gern. Das passt so." relationship="plus" />
+</conversation>

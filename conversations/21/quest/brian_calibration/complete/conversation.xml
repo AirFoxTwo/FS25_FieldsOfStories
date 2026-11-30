@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The calibration is through. The values look clean now." text_de="Die Kalibrierung ist durch. Die Werte sehen jetzt sauber aus." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Really? I was expecting the worst." text_de="Wirklich? Ich hab schon mit dem Schlimmsten gerechnet." />
+  <entry id="3" previousId="2" speaker="player" text_en="Clean. Took until midday, like you said." text_de="Sauber. Hat bis Mittag gedauert, wie du gesagt hast." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And that's exactly what I needed." text_de="Und genau das brauchte ich." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was tough, but it's running." text_de="War zäh, aber es läuft." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks for sticking it out." text_de="Danke, dass du durchgehalten hast." relationship="plus" />
+</conversation>

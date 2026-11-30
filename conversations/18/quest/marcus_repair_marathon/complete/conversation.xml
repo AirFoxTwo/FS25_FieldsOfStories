@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Both machines are repaired and back in your yard." text_de="Beide Maschinen sind repariert und stehen wieder in deinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Both? I was scared I'd have to leave one behind." text_de="Beide? Ich hatte schon Angst, ich muss eine stehen lassen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Both. The second one took quite a while." text_de="Beide. Die zweite hat ganz schön gedauert." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I know, and I'm sorry I dumped both on you." text_de="Ich weiß, und es tut mir leid, dass ich dir beide aufgehalst habe." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was doable." text_de="War machbar." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Tonight I'll sleep properly for the first time in days. Thank you, honestly." text_de="Heute Nacht schlafe ich das erste Mal seit Tagen richtig. Danke, ehrlich." relationship="plus" />
+</conversation>

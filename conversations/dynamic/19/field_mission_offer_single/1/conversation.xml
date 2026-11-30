@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<conversation>
+<conversation characterId="19">
 	<entry id="1" previousId="0" speaker="npc"
-		text_en="Hey, I would need your help with {jobType}. it's about {totalHectares} hectares. Do you have the time to take that on?"
-		text_de="Hey, sag mal, ich bräuchte deine Hilfe beim {jobType}, das wären so ungefähr {totalHectares} Hektar. Hast du Zeit und kannst das übernehmen?">
+		text_en="I would need your help with {jobType}. it's about {totalHectares} hectares. Do you have the time to take that on?"
+		text_de="Sag mal, ich bräuchte deine Hilfe beim {jobType}, das wären so ungefähr {totalHectares} Hektar. Hast du Zeit und kannst das übernehmen?">
 		<voiceSegments>
 			<segment type="named" id="dm_1_1"/>
 			<segment type="variable" name="jobType"/>

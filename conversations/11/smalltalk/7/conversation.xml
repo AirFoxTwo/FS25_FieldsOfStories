@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you train so much?" text_de="Warum trainierst du so viel?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because an hour under the bar shuts my head up. Nothing else does that." text_de="Weil eine Stunde unter der Stange meinen Kopf still macht. Nichts anderes schafft das."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Not even a good conversation?" text_de="Nicht mal ein gutes Gespräch?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like running away from something." text_de="Das klingt, als würdest du vor etwas weglaufen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A good conversation helps. But weights don't ask me how I feel, and that's the point." text_de="Ein gutes Gespräch hilft. Aber Gewichte fragen nicht, wie es mir geht, und darum geht es." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Running away? I'm lifting things. There's a difference." text_de="Weglaufen? Ich hebe Dinge. Das ist ein Unterschied." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll take the conversation, you take the bar." text_de="Ich nehme das Gespräch, du nimmst die Stange."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Deal. And afterwards we both sleep well." text_de="Abgemacht. Und danach schlafen wir beide gut." relationship="plus"/>
+</conversation>

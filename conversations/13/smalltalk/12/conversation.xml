@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you plant trees you'll never harvest?" text_de="Warum pflanzt du Bäume, die du nie ernten wirst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because somebody planted the ones I'm working in, and I never met them either." text_de="Weil jemand die gepflanzt hat, in denen ich arbeite, und ich habe ihn auch nie getroffen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a long way of thinking." text_de="Das ist eine lange Art zu denken."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Doesn't it feel pointless?" text_de="Fühlt sich das nicht sinnlos an?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's the opposite of pointless. It's the only work that outlasts the bill for it." text_de="Es ist das Gegenteil von sinnlos. Es ist die einzige Arbeit, die ihre eigene Rechnung überlebt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Pointless would be planting nothing and declaring it efficient." text_de="Sinnlos wäre, nichts zu pflanzen und das effizient zu nennen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll plant a few with you." text_de="Dann pflanze ich ein paar mit dir."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Oak. They'll be someone's problem in a hundred years, and someone's pleasure." text_de="Gut. Eiche. In hundert Jahren sind sie das Problem von jemandem und die Freude von jemandem." relationship="plus"/>
+</conversation>

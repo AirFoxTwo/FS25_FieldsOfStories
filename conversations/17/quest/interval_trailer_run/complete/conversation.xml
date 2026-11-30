@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The trailer is at the workshop." text_de="Der Anhänger steht in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And everything in one piece?" text_de="Und alles heil?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Arrived in one piece, didn't lose anything." text_de="Heil angekommen, nichts verloren." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. That's all I needed from it." text_de="Gut. Mehr brauchte ich nicht davon." />
+  <entry id="5" previousId="4" speaker="player" text_en="Was a quiet run." text_de="War eine ruhige Fuhre." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Even better. Then it fits." text_de="Umso besser. Dann passt es." relationship="plus" />
+</conversation>

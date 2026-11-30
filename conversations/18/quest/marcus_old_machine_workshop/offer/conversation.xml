@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My old tractor has to go to the workshop, and I can't leave the yard." text_de="Mein alter Traktor muss in die Werkstatt, und ich komm hier nicht weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you take it over?" text_de="Bringst du ihn rüber?" />
+  <entry id="3" previousId="2" speaker="player" text_en="What's wrong with it?" text_de="Was hat er denn?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The electrics play up when starting. I don't want to wait until it won't start at all." text_de="Die Elektrik spinnt beim Starten. Ich will nicht warten, bis er gar nicht mehr anspringt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Okay, I'll take it to the workshop." text_de="Okay, ich bring ihn zur Werkstatt." startQuest="marcus_old_machine_workshop" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't today, sorry." text_de="Heute geht das nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks, honestly. That takes a load off me today." text_de="Danke, ehrlich. Das nimmt mir heute echt was runter." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's fair. I just don't know where to squeeze it in." text_de="Ist schon okay. Ich weiß nur nicht, wo ich das noch reinquetschen soll." />
+</conversation>

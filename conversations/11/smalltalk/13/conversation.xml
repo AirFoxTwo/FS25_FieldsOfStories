@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Can you still train when it's this cold?" text_de="Kannst du bei dieser Kälte überhaupt noch trainieren?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="You can. You just warm up twice as long and complain half as much." text_de="Man kann. Man wärmt sich nur doppelt so lange auf und beschwert sich halb so viel."/>
+  <entry id="3" previousId="2" speaker="player" text_en="The bar must be freezing." text_de="Die Stange ist sicher eiskalt."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd stay inside." text_de="Ich würde drinnen bleiben."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's cold for the first five minutes and then it's the best feeling there is." text_de="Sie ist die ersten fünf Minuten kalt, und dann ist es das beste Gefühl überhaupt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Stay inside then. Somebody has to keep the couch warm." text_de="Bleib drinnen. Irgendwer muss ja die Couch warm halten." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll come and hold the lamp, at least." text_de="Ich komme wenigstens und halte die Lampe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Deal. And bring the flask, the one with the good lid." text_de="Abgemacht. Und bring die Thermoskanne mit, die mit dem guten Deckel." relationship="plus"/>
+</conversation>

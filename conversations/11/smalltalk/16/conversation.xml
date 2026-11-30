@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What's your job during harvest?" text_de="Was ist bei der Ernte deine Aufgabe?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Whatever's needed. Carting grain, fetching parts, moving the trailer that's in the way." text_de="Was gerade gebraucht wird. Korn fahren, Teile holen, den Anhänger wegräumen, der im Weg steht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you barely sleep." text_de="Du schläfst also kaum."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't sound like fun." text_de="Das klingt nicht nach Spaß."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I sleep when the dew stops the combine. There's a trick to it." text_de="Ich schlafe, wenn der Tau den Drescher stoppt. Das hat System." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's the best time of the year. Everyone's out, everyone's tired, everyone's in a good mood." text_de="Es ist die beste Zeit des Jahres. Alle sind draußen, alle sind müde, alle sind gut gelaunt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll hold the torch." text_de="Ich halte die Lampe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then you're hired. Payment in sandwiches and a ride home." text_de="Dann bist du eingestellt. Bezahlung in Broten und einer Heimfahrt." relationship="plus"/>
+</conversation>

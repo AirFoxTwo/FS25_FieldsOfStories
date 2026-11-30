@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The demo header is on my trailer here at the farm." text_de="Das Vorführ-Schneidwerk steht bei mir am Hof auf dem Anhänger." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the workshop, and I won't get away from here today." text_de="Es muss zur Werkstatt, und ich komm heute hier nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="On the trailer at your yard?" text_de="Auf dem Anhänger bei dir am Hof?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Take it off the trailer, wash it thoroughly and then run it over to the workshop." text_de="Genau. Nimm es vom Anhänger, wasch es gründlich und bring es dann zur Werkstatt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Why wash it before it goes to the workshop?" text_de="Warum waschen, bevor es in die Werkstatt geht?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Because it's still covered in dust from the harvest. I'm not handing it over like that." text_de="Weil es vom Ernteeinsatz noch voller Staub ist. So geb ich es nicht ab." />
+  <entry id="7" previousId="6" speaker="player" text_en="All right, I'll get it, wash it and take it to the workshop." text_de="Alles klar, ich hol es, wasche es und bring es zur Werkstatt." startQuest="brian_header_to_workshop" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. And really wash it properly, yes?" text_de="Danke. Und wirklich gründlich waschen, ja?" relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="Okay. Then it'll have to wait until tomorrow." text_de="Okay. Dann muss es bis morgen warten." />
+</conversation>

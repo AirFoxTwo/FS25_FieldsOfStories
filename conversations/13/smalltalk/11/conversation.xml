@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What annoys you most in your work?" text_de="Was ärgert dich an deiner Arbeit am meisten?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="People who buy a piece of forest and never walk through it." text_de="Leute, die ein Stück Wald kaufen und nie hindurchgehen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Why does that bother you?" text_de="Warum stört dich das?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="It's their forest, isn't it?" text_de="Es ist doch ihr Wald, oder?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is. And it'll be someone else's in thirty years, with dead wood and no path through it." text_de="Ja. Und in dreißig Jahren gehört er jemand anderem, mit Totholz und ohne Weg hindurch." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I said it annoys me. I didn't say I'd go and lecture them." text_de="Ich habe gesagt, es ärgert mich. Ich habe nicht gesagt, dass ich sie belehre." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Maybe they'd listen to you." text_de="Vielleicht würden sie dir zuhören."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Maybe. I'd rather show them the path first and talk afterwards." text_de="Vielleicht. Ich zeige ihnen lieber erst den Weg und rede danach." relationship="plus"/>
+</conversation>

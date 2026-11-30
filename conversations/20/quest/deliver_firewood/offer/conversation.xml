@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's wood lying in my yard and I can't get at it." text_de="Bei mir liegt Holz im Hof, und ich komm nicht ran." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two stacks of firewood with stumps have to go to the selling point. It's bulky, I can't do it alone." text_de="Zwei Stapel Brennholz samt Stümpfen müssen zur Verkaufsstelle. Das ist sperrig, das schaffe ich nicht allein." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load it and bring it over." text_de="Ich lade es auf und bring es rüber." startQuest="deliver_firewood" />
+  <entry id="4" previousId="2" speaker="player" text_en="That doesn't work today." text_de="Das geht heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! A loader or crane is quickest for that." text_de="Danke dir! Mit Frontlader oder Kran geht es am schnellsten." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then the wood keeps lying there." text_de="Kein Problem, dann bleibt das Holz liegen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My market stall is almost finished, only the crates are missing." text_de="Mein Marktstand ist fast fertig, nur die Kisten fehlen noch." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three crates are standing at my farm. I'll send you the meeting point, that's where I'm setting up the stall." text_de="Drei Kisten stehen bei mir am Hof. Ich schick dir den Treffpunkt, dort bau ich den Stand auf." />
+  <entry id="3" previousId="2" speaker="player" text_en="Is the stall standing already?" text_de="Steht der Stand denn schon?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The frame is up already. I'll show you once you're there with the crates." text_de="Das Grundgerüst steht schon. Ich zeig es dir, sobald du mit den Kisten da bist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come to the meeting point and bring the crates." text_de="Ich komm zum Treffpunkt und bring die Kisten mit." startQuest="emma_market_stall" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! The crates go at the side, the rest will work itself out." text_de="Danke dir! Die Kisten kommen an die Seite, der Rest ergibt sich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's a pity. Then the stall has to wait." text_de="Schade. Dann muss der Stand warten." />
+</conversation>

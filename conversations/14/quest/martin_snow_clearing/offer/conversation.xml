@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Everything in the village is covered in snow and I'm already hearing the first complaints." text_de="Im Ort liegt alles voller Schnee, und ich hör schon die ersten Beschwerden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="We could use a cleared area again. I'll send you the spot where it's worst." text_de="Wir bräuchten wieder eine freie Fläche. Ich schick dir die Stelle, wo es am dicksten liegt." />
+  <entry id="3" previousId="2" speaker="player" text_en="And what should I do?" text_de="Und was soll ich machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Clear it. Just pull through with the blade so there's room again." text_de="Räumen. Einfach mit dem Schild durch, dass wieder Platz da ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll clear it." text_de="Ich räum das frei." startQuest="martin_snow_clearing" />
+  <entry id="6" previousId="4" speaker="player" text_en="No, in this weather I'm staying inside." text_de="Nein, bei dem Wetter bleib ich drin." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! People will notice." text_de="Danke dir! Die Leute werden es merken." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I can understand that. But the complaints will come anyway." text_de="Kann ich verstehen. Aber die Beschwerden kommen trotzdem." />
+</conversation>

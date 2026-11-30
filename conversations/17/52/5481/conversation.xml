@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, wait a minute. I need to check the weather report; Thursday worries me." text_de="Joe, warte kurz. Ich muss den Wetterbericht checken, der Donnerstag macht mir Sorgen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The rain will probably come later." text_de="Der Regen kommt bestimmt erst später."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, hopefully. The first cut needs to go in dry; otherwise, the silage juice will be too thin." text_de="Ja, hoffentlich. Der erste Schnitt muss trocken rein, sonst wird der Silo-Saft zu dünn."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then move the cut up to Wednesday." text_de="Dann zieh den Schnitt auf Mittwoch vor."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, I'm considering that too. But the customer actually wants Friday, so I need to clarify if Wednesday works." text_de="Ja, überleg ich auch. Aber der Kunde will eigentlich Freitag, da muss ich erst klären, ob der Mittwoch passt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="If you call him, you'll find out." text_de="Wenn du ihn anrufst, kriegst du's raus."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I'll call him later. Maybe it will work out." text_de="Ja, ich ruf ihn nachher an. Vielleicht passt es ja." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Sounds like a lot of effort." text_de="Klingt nach viel Aufwand."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That's just how it is. Better than wet silage." text_de="So ist das halt. Besser als nasser Silo." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="That's fine, I didn't want to hold you up." text_de="Passt schon, ich wollte dich nicht aufhalten."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="No stress, I'll check the data again." text_de="Kein Stress, ich schau nochmal auf die Daten." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="When would be the earliest date?" text_de="Wann wäre der früheste Termin?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Wednesday would be best, but the weather forecast is still too shaky to finalize it." text_de="Mittwoch wäre am besten, aber die Wettervorhersage ist noch zu wacklig, um das festzuklopfen." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="It will be fine; you're not doing this for the first time." text_de="Das wird schon, du machst das nicht zum ersten Mal."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Easier said than done. If the silage gets too wet, all the work is for nothing." text_de="Leicht gesagt. Wenn der Silo zu nass wird, ist die ganze Arbeit umsonst." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="And, what does the app say?" text_de="Und, was sagt die App?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Still unclear. It's supposed to rain on Thursday, but the models are contradicting each other." text_de="Noch unklar. Donnerstag soll's regnen, aber die Modelle streiten sich."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Then just wait another day." text_de="Dann warte doch noch einen Tag ab."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Waiting is good, but if I'm too late, the grass will be overgrown." text_de="Abwarten ist gut, aber wenn ich zu spät dran bin, ist das Gras überständig." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="How reliable is the forecast for Thursday?" text_de="Wie sicher ist die Vorhersage für Donnerstag?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Still too uncertain. One app says 30 percent, the other 70." text_de="Immer noch zu unsicher. Die eine App sagt 30 Prozent, die andere 70."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Then check again later; maybe it will become clearer." text_de="Dann schau später nochmal, vielleicht wird's klarer."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I will. Sooner or later, I have to make a decision." text_de="Mach ich. Irgendwann muss ich mich entscheiden." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Which app has the better data?" text_de="Welche App hat die besseren Daten?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I have no idea; they keep changing. I don't trust any of them anymore." text_de="Keine Ahnung, die wechseln ständig. Ich vertrau keiner mehr." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="It's best if you go out on Wednesday and check it out." text_de="Am besten fährst du Mittwoch raus und schaust es dir an."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's too risky for me. The weather decides." text_de="Das ist mir zu riskant. Das Wetter entscheidet." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="In the end, it might not rain at all." text_de="Am Ende regnet es gar nicht."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That could be, but I won't rely on luck." text_de="Kann sein, aber ich verlass mich nicht auf Glück." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="You look stressed; is everything okay?" text_de="Du siehst gestresst aus, alles gut?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Stressed? I just don't have time for games. The client wants the first cut, and if I miss the deadline, I might as well keep sleeping." text_de="Gestresst? Ich hab nur keine Zeit für Spielereien. Der Kunde will den ersten Schnitt, und wenn ich den Termin verpasse, kann ich gleich weiterschlafen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Can I help in any way?" text_de="Kann ich irgendwie helfen?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Not really. I have to sort this out myself." text_de="Nicht wirklich. Das muss ich selbst klären." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Then I don't want to hold you up any longer." text_de="Dann will ich dich nicht weiter aufhalten."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, I have to keep going here." text_de="Ja, ich muss hier weitermachen." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Sounds like a lot of pressure." text_de="Klingt nach einer Menge Druck."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, that's how business is. No rain, no gain." text_de="Ja, so ist das Geschäft. Kein Regen, kein Ertrag." relationship="plus"/>
+</conversation>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, here too? I'm just unloading, the trailer is still half full." text_de="Na Joe, auch hier? Ich bin gerade am Abladen, der Kipper ist noch halb voll."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is the sale at least running smoothly? You seem a bit absent." text_de="Läuft der Verkauf wenigstens reibungslos? Du wirkst etwas abwesend."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The sale is not the problem. I just keep thinking about the feed issue." text_de="Der Verkauf ist nicht das Problem. Ich hab nur die ganze Zeit die Futtergeschichte im Kopf."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What exactly have you changed?" text_de="Was hast du denn genau geändert?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I slightly increased the protein content and reduced the silage a bit." text_de="Ich hab den Eiweißanteil leicht erhöht und die Silage etwas runtergefahren."/>
+  <entry id="6" previousId="5" speaker="player" text_en="And how are the cows reacting to the change?" text_de="Und wie reagieren die Kühe auf die Umstellung?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="They eat it well, no digestive problems. That was my biggest concern." text_de="Sie fressen es gut, keine Verdauungsprobleme. Das war meine größte Sorge." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="How much more does that cost you per month?" text_de="Was kostet dich das mehr im Monat?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The extra effort is manageable, but it adds up. I'm still observing it." text_de="Der Mehraufwand hält sich in Grenzen, aber es summiert sich. Ich beobachte das noch." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Sounds reasonable, as long as it doesn't create too much chaos." text_de="Klingt vernünftig, wenn es nicht zu viel Durcheinander gibt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I don't want chaos either. It has to work in everyday life, otherwise I'll abandon it." text_de="Durcheinander will ich auch nicht. Es muss im Alltag funktionieren, sonst lass ich es wieder." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="And how are the initial numbers?" text_de="Und wie sind die ersten Zahlen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The milk quantity is almost the same, but the protein content is slightly better. I don't know if that's enough." text_de="Die Milchmenge ist fast gleich, aber der Eiweißgehalt ist minimal besser. Ob das reicht, weiß ich noch nicht." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I thought you wanted to wait and see first?" text_de="Ich dachte, du wolltest erst mal abwarten?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="You know me, I don't want to rush anything. But now I have three weeks of data. Let's see if the trend holds." text_de="Du kennst mich, ich will nichts überstürzen. Aber jetzt hab ich drei Wochen Daten. Mal sehen, ob sich der Trend bestätigt." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="The new trailer looks good. Is it living up to your expectations?" text_de="Der neue Anhänger sieht ja ordentlich was her. Hält der, was du dir versprochen hast?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="The trailer is doing well, but right now all I'm thinking about is the new ration for the cows." text_de="Der Anhänger macht sich gut, aber im Moment kreist bei mir alles um die neue Ration für die Kühe."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Tell me, what's going on with the feed?" text_de="Erzähl mal, was ist mit dem Futter?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I've adjusted the ration a bit, more rapeseed, less corn silage. Nothing dramatic." text_de="Ich hab die Ration ein bisschen umgestellt, mehr Raps, weniger Maissilage. Nichts Dramatisches."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Why more rapeseed?" text_de="Warum gerade mehr Raps?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Rapeseed provides more protein, that was the idea. I need to see if it pays off." text_de="Raps bringt mehr Eiweiß, das war der Gedanke. Ob es sich auszahlt, muss ich sehen." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Have you discussed this with the veterinarian?" text_de="Hast du das mit dem Tierarzt besprochen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="The veterinarian wasn't necessary, as it's not a sick herd. I'm taking it slow." text_de="Der Tierarzt war nicht nötig, es ist ja kein kranker Bestand. Ich taste mich langsam ran." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="And what does your gut feeling say about it?" text_de="Und was sagt dein Bauchgefühl dazu?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="My gut feeling says it's worth a try. But my head wants to see the numbers first." text_de="Mein Bauchgefühl sagt, es ist einen Versuch wert. Aber der Kopf will erst die Zahlen sehen." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Have you noticed anything in the milk yet?" text_de="Hast du schon was gemerkt an der Milch?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="The cows are eating it well, but the milk production is hardly changing. I need to keep an eye on that." text_de="Die Kühe fressen es gut, aber bei der Milchleistung tut sich kaum was. Das muss ich im Auge behalten." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Sounds like a typical farmer's decision. Never satisfied." text_de="Klingt nach einer typischen Bauernentscheidung. Nie zufrieden."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="You always want to get the best out of it. But sometimes less is more." text_de="Man will halt immer das Optimum rausholen. Aber manchmal ist weniger mehr." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Everything okay with you? You look like you're somewhere else with your thoughts." text_de="Alles klar bei dir? Du schaust, als wärst du mit den Gedanken woanders."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's true, I keep wondering if the change in food is really worth it." text_de="Stimmt, ich überleg dauernd, ob die Futterumstellung wirklich was bringt."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What did you hope for from it?" text_de="Was hast du dir davon versprochen?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I mainly wanted more stable protein levels, without driving costs too high." text_de="Ich wollte vor allem stabilere Eiweißwerte, ohne die Kosten zu sehr zu treiben."/>
+  <entry id="34" previousId="33" speaker="player" text_en="And has the protein level improved?" text_de="Und hat sich der Eiweißwert schon verbessert?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Slightly, yes. But whether that's enough, I still need to observe for a few more weeks." text_de="Leicht, ja. Aber ob das reicht, muss ich noch ein paar Wochen beobachten." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="When do you want to decide if it stays that way?" text_de="Wann willst du entscheiden, ob es so bleibt?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I'll give it the rest of the month. Then I'll see how it goes." text_de="Ich geb dem Ganzen noch den Rest vom Monat. Dann seh ich weiter." relationship="plus"/>
+  <entry id="38" previousId="33" speaker="player" text_en="Maybe you'll find a middle ground." text_de="Vielleicht findest du noch einen Mittelweg."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="A middle ground is usually the most sensible. Just don't rush into anything." text_de="Ein Mittelweg ist meistens das Vernünftigste. Nur nichts überstürzen." relationship="plus"/>
+  <entry id="40" previousId="31" speaker="player" text_en="Have you already evaluated the numbers?" text_de="Hast du die Zahlen schon ausgewertet?"/>
+  <entry id="41" previousId="40" speaker="npc" text_en="I noted the first weeks, but it's still too early for a judgment. I want to see the development first." text_de="Ich hab die ersten Wochen notiert, aber es ist noch zu früh für ein Urteil. Ich will die Entwicklung erst noch sehen." relationship="plus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="Maybe it just needs more time." text_de="Vielleicht braucht es einfach mehr Zeit."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Yes, maybe it needs a few more weeks until something shows. We do have time." text_de="Ja, vielleicht braucht es noch ein paar Wochen, bis sich was zeigt. Zeit haben wir ja." relationship="plus"/>
+</conversation>

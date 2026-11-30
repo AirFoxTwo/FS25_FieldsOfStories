@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The car is dusty from top to bottom again, and I never get around to washing it." text_de="Das Auto ist schon wieder von oben bis unten voller Staub, und ich komm einfach nicht zum Waschen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you wash it down for me and park it back clean?" text_de="Würdest du es mir durchwaschen und sauber wieder hinstellen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="That bad?" text_de="So schlimm?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="You can hardly see out of the windscreen anymore. Honestly, I'm a little embarrassed about it." text_de="Du siehst kaum noch was durch die Scheibe. Ehrlich, das ist mir fast ein bisschen peinlich." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll wash it properly and park it back clean." text_de="Ich wasch ihn dir richtig durch und stell ihn sauber wieder hin." startQuest="interval_car_wash" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today really doesn't work for me." text_de="Heute geht es bei mir wirklich nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you, sweetheart. You're a treasure." text_de="Danke, Schatz. Du bist ein Schatz." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Never mind. Then I'll keep driving around with the dust for a while." text_de="Nicht so wild. Dann fahr ich eben noch eine Weile mit dem Staub durch die Gegend." />
+</conversation>

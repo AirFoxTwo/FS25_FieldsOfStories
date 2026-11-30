@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Three old cart wheels have to go to the selling point." text_de="Drei alte Wagenräder müssen zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They're lying at my farm and I can't get them onto the trailer." text_de="Sie liegen bei mir am Hof, und ich bekomme sie nicht auf den Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load the wheels and take them over." text_de="Ich lade die Räder auf und bring sie rüber." startQuest="deliver_cart_wheel" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! With a loader it should be quick." text_de="Danke dir! Mit einem Frontlader geht das sicher fix." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then they stay lying there a while longer." text_de="Kein Problem, dann bleiben sie noch etwas liegen." />
+</conversation>

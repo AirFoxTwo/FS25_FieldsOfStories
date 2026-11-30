@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The bench and the crate have been handed in at the selling point." text_de="Die Bank und die Kiste sind an der Verkaufsstelle abgegeben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Both of them already there?" text_de="Sind beide schon da?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Both, one after the other. Nothing's lying around at your place any more." text_de="Beide, eins nach dem anderen. Bei dir liegt jetzt nichts mehr herum." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Great. Now I can cross the yard without stepping around something the whole time." text_de="Klasse. Dann kann ich über den Hof laufen, ohne ständig um etwas herumzusteigen." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't that bad." text_de="So schlimm war es ja nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still, thank you!" text_de="Trotzdem danke dir!" relationship="plus" />
+</conversation>

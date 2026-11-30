@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is at the workshop. It took longer than I thought." text_de="Die Maschine steht in der Werkstatt. Hat länger gedauert als gedacht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="She's there?" text_de="Sie steht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="She's there, everything attached." text_de="Steht, alles dran." />
+  <entry id="4" previousId="3" speaker="npc" text_en="After tonight I owe you one." text_de="Nach heute Nacht hab ich was gut bei dir." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was a dark trip, I'll say that much." text_de="War eine dunkle Fuhre, das sag ich dir." />
+  <entry id="6" previousId="5" speaker="npc" text_en="And it saved my morning. Thanks, really." text_de="Und sie hat mir den Morgen gerettet. Danke, ehrlich." relationship="plus" />
+</conversation>

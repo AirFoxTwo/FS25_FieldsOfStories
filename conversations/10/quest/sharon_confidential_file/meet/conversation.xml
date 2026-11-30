@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. I'll make this quick, I don't like standing around out here." text_de="Da bist du ja. Ich mach das kurz, ich stehe hier nicht gern lange im Weg." />
+  <entry id="2" previousId="1" speaker="player" text_en="Where's the file?" text_de="Wo ist die Akte?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="It's lying ready, everything's in it. Bring it to the office and hand it in there, nowhere else." text_de="Sie liegt bereit, alles ist drin. Bring sie ins Amt und gib sie nur dort ab, nirgends sonst." />
+  <entry id="4" previousId="3" speaker="player" text_en="And if anyone asks?" text_de="Und wenn jemand fragt?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Then you say you're delivering documents. Nothing more. Thank you." text_de="Dann sagst du, du bringst Unterlagen. Nicht mehr. Danke." relationship="plus" />
+</conversation>

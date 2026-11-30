@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I'm just checking the root area here by the roadside." text_de="Hey Joe, ich bin gerade dabei, den Wurzelbereich hier am Straßenrand zu kontrollieren."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What exactly are you checking there?" text_de="Was genau prüfst du da?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I'm looking at the fine roots to see if they've been affected by the road salt from winter. The damage is often only visible later." text_de="Ich schaue mir die Feinwurzeln an, ob sie vom Streusalz vom Winter was abbekommen haben. Die Schäden sieht man oft erst später."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And, does it look bad?" text_de="Und, sieht es schlimm aus?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="It's manageable, but a few roots have suffered. I think I'll take a soil sample later to be sure." text_de="Es hält sich in Grenzen, aber ein paar Wurzeln haben gelitten. Ich denke, ich nehme später eine Bodenprobe, um sicherzugehen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I didn't know road salt was so harmful." text_de="Ich wusste gar nicht, dass Streusalz so schädlich ist."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, that's often underestimated. But fortunately, the trees here are still quite robust." text_de="Ja, das wird oft unterschätzt. Aber zum Glück sind die Bäume hier noch recht robust." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Do you need help checking?" text_de="Brauchst du Hilfe beim Nachgucken?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Thanks, but I'm almost done. I'll just finish this up quickly." text_de="Danke, aber ich bin fast durch. Ich mach das nur noch kurz fertig." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Doesn't the tree look unhealthy?" text_de="Sieht der Baum nicht gesund aus?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Actually, the tree is doing quite well. But especially with the trees right by the road, the salt in the soil can stress the roots." text_de="Doch, der Baum steht eigentlich ganz gut da. Aber gerade bei den Bäumen direkt an der Straße kann das Salz im Boden die Wurzeln stressen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="What can be done about it?" text_de="Was kann man denn dagegen tun?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="You can improve the soil or use less salt in winter. But that's not always easy to implement." text_de="Man kann den Boden verbessern oder im Winter weniger Salz verwenden. Das ist aber nicht immer einfach umzusetzen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I think trees by the roadside often look worn out." text_de="Ich finde, die Bäume am Straßenrand sehen oft mitgenommen aus."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's true. They don't have it easy with the traffic and the salt. We try to support them as much as possible." text_de="Das stimmt. Die haben es nicht leicht mit dem Verkehr und dem Salz. Wir versuchen, sie so gut wie möglich zu unterstützen." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Have you ever considered planting different tree species?" text_de="Hast du schon mal überlegt, andere Baumarten zu pflanzen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that's a topic. Some species cope better with the conditions, but that's a long-term thing." text_de="Ja, das ist ein Thema. Manche Arten kommen mit den Bedingungen besser klar, aber das ist eine langfristige Sache." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I've been looking for you. Can you help me for a moment?" text_de="Ich hab dich schon gesucht. Kannst du mir kurz helfen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Sure, what's up? I'll be done here soon." text_de="Klar, was gibt's denn? Ich bin gleich hier fertig."/>
+  <entry id="20" previousId="19" speaker="player" text_en="It's about a tree on my property. It worries me." text_de="Es geht um einen Baum auf meinem Grundstück. Der macht mir Sorgen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I can take a look at it when I have the chance. But for now, I'm still busy here. We can talk about it later." text_de="Das kann ich mir bei Gelegenheit mal ansehen. Aber jetzt bin ich hier noch beschäftigt. Wir können später drüber reden." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I wanted to ask you about something in the forest." text_de="Ich wollte dich wegen einer Sache im Wald fragen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I'm tied up here for a while. We can discuss it later in peace." text_de="Ich bin hier noch eine Weile beschäftigt. Wir können das später in Ruhe besprechen." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="No hurry, I just wanted to chat." text_de="Keine Eile, ich wollte nur quatschen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Well then, now you know what I'm up to. But I have to get going soon. The next trees are waiting." text_de="Na dann, jetzt weißt du, was ich so treibe. Ich muss aber gleich weiter. Die nächsten Bäume warten." relationship="plus"/>
+</conversation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey there?" text_de="Ja, hallo?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Oh, am I interrupting your workout?" text_de="Oh, störe ich dich beim Training?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Nonsense. I can talk and move. Go ahead." text_de="Quatsch. Ich kann reden und mich bewegen. Leg los." relationship="plus"/>
+</conversation>

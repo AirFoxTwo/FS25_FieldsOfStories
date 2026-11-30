@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The machine has to go to the dealer lot and stand ready there." text_de="Die Maschine muss zum Händlerplatz und dort bereitstehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="People will look at it at the fair." text_de="Die Leute schauen sie sich auf der Messe an." />
+  <entry id="3" previousId="2" speaker="player" text_en="Stand ready means what?" text_de="Bereitstehen heißt?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Drive it over and park it properly. The rest is my business." text_de="Hinfahren und ordentlich hinstellen. Der Rest ist meine Sache." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring it to the dealer." text_de="Ich bring sie zum Händler." startQuest="andy_fair_preparation" />
+  <entry id="6" previousId="4" speaker="player" text_en="I've got no time for the fair." text_de="Für die Messe hab ich keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. You've got two days, that's plenty." text_de="Stark. Zwei Tage hast du Zeit, das reicht locker." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then I'll have to manage on my own." text_de="Verstehe. Dann muss ich's allein hinkriegen." />
+</conversation>

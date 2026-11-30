@@ -81872,5 +81872,9 @@
     </neighbourWorkplaceAssignments>
     <hiddenObjects>
         <object name="gate6m" index="7|0|0|12|19|9" x="-266.000000" y="59.015003" z="136.000000"/>
+        <object name="gate6m" index="7|0|0|12|50|6" x="-440.264008" y="58.039501" z="-77.000000"/>
+        <object name="gate4m" index="7|0|0|12|15|4" x="-403.000000" y="58.927002" z="-40.000000"/>
+        <object name="gate4m" index="7|0|0|12|2|4" x="-430.200012" y="60.996803" z="-297.700012"/>
+        <object name="gate4m" index="7|0|0|12|40|6" x="-420.000000" y="61.285503" z="-358.100006"/>
     </hiddenObjects>
 </mapConfiguration>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The furniture is at Susan's, all unloaded." text_de="Die Möbel stehen bei Susan, alles abgeladen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then the place downstairs is finally empty." text_de="Dann ist die Bude unten endlich leer." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="They all arrived in one piece, nothing tipped over." text_de="Sind alle heil dort, nichts umgekippt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="In one piece. That was my only worry." text_de="Heil. Das war meine einzige Sorge." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was just hauling." text_de="War doch nur Schlepperei." />
+  <entry id="6" previousId="5" speaker="npc" text_en="That's exactly what it isn't. And if Susan starts swearing while assembling it, she should call me, not you." text_de="Genau das ist es eben nicht. Und wenn Susan beim Aufbau flucht, soll sie mich anrufen, nicht dich." relationship="plus" />
+</conversation>

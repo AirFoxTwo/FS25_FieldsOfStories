@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The plough still needs a wash." text_de="Der Pflug muss noch gewaschen werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick it up, wash it, return it to my yard and unhitch it there." text_de="Hol ihn ab, wasch ihn und bring ihn auf meinen Hof zurück. Dort kuppelst du ihn ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the plough." text_de="Gut, den Pflug nehme ich mir vor." startQuest="paul_plough_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the plough today." text_de="Heute schaffe ich den Pflug nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the plough is being handled." text_de="Gut. Dann ist den Pflug in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the plough will have to wait for now." text_de="Alles klar, dann bleibt der Pflug erst einmal offen." />
+</conversation>

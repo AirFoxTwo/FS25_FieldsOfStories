@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What would you buy if money were no object?" text_de="Was würdest du kaufen, wenn Geld keine Rolle spielte?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A proper lathe. Then I could make the parts instead of waiting for them." text_de="Eine anständige Drehbank. Dann könnte ich Teile bauen, statt auf sie zu warten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You'd have half the village at your door for that." text_de="Dann hättest du das halbe Dorf an der Tür."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You don't need a lathe, you need more sleep." text_de="Du brauchst keine Drehbank, du brauchst mehr Schlaf."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Half the village is already at my door. A lathe would at least make it quicker." text_de="Das halbe Dorf steht schon an meiner Tür. Mit Drehbank ginge es wenigstens schneller." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Sleep doesn't turn a shaft." text_de="Schlaf dreht keine Welle." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So the lathe stays on the list." text_de="Die Drehbank bleibt also auf der Liste."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The list is long. The lathe is on page one." text_de="Die Liste ist lang. Die Drehbank steht auf Seite eins." relationship="plus"/>
+</conversation>

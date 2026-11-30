@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Look, Joe, here are fresh molehills. The soil is very dark and loose." text_de="Schau mal, Joe, hier sind frische Maulwurfshügel. Die Erde ist ganz dunkel und locker."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, they are new. I wonder if they will affect the pasture?" text_de="Ja, die sind neu. Ob die wohl die Weide beeinflussen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I crumbled some soil. It seems well-aerated. Maybe the burrows even help the soil." text_de="Ich habe etwas Erde zerbröselt. Sie scheint gut belüftet zu sein. Vielleicht helfen die Wühlspuren sogar dem Boden."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That could be. But the hills are a bit annoying already." text_de="Das könnte sein. Aber die Hügel sind schon etwas lästig."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I'm considering whether the natural burrows could improve soil aeration in the pasture. We should discuss this in more detail later." text_de="Ich überlege, ob die natürlichen Wühlspuren die Bodenbelüftung auf der Weide verbessern können. Das sollten wir später genauer besprechen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Good idea, we'll do that afterward." text_de="Gute Idee, das machen wir nachher."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Alright, then let's keep going for now. We'll talk about it later." text_de="Alles klar, dann lass uns erstmal weitergehen. Wir sprechen später darüber."/>
+</conversation>

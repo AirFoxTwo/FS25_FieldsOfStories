@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I would like to have the slurry tank back clean; washing it is still outstanding." text_de="Ich würde das Güllefass gern sauber zurückhaben; das Auswaschen steht noch aus." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Bring the rinsed tank back to my yard and unhitch it there." text_de="Bring das ausgewaschene Fass auf meinen Hof zurück und kupple es dort ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Of course, I will look after the slurry tank." text_de="Gern, ich kümmere mich um das Güllefass." startQuest="emma_slurry_tank_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I am afraid I cannot get to the slurry tank today." text_de="Diesmal schaffe ich es leider nicht, das Güllefass zu erledigen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="That helps so much; I appreciate you taking on the slurry tank." text_de="Das hilft mir sehr; mit dem Güllefass bist du mir eine Stütze." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem; I will find another way to deal with the slurry tank later." text_de="Kein Problem; dann finde ich später einen anderen Weg für das Güllefass." />
+</conversation>

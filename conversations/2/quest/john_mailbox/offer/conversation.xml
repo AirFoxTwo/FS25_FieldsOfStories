@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Excuse the question, but the mailbox on our farm is overflowing." text_de="Entschuldige die Frage, aber der Briefkasten bei uns läuft über." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I have the mail together on the yard. If you'd take it with you and drop it off, I'd be very grateful." text_de="Ich hab die Post auf dem Hof zusammen. Wenn du sie mitnehmen und wegbringen würdest, wäre ich dir sehr dankbar." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I take it straight away?" text_de="Soll ich sie gleich mitnehmen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. It's not much, but I simply don't get to it, and there's more every day." text_de="Ja, bitte. Es ist nicht viel, aber ich schaffe es einfach nicht, und es wird jeden Tag mehr." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it away." text_de="Ich bringe sie weg." startQuest="john_mailbox" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, I'm afraid." text_de="Heute geht es nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="I thank you. Really very kind of you." text_de="Ich danke dir. Wirklich sehr freundlich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Of course. I don't want to press you." text_de="Natürlich. Ich will dich nicht bedrängen." />
+</conversation>

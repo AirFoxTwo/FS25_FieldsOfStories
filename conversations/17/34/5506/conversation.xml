@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, you're back already? Today really is a hassle." text_de="Na, auch schon wieder da? Heute ist echt der Wurm drin."/>
+  <entry id="2" previousId="1" speaker="player" text_en="You look like you've already had half the day behind you. What's going on?" text_de="Du siehst aus, als hättest du den halben Tag schon hinter dir. Was ist los?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, the usual rush. I still need to sort out something about the sides for the GX 520. Maybe there's a quicker solution." text_de="Ach, die übliche Hektik. Muss noch wegen der Bordwände vom GX 520 was klären. Vielleicht gibt's da eine schnellere Lösung."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Quicker solution? Were you thinking of a quick-release system?" text_de="Schnellere Lösung? Dachtest du an so ein Schnellverschluss-System?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, exactly. I've already been wondering if such a system is worth it." text_de="Ja, genau. Ich hab schon überlegt, ob sich so ein System lohnt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Do you think the time savings justify the costs?" text_de="Meinst du, die Zeitersparnis rechtfertigt die Kosten?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="No idea. I need to see what the workshop says about it first. Maybe it's just throwing money away." text_de="Keine Ahnung. Muss ich erst mal sehen, was die Werkstatt dazu sagt. Vielleicht ist es rausgeschmissenes Geld." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Have you already looked for something concrete?" text_de="Hast du schon was Konkretes rausgesucht?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Not really. I just parked the tractor and wanted to feel it out first. But as always: no time." text_de="Noch nicht richtig. Hab erst mal den Traktor abgestellt und wollte mal vorfühlen. Aber wie immer: keine Zeit." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="In the fall, that could really save your butt." text_de="Im Herbst könnte dir das echt den Hintern retten."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yeah, that would be something. But there's still so much other stuff to do until then." text_de="Ja, das wäre schon was. Aber bis dahin ist noch so viel anderes Zeug zu tun." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I thought converting it wouldn't be a big deal with that trailer." text_de="Ich dachte, das Umrüsten wäre bei dem Anhänger kein großes Ding."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It's not, if you have the time. But I'm fed up with the endless fiddling." text_de="Ist es auch nicht, wenn man mal Zeit hat. Aber ich hab die Nase voll von dem ewigen Gefrickel." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="You could ask in the workshop what they say about it." text_de="Du könntest doch mal in der Werkstatt fragen, was die dazu sagen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, I'll do that as soon as I finally find someone here who isn't just twiddling their thumbs." text_de="Ja, das werde ich gleich machen, wenn ich hier endlich einen finde, der nicht selbst Däumchen dreht." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I saw you brought the GX 520. Do you want to make some changes?" text_de="Ich hab gesehen, du hast den GX 520 dabei. Willst du was umbauen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Make changes? Maybe. I'm wondering if I can change those stupid sides faster." text_de="Umbauen? Vielleicht. Ich überleg, ob ich diese blöden Bordwände schneller wechseln kann."/>
+  <entry id="18" previousId="17" speaker="player" text_en="You mean like a quick-release system?" text_de="Du meinst so ein Schnellverschluss-System?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, exactly something like that. But I need to see if it even fits first." text_de="Ja, genau sowas. Muss aber erst mal sehen, ob das überhaupt passt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I know someone who retrofitted that. He's happy with it." text_de="Ich kenne wen, der hat das nachgerüstet. Der ist zufrieden."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Oh yeah? If it really helps, that would be worth considering. But I have no time for endless tinkering." text_de="Ach ja? Wenn das wirklich was bringt, wäre das eine Überlegung wert. Aber ich hab keine Zeit für ewige Bastelei."/>
+  <entry id="22" previousId="21" speaker="player" text_en="If you can cut the changeover time in half, it's worth it." text_de="Wenn du die Wechselzeit halbieren kannst, lohnt sich das doch."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Cut in half? Keep dreaming. But even less fiddling would be something." text_de="Halbieren? Träum weiter. Aber selbst weniger Gefummel wäre schon was." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Maybe the workshop can install it quickly." text_de="Vielleicht kann die Werkstatt das schnell einbauen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Quick? They've never done anything quickly here." text_de="Schnell? Die haben hier noch nie etwas schnell gemacht." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="I can help you out if you want." text_de="Ich kann dir ja mal helfen, wenn du willst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Help? No, leave it. I don't need someone standing in my way." text_de="Helfen? Nee, lass mal. Ich brauch keinen, der mir im Weg steht." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="How much does something like that cost?" text_de="Was kostet denn so was?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="No idea. Probably too much for the little time savings." text_de="Keine Ahnung. Wahrscheinlich zu viel für das bisschen Zeitersparnis." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Nice day for some tinkering, huh?" text_de="Schöner Tag zum Schrauben, oder?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Nice? Nice is when the business is running. Today everything is at a standstill because I have to take care of such little things." text_de="Schön? Schön ist, wenn der Betrieb läuft. Heute steht alles still, weil ich mich um so Kleinkram kümmern muss."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Well, converting a trailer is not just a little thing." text_de="Na, so ein Anhängerumbau ist doch kein Kleinkram."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, it exactly is. Little things that distract from the essentials." text_de="Doch, genau das ist es. Kleinkram, der vom Wesentlichen abhält." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="What do you need to get done?" text_de="Was musst du denn machen lassen?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I'm going to take a look at this quick-release thing. Maybe there's something useful." text_de="Ich schau mir mal diese Schnellverschluss-Geschichte an. Vielleicht gibt's da was Brauchbares." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="At least you have time to take a breather." text_de="Immerhin hast du Zeit, mal durchzuatmen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Take a breather? Easy for you to say. I have two more farms waiting for me." text_de="Durchatmen? Du hast gut reden. Ich hab noch zwei Höfe, die auf mich warten." relationship="minus"/>
+</conversation>

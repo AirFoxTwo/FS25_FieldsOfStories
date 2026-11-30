@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The slurry tank is standing half full at the yard and has to be washed out before the next load." text_de="Das Güllefass steht halb voll am Hof und muss vor der nächsten Fuhre ausgewaschen werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Inside and out. If that dries on, it won't come off." text_de="Innen und außen. Wenn das antrocknet, geht es nicht mehr raus." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm to take care of that?" text_de="Und das soll ich übernehmen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. Hitch up the tank, wash it out, back on its spot at the yard. I can't get away from here." text_de="Ja. Fass anhängen, auswaschen, wieder auf seinen Platz am Hof. Ich komm hier nicht weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the tank and wash it out." text_de="Ich hol das Fass und wasch es aus." startQuest="brian_slurry_tank_washout" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Unhitched on its spot at the end, yes?" text_de="Gut. Am Ende abgehängt auf seinen Platz, ja?" relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Then I'll have to schedule the next load differently." text_de="Dann muss ich die nächste Fuhre anders legen." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The hydrant is standing at the selling point." text_de="Der Hydrant steht an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And undamaged?" text_de="Und unbeschädigt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Undamaged. Compact, but it has some weight." text_de="Unbeschädigt. Kompakt, aber er hat Gewicht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I believe you." text_de="Das glaub ich dir." />
+  <entry id="5" previousId="4" speaker="player" text_en="It fitted anyway." text_de="Hat trotzdem gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

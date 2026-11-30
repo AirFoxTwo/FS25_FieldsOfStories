@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does anyone ever bring your tools back?" text_de="Bringt dir eigentlich jemand deine Werkzeuge zurück?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They bring them back. Whether it's the same spanner is another question." text_de="Zurückgebracht wird schon. Ob es derselbe Schlüssel ist, ist eine andere Frage."/>
+  <entry id="3" previousId="2" speaker="player" text_en="A deposit might help with that." text_de="Eine Kaution könnte da helfen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like you just don't like lending things." text_de="Klingt, als würdest du einfach nichts verleihen wollen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A deposit, and their name on the board. I might even enjoy that." text_de="Eine Kaution und der Name an der Tafel. Das könnte mir sogar gefallen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I lend. I just remember what I lent." text_de="Ich verleihe. Ich merke mir nur, was ich verliehen habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll bring yours back in one piece." text_de="Ich bring deins heil zurück."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="One piece is all I ask." text_de="Heil ist alles, was ich verlange." relationship="plus"/>
+</conversation>

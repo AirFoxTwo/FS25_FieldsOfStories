@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The feed is delivered. Three pallets, all there." text_de="Das Futter ist abgeliefert. Drei Paletten, alle da." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All three?" text_de="Alle drei?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All three, nothing tipped over." text_de="Alle drei, nichts umgefallen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Perfect, then the store is stocked again and I don't have to think about it tonight." text_de="Perfekt, dann ist das Lager wieder voll und ich muss heute Abend nicht mehr daran denken." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was quick." text_de="Das war ja schnell." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still, it was sitting in my head all day. Thanks!" text_de="Trotzdem saß es den ganzen Tag im Kopf. Danke!" relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The cement bricks are delivered." text_de="Die Zementsteine sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All of them already?" text_de="Schon alle?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All of them, and none of them broke." text_de="Alle, und keiner ist gebrochen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was properly heavy, wasn't it?" text_de="Das war ganz schön schwer, oder?" />
+  <entry id="5" previousId="4" speaker="player" text_en="It was, yes." text_de="War es, ja." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I believe you straight away. At least it's off my yard now." text_de="Das glaube ich dir sofort. Wenigstens ist das jetzt von meinem Hof weg." relationship="plus" />
+</conversation>

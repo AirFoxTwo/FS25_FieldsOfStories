@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm just refueling and I keep thinking about the harrow from yesterday." text_de="Hey Joe. Bin grad am Tanken und muss die ganze Zeit an die Egge von gestern denken."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What was wrong with the harrow?" text_de="Was war denn mit der Egge los?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="One tooth was totally bent. I straightened it out with heat and a hammer." text_de="Der eine Zahn war total verbogen. Hab ihn mit Hitze und Hammer wieder hingebogen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="At least you did it yourself." text_de="Wenigstens hast du's selbst hingekriegt."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, doing it yourself is still the safest. But it still eats up time." text_de="Ja, selber machen ist halt immer noch am sichersten. Aber Zeit frisst es trotzdem." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like you need something new." text_de="Klingt, als bräuchtest du mal was Neues."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="New stuff costs money, and I know the old stuff. A cultivator might be something to consider, but not today." text_de="Neues kostet Geld, und ich kenn den alten Kram. Ein Grubber wär vielleicht mal was, aber nicht heute." relationship="minus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Heat and hammer, sounds like quite the operation." text_de="Hitze und Hammer, klingt nach 'ner ordentlichen Aktion."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It was quite an operation. The workshop would probably have sold a new tooth right away." text_de="War auch 'ne ordentliche Aktion. Die Werkstatt hätte vermutlich gleich 'nen neuen Zahn verkauft." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Sounds like typical fiddling around." text_de="Klingt nach 'ner typischen Fummelei."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yeah, exactly, lost another hour that's missing elsewhere." text_de="Ja genau, wieder 'ne Stunde verloren, die woanders fehlt."/>
+  <entry id="12" previousId="11" speaker="player" text_en="You know your way around the old stuff." text_de="Kennst dich eben aus mit dem alten Zeug."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Knowing your way around doesn't mean it goes faster. But better than nothing." text_de="Auskennen heißt nicht, dass es schneller geht. Aber besser als nichts." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Maybe a cultivator would be worth it after all." text_de="Vielleicht wär ein Grubber doch mal was."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Maybe. But I've repaired the old stuff so often, it just keeps running somehow." text_de="Vielleicht. Aber ich hab den alten Kram so oft repariert, der läuft schon irgendwie." relationship="minus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="At least the rest is still running." text_de="Immerhin läuft der Rest noch."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, the rest causes less trouble. Every now and then you have to fix something." text_de="Ja, der Rest macht weniger Ärger. Ab und zu muss man halt was richten." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I would have replaced the old harrow a long time ago." text_de="Ich hätte die alte Egge schon längst ersetzt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Oh, replaced it. As if it were that easy. The old stuff at least runs when you know it." text_de="Ach, ersetzt. Als ob das so einfach wär. Der alte Kram läuft wenigstens, wenn man ihn kennt."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I just meant it might be more efficient." text_de="Ich meinte ja nur, dass es vielleicht effizienter wär."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Efficient or not. As long as the harrow does its job, it stays." text_de="Effizient hin oder her. Solange die Egge ihren Dienst tut, bleibt sie." relationship="minus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Sometimes old stuff is better than you think." text_de="Manchmal ist altes Zeug besser, als man denkt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Exactly, you know what you have. And sometimes heat and a hammer are just enough." text_de="Genau, man weiß, was man hat. Und manchmal reicht halt Hitze und ein Hammer." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="You and your old techniques, it'll be fine." text_de="Du und deine alte Technik, das wird schon."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="It will be fine, still better than paying a monthly rate for new machines." text_de="Wird schon, immer noch besser als jeden Monat 'ne Rate für neue Maschinen." relationship="plus"/>
+</conversation>

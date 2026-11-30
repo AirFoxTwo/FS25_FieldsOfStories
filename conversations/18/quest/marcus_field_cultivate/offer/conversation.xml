@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm behind on preparing my fields." text_de="Ich bin mit der Bestellung meiner Felder hintendran." />
+  <entry id="2" previousId="1" speaker="npc" text_en="One still needs cultivating, and my days are stacked with appointments." text_de="Eines muss noch bestellt werden, und bei mir steht Termin auf Termin." />
+  <entry id="3" previousId="2" speaker="player" text_en="Just cultivating, no sowing?" text_de="Nur bestellen, nichts säen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Only cultivating. If that's done, at least I won't be even later with the sowing." text_de="Nur bestellen. Wenn das durch ist, bin ich beim Säen wenigstens nicht noch später dran." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll cultivate the field." text_de="Alles klar, ich bestelle das Feld." startQuest="marcus_field_cultivate" />
+  <entry id="6" previousId="4" speaker="player" text_en="I don't have the time for that." text_de="Dafür hab ich keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll keep the phone on me if anything comes up out there." text_de="Danke dir. Ich hab das Telefon bei mir, falls draußen was ist." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then the field has to wait." text_de="Verstanden. Dann muss das Feld warten." />
+</conversation>

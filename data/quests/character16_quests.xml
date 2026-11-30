@@ -1,0 +1,1387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="andy_demo_machine">
+    <name>
+      <de>Vorführmaschine zum Bauernhof</de>
+      <en>Demo machine to a farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du einen Vorführtraktor beim Händler abholst und zu Brians Hof bringst. Stell ihn dort ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Brian die Übergabe-Infos durchzugeben. Ruf Brian an, und die Sache ist erledigt; der Traktor bleibt noch ein paar Minuten bei ihm stehen.</de>
+      <en>Andy wants you to collect a demo tractor at the dealer and bring it to Brian's farm. Park it there, call Andy to say you arrived — he then asks you to pass the hand-over information on to Brian. Call Brian and you are done; the tractor stays with him for a few more minutes.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <!-- R24 M9: the run ends with the player's call to Brian, so no second (incoming) report call. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="tractor"/>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <!-- Farmer yard target: the homebase LARGE AREA of Brian (21), never a character-size / on-foot
+           slot and never an oversize slot of another yard. -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe den Traktor zu Brians Hof</de>
+          <en>Bring the tractor to Brian</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor bei Brian ab</de>
+          <en>Park the tractor at Brian's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- Player-dialled ("I arrived"): nothing rings on its own; the player opens the phone and
+           presses the contact button (IAQuestMeeting.dialPendingPlayerCall). -->
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine/call_andy/conversation.xml" />
+      </step>
+      <!-- Second player-dialled call. Andy asked for the information to be passed on to Brian, so
+           the player phones the farmer who received the machine. -->
+      <step id="call_brian" type="phone_call">
+        <name>
+          <de>Ruf Brian an und berichte</de>
+          <en>Call Brian and report back</en>
+        </name>
+        <character>21</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine/call_brian/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_tour">
+    <name>
+      <de>Mehrtägige Demo-Tour</de>
+      <en>Multi-day demo tour</en>
+    </name>
+    <description>
+      <de>Andy schickt einen Vorführtraktor auf Tour: Bring ihn zu Brians Hof, damit Brian ihn heute testen kann, und sprich mit ihm. Hol ihn am nächsten Morgen wieder ab und hör dir Brians Fazit im Gespräch an. Fahr dann weiter zu Paul, lass ihn den Traktor ebenfalls testen, und hör am nächsten Morgen auch Pauls Fazit. Bring den Traktor danach zurück zum Händler und melde dich dort persönlich bei Andy.</de>
+      <en>Andy sends a demo tractor on tour: bring it to Brian's farm so Brian can try it today, and talk to him. Collect it the next morning and listen to Brian's verdict in person. Then continue to Paul, let him try the tractor too, and hear Paul's verdict the next morning. Afterwards return the tractor to the dealer and report to Andy there in person.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>120</timeLimitHours>
+    <!-- R24 M9: the run ends with the in-person debrief at the dealer, so no completion call fires
+         afterwards (the doubled "time transition + call" ending is gone). -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="tractor"/>
+    <reward>
+      <money>1200</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="goto_farm_1" type="goto">
+        <name>
+          <de>Bringe den Traktor zu Brians Hof</de>
+          <en>Bring the tractor to Brian</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="meet_farmer_1" type="meet_character">
+        <name>
+          <de>Sprich mit Brian beim Test</de>
+          <en>Talk to Brian during the test</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <character>21</character>
+        <conversation ref="conversations/16/quest/andy_demo_tour/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_farm_1</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="wait_next_day" type="wait">
+        <name>
+          <de>Warte bis zum nächsten Morgen</de>
+          <en>Wait until the next morning</en>
+        </name>
+        <untilTime>8</untilTime>
+      </step>
+      <!-- R24 M9: short, self-contained objective. The old name ("Hol den Traktor ab und hör dir
+           Brians Fazit an") was the longest text of the chain and was rendered clipped as
+           "Quest: …" in the one-line side notification bar (IAQuestManager:_syncQuestHud). -->
+      <step id="meet_farmer_1_again" type="meet_character">
+        <name>
+          <de>Brians Fazit anhören</de>
+          <en>Hear Brian's verdict</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <character>21</character>
+        <conversation ref="conversations/16/quest/andy_demo_tour/verdict_brian/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_next_day</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="goto_farm_2" type="goto">
+        <name>
+          <de>Fahre weiter zu Pauls Hof</de>
+          <en>Continue to Paul's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="meet_farmer_2" type="meet_character">
+        <name>
+          <de>Sprich mit Paul beim Test</de>
+          <en>Talk to Paul during the test</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <character>17</character>
+        <conversation ref="conversations/16/quest/andy_demo_tour/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_farm_2</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="wait_return_day" type="wait">
+        <name>
+          <de>Warte bis zum nächsten Morgen</de>
+          <en>Wait until the next morning</en>
+        </name>
+        <untilTime>8</untilTime>
+      </step>
+      <step id="meet_farmer_2_again" type="meet_character">
+        <name>
+          <de>Pauls Fazit anhören</de>
+          <en>Hear Paul's verdict</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>17</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <character>17</character>
+        <conversation ref="conversations/16/quest/andy_demo_tour/verdict_paul/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_return_day</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="return_shop" type="goto">
+        <name>
+          <de>Traktor zurück zum Händler</de>
+          <en>Tractor back to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Traktor beim Händler abstellen</de>
+          <en>Park the tractor at the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <!-- R24 M9: the former "report" was a time-skip cinematic AND a completion call, i.e. the
+           report happened twice. The time skip stays — it is now about documenting the working hours
+           and looking the machine over for damage — and the actual report is ONE in-person
+           conversation with Andy at the dealer (skipCompletionCall above). -->
+      <step id="document_hours" type="check">
+        <name>
+          <de>Notiere Stunden und Schäden</de>
+          <en>Log hours and check damage</en>
+        </name>
+        <position selector="shopSpawn" />
+        <checkDurationSeconds>10</checkDurationSeconds>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>10</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_checking</line>
+          <line>ia_cinematic_andy_report_2</line>
+          <line>ia_cinematic_andy_report_3</line>
+        </cinematicLines>
+      </step>
+      <step id="report_to_andy" type="meet_character">
+        <name>
+          <de>Melde dich bei Andy</de>
+          <en>Report to Andy</en>
+        </name>
+        <position selector="shopSpawn" />
+        <character>16</character>
+        <conversation ref="conversations/16/quest/andy_demo_tour/report/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>document_hours</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_fair_preparation">
+    <name>
+      <de>Messevorbereitung</de>
+      <en>Fair preparation</en>
+    </name>
+    <description>
+      <de>Andy bereitet eine Messe vor. Hol den Vorführ-Traktor beim Händler und stelle ihn bereit.</de>
+      <en>Andy is preparing a fair. Collect the demo tractor at the dealer and get it ready.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_collect" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine bereit</de>
+          <en>Get the machine ready</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_customer_machine_pickup">
+    <name>
+      <de>Kundenmaschine zum Händler</de>
+      <en>Customer machine to the dealer</en>
+    </name>
+    <description>
+      <de>Ein Kunde von Andy gibt seine Maschine in Zahlung. Hol den Traktor vom Hof des Kunden ab und bring ihn zum offiziellen Shop-Spawnbereich des Händlers.</de>
+      <en>One of Andy's customers is trading in his machine. Collect the tractor from the customer's farm and bring it to the dealer's official shop spawn area.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>450</money>
+      <relationship>130</relationship>
+    </reward>
+    <steps>
+      <step id="goto_customer" type="goto">
+        <name>
+          <de>Fahre zum Hof des Kunden</de>
+          <en>Drive to the customer's farm</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>18</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>18</character>
+        <name>
+          <de>Übernimm die Kundenmaschine</de>
+          <en>Take over the customer machine</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>18</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Bringe die Maschine zum Händler</de>
+          <en>Bring the machine to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Maschine beim Händler abstellen</de>
+          <en>Park the machine at the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_spare_part_delivery">
+    <name>
+      <de>Ersatzteil liefern</de>
+      <en>Deliver a spare part</en>
+    </name>
+    <description>
+      <de>Andy bittet dich, ein Ersatzteil zum Kunden zu bringen.</de>
+      <en>Andy asks you to bring a spare part to the customer.</en>
+    </description>
+    <type>delivery</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_part: data/cartWheel_visual.i3d (mod-eigenes Prop-Visual (generierte Collision-Skin), R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_part" type="spawn_item">
+        <name>
+          <de>Hol das Ersatzteil</de>
+          <en>Get the spare part</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>prop</itemType>
+        <propFilename>$data/maps/mapEU/textures/props/cartWheel.i3d</propFilename>
+        <collisionSkin>box22</collisionSkin>
+        <mass>60</mass>
+        <itemName>cartWheel</itemName>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_part" type="pickup_item">
+        <name>
+          <de>Nimm das Ersatzteil auf</de>
+          <en>Pick up the spare part</en>
+        </name>
+        <itemStepRef>spawn_part</itemStepRef>
+        <itemName>cartWheel</itemName>
+      </step>
+      <step id="deliver_part" type="deliver_item">
+        <name>
+          <de>Bringe das Ersatzteil zum Kunden</de>
+          <en>Bring the part to the customer</en>
+        </name>
+        <itemStepRef>spawn_part</itemStepRef>
+        <itemName>cartWheel</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_wash_before_return">
+    <name>
+      <de>Vor Rückgabe waschen</de>
+      <en>Wash before return</en>
+    </name>
+    <description>
+      <de>Ein Bauer hat den Vorführtraktor zurückgegeben, aber er ist noch dreckig. Hol ihn auf dem Hof des Bauern ab, wasch ihn gründlich und bring ihn anschließend zur Werkstatt.</de>
+      <en>A farmer has handed the demo tractor back, but it is still dirty. Collect it at the farmer's yard, wash it thoroughly and then take it to the workshop.</en>
+    </description>
+    <type>maintenance</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <!-- R24 M9: start is the FARMER's yard (large_area of Brian, 21), not Andy's private homebase,
+           and the machine is handed over there. -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Fahre zu Brians Hof</de>
+          <en>Drive to Brian's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- The loan spawns at the authored place (IAQuestVehicleProvisioning:_resolveLoanPoses), so
+           the player really finds the tractor on the farmer's yard. -->
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>21</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="wash_machine" type="wash_vehicle">
+        <name>
+          <de>Wasche die Maschine</de>
+          <en>Wash the machine</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <!-- The workshop parking area is the destination; the repair trigger is not a parking pose. -->
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Bringe den Traktor zur Werkstatt</de>
+          <en>Take the tractor to the workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Traktor: Werkstatt</de>
+          <en>Park tractor at workshop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>workshop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_customer_visit">
+    <name>
+      <de>Kundenbesuch begleiten</de>
+      <en>Accompany a customer visit</en>
+    </name>
+    <description>
+      <de>Andy bittet dich, ihn bei einem Kundenbesuch zu begleiten. Triff ihn am öffentlichen Treffpunkt.</de>
+      <en>Andy asks you to accompany him on a customer visit. Meet him at the designated public meeting area.</en>
+    </description>
+    <type>social</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="wait_meet" type="wait">
+        <name>
+          <de>Gehe am Tag zum öffentlichen Treffpunkt</de>
+          <en>Go to the public meeting area during the day</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <fromTime>6</fromTime>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="attend_visit" type="check">
+        <name>
+          <de>Den Hof ablaufen</de>
+          <en>Walk the yard</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>public_place</placeType>
+        </position>
+        <checkDurationSeconds>12</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_andy_visit_1</line>
+          <line>ia_cinematic_andy_visit_2</line>
+          <line>ia_cinematic_andy_visit_3</line>
+        </cinematicLines>
+      </step>
+      <step id="meet_andy" type="meet_character">
+        <name>
+          <de>Triff Andy</de>
+          <en>Meet Andy</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/16/quest/andy_customer_visit/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>attend_visit</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_timed_return">
+    <name>
+      <de>Zeitlimit-Rückgabe</de>
+      <en>Timed return</en>
+    </name>
+    <description>
+      <de>Andy bittet dich, die Vorführmaschine rechtzeitig zum Händler zurückzubringen.</de>
+      <en>Andy asks you to return the demo machine to the dealer in time.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>6</timeLimitHours>
+    <reward>
+      <money>900</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="goto_collect" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_oversize_transport">
+    <name>
+      <de>Sonderanfertigung transportieren</de>
+      <en>Transport a custom build</en>
+    </name>
+    <description>
+      <de>Andy bittet dich, den Vorführ-Traktor beim Händler zu übernehmen und in die Ausstellungsfläche zu fahren.</de>
+      <en>Andy asks you to take over the demo tractor at the dealer and drive it to the display area.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>1100</money>
+      <relationship>330</relationship>
+    </reward>
+    <steps>
+      <step id="goto_collect" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <minPlaceSize>oversize_vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_combine">
+    <name>
+      <de>Vorführmähdrescher zum Hof</de>
+      <en>Demo combine to a farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du einen Vorführmähdrescher beim Händler abholst und zu Emmas Hof bringst. Stell ihn auf dem Hof ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Emma die Übergabe-Infos durchzugeben. Ruf Emma an, danach ist die Sache erledigt; der Mähdrescher bleibt noch ein paar Minuten stehen.</de>
+      <en>Andy wants you to collect a demo combine at the dealer and bring it to Emma's farm. Park it at the yard, call Andy to say you arrived — he then asks you to pass the hand-over information on to Emma. Call Emma and you are done; the combine stays there for a few more minutes.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <!-- R24 M9: same chain shape as andy_demo_machine — the player's call to the farmer closes it. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="combine"/>
+    <reward>
+      <money>900</money>
+      <relationship>260</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_combine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführmähdrescher</de>
+          <en>Get the demo combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>combine</vehicleType>
+      </step>
+      <!-- Farmer yard target: Emma's (20) homebase LARGE AREA (a combine-sized yard slot), never a
+           character-size slot and never an occupied one (IAQuestManager:_guardQuestPlaceOccupancy). -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe den Mähdrescher zu Emma</de>
+          <en>Bring the combine to Emma's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_combine" type="park_vehicle">
+        <name>
+          <de>Mähdrescher bei Emma abstellen</de>
+          <en>Park the combine at Emma's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_combine/call_andy/conversation.xml" />
+      </step>
+      <step id="call_emma" type="phone_call">
+        <name>
+          <de>Ruf Emma an und berichte</de>
+          <en>Call Emma and report back</en>
+        </name>
+        <character>20</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_combine/call_emma/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_sprayer">
+    <name>
+      <de>Vorführspritze zum Hof</de>
+      <en>Demo sprayer to a farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du eine Vorführspritze beim Händler abholst und zu Jakobs Hof bringst. Stell sie dort ab, kuppel sie vom Traktor ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Jakob die Übergabe-Infos durchzugeben. Ruf Jakob an, danach ist die Sache erledigt.</de>
+      <en>Andy wants you to collect a demo sprayer at the dealer and bring it to Jacob's farm. Park it there, unhitch it from the tractor, call Andy to say you arrived — he then asks you to pass the hand-over information on to Jacob. Call Jacob and you are done.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <!-- R24 M9: same chain shape as andy_demo_machine — the player's call to the farmer closes it. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <reward>
+      <money>700</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_sprayer" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol die Vorführspritze</de>
+          <en>Get the demo sprayer</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <vehiclePool>
+          <item>data/vehicles/amazone/ux5201super/ux5201super.xml</item>
+          <item>data/vehicles/berthoud/vantage4300/vantage4300.xml</item>
+          <item>data/vehicles/hardi/aeon5200/aeon5200.xml</item>
+          <item>data/vehicles/hardi/mega1200l/mega1200l.xml</item>
+        </vehiclePool>
+      </step>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe die Spritze zu Jakobs Hof</de>
+          <en>Bring the sprayer to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_sprayer" type="park_vehicle">
+        <name>
+          <de>Spritze bei Jakob abstellen</de>
+          <en>Park the sprayer at Jacob's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- R24 M9: the missing unhitching before the player phones. The sprayer is a quest LOAN and
+           has no fleet wrapper, so the stock detach handler cannot resolve it — the manager's
+           _evaluateQuestLoanDetachStep covers exactly that case. -->
+      <step id="detach_sprayer" type="detach_vehicle">
+        <name>
+          <de>Kuppel die Spritze ab</de>
+          <en>Unhitch the sprayer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <character>16</character>
+        <vehicleType>attachment</vehicleType>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_sprayer/call_andy/conversation.xml" />
+      </step>
+      <step id="call_jacob" type="phone_call">
+        <name>
+          <de>Ruf Jakob an und berichte</de>
+          <en>Call Jacob and report back</en>
+        </name>
+        <character>19</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_sprayer/call_jacob/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_machine_marcus">
+    <name>
+      <de>Vorführmaschine zu Markus' Hof</de>
+      <en>Demo machine to Marcus' farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du einen Vorführtraktor beim Händler abholst und zu Markus' Hof bringst. Stell ihn dort ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Markus die Übergabe-Infos durchzugeben. Ruf Markus an, und die Sache ist erledigt; der Traktor bleibt noch ein paar Minuten bei ihm stehen.</de>
+      <en>Andy wants you to collect a demo tractor at the dealer and bring it to Marcus' farm. Park it there, call Andy to say you arrived — he then asks you to pass the hand-over information on to Marcus. Call Marcus and you are done; the tractor stays with him for a few more minutes.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <!-- The run ends with the player's call to Marcus, so no second (incoming) report call. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="tractor"/>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <!-- Farmer yard target: Markus' homebase LARGE AREA (MapUS 1572 / MapEU 5461 / MapAS 1683). -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Traktor zu Markus' Hof</de>
+          <en>Tractor to Marcus' farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>18</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor bei Markus ab</de>
+          <en>Park the tractor at Marcus' yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>18</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- Player-dialled ("I arrived"): nothing rings on its own; the player presses the contact
+           button in the phone UI (IAQuestMeeting.dialPendingPlayerCall). -->
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_marcus/call_andy/conversation.xml" />
+      </step>
+      <!-- Andy asked for the information to be passed on to the farmer who received the machine. -->
+      <step id="call_marcus" type="phone_call">
+        <name>
+          <de>Ruf Markus an und berichte</de>
+          <en>Call Marcus and report back</en>
+        </name>
+        <character>18</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_marcus/call_marcus/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_machine_jacob">
+    <name>
+      <de>Vorführmaschine zu Jakobs Hof</de>
+      <en>Demo machine to Jacob's farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du einen Vorführtraktor beim Händler abholst und zu Jakobs Hof bringst. Stell ihn dort ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Jakob die Übergabe-Infos durchzugeben. Ruf Jakob an, und die Sache ist erledigt; der Traktor bleibt noch ein paar Minuten bei ihm stehen.</de>
+      <en>Andy wants you to collect a demo tractor at the dealer and bring it to Jacob's farm. Park it there, call Andy to say you arrived — he then asks you to pass the hand-over information on to Jacob. Call Jacob and you are done; the tractor stays with him for a few more minutes.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <!-- The run ends with the player's call to Jacob, so no second (incoming) report call. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="tractor"/>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <!-- Farmer yard target: Jacob's homebase LARGE AREA (MapUS 1573 / MapEU 5459 / MapAS 1681). -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe den Traktor zu Jakobs Hof</de>
+          <en>Bring tractor to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Parke den Traktor bei Jakob</de>
+          <en>Park the tractor at Jacob's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- Player-dialled ("I arrived"): nothing rings on its own; the player presses the contact
+           button in the phone UI (IAQuestMeeting.dialPendingPlayerCall). -->
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_jacob/call_andy/conversation.xml" />
+      </step>
+      <!-- Andy asked for the information to be passed on to the farmer who received the machine. -->
+      <step id="call_jacob" type="phone_call">
+        <name>
+          <de>Ruf Jakob an: Infos weitergeben</de>
+          <en>Call Jacob with the info</en>
+        </name>
+        <character>19</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_jacob/call_jacob/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="andy_demo_machine_emma">
+    <name>
+      <de>Vorführmaschine zu Emmas Hof</de>
+      <en>Demo machine to Emma's farm</en>
+    </name>
+    <description>
+      <de>Andy möchte, dass du einen Vorführtraktor beim Händler abholst und zu Emmas Hof bringst. Stell ihn dort ab, ruf Andy an und sag ihm, dass du angekommen bist — er bittet dich dann, Emma die Übergabe-Infos durchzugeben. Ruf Emma an, und die Sache ist erledigt; der Traktor bleibt noch ein paar Minuten bei ihr stehen.</de>
+      <en>Andy wants you to collect a demo tractor at the dealer and bring it to Emma's farm. Park it there, call Andy to say you arrived — he then asks you to pass the hand-over information on to Emma. Call Emma and you are done; the tractor stays with her for a few more minutes.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonthsMin>12</repeatableCooldownMonthsMin>
+    <repeatableCooldownMonthsMax>48</repeatableCooldownMonthsMax>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <!-- The run ends with the player's call to Emma, so no second (incoming) report call. -->
+    <skipCompletionCall>true</skipCompletionCall>
+    <randomVehicle category="tractor"/>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <!-- Farmer yard target: Emma's homebase LARGE AREA (MapUS 1575 / MapEU 5456 / MapAS 1682). -->
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe den Traktor zu Emmas Hof</de>
+          <en>Bring the tractor to Emma's farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Parke den Traktor bei Emma</de>
+          <en>Park the tractor at Emma's yard</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>20</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <!-- Player-dialled ("I arrived"): nothing rings on its own; the player presses the contact
+           button in the phone UI (IAQuestMeeting.dialPendingPlayerCall). -->
+      <step id="call_andy" type="phone_call">
+        <name>
+          <de>Ruf Andy an: du bist angekommen</de>
+          <en>Call Andy: you have arrived</en>
+        </name>
+        <character>16</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_emma/call_andy/conversation.xml" />
+      </step>
+      <!-- Andy asked for the information to be passed on to the farmer who received the machine. -->
+      <step id="call_emma" type="phone_call">
+        <name>
+          <de>Ruf Emma an: Infos weitergeben</de>
+          <en>Call Emma with the info</en>
+        </name>
+        <character>20</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/16/quest/andy_demo_machine_emma/call_emma/conversation.xml" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_demo_machine">
+    <name>
+      <de>Vorführmaschine</de>
+      <en>Demo machine</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Die Vorführmaschine zum Hof bringen.</de>
+      <en>Recurring task: bring the demo machine to the farm.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>45</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe die Maschine zum Hof</de>
+          <en>Bring the machine to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_machine_transport">
+    <name>
+      <de>Maschinen-Überführung</de>
+      <en>Machine transport</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Andys Maschine zum Händler überführen.</de>
+      <en>Recurring task: transport Andy's machine to the dealer.</en>
+    </description>
+    <type>transport</type>
+    <character>16</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="goto_shop" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Drive to the dealer</en>
+        </name>
+        <position selector="shopSpawn" />
+      </step>
+      <step id="prepare_machine" type="spawn_vehicle">
+        <character>16</character>
+        <name>
+          <de>Hol den Vorführ-Traktor</de>
+          <en>Get the demo tractor</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/johnDeere/series6M/series6M.xml</xmlFilename>
+      </step>
+      <step id="goto_farm" type="goto">
+        <name>
+          <de>Bringe die Maschine zum Hof</de>
+          <en>Bring the machine to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>16</character>
+          <placeType>character_homebase</placeType>
+          <minPlaceSize>vehicle</minPlaceSize>
+        </position>
+      </step>
+      <step id="park_machine" type="park_vehicle">
+        <name>
+          <de>Stelle die Maschine ab</de>
+          <en>Park the machine</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+</quests>

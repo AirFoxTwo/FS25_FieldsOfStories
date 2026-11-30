@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A wheel is lying at my yard." text_de="Ein Rad liegt bei mir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The customer is waiting for it, his machine is standing." text_de="Der Kunde wartet darauf, seine Maschine steht." />
+  <entry id="3" previousId="2" speaker="player" text_en="A wheel? Nothing else?" text_de="Ein Rad? Sonst nichts?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Just the wheel. Sixty kilos, so bring something to load with. The customer is close by, but I can't get away from here." text_de="Nur das Rad. Sechzig Kilo, nimm also was zum Laden mit. Der Kunde ist nah, aber ich komm hier nicht weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring it to the customer." text_de="Ich bring es zum Kunden." startQuest="andy_spare_part_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not right now." text_de="Jetzt grad nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. The customer is already waiting." text_de="Stark. Der Kunde wartet schon." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. Then I'll bring it myself." text_de="Kein Ding. Dann bring ich's selbst hin." />
+</conversation>

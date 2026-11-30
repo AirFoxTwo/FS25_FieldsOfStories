@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My trailer is not clean yet, and I have enough else on my plate." text_de="Mein Anhänger wartet noch aufs Auswaschen; ich hab gerade anderes auf dem Zettel." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick up the trailer at its location, wash it out and bring it to the yard; unhitch it there and park it." text_de="Nimm den Anhänger an seinem Standort auf, wasch ihn aus und stell ihn am Hof ab; dort kuppelst du ihn ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the trailer in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme den Anhänger." startQuest="marcus_trailer_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the trailer as well right now." text_de="Ich kann den Anhänger gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the trailer." text_de="Danke, das nimmt bei dem Anhänger gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the trailer up again later myself." text_de="Na gut, dann muss ich den Anhänger später selbst wieder aufgreifen." />
+</conversation>

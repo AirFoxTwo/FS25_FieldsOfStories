@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Here we are again. The day flew by." text_de="Da wären wir wieder. Der Tag ist wie im Flug vergangen." />
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, the trip did us a lot of good." text_de="Ja, der Ausflug hat echt gutgetan." />
+  <entry id="3" previousId="2" speaker="npc" text_en="It did. I haven't talked so light-heartedly in a long time." text_de="Das hat er. Ich hab lange nicht mehr so unbeschwert geredet." />
+  <entry id="4" previousId="3" speaker="player" text_en="We should do that more often." text_de="Das sollten wir öfter machen." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Very gladly. But I've kept you busy long enough now." text_de="Sehr gern. Aber jetzt hab ich dich lange genug auf Trab gehalten." />
+  <entry id="6" previousId="5" speaker="player" text_en="Nonsense, I was glad to do it." text_de="Quatsch, das war gern gemacht." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Then I'll let you go now. Thank you for the lovely day." text_de="Dann lass ich dich jetzt los. Danke für den schönen Tag." relationship="plus" />
+  <entry id="8" previousId="7" speaker="player" text_en="Thank you too. See you soon." text_de="Danke dir auch. Bis bald." />
+  <entry id="9" previousId="8" speaker="npc" text_en="Get home safely. See you." text_de="Komm gut nach Hause. Wir sehen uns." relationship="plus" />
+</conversation>

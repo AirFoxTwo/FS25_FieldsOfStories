@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The documents arrived with you, complete." text_de="Die Unterlagen sind bei Ihnen angekommen, vollständig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. Complete, you say? I'll check that right away." text_de="Keller. Vollständig, sagen Sie? Das prüfe ich gleich." />
+  <entry id="3" previousId="2" speaker="player" text_en="I didn't lose anything." text_de="Ich habe nichts verloren." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I noticed. Everything in the right order." text_de="Das habe ich gemerkt. Alles in der richtigen Reihenfolge." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then all is well." text_de="Dann ist ja alles gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. You work neatly, that matters to me." text_de="Danke. Sie arbeiten ordentlich, das ist mir wichtig." relationship="plus" />
+</conversation>

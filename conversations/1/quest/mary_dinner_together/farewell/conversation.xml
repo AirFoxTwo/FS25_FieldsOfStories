@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="That was a lovely dinner. I'm glad we got to spend the evening together." text_de="Das war ein richtig schönes Abendessen. Ich freu mich, dass wir den Abend zusammen verbracht haben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Me too. It was good to sit down and enjoy dinner without rushing." text_de="Ich mich auch. Es war schön, in Ruhe zusammen zu essen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I enjoyed the food, and the time together just as much." text_de="Das Essen hat mir geschmeckt, und die gemeinsame Zeit genauso." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Me too. I missed having a quiet evening together like this." text_de="Ich auch. So ein ruhiger Abend zusammen hat mir gefehlt." relationship="plus" />
+</conversation>

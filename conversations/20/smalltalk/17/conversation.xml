@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What happens to everything you don't sell?" text_de="Was passiert mit allem, was du nicht verkaufst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It goes in jars. Chutney, soup, apple sauce. My shelves are a second harvest." text_de="Es kommt in Gläser. Chutney, Suppe, Apfelmus. Meine Regale sind eine zweite Ernte."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's clever. Nothing wasted." text_de="Das ist clever. Nichts wird verschwendet."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like a lot of standing in a kitchen." text_de="Klingt nach viel Stehen in der Küche."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A lot of standing and a very good smell. I don't mind it." text_de="Viel Stehen und ein sehr guter Geruch. Macht mir nichts aus." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not a chore, it's the best part of the year." text_de="Das ist keine Pflicht, das ist der beste Teil des Jahres." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd buy a jar of that." text_de="Ich würde dir ein Glas davon abkaufen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You'll get one. Bring the jar back and I'll fill it again." text_de="Bekommst du. Bring das Glas zurück, dann fülle ich es wieder." relationship="plus"/>
+</conversation>

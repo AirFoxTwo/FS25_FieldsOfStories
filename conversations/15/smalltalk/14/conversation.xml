@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="So things start moving for you in spring." text_de="Im Frühling kommt bei dir also Bewegung rein."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Everyone decides at the same time. Three orders, one date, and everyone names a different one." text_de="Alle entscheiden gleichzeitig. Drei Aufträge, ein Termin, und jeder nennt einen anderen Tag."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then you just say what's possible." text_de="Dann sagst du einfach, was möglich ist."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And who gets served first?" text_de="Und wer kommt zuerst dran?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's exactly what I say. And the order depends on who listened to me." text_de="Genau das sage ich. Und die Reihenfolge hängt davon ab, wer mir zugehört hat." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I promise nothing I can't keep. And I turn nobody away for being late." text_de="Ich verspreche nichts, was ich nicht halte. Und ich sage niemandem ab, weil er spät dran ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll wait in line patiently." text_de="Dann stehe ich geduldig in der Reihe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. And whoever waits hears the price without a surprise." text_de="Gut. Und wer wartet, hört den Preis ohne Überraschung." relationship="plus"/>
+</conversation>

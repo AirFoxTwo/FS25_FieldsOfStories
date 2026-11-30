@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="One moment, Joe. I need to quickly jot this down." text_de="Einen Moment, Joe. Ich muss mir das noch schnell notieren."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No problem, I just wanted to quickly ask if everything is okay." text_de="Kein Problem, wollte nur kurz fragen, ob alles in Ordnung ist."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, all good. Just a call from the town hall about a mobile barn." text_de="Ja, alles gut. Nur ein Anruf aus dem Rathaus ging um einen Mobilstall."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Mobile barn? That's about the distances to the neighbors, right?" text_de="Mobilstall? Da geht's doch um die Abstände zu den Nachbarn, oder?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly, there are minimum distances. I'll note this for tomorrow, then I'll look up the exact paragraphs." text_de="Genau, da gibt es Mindestabstände. Ich notier mir das für morgen, dann such ich die genauen Paragrafen raus." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like a typical case for the building regulations." text_de="Klingt nach einem typischen Fall für die Bauordnung."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, and I don't want the farmer to have problems later." text_de="Ja, und ich will nicht, dass der Landwirt später Probleme kriegt." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Why do you need to note that down? Doesn't someone else do it?" text_de="Warum musst du das notieren? Macht das nicht jemand anderes?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="We're understaffed, so I do it myself. But that's okay." text_de="Wir sind unterbesetzt, also mach ich das selbst. Aber das ist okay."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Understaffed? That explains a lot." text_de="Unterbesetzt? Das erklärt einiges."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, sometimes you just have to step up." text_de="Ja, manchmal muss man eben ran." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="If you say so. I couldn't do that." text_de="Wenn du das sagst. Ich könnte das nicht."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It's not that bad, I like order." text_de="Ist nicht so schlimm, ich mag Ordnung." relationship="plus"/>
+  <entry id="14" previousId="9" speaker="player" text_en="Hopefully your note is enough, otherwise there will be more calls." text_de="Hoffentlich reicht deine Notiz, sonst gibt's noch mehr Anrufe."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="The note is enough, I'll check the paragraphs tomorrow." text_de="Die Notiz reicht, ich schau morgen die Paragrafen nach." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Trouble with the office again?" text_de="Schon wieder Ärger mit dem Amt?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Not exactly trouble, more of a follow-up question. But nice of you to ask." text_de="Nicht direkt Ärger, eher eine Rückfrage. Aber nett, dass du fragst."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Follow-up question? Then it is trouble after all." text_de="Rückfrage? Dann ist es ja doch Ärger."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="You could see it that way, but it's part of the job." text_de="Man könnte es so sehen, aber es ist Teil des Jobs." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Hopefully you won't have to work overtime again." text_de="Hoffentlich musst du nicht wieder Überstunden machen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No, it's not overtime, just a note." text_de="Nein, Überstunden sind's nicht, nur eine Notiz." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="What kind of mobile barn? Tell me." text_de="Was für ein Mobilstall? Erzähl."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="A farmer wants to move a mobile barn onto the pasture. You have to maintain distances." text_de="Ein Landwirt will einen Mobilstall auf der Weide versetzen. Da muss man Abstände einhalten." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Are you staying here longer? You're blocking half the street." text_de="Stehst du hier länger? Du blockierst halb die Straße."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I'm not blocking anyone here, but I'll be gone soon." text_de="Ich blockier hier niemanden, aber ich bin gleich weg."/>
+  <entry id="26" previousId="25" speaker="player" text_en="That's fine, I just didn't want to run you over." text_de="Schon gut, ich wollte dich nur nicht überfahren."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Then everything is fine." text_de="Dann passt ja alles." relationship="minus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="You seem stressed. Is it an important call?" text_de="Du wirkst gestresst. Ist es ein wichtiger Anruf?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Important enough that I had to stop. But nothing dramatic." text_de="Wichtig genug, dass ich anhalten musste. Aber nichts Dramatisches."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Stopping for a call? That's reasonable." text_de="Anhalten für einen Anruf? Das ist vernünftig."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Exactly, better safe than sorry." text_de="Genau, sicher ist sicher." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Then I don't want to disturb, but you really look silly standing here." text_de="Dann will ich nicht stören, aber du stehst hier echt blöd."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I'm leaving in a moment, don't worry." text_de="Ich fahr gleich weiter, keine Sorge." relationship="minus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="What is it? Maybe I can help." text_de="Was ist es denn? Vielleicht kann ich helfen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Thanks, but this is official business. I'll take care of it tomorrow." text_de="Danke, aber das ist Amtskram. Ich regle das morgen." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="I thought you were taking a break." text_de="Ich dachte, du machst Pause."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Break? I'm not here for fun." text_de="Pause? Ich bin hier nicht zum Spaß." relationship="minus"/>
+</conversation>

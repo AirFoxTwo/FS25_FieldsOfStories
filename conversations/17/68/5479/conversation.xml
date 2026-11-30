@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="When cleaning up, you always find something... I haven't seen this in ages." text_de="Beim Aufräumen findet man immer was... Das hier hab ich schon ewig nicht mehr gesehen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What kind of note is that?" text_de="Was ist das denn für ein Zettel?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Old notes from the combine harvester settings. During the wet harvest back then, we had clean straw even though everything was sticky." text_de="Alte Notizen von der Mähdrescher-Einstellung. Bei der feuchten Ernte damals hatten wir sauberes Stroh, obwohl alles klebte."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And you think that still works with the new machines?" text_de="Und du meinst, das funktioniert bei den neuen Maschinen auch noch?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="The technology has advanced, but the principle could be similar. It might be worth testing it." text_de="Die Technik hat sich weiterentwickelt, aber das Prinzip könnte ähnlich sein. Vielleicht lohnt es sich, das mal zu testen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Do you have the ability to set that on your current machines?" text_de="Hast du die Möglichkeit, das bei deinen aktuellen Maschinen einzustellen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I have the ability, but I would have to transfer the values first. Maybe during the next wet year." text_de="Möglichkeit schon, aber ich müsste die Werte erst übertragen. Vielleicht beim nächsten feuchten Jahr." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe there are also electronic aids that could replace that." text_de="Vielleicht gibt es da auch elektronische Hilfen, die das ersetzen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The electronics help, but they can't completely replace the feel for the threshing drum." text_de="Die Elektronik hilft, aber das Gefühl für die Dreschtrommel kann sie nicht ganz ersetzen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="If you test it, let me know how it goes." text_de="Wenn du es testest, sag mir Bescheid, wie es läuft."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I'll do that when the time comes. But for now, the note has to go to a safe place." text_de="Mach ich, wenn's so weit ist. Aber jetzt muss der Zettel erstmal an einen sicheren Platz." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Such old tricks can still be useful." text_de="So alte Tricks können oft noch was taugen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, sometimes it was better back in the day with feeling and experience than with all the electronics." text_de="Ja, manchmal war das früher mit Gefühl und Erfahrung besser als mit ganzer Elektronik." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Did you never need the setting again after that?" text_de="Hast du die Einstellung danach nie wieder gebraucht?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="After that, the weather was better, so I didn't need it. But I'm glad I still have it." text_de="Danach war das Wetter besser, da brauchte ich die nicht. Aber schön, dass ich sie noch hab." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Sorting out old documents? Do you need help?" text_de="Alte Unterlagen aussortieren? Brauchst du Hilfe?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Help? No, I just need to sort briefly. But this note here is interesting." text_de="Hilfe? Nein, ich muss nur kurz sortieren. Aber der Zettel hier ist interessant."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What does the note say?" text_de="Was steht denn auf dem Zettel?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Just a few numbers and setting values. It doesn't look like much, but it helped back then." text_de="Nur ein paar Zahlen und Einstellwerte. Sieht nach nichts aus, aber hat damals was gebracht." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="If you think it's important, I'd be happy to take a look." text_de="Wenn du meinst, dass es wichtig ist, schau ich mir das gern an."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I don't know if it's important, but maybe I'll just give it a try. Thanks for the offer." text_de="Wichtig weiß ich nicht, aber vielleicht probier ich es einfach mal aus. Danke fürs Angebot." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Sounds like a typical Paul story." text_de="Klingt nach einer typischen Paul-Geschichte."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Typical? Well, I don't sort often, but when I do, I find stuff like this." text_de="Typisch? Na ja, ich sortier nicht oft, aber wenn, dann finde ich sowas." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="You look like you've had enough today." text_de="Du siehst aus, als hättest du heute schon genug gehabt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Stressed? There's always a lot going on. But this makes me think for a moment." text_de="Gestresst? Es ist immer viel los. Aber das hier bringt mich kurz zum Nachdenken."/>
+  <entry id="26" previousId="25" speaker="player" text_en="What was the situation like back then?" text_de="Was war das für eine Situation damals?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It was one of those years when the wheat never really dried. We tried everything until I found this setting." text_de="Das war so ein Jahr, wo der Weizen nie richtig trocken wurde. Wir haben alles versucht, bis ich diese Einstellung gefunden hab."/>
+  <entry id="28" previousId="27" speaker="player" text_en="And how did you come up with the setting? Just tried it?" text_de="Und wie bist du auf die Einstellung gekommen? Einfach ausprobiert?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Tried it and observed. Sometimes you just need patience and a bit of luck." text_de="Ausprobiert und beobachtet. Manchmal hilft nur Geduld und ein bisschen Glück." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="That sounds like a long night in the field." text_de="Das klingt nach einer langen Nacht auf dem Feld."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Long night? Yes, that was one of those nights when you don't go to sleep." text_de="Lange Nacht? Ja, das war eine von den Nächten, wo man nicht schlafen geht." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="The old combines were maybe easier to adjust." text_de="Die alten Mähdrescher waren da vielleicht einfacher einzustellen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Easier, but also less comfortable. You had to make more adjustments yourself." text_de="Einfacher, aber auch weniger Komfort. Man musste selbst mehr nachjustieren." relationship="plus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="Sometimes it's good to pause for a moment." text_de="Manchmal ist es gut, kurz innezuhalten."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Pausing is good, but the work still waits. I'll set the note aside." text_de="Innehalten ist gut, aber die Arbeit wartet trotzdem. Ich leg den Zettel zur Seite." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="You and your old notes. You'll never give those up, will you?" text_de="Du und deine alten Zettel. Die gibst du nie auf, oder?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Somewhere I have to keep the notes. Not everything was digital back then." text_de="Irgendwo muss ich die Notizen ja aufheben. Früher war nicht alles digital." relationship="plus"/>
+</conversation>

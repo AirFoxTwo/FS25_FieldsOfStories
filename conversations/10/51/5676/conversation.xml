@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe... I had to pull over, my phone rang." text_de="Joe... ich musste eben ranfahren, das Handy hat geklingelt."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is everything okay? That sounded important, since you stopped." text_de="Alles in Ordnung? Das klang ja wichtig, wenn du extra anhältst."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="No trouble at all. On the contrary - someone actually asked first before starting." text_de="Nein, kein Ärger. Im Gegenteil - da fragt tatsächlich mal einer vorher, bevor er anfängt."/>
+  <entry id="4" previousId="3" speaker="player" text_en="He's lucky you didn't just come up with prohibitions right away." text_de="Da hat er ja Glück, dass du nicht gleich mit Verboten kommst."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I'm not just responsible for prohibitions. It's better to ask first than for me to have to complain later." text_de="Ich bin nicht nur für Verbote zuständig. Es ist besser, wenn man vorher fragt, als wenn ich nachher was beanstanden muss." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="At least there's someone who sticks to the rules." text_de="Wenigstens einer, der sich an Regeln hält."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yeah, it makes things easier. I'll look up the exact guidelines for him tomorrow." text_de="Ja, das macht es einfacher. Ich such ihm morgen die genauen Vorgaben raus." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Let me guess, the manure pit? It stinks everywhere. No covering helps there." text_de="Lass mich raten, die Güllegrube? Das stinkt doch überall. Da hilft auch keine Folie."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That's why he wants to do something about it. I think it's good that he's caring." text_de="Deshalb will er ja was dagegen tun. Ich find's gut, dass er sich kümmert." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I thought your car had a breakdown. But it's good you're stopping." text_de="Ich dachte schon, dein Wagen hätte eine Panne. Aber gut, dass du anhältst."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The car is still running. But thanks for asking. I just didn't want to get caught using my phone while driving." text_de="Der Wagen fährt noch. Aber danke der Nachfrage. Ich wollte nur nicht mit dem Handy am Steuer erwischt werden."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Exemplary." text_de="Vorbildlich."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I don't want a fine. But I know that sometimes I'm too correct." text_de="Ich hab keine Lust auf ein Bußgeld. Aber ich weiß, dass ich manchmal zu korrekt bin." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="It can get expensive if they catch you." text_de="Das kann teuer werden, wenn sie dich erwischen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's true. And it's not difficult to stop for a moment." text_de="Stimmt. Und es ist ja auch kein Aufwand, kurz anzuhalten." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Don't you have a hands-free system in the car?" text_de="Hast du keine Freisprechanlage im Auto?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I do, but I preferred to talk in peace during that call. It was easier that way." text_de="Hab ich, aber bei dem Anruf wollte ich lieber in Ruhe reden. Das war so einfacher." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I just wanted to say hi for a moment. If you're busy, I'll move on." text_de="Ich wollte nur kurz Hallo sagen. Wenn du beschäftigt bist, geh ich weiter."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="You're not bothering me. I'm just about to get back on the road. It was just a quick question from the office." text_de="Du störst nicht. Ich bin gleich wieder auf dem Weg. War nur eine kurze Rückfrage aus dem Büro."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Are you still working for the municipality?" text_de="Arbeitest du immer noch für die Gemeinde?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, for quite a while now. But I try to switch off after work." text_de="Ja, schon eine ganze Weile. Aber ich versuch, nach Feierabend abzuschalten." relationship="minus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Then I won't keep you any longer." text_de="Dann will ich dich nicht weiter aufhalten."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="You're not keeping me. I still have some things to take care of anyway." text_de="Du hältst mich nicht auf. Ich muss eh noch was erledigen." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I thought you finished work after hours." text_de="Ich dachte, du machst nach Feierabend Schluss mit der Arbeit."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Normally, yes, but sometimes it catches up with me. I try not to take it too seriously." text_de="Normalerweise schon, aber manchmal holt es mich ein. Ich versuch, es nicht zu ernst zu nehmen." relationship="plus"/>
+</conversation>

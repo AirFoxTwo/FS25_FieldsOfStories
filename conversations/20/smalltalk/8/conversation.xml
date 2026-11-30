@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you really talk to your plants?" text_de="Redest du wirklich mit deinen Pflanzen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Constantly. They're excellent listeners and they never repeat anything." text_de="Ständig. Sie hören hervorragend zu und erzählen nichts weiter."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What do you tell them?" text_de="Was erzählst du ihnen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a bit strange, isn't it?" text_de="Das ist ein bisschen seltsam, oder?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Mostly the village news. They seem to prefer the scandal." text_de="Meistens die Neuigkeiten aus dem Dorf. Skandale mögen sie lieber." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not strange. It's the only conversation where I get the last word." text_de="Es ist nicht seltsam. Es ist das einzige Gespräch, in dem ich das letzte Wort habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do they answer?" text_de="Antworten sie?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="With tomatoes. Not in words, but I take it as a yes." text_de="Mit Tomaten. Nicht in Worten, aber ich nehme es als Ja." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Andy's demo combine is standing in your yard." text_de="Der Vorführmähdrescher von Andy steht bei dir auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="How lovely! Is it really here already?" text_de="Wie schön! Ist er wirklich schon da?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Standing there waiting. The key is in it, you can drive straight off." text_de="Steht und wartet. Der Schlüssel steckt, du kannst direkt losfahren." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'm really looking forward to it. I've never driven a machine like that." text_de="Ich freu mich richtig drauf. So eine Maschine hab ich noch nie gefahren." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then give it a good try. Andy will surely call you about it anyway." text_de="Dann probier ihn in Ruhe aus. Andy ruft dich bestimmt sowieso noch an." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Tell him I'll get in touch myself. And thanks for bringing it over to me!" text_de="Sag ihm, ich melde mich selbst. Und danke, dass du ihn zu mir gebracht hast!" />
+</conversation>

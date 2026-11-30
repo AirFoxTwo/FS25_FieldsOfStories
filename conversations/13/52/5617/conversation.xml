@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, good that you're coming. I've been trying to check something on my phone for a while now, but the reception is pretty bad." text_de="Hey Joe, gut, dass du kommst. Ich versuch hier schon eine Weile etwas auf dem Handy zu checken, aber der Empfang ist echt bescheiden."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What did you want to check?" text_de="Was wolltest du denn nachschauen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I just wanted to check the paths around the reforestation areas, whether they are passable." text_de="Ich wollte nur die Wege um die Aufforstungsflächen checken, ob die befahrbar sind."/>
+  <entry id="4" previousId="3" speaker="player" text_en="And, are they passable?" text_de="Und, sind sie befahrbar?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="At the moment it looks good, the paths are dry enough. But I need to check again in a few days." text_de="Im Moment sieht es gut aus, die Wege sind trocken genug. Aber ich muss das in ein paar Tagen nochmal prüfen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Do you have to go there often?" text_de="Musst du da öfter lang?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, after every major reforestation or after strong winds I stop by. It's always good to keep an eye on the paths." text_de="Ja, nach jeder größeren Aufforstung oder nach starkem Wind schau ich da vorbei. Es ist immer gut, die Wege im Blick zu haben." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Maybe I'll come along sometime, if it works out." text_de="Vielleicht komme ich mal mit, wenn es passt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Sure, just let me know when you have time. I'll show you what we've done there." text_de="Klar, sag einfach Bescheid, wenn du Zeit hast. Ich zeig dir dann, was wir da gemacht haben." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Yeah, the reception here is really bad." text_de="Ja, der Empfang ist hier echt mies."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Especially when you're in a hurry. Usually it's better here, but today it's slow." text_de="Vor allem wenn man es eilig hat. Normalerweise geht es hier besser, aber heute ist es zäh."/>
+  <entry id="12" previousId="11" speaker="player" text_en="What are you in such a hurry for?" text_de="Was hast du denn so eilig?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I have to go to a hunting permit issue, I didn't want to be late." text_de="Ich muss noch zu einer Jagdgenehmigungs-Sache, da wollte ich nicht zu spät kommen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Yeah, I know that, it's worst when you want to check something important." text_de="Ja, das kenne ich, am schlimmsten ist es, wenn man gerade was Wichtiges nachschauen will."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Exactly, and then it loads forever. But now it finally seems to have stabilized, I think." text_de="Genau, und dann lädt es ewig. Aber jetzt hat es sich endlich mal gefangen, glaub ich." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Maybe the reception is better further ahead." text_de="Vielleicht ist weiter vorne der Empfang besser."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Could be, I'll try it out in a bit. Thanks for the tip." text_de="Kann sein, ich probier's gleich mal. Danke für den Tipp." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You and your phone, it will be fine again." text_de="Du und dein Handy, das wird schon wieder."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Well, you can't get by without it these days when you're often outside." text_de="Naja, ohne geht halt nichts mehr, wenn man viel draußen unterwegs ist."/>
+  <entry id="20" previousId="19" speaker="player" text_en="That's true, I'm also constantly on my phone." text_de="Das stimmt, ich bin auch ständig am Handy."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, you're often on it. I at least try not to look at it all the time, but when you have to be reachable for work, there's hardly any other way." text_de="Ja, man ist schon oft dran. Ich versuch zumindest, nicht dauernd draufzuschauen, aber wenn man beruflich erreichbar sein muss, geht es kaum anders."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Can't you turn it off sometimes?" text_de="Kannst du denn nicht mal abschalten?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="It's hard when the forester needs to be reachable. But I'm trying not to overdo it." text_de="Schwer, wenn der Förster erreichbar sein muss. Aber ich versuch, es nicht übertrieben zu machen." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="I've gotten into the habit of putting my phone away in the evenings." text_de="Ich hab mir angewöhnt, abends das Handy wegzulegen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's a good idea. Maybe I should do that more often too." text_de="Das ist eine gute Idee. Vielleicht sollte ich das auch öfter machen." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="As long as it doesn't ring, it's okay." text_de="Solange es nicht klingelt, ist es ja okay."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yeah, that's true. The main thing is, you don't miss anything important." text_de="Ja, das stimmt. Hauptsache, man verpasst nichts Wichtiges." relationship="plus"/>
+  <entry id="28" previousId="19" speaker="player" text_en="What do you do when the battery is dead?" text_de="Was machst du denn, wenn der Akku leer ist?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Then I have to improvise - usually I still have a charging cable in the car. If worse comes to worst, I'll drive home." text_de="Dann muss ich improvisieren - meistens hab ich noch ein Ladekabel im Auto. Zur Not fahr ich heim." relationship="plus"/>
+  <entry id="30" previousId="19" speaker="player" text_en="In the past, it was possible without it, but today you're already dependent." text_de="Früher ging es auch ohne, aber heute ist man schon abhängig."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, sometimes I wonder how we managed in the past. But today, I don't want to go back either." text_de="Ja, manchmal frage ich mich, wie wir früher zurechtgekommen sind. Aber heute will ich auch nicht mehr zurück."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Sometimes I wish I could put it down more often." text_de="Manchmal wünschte ich, ich könnte es öfter weglegen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, but then you realize how accustomed you have become to it." text_de="Ja, aber dann merkt man, wie sehr man sich dran gewöhnt hat." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="But it's hardly possible to do without it professionally." text_de="Aber beruflich geht es doch kaum ohne."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Exactly, and when recording forest work, it's just practical." text_de="Genau, und beim Aufzeichnen von Waldarbeiten ist es einfach praktisch." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="I think you shouldn't think about it too much." text_de="Ich finde, man sollte nicht so viel drüber nachdenken."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="You're right again. Maybe I'm overthinking it." text_de="Da hast du auch wieder recht. Vielleicht mach ich mir zu viele Gedanken." relationship="plus"/>
+</conversation>

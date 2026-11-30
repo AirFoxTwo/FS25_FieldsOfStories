@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<conversation>
+<conversation characterId="20">
 	<entry id="1" previousId="0" speaker="npc"
-		text_en="Hey neighbor, could you help me out? {jobType} still needs doing and it's about {totalHectares} hectares all together."
-		text_de="Hey Nachbar, kannst du mir aushelfen? {jobType} muss noch gemacht werden und es sind insgesamt etwa {totalHectares} Hektar."
+		text_en="Could you help me out? {jobType} still needs doing and it's about {totalHectares} hectares all together."
+		text_de="Kannst du mir aushelfen? {jobType} muss noch gemacht werden und es sind insgesamt etwa {totalHectares} Hektar."
 		callbackOnPlaybackEnd="">
 		<voiceSegments>
 			<segment type="named" id="dm4_1_1"/>

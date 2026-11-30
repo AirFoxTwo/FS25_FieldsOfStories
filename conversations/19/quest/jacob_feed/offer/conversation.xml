@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I really need to restock feed, my supply is running low." text_de="Ich müsste dringend Futter nachholen, mein Vorrat geht zur Neige." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The barn isn't letting me go at the moment." text_de="Der Stall lässt mich gerade nicht los." />
+  <entry id="3" previousId="2" speaker="player" text_en="Do you still have enough feed?" text_de="Reicht das Futter denn noch?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="For today, yes. But I don't want to start only when it gets tight." text_de="Für heute ja. Aber ich will nicht erst los, wenn es knapp wird." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll fetch the pallets from the shop and bring them over." text_de="Ich hol die Paletten im Laden und bring sie dir rüber." startQuest="jacob_feed" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Drive carefully, I've had enough excitement for one day." text_de="Danke dir. Fahr vorsichtig, ich hab für heute genug Aufregung gehabt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right. Then I'll try again later." text_de="Schon gut. Dann versuche ich es später." />
+</conversation>

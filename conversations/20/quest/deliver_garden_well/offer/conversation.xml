@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm clearing out everything that's been standing around here for years." text_de="Ich miste gerade alles aus, was hier seit Jahren rumsteht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="An old garden well has to go to the selling point. Stone and wood, nobody lifts that by hand." text_de="Ein alter Gartenbrunnen muss zur Verkaufsstelle. Stein und Holz, das hebt niemand mit der Hand." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll lift it with a loader and bring it over." text_de="Ich heb ihn mit einem Frontlader und bring ihn rüber." startQuest="deliver_garden_well" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, I'm afraid." text_de="Heute leider nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! A loader is the right tool for that." text_de="Danke dir! Ein Frontlader ist da das richtige Gerät." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then it stays in the yard." text_de="Alles klar, dann bleibt er im Hof." />
+</conversation>

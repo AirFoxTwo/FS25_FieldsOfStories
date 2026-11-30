@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Ah, Joe. I'm just putting up the posters for the election. The access roads are a big issue this time." text_de="Ah, Joe. Ich bring gerade die Plakate für die Wahl an. Die Feldwege sind diesmal ein großes Thema."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The access roads? You definitely have a good standing with many on that." text_de="Die Feldwege? Da hast du bei vielen sicher einen Stein im Brett."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, the feedback has been clear. Especially the driveways to the farms are in poor condition in many places." text_de="Ja, die Rückmeldungen waren eindeutig. Gerade die Zufahrten zu den Höfen sind vielerorts in keinem guten Zustand."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That's true, the road to the main street from us is also terrible." text_de="Das stimmt, bei uns ist der Weg zur Hauptstraße auch übel."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I hear that often. The drainage often causes problems there." text_de="Das höre ich oft. Die Entwässerung macht da oft Probleme." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="And what can you specifically do about that?" text_de="Und was kannst du da konkret machen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I want to renew the road program so that the access roads can finally be repaired." text_de="Ich will das Wegeprogramm neu auflegen, damit die Zufahrten endlich saniert werden."/>
+  <entry id="8" previousId="7" speaker="player" text_en="That is really needed." text_de="Das wäre wirklich nötig."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, I am confident that we can make it happen." text_de="Ja, ich bin zuversichtlich, dass wir das hinbekommen." relationship="plus"/>
+  <entry id="10" previousId="3" speaker="player" text_en="I hope the people believe you as well." text_de="Ich hoffe, die Leute glauben dir das auch."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It's not about belief, but about clear commitments." text_de="Es geht nicht um Glauben, sondern um klare Zusagen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I'm curious to see." text_de="Da bin ich mal gespannt."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I will do my best, I promise." text_de="Ich werde mein Bestes geben, das verspreche ich." relationship="minus"/>
+  <entry id="14" previousId="1" speaker="player" text_en="Access roads are just one of many issues." text_de="Feldwege sind ja nur ein Thema von vielen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Times are changing. People want reliable roads, that's understandable." text_de="Die Zeiten ändern sich. Die Leute wollen verlässliche Wege, das ist verständlich."/>
+  <entry id="16" previousId="15" speaker="player" text_en="I think it's great that you are tackling this." text_de="Finde ich gut, dass ihr das anpackt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Thank you, I am seriously committed to this." text_de="Danke, ich setze mich da ernsthaft für ein."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I hope for the farms' sake." text_de="Das hoffe ich für die Höfe."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="The farms deserve reliable roads." text_de="Die Höfe verdienen verlässliche Wege." relationship="plus"/>
+  <entry id="20" previousId="15" speaker="player" text_en="Reliable roads are also important for rescue services." text_de="Verlässliche Wege sind ja auch für die Rettung wichtig."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly, in an emergency, you need to get through quickly." text_de="Genau, im Notfall muss man schnell durchkommen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That's a good argument." text_de="Das ist ein gutes Argument."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Safety comes first." text_de="Sicherheit geht eben vor." relationship="plus"/>
+  <entry id="24" previousId="15" speaker="player" text_en="Some say this is just election campaigning." text_de="Manche sagen, das ist nur Wahlkampfgeplänkel."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I can only say what I plan. The implementation will show." text_de="Ich kann nur sagen, was ich vorhabe. Die Umsetzung wird man sehen."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Hopefully it works out." text_de="Hoffentlich klappt das auch."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I am working on making it happen." text_de="Ich arbeite daran, dass es klappt." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="Do you need help with hanging them up?" text_de="Brauchst du Hilfe beim Aufhängen?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Thanks, but I can manage. I just want to make sure the things are hanging straight." text_de="Danke, aber das geht schon. Ich will nur sichergehen, dass die Dinger gerade hängen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Well then, don't let yourself be disturbed." text_de="Na gut, dann lass dich nicht stören."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Don't worry, I'll be done soon." text_de="Keine Sorge, ich bin gleich fertig."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I just wanted to say hello for a moment." text_de="Ich wollte nur kurz Hallo sagen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Nice to see you." text_de="Freut mich, dich zu sehen." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="The posters look neat." text_de="Die Plakate sehen ordentlich aus."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, they should look neat. After all, it's about trust." text_de="Ja, die sollten ordentlich wirken. Schließlich geht es um Vertrauen."/>
+  <entry id="36" previousId="35" speaker="player" text_en="They definitely do." text_de="Das tun sie auf jeden Fall."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Thank you, I hope so." text_de="Danke, das hoffe ich." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="Are you putting them all up yourself?" text_de="Hängst du die alle selbst auf?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I already have a few helpers, but I'll do the last ones myself." text_de="Ein paar Helfer habe ich schon, aber die letzten mache ich selbst."/>
+  <entry id="40" previousId="39" speaker="player" text_en="Then you're doing well." text_de="Dann bist du ja gut dabei."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="It's going, but it's good that you stopped by." text_de="Es läuft, aber gut, dass du vorbeischaust." relationship="plus"/>
+</conversation>

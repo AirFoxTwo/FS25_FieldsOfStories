@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sorry, the sensor check is due again." text_de="Sorry, der Sensor-Check steht wieder an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two spots have to be looked at on site, then I need a call from you." text_de="Zwei Stellen müssen vor Ort angeschaut werden, danach brauche ich einen Anruf von dir." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I'll take a look and call you." text_de="Alles klar, ich schau sie mir an und ruf dich an." startQuest="interval_sensor_check" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks. Don't skip the call, the numbers mean nothing to me without it." text_de="Danke. Den Anruf nicht vergessen, ohne den sagen mir die Zahlen nichts." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, then I'll keep the warning on screen." text_de="Okay, dann bleibt die Warnung auf dem Schirm." />
+</conversation>

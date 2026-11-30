@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The materials are there. All six pallets." text_de="Die Materialien sind da. Alle sechs Paletten." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All six? Then the project can finally go ahead." text_de="Alle sechs? Dann kann das Projekt endlich losgehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="It's all standing ready." text_de="Steht alles bereit." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You really helped me out today." text_de="Du hast mir heute richtig weitergeholfen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly, it's for a good cause." text_de="Gern, war für einen guten Zweck." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

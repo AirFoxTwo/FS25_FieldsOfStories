@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is at the dealer's, and on time at that." text_de="Die Maschine steht beim Händler, und das noch rechtzeitig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="On time? Then the matter is through." text_de="Rechtzeitig? Dann ist die Sache durch." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was tight." text_de="War knapp." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Tight is good enough. I've seen worse." text_de="Knapp ist gut genug. Ich hab schon Schlimmeres erlebt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the deadline can stand." text_de="Dann kann der Termin ja stehen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Done. Great of you, that was last-minute rescue." text_de="Durch. Stark von dir, das war Rettung in letzter Minute." relationship="plus" />
+</conversation>

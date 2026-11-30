@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The scarecrow is delivered and still standing upright." text_de="Die Vogelscheuche ist abgeliefert und steht noch aufrecht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Upright?" text_de="Aufrecht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Upright, it held up on the way." text_de="Aufrecht, sie hat unterwegs gehalten." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the field looks better straight away." text_de="Dann sieht das Feld gleich besser aus." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was my thought too." text_de="Das hab ich mir auch gedacht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Perfect, thank you!" text_de="Perfekt, danke dir!" relationship="plus" />
+</conversation>

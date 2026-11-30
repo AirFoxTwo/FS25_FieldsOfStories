@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The part has arrived at the workshop. They can get on with it now." text_de="Das Teil ist in der Werkstatt angekommen. Jetzt können die da weitermachen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good, then the machine isn't sitting around any longer." text_de="Gut, dann steht die Maschine nicht länger rum." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was heavier than it looked." text_de="War schwerer, als es aussah." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Doesn't matter. Now it's where it belongs." text_de="Egal. Jetzt ist es, wo es hin muss." />
+  <entry id="5" previousId="4" speaker="player" text_en="I unloaded everything without a scratch." text_de="Hab alles heil abgeladen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then we're done. Thanks." text_de="Dann ist gut. Danke." relationship="plus" />
+</conversation>

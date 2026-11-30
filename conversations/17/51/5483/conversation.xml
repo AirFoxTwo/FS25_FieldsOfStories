@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="What's up? I just hung up and I still have some calculations to do." text_de="Was gibt's? Ich hab gerade erst aufgelegt und muss noch was durchrechnen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like a long conversation. Everything okay?" text_de="Klang nach einem langen Gespräch. Alles gut?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Sort of. My colleague once again raved about his new toy, but it's not for me." text_de="Geht so. Der Kollege hat mal wieder von seinem neuen Spielzeug geschwärmt, aber das ist nichts für mich."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Why not for you? Sounds practical." text_de="Warum nichts für dich? Klingt doch praktisch."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Sure, it sounds good, but for my old tractors, retrofitting isn't exactly easy." text_de="Klar klingt das gut, aber für meine alten Schlepper ist die Nachrüstung nicht mal eben so gemacht." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="That GPS stuff is expensive. I can understand you." text_de="Dieses GPS-Zeug ist doch teuer. Da kann ich dich verstehen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, and whether it pays off is something you have to calculate precisely first. I don't have time for toys." text_de="Ja, und ob sich das rechnet, muss man erst mal genau durchrechnen. Ich hab keine Zeit für Spielereien." relationship="minus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Has he annoyed you with this kind of stuff before?" text_de="Hat er dich schon öfter mit sowas genervt?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Every time he has something new, he has to rub it in my face. But this time he might not be completely wrong." text_de="Jedes Mal, wenn er was Neues hat, muss er es mir unter die Nase reiben. Aber diesmal hat er vielleicht nicht ganz Unrecht." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I happened to overhear that it was about GPS steering systems. Are you considering it?" text_de="Ich hab zufällig mitbekommen, dass es um GPS-Lenksysteme ging. Bist du am Überlegen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Oh, you heard that? Yeah, he wants to make it sound appealing to me. But I'm still not sure." text_de="Ach, das hast du gehört? Ja, der will mir das schmackhaft machen. Aber ich weiß noch nicht."/>
+  <entry id="12" previousId="11" speaker="player" text_en="What do you mean by 'make it sound appealing'? Does he want to sell you something?" text_de="Was meinst du mit 'schmackhaft machen'? Will er dir was verkaufen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="No, he doesn't want to sell me anything. He just keeps talking about his savings." text_de="Nein, verkaufen will er mir nichts. Er redet nur immer von seinen Einsparungen." relationship="minus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Are you seriously thinking about retrofitting it?" text_de="Überlegst du ernsthaft, das nachzurüsten?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I don't know. It might be worth it for the large fields, but the investment is hefty." text_de="Ich weiß nicht. Bei den großen Schlägen könnte es sich lohnen, aber die Anschaffung ist happig."/>
+  <entry id="16" previousId="15" speaker="player" text_en="How big are your fields? Maybe it really is worth it." text_de="Wie groß sind denn deine Schläge? Vielleicht lohnt es sich ja wirklich."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Some are around ten hectares or more. Overlapping adds up quickly." text_de="Einige sind um die zehn Hektar und mehr. Da summiert sich Überlappung schnell." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Have you ever calculated how much diesel you save?" text_de="Hast du schon mal ausgerechnet, was du an Diesel sparst?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I've done rough calculations. But there are many unknowns in it." text_de="Überschlagen schon. Aber es sind viele Unbekannte drin." relationship="plus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="I've heard that these systems are supposed to be really effective." text_de="Ich hab gehört, dass diese Systeme echt was bringen sollen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yes, many say that. But whether it works for me is the question." text_de="Ja, das sagen viele. Aber ob das bei mir so klappt, ist die Frage."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Maybe you can test it first before buying." text_de="Vielleicht kannst du es ja erst mal testen, bevor du kaufst."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That would be an option. But who would let me do that?" text_de="Das wäre eine Möglichkeit. Aber wer gibt mir das schon?" relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Your old tractors probably don't have GPS. Is it even compatible?" text_de="Deine alten Schlepper haben doch bestimmt kein GPS. Ist das überhaupt kompatibel?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="You'd have to modify quite a bit, but it's doable." text_de="Man müsste einiges umbauen, aber machbar wäre es schon." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="Hey Paul. Did you just dive out for a moment? You look annoyed." text_de="Hey Paul. Bist du kurz abgetaucht? Du siehst genervt aus."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I am. My phone keeps ringing, and then someone else comes by." text_de="Bin ich auch. Ständig klingelt das Handy und dann kommt noch jemand vorbei."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Sorry, I didn't mean to disturb." text_de="Sorry, ich wollte nicht stören."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It's fine. Nothing happened. But I'm really busy." text_de="Schon gut. Ist ja nichts passiert. Aber ich hab den Kopf voll."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Was it an important phone call?" text_de="War es denn ein wichtiges Telefonat?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="It was about orders for the spring delivery. The schedule is getting tight." text_de="Ging um Aufträge für die Frühjahrsbestellung. Da wird der Zeitplan eng." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Should I leave you alone? You seem to have a lot to do." text_de="Soll ich dich in Ruhe lassen? Du scheinst viel zu tun zu haben."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Thanks, but I'm already distracted now anyway. I'm trying to clear my mind." text_de="Danke, aber jetzt bin ich eh schon rausgerissen. Ich versuch, den Kopf freizukriegen." relationship="plus"/>
+  <entry id="34" previousId="27" speaker="player" text_en="Weren't you planning to stop anyway? You pulled over to the right on purpose." text_de="Wolltest du nicht sowieso anhalten? Du bist doch extra rechts ran."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, sure, but still. It's hard to find time to think." text_de="Ja, klar, aber trotzdem. Man kommt kaum zum Nachdenken."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Maybe you should allow yourself a break." text_de="Vielleicht solltest du dir mal eine Pause gönnen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Break? I have that when the season is over." text_de="Pause? Die hab ich, wenn die Saison vorbei ist." relationship="minus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="I understand you. All these appointments don't make it easier." text_de="Ich versteh dich. Die ganzen Termine machen es nicht leichter."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly, and then decisions like the GPS. I'm postponing that for now." text_de="Genau, und dann noch so Entscheidungen wie das GPS. Ich schieb das erst mal auf." relationship="plus"/>
+</conversation>

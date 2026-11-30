@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello! You're here about Martin's survey, right?" text_de="Hallo! Du kommst wegen Martins Umfrage, richtig?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Exactly. I've got three short questions for him." text_de="Genau. Ich hab drei kurze Fragen für ihn." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Then go ahead and ask." text_de="Dann frag los." />
+  <entry id="4" previousId="3" speaker="player" text_en="How happy are you with the village?" text_de="Wie zufrieden bist du mit dem Dorf?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="On the whole, happy. One or two things could be better, but I'm not complaining." text_de="Im Großen und Ganzen zufrieden. Ein, zwei Sachen könnten besser sein, aber ich beschwer mich nicht." />
+  <entry id="6" previousId="5" speaker="player" text_en="And what's missing?" text_de="Und was fehlt dir?" />
+  <entry id="7" previousId="6" speaker="npc" text_en="More people pulling together. And that you don't have to look for someone for every little job." text_de="Ein bisschen mehr Zusammenhalt. Und dass man nicht für jeden kleinen Handgriff erst jemanden suchen muss." />
+  <entry id="8" previousId="7" speaker="player" text_en="What should the council tackle next?" text_de="Was sollte die Gemeinde als Nächstes anpacken?" />
+  <entry id="9" previousId="8" speaker="npc" text_en="The small things first. Those are what people notice every day." text_de="Erst mal die kleinen Sachen. Die fallen den Leuten jeden Tag auf." />
+  <entry id="10" previousId="9" speaker="player" text_en="Then I've got everything. Thank you." text_de="Dann hab ich alles. Danke dir." />
+  <entry id="11" previousId="10" speaker="npc" text_en="You're welcome. Say hello to Martin from me." text_de="Gern. Grüß Martin von mir." relationship="plus" />
+</conversation>

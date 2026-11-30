@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Hiện các mục tiêu bản đồ tương đối"/>
+            <text name="input_IAMapNodeFocus" text="Tập trung vào mục tiêu tiếp theo"/>
+            <text name="input_IAMapNodeFocusBack" text="Tập trung vào mục tiêu trước đó"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Tập trung vào mục tiêu tiếp theo có mục i3d"/>
             <text name="gui_dialog_title" text="Trò chuyện với"/>
             <text name="gui_dialog_answerlabel" text="Bạn:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Hủy"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Trò chuyện / Điện thoại"/>
+            <text name="input_IAStartConversation" text="Nói chuyện / Mở điện thoại"/>
             <text name="input_IAUsePhone" text="Dùng điện thoại"/>
             <text name="gui_hud_start_conversation" text="Bắt đầu trò chuyện"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Gói giọng nói"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Hàng xóm, Nông dân)"/>
             <text name="fos_char_homebase_desc_21" text="Nhà của Brian Winter."/>
             <text name="gui_phone_message" text="Cuộc gọi đến"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Trả lời"/>
             <text name="gui_phone_decline" text="Từ chối"/>
             <text name="gui_phone_close" text="Đóng"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Gặp gỡ và trò chuyện"/>
             <text name="gui_help_conversations_body" text="Hàng xóm sống rải rác khắp bản đồ. Gặp gỡ và trò chuyện với họ, cùng các kiểu hành vi thực tế, là phần trung tâm của mod.&#10;&#10;Cách bắt đầu trò chuyện:&#10;1. Đi bộ đến gần một nhân vật. Khi đủ gần (khoảng 5 mét), bạn có thể thực hiện hành động «Bắt đầu trò chuyện».&#10;2. Nhấn Shift+R để bắt đầu trò chuyện.&#10;3. Nghe cuộc trò chuyện hoặc đọc phụ đề.&#10;4. Khi nhiều câu thoại xuất hiện, hãy chọn câu bạn muốn nói. Lựa chọn của bạn định hình cuộc trò chuyện và cách mối quan hệ thay đổi.&#10;5. Trong tương lai, bạn sẽ có thể nói cả chuyện phiếm lẫn hành động thực tế (vd. mượn máy móc).&#10;&#10;Tìm người: nhân vật xuất hiện khắp bản đồ. Một nông dân trong xe thường khó tiếp cận, nhưng nếu bạn đi bộ đến gần khoảng 20 mét, họ sẽ dừng lại, tắt máy và bước xuống sau một lúc để bạn có thể nói chuyện.&#10;&#10;Các cuộc trò chuyện có tiếng được phát khi gói giọng nói được cài; nếu không, bạn có thể chỉ cần đọc văn bản."/>
             <text name="gui_help_controls_title" text="Điều khiển"/>
-            <text name="gui_help_controls_body" text="Shift+R: Bắt đầu trò chuyện với người gần bạn. Nếu không có ai ở gần, điện thoại sẽ mở thay vào đó.&#10;Shift+F3: Mở menu câu chuyện và cài đặt của Fields of Stories.&#10;&#10;Trong menu xây dựng (khi đặt điểm đánh dấu Fields of Stories):&#10;Shift+Q: Đổi kích thước địa điểm.&#10;Shift+Delete: Xóa tất cả địa điểm thuộc loại đã chọn."/>
+            <text name="gui_help_controls_body" text="Shift+R: Bắt đầu trò chuyện với người gần bạn. Nếu không có ai ở gần, điện thoại sẽ mở thay vào đó.&#10;SHIFT+F3 mở điện thoại (các ứng dụng Điện thoại, Social, Cài đặt và Setup).&#10;&#10;Trong menu xây dựng (khi đặt điểm đánh dấu Fields of Stories):&#10;Shift+Q: Đổi kích thước địa điểm.&#10;Shift+Delete: Xóa tất cả địa điểm thuộc loại đã chọn."/>
             <text name="gui_help_relationships_title" text="Mối quan hệ"/>
             <text name="gui_help_relationships_body" text="Mỗi hàng xóm đều nhớ họ cảm thấy thế nào về bạn. Những cuộc gặp tốt xây dựng lòng tin theo thời gian; cuộc gặp xấu khiến bạn phải trả giá.&#10;&#10;Cách hoạt động:&#10;- Mỗi nhân vật có một cấp quan hệ (bắt đầu từ 1) và điểm tích lũy để lên cấp tiếp theo.&#10;- Một cuộc trò chuyện thân thiện kiếm điểm (và một khoản thưởng tiền nhỏ tương ứng).&#10;- Khi thanh điểm đầy, cấp quan hệ tăng và điểm được đặt lại cho cấp tiếp theo. Cấp cao hơn cần nhiều điểm hơn, nhưng cũng trao phần thưởng lớn hơn khi đạt được.&#10;- Câu trả lời thô lỗ hoặc coi thường có thể tốn điểm. Đôi khi ngay cả câu trả lời tưởng chừng thân thiện cũng có thể gây cảm giác tiêu cực và làm xấu đi mối quan hệ. Điểm không bao giờ xuống dưới 0 và không bao giờ hạ cấp đã đạt.&#10;&#10;Hợp đồng đồng ruộng cũng được tính: hợp đồng hoàn thành cải thiện mối quan hệ với nông dân đó, còn thất bại, hủy bỏ hoặc hết hạn làm giảm cùng mức.&#10;&#10;Cuối cuộc trò chuyện, các thông báo như «Mối quan hệ được cải thiện» hoặc «Cấp quan hệ tăng» xuất hiện."/>
             <text name="gui_help_story_title" text="Tab Câu chuyện"/>
             <text name="gui_help_story_body" text="Tab Câu chuyện cho bạn cái nhìn nhanh về từng nhân vật và mối quan hệ của bạn với họ. Mở menu bằng Shift+F3 và chọn tab Câu chuyện.&#10;&#10;Bên trái là danh sách cuộn tất cả hàng xóm – nhấp vào một tên để chọn. Bên phải bạn thấy chân dung nhân vật đã chọn, mối quan hệ hiện tại (như Quen biết, Bạn bè hoặc Gia đình), cấp quan hệ và thanh tiến trình cho biết bạn đã kiếm bao nhiêu điểm quan hệ hướng tới cấp tiếp theo.&#10;&#10;Dùng nó để thấy ngay ai bạn đã quen thân và ai nên ghé thăm thường xuyên hơn. Xem chủ đề Mối quan hệ để biết cách điểm và cấp được kiếm và mất."/>
-            <text name="gui_help_contracts_title" text="Hợp đồng đồng ruộng và cuộc gọi"/>
+                        <text name="gui_help_quests_title" text="Nhiệm vụ"/>
+            <text name="gui_help_quests_body" text="Nhiệm vụ là công việc riêng do hàng xóm và các nhân vật khác giao. Khi có nhiệm vụ, lời mời sẽ đến qua điện thoại; một số nhiệm vụ cũng có thể bắt đầu trong cuộc trò chuyện. Hãy chấp nhận hoặc từ chối trong cuộc trò chuyện. Lời mời phụ thuộc vào nhân vật, mối quan hệ và điều kiện nhiệm vụ nên không phải lúc nào mọi nhiệm vụ cũng có sẵn.&#10;&#10;Sau khi chấp nhận, tìm nhiệm vụ trong danh sách Hợp đồng/Nhiệm vụ của trò chơi. Theo dõi mục tiêu hiện tại và tiến độ tại đó cũng như trên HUD. Các bước có thể gồm làm đồng, giao hàng, gặp mặt hoặc sử dụng/trả lại thiết bị mượn; mục tiêu hiện tại sẽ nêu yêu cầu cụ thể. Một số nhiệm vụ có giới hạn thời gian.&#10;&#10;Hoàn thành nhiệm vụ sẽ nhận phần thưởng được liệt kê, có thể là tiền, điểm quan hệ, vật phẩm hoặc phương tiện. Hủy trong danh sách hợp đồng hoặc quá hạn có thể khiến nhiệm vụ thất bại và làm giảm quan hệ với người giao nhiệm vụ. Thiết bị đã mượn hoặc đặt trước sẽ được trả lại hoặc giải phóng."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 mở điện thoại (các ứng dụng Điện thoại, Social, Cài đặt và Setup). Hướng dẫn cũ bên dưới về việc mở menu là nói đến menu cổ điển: mở bằng Cài đặt &gt; Mở menu cũ. Social hiển thị thông tin hàng xóm, mối quan hệ và lịch hằng ngày; Setup mở menu xây dựng."/>
+            <text name="gui_help_call_limits_note" text="Trong Cài đặt điện thoại hoặc cài đặt trò chơi, bạn có thể đặt giới hạn hằng ngày riêng cho cuộc gọi việc đồng áng và lời mời nhiệm vụ."/>
+<text name="gui_help_contracts_title" text="Hợp đồng đồng ruộng và cuộc gọi"/>
             <text name="gui_help_contracts_body" text="Nông dân đôi khi có nhiều việc đồng áng hơn khả năng xử lý, và họ gọi bạn nhờ giúp. Những lời đề nghị này là công việc thật, có trả công trên ruộng của họ. Họ có thể giao cho bạn cả một chuỗi cánh đồng để hoàn thành.&#10;&#10;Cuộc gọi:&#10;1. Một nông dân có thể gọi vào ban ngày (khoảng từ 08:00 đến 15:00). Bạn nghe tiếng chuông và thấy thông báo cuộc gọi.&#10;2. Mở điện thoại và nhấn Trả lời để nghe lời đề nghị, hoặc Từ chối / Esc để từ chối.&#10;3. Cùng một nông dân có thể thử lại sau. Có giới hạn cuộc gọi hợp đồng mỗi ngày (cấu hình được trong cài đặt trò chơi). Nếu bạn không trả lời, sẽ có tổng cộng ba lần thử gọi thêm.&#10;&#10;Chọn công việc: trong cuộc trò chuyện qua điện thoại, bạn thường có thể nhận toàn bộ diện tích cánh đồng hoặc chỉ nửa đầu, và chọn dùng thiết bị riêng hay mượn máy móc của hàng xóm. Việc này đòi hỏi nông dân có thể nhường máy của họ. Tất nhiên, bạn cũng có thể đơn giản từ chối yêu cầu.&#10;&#10;Không mượn: bạn hoàn thành hợp đồng bằng máy riêng. Công việc được trả theo héc-ta và được xem là xong ngay khi cánh đồng đạt trạng thái cần thiết. Cánh đồng được kiểm tra bằng các điểm lấy mẫu, và ngưỡng hoàn thành có thể cấu hình trong cài đặt trò chơi.&#10;&#10;Các hợp đồng này luôn được yêu cầu qua điện thoại và chỉ hiển thị trong menu nhiệm vụ thông thường sau khi được nhận.&#10;&#10;Phần thưởng và danh tiếng: hợp đồng hoàn thành trả công và cải thiện quan hệ với nông dân. Thất bại, hủy bỏ hoặc hết hạn làm ngược lại."/>
             <text name="gui_help_contracts_body2" text="Có mượn: hàng xóm cho bạn mượn đúng các thiết bị cần thiết (tuy nhiên tạ và máy kéo không được mượn). Khi cần, máy mượn bắt đầu đã đầy hạt giống, dung dịch phun, phân bón, phân chuồng hoặc phân lỏng, có thể nạp lại tại nông trại của hàng xóm.&#10;Việc mượn nghĩa là mức trả thấp hơn một chút so với dùng thiết bị riêng. Quan trọng: hợp đồng với thiết bị mượn vẫn ở 99 phần trăm cho đến khi bạn lái từng máy đã mượn về nông trại của hàng xóm và tháo nó ở đó. Chỉ khi đó hợp đồng mới được xem là hoàn thành.&#10;&#10;Nếu bạn mượn thiết bị, bạn sẽ tìm thấy điểm đánh dấu trên bản đồ chỉ nơi có thể nhận máy. Ở đó bạn có thể nạp lại vật tư tiêu hao (vd. phân lỏng, hạt giống hoặc thuốc diệt cỏ) và khi kết thúc hợp đồng, đỗ máy trở lại."/>
             <text name="gui_help_contracts_body3" text="Hợp đồng thu hoạch và giao hàng&#10;&#10;Một số hợp đồng đồng ruộng cũng yêu cầu giao nông sản:&#10;&#10;Giao vụ mùa: thu hoạch một loại cây (vd. ngô, lúa mì, cải dầu) và giao hạt đến silo của nông dân. Trò chơi theo dõi những gì máy gặt của bạn thu được và so sánh với những gì bạn giao. Bạn phải giao ít nhất 99 % số đã thu hoạch.&#10;&#10;Giao cỏ cắt: cắt cỏ và giao (dạng kiện hoặc rời) đến silo của nông dân.&#10;&#10;Nhận và giao: thu hoạch hoặc cắt cây trồng rồi mang đến silo của nông dân, được đánh dấu trên bản đồ bằng vòng tròn đỏ. Silo tạm thời mở cho bạn trong suốt hợp đồng – đổ ở nơi khác (vd. bán vụ mùa) không được tính.&#10;&#10;Các công việc dùng vật tư (vôi, phân bón, phân lỏng, phun thuốc, hạt giống, phân chuồng): silo của nông dân được nạp sẵn vật tư cần thiết để bạn có thể nạp lại thiết bị ở đó thay vì phải mua.&#10;&#10;Nếu nhiều hợp đồng giao hàng dùng chung một silo và loại cây trồng, các lô hàng được chia theo tỷ lệ giữa chúng.&#10;&#10;Danh sách nhiệm vụ: chi tiết nhiệm vụ hiển thị Công việc đồng áng, Giao hàng và (nếu bạn mượn máy) Trả thiết bị thành các nhiệm vụ riêng với tiến độ giao hàng hiện tại.&#10;&#10;Hoàn thành cưỡng bức: nút «Hoàn thành cưỡng bức» trong menu hợp đồng chốt một hợp đồng gần xong (trên 70 %).&#10;&#10;Hiển thị tiến độ:&#10;0-80 % bao gồm công việc đồng áng, 80-99 % nghĩa là công việc đồng áng xong nhưng giao hàng vẫn đang chờ. Ở 100 % cả hai đều xong – hãy nhận hợp đồng trong menu nhiệm vụ để lấy tiền công.&#10;&#10;Thưởng giao hàng thêm:&#10;nông dân kỳ vọng toàn bộ vụ mùa được giao – đừng giữ gì cho riêng mình. Bạn có thể tiếp tục giao sau khi hợp đồng đạt 100 %. Khi nhận, bất kỳ phần dư nào trên mức có trong silo lúc hoàn thành đều cho thưởng quan hệ +50."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Các cuộc trò chuyện có thể có tiếng hoàn toàn. Âm thanh lời nói đi kèm dưới dạng gói giọng nói riêng để bản thân mod vẫn nhỏ gọn.&#10;&#10;Cài gói giọng nói: tải gói giọng nói (xem trang GitHub của mod để biết vị trí tải chính xác: AirFoxTwo/FS25_FieldsOfStories), rồi giải nén sao cho thư mục «conversations» của nó nằm trong thư mục modSettings của mod (modSettings/FS25_FIELDS_OF_STORIES). Nếu gói bị thiếu hoặc cũ, hộp thoại cảnh báo xuất hiện với các nút «Kiểm tra lại» và «Bỏ qua». Bạn vẫn có thể chơi mà không có nó; các cuộc trò chuyện vẫn hiển thị phụ đề, chỉ là không có tiếng nói.&#10;&#10;Ngôn ngữ: mod được dịch đầy đủ sang tiếng Anh và tiếng Đức. Văn bản hiển thị tự động theo ngôn ngữ trò chơi của bạn. Gói giọng nói có các phiên bản tiếng Anh và tiếng Đức tương ứng, và mod phát âm thanh khớp với gói đã cài, nếu không thì theo ngôn ngữ trò chơi.&#10;&#10;Tạo cuộc trò chuyện (nâng cao): mỗi nhân vật có văn bản trò chuyện riêng với bạn. Tổng cộng lên tới hơn 10.000 phần trò chuyện viết và nói. Mỗi cuộc trò chuyện đã được kiểm tra thủ công (ít nhất về độ hợp lý). Tuy nhiên không thể loại trừ lỗi diễn đạt hay ngữ pháp.&#10;&#10;Tạo giọng nói (nâng cao): mỗi nhân vật có giọng riêng, được tạo từ thiết kế giọng text-to-speech. Những giọng này sau đó được thu cho tất cả văn bản trò chuyện thông qua nhân bản giọng trên NVIDIA RTX 5080 cục bộ. Kế hoạch là cải thiện chất lượng bằng cách tối ưu thêm hoặc thậm chí dùng diễn viên lồng tiếng thật, điều này đòi hỏi nỗ lực đáng kể."/>
             <text name="gui_help_support_title" text="Hỗ trợ và phản hồi"/>
             <text name="gui_help_support_body" text="Tìm thấy lỗi hoặc có ý tưởng cải thiện mod? Phản hồi của bạn rất được hoan nghênh.&#10;&#10;Phản hồi, báo lỗi và yêu cầu tính năng tốt nhất nên gửi qua trang GitHub của mod: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Khi báo cáo vấn đề, sẽ rất hữu ích nếu bạn kèm theo:&#10;- mô tả ngắn về điều đã xảy ra và điều bạn mong đợi,&#10;- các bước tái hiện,&#10;- bản đồ bạn đang chơi,&#10;- tệp nhật ký nếu bạn có thể đính kèm.&#10;&#10;Báo cáo rõ ràng, chi tiết giúp tăng tốc việc sửa lỗi rất nhiều. Cảm ơn bạn đã giúp cải thiện Fields of Stories."/>
+            <text name="gui_help_autodrive_title" text="Chuyến đi AutoDrive"/>
+            <text name="gui_help_autodrive_body" text="Tùy chọn: với mod AutoDrive, hàng xóm lái xe của họ trên mạng lưới AutoDrive giữa các hoạt động thay vì chỉ xuất hiện ngay tại địa điểm tiếp theo.&#10;&#10;Yêu cầu:&#10;- Mod AutoDrive đã được cài đặt và bật.&#10;- Bản đồ có mạng lưới AutoDrive với ít nhất 100 điểm tuyến nối các căn cứ của hàng xóm với những nơi họ ghé (xưởng, cửa hàng, cánh đồng, ...). Hãy tự tạo mạng lưới hoặc tải một gói tuyến có sẵn trong AutoDrive.&#10;- Cài đặt 'Số chuyến AutoDrive song song tối đa' không ở mức 'Tắt' (mặc định). Bạn có thể tìm thấy nó trong ứng dụng Cài đặt trên điện thoại và trong cài đặt trò chơi.&#10;&#10;Sau khi tải bản lưu, thông báo 'FoS:' cho biết AutoDrive và mạng lưới có được phát hiện hay không.&#10;&#10;Cách hoạt động:&#10;- Khi một hoạt động của hàng xóm kết thúc và hoạt động tiếp theo diễn ra ở nơi khác, hàng xóm sẽ lái xe đến đó bằng AutoDrive.&#10;- Nếu hoạt động tiếp theo cần máy hoặc nông cụ khác, hàng xóm sẽ về nhà trước, đổi thiết bị tại căn cứ rồi lái đến địa điểm mới.&#10;- 'Số chuyến AutoDrive song song tối đa' giới hạn số hàng xóm cùng lúc đang trên đường. Giá trị cao hơn tạo cảm giác sống động hơn nhưng tốn hiệu năng hơn.&#10;- Nếu không tìm thấy tuyến đường hoặc xe bị kẹt, chuyến đi kết thúc và hàng xóm chỉ đơn giản tiếp tục tại địa điểm tiếp theo."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Lưu ý: Sau việc này, trò chơi phải được lưu."/>
             <text name="gui_mapinit_remove_mod" text="Xóa dữ liệu mod"/>
             <text name="gui_mapinit_open_construction_menu" text="Mở menu xây dựng"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Nhận thiết bị đã mượn"/>
             <text name="ia_mission_borrow_yard_marker" text="Thiết bị đã mượn — nhận và trả"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Cuộc gọi việc đồng áng mỗi ngày"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Giới hạn cuộc gọi việc đồng áng mỗi ngày từ tất cả hàng xóm."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Cuộc gọi nhiệm vụ mỗi ngày"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Giới hạn cuộc gọi đề nghị nhiệm vụ mỗi ngày từ tất cả hàng xóm."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Số chuyến AutoDrive song song tối đa"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Số chuyến AutoDrive chạy đồng thời tối đa cho tất cả NPC. Tắt = không bắt đầu chuyến nào. Không giới hạn = không có giới hạn."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Tắt"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Không giới hạn"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Cuộc gọi hợp đồng mỗi ngày"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Số cuộc gọi hợp đồng tối đa mỗi ngày trong game trên tất cả hàng xóm."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Không có"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Không giới hạn"/>
             <text name="ia_settings_missionOfferMode_title" text="Chế độ đề nghị nhiệm vụ"/>
-            <text name="ia_settings_missionOfferMode_info" text="Cổ điển: nhiệm vụ vanilla vẫn trên bản đồ, không có cuộc gọi hợp đồng. Thực tế: chỉ cuộc gọi hợp đồng của hàng xóm, nhiệm vụ vanilla bị xóa."/>
+            <text name="ia_settings_missionOfferMode_info" text="Cổ điển: hợp đồng đồng ruộng tiêu chuẩn vẫn có trên bản đồ. Thực tế: hàng xóm gọi mời làm việc đồng áng; hợp đồng tiêu chuẩn bị tắt."/>
             <text name="ia_settings_missionOfferMode_classic" text="Cổ điển"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Thực tế"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Cánh đồng hợp đồng mỗi hàng xóm"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Không có mặt)"/>
             <text name="gui_language" text="vi"/>
+            <text name="ia_quest_started" text="Nhiệm vụ bắt đầu: %s"/>
+            <text name="ia_quest_title" text="Nhiệm vụ"/>
+            <text name="ia_quest_exit_vehicle" text="ra khỏi"/>
+            <text name="ia_quest_completed" text="Hoàn thành nhiệm vụ: %s"/>
+            <text name="ia_quest_failed" text="Nhiệm vụ thất bại: %s"/>
+            <text name="ia_quest_reward" text="Phần thưởng nhiệm vụ: %s"/>
+            <text name="ia_quest_mission_title" text="Nhiệm vụ dành cho %s"/>
+            <text name="ia_quest_character_fallback" text="Nhân vật %s"/>
+            <text name="ia_quest_unknown_giver" text="Không rõ"/>
+            <text name="ia_quest_mission_not_acceptable" text="Chỉ có thể nhận hợp đồng này khi trò chuyện với người hàng xóm."/>
+            <text name="ia_quest_loan_vehicle_label" text="Xe mượn"/>
+            <text name="ia_quest_loading_world_objects" text="Đang tìm kiếm vật thể …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Bản đồ đang được quét trong nền — trò chơi vẫn tiếp tục chạy."/>
+            <text name="ia_quest_details_steps" text="Tiến độ"/>
+            <text name="ia_quest_details_task" text="Nhiệm vụ hiện tại"/>
+            <text name="ia_quest_details_relationship" text="Mối quan hệ"/>
+            <text name="gui_phone_call_contact" text="Gọi %s"/>
+            <text name="gui_phone_quest_call_hint" text="Nhấn nút liên hệ để gọi %s ngay."/>
+            <text name="gui_phone_contacts_heading" text="Danh bạ"/>
+            <text name="gui_phone_missed_call" text="Cuộc gọi nhỡ"/>
+            <text name="gui_phone_idle_greeting" text="Hiện không có cuộc gọi nào. Hàng xóm của bạn đang ở ngoài đồng."/>
+            <text name="gui_phone_idle_contacts_empty" text="Chưa có liên hệ nào. Trước tiên hãy gặp hàng xóm trên bản đồ."/>
+            <text name="gui_phone_contact_level" text="Cấp %s"/>
+            <text name="gui_phone_list_prev" text="Trước"/>
+            <text name="gui_phone_list_next" text="Tiếp"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Đang kết nối cuộc gọi …"/>
+            <text name="gui_phone_no_answer" text="Không trả lời"/>
+            <text name="gui_phone_hangup" text="Gác máy"/>
+            <text name="gui_phone_menu_help" text="Tôi có thể giúp gì cho bạn?"/>
+            <text name="gui_phone_decline_offer" text="Lúc này không tiện"/>
+            <text name="gui_phone_decline_offer_reply" text="Được thôi, không sao. Để dịp khác nhé."/>
+            <text name="gui_phone_missed_callback_greeting" text="Chào, bạn đã gọi cho tôi à?"/>
+            <text name="gui_phone_app_back" text="Quay lại"/>
+            <text name="gui_phone_app_phone" text="Điện thoại"/>
+            <text name="gui_phone_app_social" text="Xã hội"/>
+            <text name="gui_phone_app_settings" text="Cài đặt"/>
+            <text name="gui_phone_app_setup" text="Thiết lập"/>
+            <text name="gui_phone_app_map" text="Bản đồ"/>
+            <text name="gui_phone_map_place_size" text="Kích thước địa điểm"/>
+            <text name="gui_phone_map_character" text="Nhân vật (căn cứ)"/>
+            <text name="gui_phone_map_types_heading" text="Loại địa điểm"/>
+            <text name="gui_phone_map_save" text="Lưu địa điểm"/>
+            <text name="gui_phone_map_save_fmt" text="Lưu địa điểm: %s"/>
+            <text name="gui_phone_map_generate" text="Tạo địa điểm"/>
+            <text name="gui_phone_map_nudge" text="Dịch xe sang trái"/>
+            <text name="gui_phone_map_generated" text="Đã tạo dấu vị trí."/>
+            <text name="gui_phone_map_nudged" text="Xe đã được dịch sang trái 5 m."/>
+            <text name="gui_phone_map_unavailable" text="Hiện không thể sử dụng công cụ bản đồ."/>
+            <text name="gui_phone_social_heading" text="Hàng xóm"/>
+            <text name="gui_phone_social_empty" text="Chưa tìm thấy hàng xóm nào."/>
+            <text name="gui_phone_social_relationship" text="Mối quan hệ"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Phương tiện"/>
+            <text name="gui_phone_social_situation" text="Tình huống hiện tại"/>
+            <text name="gui_phone_social_schedule" text="Kế hoạch công việc đồng áng"/>
+            <text name="gui_phone_settings_advanced" text="Mở menu cũ"/>
+            <text name="ia_autodrive_startup_absent" text="Không phát hiện AutoDrive. Không có tuyến đường/mạng AutoDrive nào khả dụng."/>
+            <text name="ia_autodrive_startup_course" text="Đã phát hiện AutoDrive. Có tuyến đường/mạng khả dụng (%s điểm tuyến đường)."/>
+            <text name="ia_autodrive_startup_no_course" text="Đã phát hiện AutoDrive nhưng không có tuyến đường/mạng nào khả dụng."/>
 	</texts>
 </l10n>

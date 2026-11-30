@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The cleaning of the trailer is still outstanding." text_de="Auswaschen und Abstellen des Anhängers sind noch offen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Locate the trailer, wash it out, unhitch it at the yard and park it in its place." text_de="Bitte den Anhänger aufsuchen, auswaschen, am Hof abkuppeln und auf seinem Platz parken." />
+  <entry id="3" previousId="2" speaker="player" text_en="Agreed. I will take responsibility for the trailer." text_de="Einverstanden. Ich kümmere mich um den Anhänger." startQuest="brian_trailer_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I have to decline; I cannot fit the trailer in today." text_de="Ich muss ablehnen; den Anhänger bekomme ich heute nicht unter." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I will mark the trailer as taken care of." text_de="Danke. So kann ich den Anhänger als übernommen einplanen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Understood. I will make a new plan for the trailer." text_de="Verstanden. Ich plane für den Anhänger neu." />
+</conversation>

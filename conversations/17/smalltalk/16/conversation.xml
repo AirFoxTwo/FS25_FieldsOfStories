@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In summer your operation runs around the clock." text_de="Im Sommer läuft bei dir alles rund um die Uhr."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Two shifts, and the third one is me." text_de="Zwei Schichten, und die dritte bin ich selbst."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you drive along yourself." text_de="Und du fährst selbst mit."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's not healthy." text_de="Das ist doch nicht gesund."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I drive the last shift myself because that's when I see what the machines really do. And because I can." text_de="Ich fahre die letzte Schicht selbst, weil ich dann sehe, was die Maschinen wirklich machen. Und weil ich es kann." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not healthy. But the season is short, and the customers are there all year." text_de="Gesund ist es nicht. Aber die Saison ist kurz, und die Kunden sind das ganze Jahr da." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then let me drive the last shift sometime." text_de="Dann fahre ich die letzte Schicht mal."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="If you drive it, I sleep. Deal." text_de="Wenn du sie fährst, schlafe ich. Abgemacht." relationship="plus"/>
+</conversation>

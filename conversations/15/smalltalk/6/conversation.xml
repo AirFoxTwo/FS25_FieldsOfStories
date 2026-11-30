@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How did you end up in this business?" text_de="Wie bist du eigentlich ins Geschäft gekommen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Through a mistake. My first order was the wrong quantity, and I delivered it anyway." text_de="Über einen Fehler. Mein erster Auftrag war die falsche Menge, und ich habe ihn trotzdem geliefert."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the customer accepted it?" text_de="Und der Kunde hat es angenommen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds more like a bad start." text_de="Das klingt eher nach schlechtem Start."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="He ordered more afterwards. Since then I check the quantity three times, but I stand by what I say." text_de="Er hat sogar nachbestellt. Seitdem prüfe ich die Menge dreimal, aber ich stehe zu dem, was ich sage." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It was a bad start. It took me two years to straighten it out." text_de="Es war ein schlechter Start. Ich habe zwei Jahre gebraucht, um das wieder geradezubiegen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And it doesn't happen to you anymore." text_de="Und das passiert dir nicht mehr."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="No. These days it happens to the others." text_de="Nein. Inzwischen passiert es den anderen." relationship="plus"/>
+</conversation>

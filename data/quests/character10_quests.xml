@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="sharon_forms">
+    <name>
+      <de>Formulare abholen</de>
+      <en>Collect the forms</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich, Formulare vom Hof abzuholen und zur Verkaufsstelle zu bringen.</de>
+      <en>Sharon asks you to collect forms from the farm and bring them to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_forms: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>10</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_forms" type="spawn_item">
+        <name>
+          <de>Hol die Formulare</de>
+          <en>Collect the forms</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>10</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_forms" type="pickup_item">
+        <name>
+          <de>Nimm die Formulare auf</de>
+          <en>Pick up the forms</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_forms" type="deliver_item">
+        <name>
+          <de>Liefere die Formulare ab</de>
+          <en>Deliver the forms</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_complaint">
+    <name>
+      <de>Beschwerde klären</de>
+      <en>Resolve a complaint</en>
+    </name>
+    <description>
+      <de>Sharon hat eine Beschwerde, die sie nicht ignorieren kann, und schickt dir den Treffpunkt: ihr Zuhause. Sei um 15 Uhr bei ihr, hör dir die Beschwerde persönlich an und hol danach bei Mary Carter ab, was hinter der Sache steckt.</de>
+      <en>Sharon has a complaint she cannot ignore and sends you the meeting location: her home. Be there at 3 pm, hear the complaint in person and then pick up what is really behind it from Mary Carter.</en>
+    </description>
+    <type>social</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <!-- R24 M4: no money for a talk — the reward is the relationship with Sharon. -->
+    <reward>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <!-- R24 M4: fixed 3 pm appointment at Sharon's home (a real meeting place, not a public
+           square), with a presence gate so the wait cannot be burned off anywhere else. -->
+      <step id="wait_meet" type="wait">
+        <name>
+          <de>Sei um 15 Uhr bei Sharon</de>
+          <en>Be at Sharon's home at 3 pm</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>10</character>
+        </position>
+        <fromTime>15</fromTime>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="meet_sharon" type="meet_character">
+        <name>
+          <de>Hör dir Sharons Beschwerde an</de>
+          <en>Hear Sharon's complaint</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>10</character>
+        </position>
+        <character>10</character>
+        <conversation ref="conversations/10/quest/sharon_complaint/complaint/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="review_evidence" type="check">
+        <name>
+          <de>Sieh dir Sharons Fotos an</de>
+          <en>Review Sharon's photos</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>10</character>
+        </position>
+        <checkDurationSeconds>10</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>8</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_sharon_evidence_1</line>
+          <line>ia_cinematic_sharon_evidence_2</line>
+          <line>ia_cinematic_sharon_evidence_3</line>
+        </cinematicLines>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>meet_sharon</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="meet_sharon_evidence" type="meet_character">
+        <name>
+          <de>Sprich mit Sharon über die Fotos</de>
+          <en>Discuss the photos with Sharon</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>10</character>
+        </position>
+        <character>10</character>
+        <conversation ref="conversations/10/quest/sharon_complaint/evidence/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>review_evidence</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="goto_mary" type="goto">
+        <name>
+          <de>Fahre zu Mary Carter nach Hause</de>
+          <en>Drive to Mary Carter's home</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>1</character>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>meet_sharon_evidence</stepRef>
+          </condition>
+        </conditions>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>meet_sharon</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <!-- R24 M4: second in-person conversation about what the player just heard. -->
+      <step id="meet_mary" type="meet_character">
+        <name>
+          <de>Erzähl Mary, was du gehört hast</de>
+          <en>Tell Mary what you heard</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>1</character>
+        </position>
+        <character>1</character>
+        <conversation ref="conversations/10/quest/sharon_complaint/followup_mary/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_mary</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_street_lamp">
+    <name>
+      <de>Straßenlaterne ersetzen</de>
+      <en>Replace a street lamp</en>
+    </name>
+    <description>
+      <de>Eine Straßenlaterne ist defekt. Baue sie ab und setze eine neue ein.</de>
+      <en>A street lamp is broken. Dismantle it and install a new one.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_lamp (dismantle_world_object): world object 'streetlamp' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>800</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_lamp" type="dismantle_world_object">
+        <name>
+          <de>Baue die defekte Laterne ab</de>
+          <en>Dismantle the broken lamp</en>
+        </name>
+        <worldObjectName>streetlamp</worldObjectName>
+      </step>
+      <step id="install_lamp" type="install_world_object">
+        <name>
+          <de>Setze die neue Laterne ein</de>
+          <en>Install the new lamp</en>
+        </name>
+        <worldObjectName>streetlamp</worldObjectName>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_signage_check">
+    <name>
+      <de>Beschilderung prüfen</de>
+      <en>Check the signage</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich, die Beschilderung zu prüfen. Fahre die markierten Stellen ab.</de>
+      <en>Sharon asks you to check the signage. Visit the marked spots.</en>
+    </description>
+    <type>transport</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_sign_1" type="goto">
+        <name>
+          <de>Fahre zur ersten Kontrollstelle</de>
+          <en>Drive to the first checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside</placeType>
+        </position>
+      </step>
+      <step id="goto_sign_2" type="goto">
+        <name>
+          <de>Fahre zur zweiten Kontrollstelle</de>
+          <en>Drive to the second checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+      <step id="goto_sign_3" type="goto">
+        <name>
+          <de>Fahre zur dritten Kontrollstelle</de>
+          <en>Drive to the third checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_night_quiet_report">
+    <name>
+      <de>Nachtruhe-Meldung</de>
+      <en>Night quiet report</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich, nachts eine Nachtruhe-Kontrolle zu fahren.</de>
+      <en>Sharon asks you to do a night quiet check.</en>
+    </description>
+    <type>transport</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_check" type="goto">
+        <name>
+          <de>Fahre zur Kontrollstelle</de>
+          <en>Drive to the checkpoint</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_documents_office">
+    <name>
+      <de>Unterlagen ins Amt</de>
+      <en>Documents to the office</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich, Unterlagen vom Hof abzuholen und zum Amt zu bringen.</de>
+      <en>Sharon asks you to collect documents from the farm and bring them to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Unterlagen</de>
+          <en>Collect the documents</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>2</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Unterlagen auf</de>
+          <en>Pick up the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Bringe die Unterlagen ins Amt</de>
+          <en>Bring the papers to the office</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_hedge_trim">
+    <name>
+      <de>Hecke/Strauch schneiden</de>
+      <en>Trim the hedge</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich, die Grasflächen an der Straße zu mähen.</de>
+      <en>Sharon asks you to mow the grass along the road.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>500</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_grass" type="goto">
+        <name>
+          <de>Fahre zur Grasfläche</de>
+          <en>Drive to the grass area</en>
+        </name>
+        <position selector="field">
+          <character>10</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+      </step>
+      <step id="mow_grass" type="fieldwork">
+        <name>
+          <de>Mähe die Grasfläche</de>
+          <en>Mow the grass area</en>
+        </name>
+        <position selector="field">
+          <character>10</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+        <fieldworkType>grass_mowing</fieldworkType>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_community_inspection_chain">
+    <name>
+      <de>Gemeindeprüfung-Kette</de>
+      <en>Community inspection chain</en>
+    </name>
+    <description>
+      <de>Sharon bereitet eine Gemeindeprüfung vor: Hol die Unterlagen, bring sie ins Amt und ruf sie danach an.</de>
+      <en>Sharon is preparing a community inspection: collect the documents, bring them to the office and call her afterwards.</en>
+    </description>
+    <type>delivery</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>900</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Unterlagen</de>
+          <en>Collect the documents</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>3</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Unterlagen auf</de>
+          <en>Pick up the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Bringe die Unterlagen ins Amt</de>
+          <en>Bring the papers to the office</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+      <step id="call_sharon" type="phone_call">
+        <name>
+          <de>Ruf Sharon an</de>
+          <en>Call Sharon</en>
+        </name>
+        <conversation ref="conversations/10/quest/sharon_community_inspection_chain/call/conversation.xml" />
+        <background>true</background>
+        <startAfter>deliver_documents</startAfter>
+        <ringDelay>10</ringDelay>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_confidential_file">
+    <name>
+      <de>Vertrauliche Akte</de>
+      <en>Confidential file</en>
+    </name>
+    <description>
+      <de>Sharon bittet dich um eine vertrauliche Übergabe: Triff sie nachts und bring die Akte ins Amt.</de>
+      <en>Sharon asks for a confidential handover: meet her at night and bring the file to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_file: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1000</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+        </position>
+      </step>
+      <step id="meet_sharon" type="meet_character">
+        <name>
+          <de>Triff Sharon</de>
+          <en>Meet Sharon</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+        </position>
+        <conversation ref="conversations/10/quest/sharon_confidential_file/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_file" type="spawn_item">
+        <name>
+          <de>Hol die Akte</de>
+          <en>Get the file</en>
+        </name>
+        <position selector="placeType">
+          <character>10</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_file" type="pickup_item">
+        <name>
+          <de>Nimm die Akte auf</de>
+          <en>Pick up the file</en>
+        </name>
+        <itemStepRef>spawn_file</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_file" type="deliver_item">
+        <name>
+          <de>Bringe die Akte ins Amt</de>
+          <en>Bring the file to the office</en>
+        </name>
+        <itemStepRef>spawn_file</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="sharon_soybean_harvest">
+    <name>
+      <de>Soja-Ernte für Sharon</de>
+      <en>Soybean harvest for Sharon</en>
+    </name>
+    <description>
+      <de>Sharon Whitaker bittet dich, ihr Sojafeld zu ernten und das Korn zu ihrem Hof zu bringen. Beim Händler steht ein Leih-Mähdrescher samt Mähwerk und Anhänger bereit.</de>
+      <en>Sharon Whitaker asks you to harvest her soybean field and deliver the grain to her farm. A loaned combine with header and trailer waits at the dealer.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>10</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>3200</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>10</character>
+        <name>
+          <de>Hol den Leih-Mähdrescher</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Sojafeld</de>
+          <en>Drive to the soybean field</en>
+        </name>
+        <position selector="field">
+          <fieldType>SOYBEAN</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>10</character>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="harvest_soybean" type="fieldwork">
+        <name>
+          <de>Ernte die Sojabohnen</de>
+          <en>Harvest the soybeans</en>
+        </name>
+        <position selector="field">
+          <fieldType>SOYBEAN</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>10</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_forms">
+    <name>
+      <de>Formulare</de>
+      <en>Forms</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Formulare: hole sie ab und bring sie zum Amt.</de>
+      <en>Recurring forms: collect them and bring them to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>10</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_forms: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>200</money>
+      <relationship>60</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>10</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_forms" type="spawn_item">
+        <name>
+          <de>Hol die Formulare</de>
+          <en>Collect the forms</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>10</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_forms" type="pickup_item">
+        <name>
+          <de>Nimm die Formulare auf</de>
+          <en>Pick up the forms</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_forms" type="deliver_item">
+        <name>
+          <de>Liefere die Formulare ab</de>
+          <en>Deliver the forms</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_hedge_mowing">
+    <name>
+      <de>Hecke schneiden</de>
+      <en>Trim the hedge</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Die Grasflächen an der Straße mähen.</de>
+      <en>Recurring task: mow the grass along the road.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>10</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>Duplikat von sharon_hedge_trim (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>500</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="goto_grass" type="goto">
+        <name>
+          <de>Fahre zur Grasfläche</de>
+          <en>Drive to the grass area</en>
+        </name>
+        <position selector="field">
+          <character>10</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+      </step>
+      <step id="mow_grass" type="fieldwork">
+        <name>
+          <de>Mähe die Grasfläche</de>
+          <en>Mow the grass area</en>
+        </name>
+        <position selector="field">
+          <character>10</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+        <fieldworkType>grass_mowing</fieldworkType>
+      </step>
+    </steps>
+  </quest>
+</quests>

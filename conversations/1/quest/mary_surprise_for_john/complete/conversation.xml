@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The package is dropped off at John's. Not a word, like we agreed." text_de="Das Paket ist bei John abgegeben. Kein Wort, wie abgemacht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="So it's standing there now? And he didn't catch you at it?" text_de="Es steht also jetzt dort? Und er hat dich nicht erwischt?" relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Not a peep. I put it down and drove off." text_de="Kein Mucks. Ich hab's hingestellt und bin wieder los." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then he'll find it any moment. I can hardly sit still." text_de="Dann findet er es jeden Moment. Ich kann kaum stillsitzen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good that it stayed a surprise." text_de="Gut, dass es eine Überraschung geblieben ist." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Better than I thought. Thank you, sweetheart, really." text_de="Besser als gedacht. Danke, Schatz, wirklich." relationship="plus" />
+</conversation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's nice here too, just in a different way." text_de="Hier ist es auch schön, nur auf eine andere Art." />
+  <entry id="2" previousId="1" speaker="player" text_en="Right. The place has its own character." text_de="Stimmt. Der Platz hat was Eigenes." />
+  <entry id="3" previousId="2" speaker="npc" text_en="I can feel it doing me good. No list running through my head for once." text_de="Ich merke, wie mir das einfach guttut. Mal keine Liste im Kopf." />
+  <entry id="4" previousId="3" speaker="player" text_en="No list? You?" text_de="Keine Liste? Bei dir?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="I can do that, even if nobody believes it." text_de="Ich kann das, auch wenn's keiner glaubt." />
+  <entry id="6" previousId="5" speaker="player" text_en="I believe you. You're proving it today, after all." text_de="Ich glaub's dir. Heute beweist du es ja." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly. And I'm enjoying it." text_de="Genau. Und ich genieße es." />
+  <entry id="8" previousId="7" speaker="player" text_en="I should hope so." text_de="Das hoffe ich doch." />
+  <entry id="9" previousId="8" speaker="npc" text_en="Thank you for spending the day out with me." text_de="Danke, dass du heute mit mir unterwegs bist." relationship="plus" />
+</conversation>

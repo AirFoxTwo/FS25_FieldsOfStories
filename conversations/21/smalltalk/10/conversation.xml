@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Has the technology ever given you nonsense?" text_de="Hat dir die Technik schon mal Unsinn erzählt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Once. A mouse chewed a cable and my moisture readings went beautifully wrong." text_de="Einmal. Eine Maus hat ein Kabel angenagt, und meine Feuchtewerte wurden wunderbar falsch."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you believed them?" text_de="Und du hast ihnen geglaubt?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should have checked the cable first." text_de="Du hättest zuerst das Kabel prüfen sollen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="For two days I did. Then the numbers got too good and I went looking." text_de="Zwei Tage lang ja. Dann wurden die Werte zu gut und ich bin suchen gegangen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. I've written that in the log as well." text_de="Danke. Das habe ich auch ins Protokoll geschrieben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you check the cables now." text_de="Jetzt prüfst du die Kabel."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Every cable, every spring. The mouse is still ahead on points." text_de="Jedes Kabel, jede Klemme. Die Maus liegt noch nach Punkten vorn." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="An industrial lamp has to go to the selling point." text_de="Eine Industrielampe muss zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and it's compact enough to carry." text_de="Sie steht bei mir am Hof und ist kompakt genug zum Tragen." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it with me." text_de="Ich nehm sie mit." startQuest="deliver_industrial_lamp" />
+  <entry id="4" previousId="2" speaker="player" text_en="I'm not passing today." text_de="Ich komm heute nicht vorbei." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! It's not heavy, you can carry it." text_de="Danke dir! Sie ist nicht schwer, du kannst sie tragen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No stress, then it waits." text_de="Kein Stress, dann wartet sie." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The old cart is in my way again." text_de="Der alte Karren steht mir schon wieder im Weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the selling point. Bulky and heavy, you can't just lift it out of the way." text_de="Der muss zur Verkaufsstelle. Sperrig und schwer, den hebt man nicht einfach zur Seite." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load it and bring it over." text_de="Ich lad ihn auf und bring ihn rüber." startQuest="deliver_old_cart" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! A crane or forklift, otherwise it won't work." text_de="Danke dir! Kran oder Gabelstapler, sonst wird das nichts." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then I'll push it to the side again." text_de="Kein Problem, dann schiebe ich ihn wieder an die Seite." />
+</conversation>

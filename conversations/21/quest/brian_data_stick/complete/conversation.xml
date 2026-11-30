@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="You've got the stick back. I checked the data - everything's on it." text_de="Du hast den Stick wieder. Ich hab die Daten geprüft - alles drauf." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Everything? All of it?" text_de="Wirklich alles? Auch die letzten Daten?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All of it. I let it run through once at home, and nothing's missing." text_de="Alles. Ich hab es zu Hause einmal durchlaufen lassen, es fehlt nichts." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can breathe again. I really wasn't sure." text_de="Dann kann ich aufatmen. Ich war mir wirklich nicht sicher." />
+  <entry id="5" previousId="4" speaker="player" text_en="It's back where it belongs, that's the main thing." text_de="Er ist wieder da, wo er hingehört, das ist die Hauptsache." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks for doing that. I wouldn't have got to it today." text_de="Danke, dass du das gemacht hast. Ich hätt es heute nicht mehr geschafft." relationship="plus" />
+</conversation>

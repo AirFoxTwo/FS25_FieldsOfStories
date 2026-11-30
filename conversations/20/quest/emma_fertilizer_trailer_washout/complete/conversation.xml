@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The trailer is washed out and standing at your yard again." text_de="Der Anhänger ist ausgewaschen und steht wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Great, then I can load it again." text_de="Super, dann kann ich ihn wieder beladen." />
+  <entry id="3" previousId="2" speaker="player" text_en="The leftovers were pretty stubborn." text_de="Die Reste waren ganz schön hartnäckig." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I believe it. Now it's clean." text_de="Das glaube ich. Jetzt ist er sauber." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then you can get going again." text_de="Dann kannst du wieder loslegen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! You saved my day." text_de="Danke dir! Du hast mir den Tag gerettet." relationship="plus" />
+</conversation>

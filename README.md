@@ -1,14 +1,13 @@
 # Fields of Stories – Roleplay
 
-**Living Characters in Farming Simulator 25** — Version 1.0.0.5
+**Living Characters in Farming Simulator 25** — Version 1.1.0.0
 
-Fields of Stories expands Farming Simulator with a dynamic neighborhood of currently **13 virtual characters** who live and work independently in your world and interact with you. Each character has an individual daily routine and tasks. You meet characters randomly at the gas station, in the field, at the dealer, or anywhere across the map. Have conversations, build relationships, and support them when they need help.
+Meet a community of **13 characters** with their own routines, work and stories. Four farmers plan and work their fields independently with distinct machinery fleets. Find characters around the map, talk with them, build relationships, take on personal quests and support farmers when they need help.
 
 YouTube: [https://www.youtube.com/@Fields-of-Stories](https://www.youtube.com/@Fields-of-Stories)
 Website: [https://fields-of-stories.com](https://fields-of-stories.com)
 
-> **BETA note:** Please check the roadmap and the features that are still planned. Report bugs and feature requests via GitHub.
-> See the [Changelog](#changelog) for what's new since the last release.
+> **BETA note:** The mod is in active development; more character stories and features are planned. Report bugs and feature requests via [GitHub](https://github.com/AirFoxTwo/FS25_FieldsOfStories). See the [Changelog](#changelog) for recent updates.
 
 ---
 
@@ -16,10 +15,12 @@ Website: [https://fields-of-stories.com](https://fields-of-stories.com)
 
 - [Features](#features)
 - [Controls](#controls)
+- [Settings](#settings)
 - [Characters](#characters)
 - [Meeting and Talking](#meeting-and-talking)
 - [Relationships](#relationships)
 - [Story Tab](#story-tab)
+- [Quests](#quests)
 - [Field Contracts and Calls](#field-contracts-and-calls)
 - [Farmers and Their Fieldwork](#farmers-and-their-fieldwork)
 - [Private Life](#private-life)
@@ -36,16 +37,13 @@ Website: [https://fields-of-stories.com](https://fields-of-stories.com)
 
 ## Features
 
-- **Up to 13 characters**, including farmers, family members, mayor, contractor, grain trader, civilians, machinery dealer / mechanic.
-- **4 independently working farmers:** work their own fields and use different machinery fleets. They have a cultivation plan and a daily schedule with priorities that they follow for every day.
-- **Dynamic daily routines:** each character has unique or irregular events, but also routines such as sleeping, working, shopping, and refueling.
-- **Random encounters in the game world:** characters move freely around the map, either at public places like the gas station, the park, the industrial area, or out in the field. (Roadmap: AutoDrive Compatibility)
-- **Spoken, natural conversations:** German & English, with individual voices, choice options, and random conversation topics. (Voice packs must be downloaded manually – see [Voice Pack](#voice-pack).)
-- **Phone calls:** You receive phone calls from the farmers when they need help. You can answer the call and help them or decline the call.
-- **Field contracts based on the farmers' workload:** The farmers need your help for specific tasks in their daily schedule. Sometimes, they can take care of it but if not, they will try to call you for help. Switch between realistic (phone) and classic (mission list) format in settings.
-- **Borrowing machines:** You can borrow a machine from the farmer's yard if you don't have the right equipment for the contract. You need to pick up and return them.
-- **Configurable gameplay:** Adjust contract call frequency, field limits, mission completion threshold, and contract format to your liking.
-- **Mod compatible:** Works with Manual Attach and Courseplay.
+- **Living characters:** Meet 13 neighbours with individual routines, jobs and stories. Four farmers independently plan and work their fields with distinct machinery fleets.
+- **Stories and quests:** Accept personal quests through phone calls or conversations. Follow objectives in the mission list and HUD as you meet characters, deliver goods, help with farm work and more. Quests can reward money, items and stronger relationships; your choices and actions matter.
+- **Fieldwork and borrowed machinery:** Farmers can offer paid fieldwork contracts when their actual workload gets too high. Choose realistic phone-based calls or the classic mission-list format. Use your own equipment or borrow a neighbour's machines and return them when the job is done.
+- **Phone apps:** Use Phone to answer calls, Social to check neighbours and relationships, Settings to configure gameplay, and Setup to open construction tools. The classic menu is still available from Settings.
+- **Optional AutoDrive integration:** Characters can drive their machines between places on maps with available AutoDrive courses. Set a limit for simultaneous drives in the phone settings.
+- **Voiced conversations and maps:** Conversations are voiced in English and German; optional voice packs are available from the [Fields of Stories website](https://fields-of-stories.com). Customize places and home locations on supported standard and mod maps; automatic place generation is available for unconfigured maps.
+- **Mod compatibility:** Works with Manual Attach and Courseplay.
 
 ---
 
@@ -55,23 +53,25 @@ Website: [https://fields-of-stories.com](https://fields-of-stories.com)
 | Shortcut            | Action                                                                                   |
 | ------------------- | ---------------------------------------------------------------------------------------- |
 | **SHIFT + R**       | Start a conversation with a nearby person. If nobody is close, your phone opens instead. |
-| **SHIFT + F3**      | Open the story and settings menu for Fields of Stories.                                  |
+| **SHIFT + F3**      | Open your phone (Phone, Social, Settings and Setup apps).                                |
 | **SHIFT + Q**       | In the construction menu while placing a Fields of Stories marker: switch the place size. |
 | **SHIFT + DELETE**  | In the construction menu: remove all places of the selected type (with confirmation).     |
 
 
 ---
 
-## Game Settings
+## Settings
 
+| Setting | Description |
+| ------- | ----------- |
+| Fieldwork calls per day | Set the daily limit for farmers' fieldwork calls. |
+| Quest offers per day | Set a separate daily limit for quest-offer calls. |
+| Contract format | Choose **Realistic** (phone-based calls) or **Classic** (standard mission list). |
+| Max fields per contract call | Limit how many fields a farmer can offer in one call. |
+| Mission completion threshold | Set how much of a field must reach the target state before a contract completes (default 90%). |
+| Simultaneous AutoDrive drives | In phone Settings, limit how many neighbour vehicles can drive at once. |
 
-| Game Setting                  | Description                                                                                                                          |
-| ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Contract phone calls per day  | Maximum number of contract phone calls per in-game day across all neighbours. (1, 2, 3, 4, Unlimited)                                |
-| Contract format               | Choose between **Realistic** (phone-based, as described above) or **Classic** (standard mission list).                               |
-| Max fields per contract call  | Limit how many fields a farmer offers in a single contract call to keep the mission list manageable.                                 |
-| Mission completion threshold  | What percentage of the field must reach the target state before the contract is marked complete (default 90%). Lower values = easier to finish; higher = more thorough work required. |
-
+Call limits can be changed in the phone's **Settings** app or the game settings. Other phone-only options, such as the AutoDrive drive limit, are configured on the phone.
 
 ---
 
@@ -121,7 +121,7 @@ Neighbours are scattered around the map living their lives. Meeting them and tal
 2. Press **SHIFT + R** to begin the conversation.
 3. Listen to the conversation or read the subtitles.
 4. When several replies appear, choose the line you want to say. Your choice shapes the conversation and how your relationship changes.
-5. In the future you will be able to discuss both small talk and real actions (e.g. borrowing machinery).
+5. Some conversations offer quests or lead to follow-up tasks; quest offers can be accepted or declined in the conversation.
 
 **Finding people:** characters appear all over the map. A farmer in a vehicle is usually hard to reach, but if you approach on foot to within about 20 metres he will stop, switch off the machine and step out after a short while so you can talk to him.
 
@@ -148,12 +148,22 @@ At the end of a conversation, messages such as "Relationship improved" or "Relat
 
 ## Story Tab
 
-Open the menu with **SHIFT + F3** and select the **Story** tab to get an overview of every character and your standing with them.
+Use the phone's **Social** app to view neighbours and relationships. To open the classic character overview, press **SHIFT + F3**, then choose **Settings > Open legacy menu** and select the **Story** tab.
 
 - **Character list (left):** a scrollable list of all neighbours. Click a name to select it;
 - **Character details (right):** the selected character's portrait together with your **relationship** (e.g. Known, Friend, Family), the current **relationship level**, and a **progress bar** showing the **relationship points** earned toward the next level.
 
 This is the quickest way to see at a glance who you already know well and who you should spend more time with. See [Relationships](#relationships) for how points and levels are gained and lost.
+
+---
+
+## Quests
+
+Quests are personal tasks from neighbours and other characters. Offers arrive by phone when available; some can also begin during a conversation. Accept or decline in the conversation. Offers depend on the character, your relationship and quest conditions, so not every quest is always available.
+
+After accepting, find the quest in the game's mission list and follow its current objective and progress in the list and HUD. Steps can include fieldwork, deliveries, meetings or using and returning borrowed equipment. Some quests have time limits.
+
+Completing a quest grants its listed rewards, which may include money, relationship points, items or vehicles. Cancelling via the contract list or missing a deadline can fail the quest and reduce the giver's relationship. Borrowed or reserved equipment is returned or released.
 
 ---
 
@@ -167,7 +177,7 @@ Farmers sometimes have more fieldwork than they can manage and will call you for
 
 1. A farmer can call you during the day (roughly between 08:00 and 15:00). You hear a ring and see a call notice.
 2. Open your phone and press **Answer** to hear the offer, or **Decline / Esc** to dismiss it.
-3. The same farmer may try again later. There is a daily limit on contract calls (configurable in the game settings). If you do not answer a call at all, there will be a total of three further attempts to call you.
+3. The same farmer may try again later. Fieldwork calls and quest offers have separate daily limits, configurable in the phone's Settings app or the game settings. If you do not answer a call at all, there will be a total of three further attempts to call you.
 
 **Choosing the work:** in the phone conversation you can usually accept the entire field area or just the first half, and you can choose whether to use your own equipment or borrow the neighbour's machines. This requires that the farmer can spare his machines. Of course you can also simply decline the request.
 
@@ -230,7 +240,7 @@ The AI farmers are not just animated helpers. They genuinely plan and carry out 
 - **Following the seasons:** sowing follows each crop's real planting calendar, and other jobs are tied to sensible months, so the visible work matches the time of year. When sowing, farmers rotate sensible crops (such as canola, wheat, barley, oats and soybean) and try to avoid the previous crop.
 - **Outsourcing:** each day a farmer can offer a particular task as a phone contract. These are requested by phone and, once accepted, are visible in the usual mission menu. If you do not accept it by the afternoon, he does it himself.
 
-You can see a farmer's plan for the day in the Settings menu under Characters, including which tasks are reserved for you, offered as a contract, or handled by the farmer's own AI.
+You can see a farmer's daily plan in the phone's **Social** app or in the classic menu under **Characters**, including which tasks are reserved for you, offered as a contract, or handled by the farmer's own AI.
 
 ---
 
@@ -293,7 +303,7 @@ If you want to publish/share a map configuration you created, you can upload the
 
 ## Setting Up Your Own Map
 
-If you play a map that is not yet optimized, you can build the configuration yourself. The recommended way is the construction menu (see below); alternatively, open the menu with **SHIFT + F3** and go to the **Settings** tab for the classic workflow.
+If you play a map that is not yet optimized, you can build the configuration yourself in the construction menu (see below).
 
 ### Creating map places
 
@@ -304,13 +314,6 @@ If you play a map that is not yet optimized, you can build the configuration you
 3. Move the marker to the desired spot, rotate it and click to place it. The marker is converted into a real place and removed again automatically.
 4. While placing, press **SHIFT + Q** to switch the place size. A green outline shows the footprint and an on-screen panel lists the sizes and how many places are still required.
 5. To remove places, place the **Remove Place** tool near an existing place (removes the nearest within 5 m), or press **SHIFT + DELETE** to remove all places of the selected type at once.
-
-**Classic way (driving around):**
-
-1. Open the menu with **SHIFT + F3** and go to the Settings tab.
-2. Pick a place size at the top.
-3. Stand (or park your vehicle) exactly where the place should be.
-4. Click the place type you want. The current position is saved and you get a "Place saved" confirmation. The more places you save, the more dynamic and unique the gameplay becomes.
 
 **Place sizes:**
 
@@ -343,7 +346,7 @@ Construction menu (recommended): open the construction menu (build tool), select
 
 Classic way:
 
-1. Open the menu with **SHIFT + F3** and go to the Settings tab.
+1. Press **SHIFT + F3** to open the phone, then choose **Settings > Open legacy menu** and go to the Settings tab.
 2. Choose the matching place size at the top ("Character" or "Vehicle").
 3. Stand on foot or park your vehicle exactly at the desired spot at the residence.
 4. Open the menu and select "Home of [Name]" in the place list to save the position.
@@ -369,7 +372,7 @@ If you cannot find a spot for every machine, that is not a problem — depending
 
 **Making the farm accessible:** to borrow a farmer's machines, his farm has to be drivable. You need to be able to drive a vehicle up to the parked machines and back out again. So when placing farms, make sure no fences, gates, walls, trees or other objects block the entrance and exit.
 
-**Removing a gate:** if a gate or door blocks the access, you can remove it directly in Fields of Stories. Stand or drive close to the gate (within about 20 m), open the menu with **SHIFT + F3** on the Settings tab and click "Remove nearest gate". The nearest object whose node name contains "gate" is permanently deleted from the map and stays gone after reloading.
+**Removing a gate:** if a gate or door blocks the access, you can remove it directly in Fields of Stories. Stand or drive close to the gate (within about 20 m), open the phone with **SHIFT + F3**, choose **Settings > Remove nearest gate** (also available in the classic menu's Settings tab), and activate it. The nearest object whose node name contains "gate" is permanently deleted from the map and stays gone after reloading.
 
 ### Field paths and cleanup
 
@@ -388,30 +391,27 @@ If you cannot find a spot for every machine, that is not a problem — depending
 
 **Mod compatibility:** Fields of Stories is compatible with Manual Attach and Courseplay. Performance issues when running alongside Courseplay have been resolved.
 
-**Story missions:** In later versions, the current conversations will be expanded with story missions that you can accept as a player. There are already conversations hinting at this, but they currently don't trigger any story missions yet. Fieldwork contracts (see above) are already fully functional.
+**Quests:** Personal quests are now available through phone offers and conversations. Accepted quests appear in the mission list with objectives and progress; completion can grant money, items and relationship rewards. See [Quests](#quests) for details.
 
 ---
 
 ## Roadmap
 
-- Individual small talk for each character with positive and negative relationship development.
-- Farmer gameplay features (taking over or helping with field and farm work, borrowing machines, etc.).
-- Communication with characters by phone (jobs, meetings, small talk).
-- Assign farm and field tasks to helpers (via phone and in person).
-- Driving around the map on supported maps.
-- Movement of characters within the situation.
-- Contractor gameplay features (assigning contracts).
-- Forester gameplay features (forest maintenance, etc.).
-- Mayor gameplay features (subsidy programs, land purchases, municipal services, etc.).
-- Machinery dealer / mechanic gameplay features (maintenance, repair, sale, etc.).
-- Grain trader gameplay features (buying, selling, stock, prices, etc.).
-- Small missions & random events.
-- Story mode with long-term story arcs.
-- Free-form communication.
+- More character-specific stories and longer quest chains.
+- Additional role-specific gameplay for the contractor, forester, mayor, machinery dealer and grain trader.
+- Expanded farm and field tasks for helpers.
+- More conversation topics, small talk and free-form communication.
 
 ---
 
 ## Changelog
+
+### 1.1.0.0
+- New: Personal quests offered through phone calls and conversations, with mission-list and HUD progress tracking.
+- New: Phone apps for Phone, Social, Settings and Setup, with independent daily limits for fieldwork calls and quest offers.
+- New: Optional AutoDrive integration for neighbour vehicles, with a configurable simultaneous-drive limit.
+- Updated: Help topics and translations for quests, phone navigation and AutoDrive.
+- Updated: Mod description and feature overview.
 
 ### 1.0.0.5
 - New: Create map places directly in the construction menu ("Fields of Stories" category with "General Places" and "Character Home" tabs). Placing a marker converts it into a real place and removes the temporary marker again.

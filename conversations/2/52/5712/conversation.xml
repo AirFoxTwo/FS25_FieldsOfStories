@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Ah, Joe. I'm just checking which impulse strength is suitable for the young animals. The instructions are somehow fiddly on the phone." text_de="Ah, Joe. Ich schau grad nach, welche Impulsstärke für die Jungtiere passt. Die Anleitung ist irgendwie fummelig auf dem Handy."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What about the impulse? Is it too weak?" text_de="Was ist denn mit dem Impuls? Ist der zu schwach?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="No, it's not too weak. I just want to make sure the young ones don't get zapped unnecessarily." text_de="Nee, zu schwach ist der nicht. Ich will nur sichergehen, dass die Jungtiere nicht unnötig einen gewischt kriegen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Have you found the values yet?" text_de="Hast du die Werte denn schon gefunden?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Found them, yes, but the table is hard to read. I'll just try it with this value." text_de="Gefunden ja, aber die Tabelle ist schwer zu lesen. Ich probier's einfach mal mit dem Wert." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I thought the instructions were pretty simple." text_de="Ich dachte, die Anleitung ist doch recht einfach."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Simple, yes, but there are so many settings. You quickly lose track." text_de="Einfach schon, aber es gibt so viele Einstellmöglichkeiten. Da verliert man schnell den Überblick." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="The calves can handle the shock easily." text_de="Die Kälber stecken den Schlag doch locker weg."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That may be, but a shock that's too strong is not good for the little ones. You want to do it right." text_de="Mag sein, aber ein zu starker Schlag ist nicht gut für die Kleinen. Man will's ja richtig machen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="You look stressed. Is everything alright with you?" text_de="Du siehst gestresst aus. Alles klar bei dir?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Oh, I'm managing. It's just one of those days where everything takes longer than planned." text_de="Ach, ich komm schon klar. Ist nur wieder so ein Tag, wo alles länger dauert als geplant."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Why is it taking longer? Is there something wrong with the fence?" text_de="Warum dauert es länger? Ist was mit dem Zaun?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The fence itself is fine, but I'm unsure about the settings. I don't want to mess anything up." text_de="Der Zaun selbst ist okay, aber ich bin bei den Einstellungen unsicher. Ich will nichts falsch machen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="You don't have to take everything on yourself." text_de="Du musst dir nicht alles allein aufhalsen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, I know. But I at least want to get this right myself, otherwise I feel completely useless." text_de="Ja, ich weiß. Aber ich will wenigstens das hier selbst hinkriegen, sonst fühl ich mich komplett nutzlos."/>
+  <entry id="16" previousId="15" speaker="player" text_en="You're not useless. You're doing what you can." text_de="Du bist doch nicht nutzlos. Du machst doch, was geht."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I know, but it sometimes feels that way when I can't do the heavy stuff anymore. But I'm trying to make the best of it." text_de="Ich weiß, aber es fühlt sich manchmal so an, wenn ich die schweren Sachen nicht mehr machen kann. Aber ich versuch, das Beste draus zu machen." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Then at least let me help with the settings." text_de="Dann lass mich wenigstens beim Einstellen helfen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Okay, maybe I'll take a closer look again soon. But now I at least know where the values are." text_de="Ja, vielleicht schau ich gleich nochmal genauer. Aber jetzt weiß ich zumindest, wo die Werte stehen." relationship="plus"/>
+  <entry id="20" previousId="15" speaker="player" text_en="Stop putting yourself down all the time. The family doesn't see it that way." text_de="Hör auf, dich ständig runterzuziehen. Die Familie sieht das nicht so."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I know you won't push me away. Still, I want to contribute my part, even if it's just the fence." text_de="Ich weiß, dass ihr mich nicht abschiebt. Trotzdem will ich meinen Teil beitragen, auch wenn's nur der Zaun ist." relationship="plus"/>
+  <entry id="22" previousId="11" speaker="player" text_en="You used to get this done faster." text_de="Früher hast du das doch schneller hingekriegt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I used to, but today I just can't do it as quickly. It can be a bit taxing sometimes." text_de="Früher ja, aber heute geht's halt nicht mehr so flott. Das nagt manchmal schon." relationship="minus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Don't you have the instructions in mind anymore?" text_de="Hast du die Anleitung nicht mehr im Kopf?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I do, but I'm not fully trusting my memory with the numbers anymore. Better to check again." text_de="Doch, aber ich vertrau meinem Gedächtnis nicht mehr so ganz bei den Zahlen. Lieber nochmal nachsehen."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Then show me, maybe I can help." text_de="Dann zeig mal her, vielleicht kann ich helfen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="You can do that, but I don't want to distract you from your work." text_de="Kannst du gern machen, aber ich will dich nicht von deiner Arbeit abhalten." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="But the numbers are always different depending on the species." text_de="Die Zahlen sind aber auch immer anders, je nach Tierart."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's exactly the problem. Different values for cattle than for calves." text_de="Genau das ist das Problem. Für Rinder andere Werte als für Kälber." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="The main thing is that you don't set it too high." text_de="Hauptsache, du stellst es nicht zu hoch ein."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="No, too high is not good either. I want to find a middle way." text_de="Ne, zu hoch ist auch nicht gut. Ich will einen Mittelweg finden." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The custom build is at the dealer's, nothing on it." text_de="Die Sonderanfertigung steht beim Händler, nichts dran." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Arrived in one piece? That was the art of it." text_de="Heil angekommen? Genau das war die Kunst." />
+  <entry id="3" previousId="2" speaker="player" text_en="It was tight in places." text_de="War eng an manchen Stellen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="But nothing happened. That's what counts." text_de="Aber nichts passiert. Das zählt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it worked out." text_de="Dann hat's ja gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It worked out. Great of you, that was no easy load." text_de="Gepasst. Stark von dir, das war keine leichte Fuhre." relationship="plus" />
+</conversation>

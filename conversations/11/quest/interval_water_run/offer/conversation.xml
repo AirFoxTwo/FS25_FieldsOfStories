@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've run out of water." text_de="Mir ist das Wasser ausgegangen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two canisters are standing at my farm and they have to go to the shop." text_de="Zwei Kanister stehen bei mir am Hof, die müssen zum Laden." />
+  <entry id="3" previousId="2" speaker="player" text_en="Water for your training?" text_de="Wasser für dein Training?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="For training and afterwards. Believe me, that goes faster than you think." text_de="Fürs Training und für danach. Glaub mir, das geht schneller weg, als du denkst." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll load the canisters and take them over." text_de="Ich lad die Kanister auf und bring sie hin." startQuest="interval_water_run" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't get to it today." text_de="Heute komme ich nicht dazu." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Strong, thanks. You're a real buddy." text_de="Stark, danke dir. Du bist echt ein Kumpel." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="All good, then I'll have to think of something." text_de="Alles gut, dann muss ich mir was einfallen lassen." />
+</conversation>

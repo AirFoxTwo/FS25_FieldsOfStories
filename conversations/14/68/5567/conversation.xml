@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="While cleaning up, I came across the note from last week. Someone actually wants to switch to drip irrigation - the water savings could be a good argument for the municipal council." text_de="Beim Aufräumen bin ich auf die Notiz von letzter Woche gestoßen. Da will doch tatsächlich jemand auf Tropfbewässerung umstellen - die Wasserersparnis könnte ein gutes Argument für den Gemeinderat sein."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sounds like an idea that should be discussed." text_de="Klingt nach einer Idee, über die man mal reden sollte."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, I've looked at the numbers. If this works, other businesses could follow suit." text_de="Ja, ich hab mir die Zahlen angesehen. Wenn das funktioniert, könnten andere Betriebe nachziehen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What numbers did you note down?" text_de="Was für Zahlen hast du denn notiert?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="The water demand decreases by almost a third. That's a significant saving in the long run." text_de="Der Wasserbedarf sinkt damit um fast ein Drittel. Das ist auf Dauer eine erhebliche Einsparung."/>
+  <entry id="6" previousId="5" speaker="player" text_en="That would be enormous." text_de="Das wär ja enorm."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, that would make a noticeable difference. I'll keep that in mind." text_de="Ja, das wäre ein spürbarer Unterschied. Ich behalte das im Hinterkopf." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And who is supposed to pay for it?" text_de="Und wer soll das bezahlen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The business would mostly have to cover this themselves, maybe with subsidies. But it's an investment." text_de="Das müsste der Betrieb größtenteils selbst tragen, vielleicht mit Zuschüssen. Aber das ist eine Investition." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Maybe more businesses should do that." text_de="Vielleicht sollten das mehr Betriebe machen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="If this gets around, I'm sure some will show interest. The water savings speak for themselves." text_de="Wenn sich das herumspricht, werden sicher einige Interesse zeigen. Die Wasserersparnis spricht für sich." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Do you think the switch is worth it?" text_de="Meinst du, die Umstellung rechnet sich?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="The initial investment costs something, but the ongoing costs decrease. With water prices, it often pays off after a few years." text_de="Die Anschaffung kostet erst mal was, aber die laufenden Kosten sinken. Bei den Wasserpreisen rechnet sich das oft nach ein paar Jahren."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Then the municipal council should support that." text_de="Dann sollte der Gemeinderat das unterstützen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's exactly what I'm considering. It would be a sensible project for the community." text_de="Genau das überlege ich. Es wäre ein sinnvolles Projekt für die Gemeinde." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Sounds like bureaucracy." text_de="Klingt nach Bürokratie."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, applications and regulations are never really simple. But sometimes you have to go through that." text_de="Ja, Anträge und Auflagen sind nie ganz einfach. Aber manchmal muss man da durch." relationship="minus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="I know someone who already has it." text_de="Ich kenn da wen, der das schon hat."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Interesting, maybe we can exchange ideas. But that is future talk." text_de="Interessant, vielleicht kann man sich da mal austauschen. Aber das ist Zukunftsmusik." relationship="plus"/>
+  <entry id="20" previousId="1" speaker="player" text_en="Another farmer with grand plans?" text_de="Schon wieder ein Landwirt mit großen Plänen?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Not necessarily grand plans, but the water savings are tempting." text_de="Nicht unbedingt große Pläne, aber die Wasserersparnis ist verlockend."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Saving water is not a mistake these days." text_de="Wasser sparen ist heutzutage kein Fehler."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Especially in dry summers, you notice how quickly water becomes scarce. Drip irrigation is really efficient." text_de="Gerade in trockenen Sommern merkt man, wie schnell das Wasser knapp wird. Tropfbewässerung ist da wirklich effizient."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then it's long overdue." text_de="Dann ist das ja überfällig."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I wouldn't say overdue, but it's a step in the right direction." text_de="Überfällig würde ich nicht sagen, aber es ist ein Schritt in die richtige Richtung." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="But connecting to the system isn't easy." text_de="Aber der Anschluss ans System ist nicht einfach."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's true, the installation is labor-intensive. But there are businesses that have already solved it." text_de="Das stimmt, die Verlegung ist aufwendig. Aber es gibt Betriebe, die das schon gelöst haben." relationship="plus"/>
+  <entry id="28" previousId="21" speaker="player" text_en="Such systems cost money at first." text_de="Solche Systeme kosten aber auch erstmal Geld."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="True, the investment isn't cheap. But over several years, it saves water and labor." text_de="Stimmt, die Anschaffung ist nicht billig. Aber über mehrere Jahre gerechnet spart es Wasser und Arbeit."/>
+  <entry id="30" previousId="29" speaker="player" text_en="The farmer has to bear this himself?" text_de="Der Landwirt muss das selbst stemmen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Initially yes, unless there is support from the community. That needs to be checked." text_de="Zunächst ja, es sei denn, es gibt Unterstützung von der Gemeinde. Das wäre zu prüfen." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Maybe there are funding opportunities." text_de="Vielleicht gibt es Fördergelder."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That would be an important point. One would need to inform themselves about current programs." text_de="Das wäre ein wichtiger Punkt. Man müsste sich über aktuelle Programme informieren." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="I've heard about the system, it's supposed to be effective." text_de="Ich hab von dem System gehört, soll wohl was bringen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I've heard that it works well in dry regions. Here it would need to be adjusted." text_de="Ich hab gehört, dass es in trockenen Regionen gut funktioniert. Hier müsste man es anpassen."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Adjusted? What do you mean by that?" text_de="Anpassen? Wie meinst du das?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Here we have heavier soils and different precipitation patterns. One would need to adjust the drip intervals and the water supply." text_de="Hier haben wir schwerere Böden und andere Niederschlagsmuster. Man müsste die Tropfintervalle und die Wasserzufuhr anpassen."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Then it would first need to be tested." text_de="Dann müsste man das erst testen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly, a pilot project would make sense. Afterwards, one could decide better." text_de="Genau, ein Pilotprojekt wäre sinnvoll. Danach kann man besser entscheiden." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Maybe it's worth it for smaller areas." text_de="Vielleicht lohnt sich das für kleinere Flächen."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yes, especially for specialty crops or smaller plots, that could be interesting." text_de="Ja, gerade für Spezialkulturen oder kleinere Parzellen könnte das interessant sein." relationship="plus"/>
+</conversation>

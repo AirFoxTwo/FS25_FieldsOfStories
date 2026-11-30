@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The combine is standing at Emma's farm." text_de="Der Mähdrescher steht bei Emma am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And it arrived in one piece?" text_de="Und er ist heil angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="In one piece and parked neatly." text_de="Heil und ordentlich abgestellt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then Emma can test it. That was important today." text_de="Dann kann Emma ihn testen. Das war heute wichtig." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly done." text_de="Gern gemacht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. I'll be in touch." text_de="Danke dir. Ich meld mich." relationship="plus" />
+</conversation>

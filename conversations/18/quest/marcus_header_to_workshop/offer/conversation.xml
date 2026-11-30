@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The header has to go to the workshop; I could use one less thing on my mind." text_de="Das Schneidwerk muss zur Werkstatt; ich brauch den Kopf gerade frei für den Rest." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick it up, wash it thoroughly and leave the header at the workshop." text_de="Nimm es mit, wasch es gründlich und stell das Schneidwerk anschließend in der Werkstatt ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the header in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme das Schneidwerk." startQuest="marcus_header_to_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the header as well right now." text_de="Ich kann das Schneidwerk gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the header." text_de="Danke, das nimmt bei dem Schneidwerk gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the header up again later myself." text_de="Na gut, dann muss ich das Schneidwerk später selbst wieder aufgreifen." />
+</conversation>

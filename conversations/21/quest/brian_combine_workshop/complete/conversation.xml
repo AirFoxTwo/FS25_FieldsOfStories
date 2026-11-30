@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The combine and header trailer have reached the workshop." text_de="Der Mähdrescher samt Schneidwerkswagen ist am Ziel in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. The combine is back in the intended condition." text_de="Gut. Damit ist der Mähdrescher wieder im vorgesehenen Zustand." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Done. The result is clearly accounted for." text_de="Erledigt. Das Ergebnis ist sauber festgehalten." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thank you. The delivery to the workshop is complete." text_de="Danke. Der Transport zur Werkstatt ist damit abgeschlossen." />
+</conversation>

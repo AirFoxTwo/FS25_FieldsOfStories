@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The forms for my farm registration are ready." text_de="Die Formulare für meine Betriebsanmeldung liegen bereit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to go to the office, otherwise the whole process sits idle." text_de="Sie müssen ins Amt, sonst ruht der ganze Vorgang." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I collect them?" text_de="Soll ich sie abholen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. They're at my farm, all in one delivery. Bring them to the office and leave them there." text_de="Ja. Sie liegen bei mir am Hof, alles in einer Lieferung. Bring sie zum Amt und lass sie dort." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do that, I'll bring them in." text_de="Mache ich, ich bringe sie hin." startQuest="sharon_forms" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today it doesn't fit." text_de="Heute passt es nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That puts the process back on its way." text_de="Danke. Der Vorgang ist damit auf dem Weg." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood, then the process stays lying idle." text_de="Verstanden, dann bleibt der Vorgang eben liegen." />
+</conversation>

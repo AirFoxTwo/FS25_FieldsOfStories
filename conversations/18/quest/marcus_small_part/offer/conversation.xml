@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A part is lying at my farm — a wheel, sixty kilos." text_de="Ein Teil liegt bei mir am Hof — ein Rad, sechzig Kilo." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's already sold and has to go to the selling point. And I can't get away." text_de="Es ist schon verkauft und muss zur Verkaufsstelle. Und ich komm nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Can I carry that on my own?" text_de="Kann ich das allein tragen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Carrying it will be tight. Take something to load with, then you're done in one go." text_de="Allein tragen wird knapp. Nimm was zum Laden mit, dann bist du in einem Rutsch durch." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine, I'll pick it up and deliver it." text_de="Gut, ich hol es ab und liefere es ab." startQuest="marcus_small_part" />
+  <entry id="6" previousId="4" speaker="player" text_en="That doesn't work for me today." text_de="Das passt mir heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. It's really just the one part, but it's been sitting there for days." text_de="Danke. Es ist wirklich nur das eine Teil, aber es liegt seit Tagen da." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay, then it keeps lying there." text_de="Okay, dann liegt es weiter da." />
+</conversation>

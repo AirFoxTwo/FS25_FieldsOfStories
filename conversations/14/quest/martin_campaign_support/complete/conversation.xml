@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The material is delivered at the office, all six pallets." text_de="Das Material ist im Amt abgeliefert, alle sechs Paletten." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. All six, right?" text_de="Ah, wunderbar. Alle sechs, ja?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Six pallets, like I said." text_de="Sechs Paletten, wie gesagt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And not a single one tipped over. I've seen worse." text_de="Und keine einzige umgefallen. Ich hab schon Schlimmeres erlebt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the campaign can start." text_de="Dann kann der Wahlkampf ja losgehen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! If this goes well, you'll have a share in it." text_de="Danke dir! Wenn das gut ausgeht, hast du einen Anteil dran." relationship="plus" />
+</conversation>

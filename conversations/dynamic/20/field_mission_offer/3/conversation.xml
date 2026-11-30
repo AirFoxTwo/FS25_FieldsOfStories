@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<conversation>
+<conversation characterId="20">
 	<entry id="1" previousId="0" speaker="npc"
-		text_en="Morning! Any chance you've got some time today? {jobType} needs doing on roughly {totalHectares} hectares."
-		text_de="Morgen! Hast du heute vielleicht etwas Zeit? {jobType} müsste auf etwa {totalHectares} Hektar erledigt werden."
+		text_en="Any chance you've got some time today? {jobType} needs doing on roughly {totalHectares} hectares."
+		text_de="Hast du heute vielleicht etwas Zeit? {jobType} müsste auf etwa {totalHectares} Hektar erledigt werden."
 		callbackOnPlaybackEnd="">
 		<voiceSegments>
 			<segment type="named" id="dm3_1_1"/>

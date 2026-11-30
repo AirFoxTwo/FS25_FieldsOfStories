@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="This weather won't help the fieldwork." text_de="Dieses Wetter hilft bei der Feldarbeit nicht gerade."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Nothing helps lately. The ground is either too hard or too soft." text_de="Zuletzt hilft gar nichts. Der Boden ist entweder zu hart oder zu weich."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You'll find a way. You always have." text_de="Du findest einen Weg. Das hast du immer."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sometimes I wonder if it's even worth the effort." text_de="Manchmal frage ich mich, ob sich der Aufwand überhaupt noch lohnt."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is. This farm's been in the family far too long to give up." text_de="Das tut er. Dieser Hof ist viel zu lange in der Familie, um aufzugeben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't say that. Not to me." text_de="Sag das nicht. Nicht zu mir." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Sorry. Rough day, that's all." text_de="Entschuldige. Ein harter Tag, mehr nicht."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="We all have them. Let's get the animals fed." text_de="Die haben wir alle. Füttern wir die Tiere." relationship="plus"/>
+</conversation>

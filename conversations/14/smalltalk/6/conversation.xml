@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Have you always been this good with words?" text_de="Warst du eigentlich schon immer so redegewandt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Not at all. At my first speech I forgot to switch the speakers on and talked for ten minutes to a silent hall." text_de="Keine Spur. Bei meiner ersten Rede habe ich die Lautsprecher nicht eingeschaltet und zehn Minuten in einen toten Saal gesprochen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And nobody told you?" text_de="Und keiner hat dich darauf hingewiesen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That could have happened to me." text_de="Das hätte mir auch passieren können."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="No. Everyone nodded politely. The vicar congratulated me afterwards." text_de="Nein. Alle haben höflich genickt. Der Pfarrer hat mir hinterher gratuliert." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No. People who rehearse don't have that happen to them." text_de="Nein. Wer vorher übt, dem passiert das nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And these days you switch them on first." text_de="Und inzwischen schaltest du sie zuerst ein."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Sound first, audience second. That's the whole art." text_de="Zuerst der Ton, dann die Zuhörer. Das ist die ganze Kunst." relationship="plus"/>
+</conversation>

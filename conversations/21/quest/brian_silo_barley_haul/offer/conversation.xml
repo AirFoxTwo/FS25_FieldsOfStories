@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The barley is in Jacob's silo, sold to the brewery." text_de="Die Gerste liegt bei Jakob im Silo, verkauft ist sie an die Brauerei." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The load has to be at the official unloading station in three hours." text_de="Die Fuhre muss in drei Stunden an der offiziellen Annahmestelle stehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="With your tractor and trailer?" text_de="Mit deinem Traktor und Anhänger?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. Load eighteen thousand litres at the silo, unload it completely at the station. Twelve tonnes, all of it." text_de="Ja. Am Silo achtzehntausend Liter laden, an der Annahmestelle vollständig abladen. Zwölf Tonnen, komplett." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll load at Jacob's and take the barley to the station." text_de="Ich lade bei Jakob und bringe die Gerste zur Annahmestelle." startQuest="brian_silo_barley_haul" />
+  <entry id="6" previousId="4" speaker="player" text_en="Three hours won't work for me today." text_de="Drei Stunden schaffe ich heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Tractor and trailer back at my yard at the end, trailer unhitched." text_de="Gut. Traktor und Anhänger am Ende zurück an meinen Hof, Anhänger abgehängt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to solve it differently, and right away." text_de="Verstanden. Dann muss ich es anders lösen, und zwar sofort." />
+</conversation>

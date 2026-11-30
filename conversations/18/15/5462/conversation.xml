@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, what are you doing here in the store? Do you need something for your animals again?" text_de="Joe, was machst du hier im Laden? Brauchst du wieder was für deine Tiere?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="I'm considering whether to get a new mineral lick for the heifers. The old one was eaten up in two weeks, which is unusual." text_de="Ich überlege, ob ich einen neuen Mineralleckstein für die Färsen mitnehme. Der alte ist in zwei Wochen weggefressen worden, das ist ungewöhnlich."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Hmm, that's strange. My animals are peculiar about that too. But if they're eating it so quickly now, maybe they're lacking something. Which stone was that?" text_de="Hm, das ist seltsam. Meine Tiere sind da auch eigen. Aber wenn sie den jetzt so schnell fressen, fehlt ihnen vielleicht was. Welcher Stein war das?"/>
+  <entry id="4" previousId="3" speaker="player" text_en="The standard lick without copper. They used to be picky, but now they devoured it." text_de="Der Standard-Leckstein ohne Kupfer. Sie waren sonst wählerisch, aber jetzt haben sie ihn regelrecht verschlungen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Then try one with more copper. But be careful, not too much, or they'll have issues. Ask in the store for a mix for heifers; they often need copper." text_de="Dann versuch mal einen mit mehr Kupfer. Aber pass auf, nicht zu viel, sonst bekommen sie Probleme. Frag im Laden nach einer Mischung für Färsen, die brauchen oft Kupfer."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Good idea. I'll look for such a stone. Thanks, Marcus." text_de="Gute Idee. Ich werde mal nach so einem Stein schauen. Danke, Marcus."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="No problem. But hurry up, I want to get something done here." text_de="Kein Problem. Aber mach schnell, ich will hier noch was erledigen."/>
+</conversation>

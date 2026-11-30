@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, I was just trying to clear my head. But come in, now that you're here." text_de="Joe, ich wollte gerade den Kopf freikriegen. Aber komm rein, wenn du schon da bist."/>
+  <entry id="2" previousId="1" speaker="player" text_en="You don't seem like you've really switched off." text_de="Du wirkst aber nicht so, als hättest du wirklich abgeschaltet."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It's hard to switch off when you can't stop thinking about an application. But go ahead, what's up?" text_de="Schwer abzuschalten, wenn einem ein Antrag nicht aus dem Kopf geht. Aber sag du, was gibt's?"/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds like a complicated case." text_de="Klingt nach einem komplizierten Fall."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Not complicated, but unusual. Such an automatic irrigation system is uncharted territory for the local farms." text_de="Kompliziert nicht, aber ungewohnt. So eine automatische Bewässerung ist für die hiesigen Betriebe Neuland." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Maybe you should really take a break." text_de="Vielleicht solltest du wirklich mal Feierabend machen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Easier said than done. But yes, I'm trying." text_de="Leicht gesagt. Aber ja, ich versuch's ja." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Is it about the sensors for the soil?" text_de="Geht es um die Sensoren für den Boden?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly that. The technology itself impresses me, but I'm wondering if it's too much effort for smaller farms." text_de="Genau die. Die Technik an sich überzeugt mich, aber ich frage mich, ob das für kleinere Höfe nicht zu viel Aufwand ist."/>
+  <entry id="10" previousId="9" speaker="player" text_en="If it saves water, it would make sense." text_de="Wenn's Wasser spart, wäre es doch sinnvoll."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="That's the point. But the initial investment has to be worthwhile first." text_de="Das ist der Punkt. Aber die Anschaffung muss sich erst mal rechnen." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="Too much technology can also bring new problems." text_de="Zu viel Technik kann auch neue Probleme bringen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I have respect for that too. Especially when you don't have anyone around who takes care of it in everyday life." text_de="Davor habe ich auch Respekt. Gerade wenn man im Alltag niemanden hat, der sich drum kümmert." relationship="plus"/>
+  <entry id="14" previousId="9" speaker="player" text_en="I wouldn't know if that would be something for my farm." text_de="Ich wüsste nicht, ob das was für meinen Betrieb wäre."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Exactly. That's why such applications are always assessed on a case-by-case basis." text_de="Eben. Deshalb sind solche Anträge ja immer eine Einzelfallprüfung." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I don't want to disturb you for long, but you're hardly ever seen otherwise." text_de="Ich will nicht lange stören, aber du bist sonst kaum zu sehen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I'm usually inside. And you don't stop by every day either." text_de="Ich bin meistens drinnen. Und du schaust ja auch nicht jeden Tag vorbei."/>
+  <entry id="18" previousId="17" speaker="player" text_en="True, I just wanted to check on you again." text_de="Stimmt, ich wollte nur mal wieder nach dir sehen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Nice of you. The topic of irrigation seems to be in the air here anyway." text_de="Nett von dir. Das Thema Bewässerung scheint hier ja eh in der Luft zu liegen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="You must have your head full of work again." text_de="Du hast doch bestimmt wieder den Kopf voll Arbeit."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="A little. But it's more of an exciting thing than a problem." text_de="Ein bisschen. Aber es ist eher eine spannende Sache als ein Problem."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Exciting? What exactly?" text_de="Spannend? Was genau denn?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Sensors that measure the moisture content in the soil and control irrigation accordingly. That sounds interesting." text_de="Sensoren, die den Feuchtigkeitsgehalt im Boden messen und die Bewässerung danach steuern. Das hat schon was." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Such applications are usually just a bunch of paperwork." text_de="Solche Anträge sind doch meistens eher Papierkram."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="True, but the technical part is interesting." text_de="Auch, aber der fachliche Teil ist schon interessant." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Sounds like something for the big farms." text_de="Hört sich nach was für die großen Betriebe an."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That's what I'm wondering too. But the technology is slowly becoming more affordable." text_de="Das frage ich mich eben auch. Aber die Technik wird langsam erschwinglicher." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I didn't mean to disturb your peace." text_de="Ich wollte dich nicht von deiner Ruhe abhalten."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It's fine, a short chat doesn't hurt." text_de="Passt schon, ein kurzer Plausch stört nicht." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I actually just wanted to quickly ask if you've heard anything about this irrigation application." text_de="Eigentlich wollte ich nur kurz fragen, ob du was von diesem Bewässerungsantrag gehört hast."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="The application? Yes, I'm still concerned about it. Why do you ask?" text_de="Der Antrag? Ja, der beschäftigt mich tatsächlich noch. Wieso fragst du?"/>
+  <entry id="32" previousId="31" speaker="player" text_en="Just like that. The topic is on everyone's lips." text_de="Nur so. Das Thema ist ja in aller Munde."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That may be. But I'm trying to assess it objectively." text_de="Mag sein. Aber ich versuche, es sachlich zu beurteilen." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Do you think the idea is good?" text_de="Findest du die Idee denn gut?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Professionally, yes. It's just the implementation on smaller farms that I'm not so sure about." text_de="Fachlich ja. Nur die Umsetzung auf kleineren Höfen, da bin ich mir nicht sicher." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Maybe I can distract you with other thoughts." text_de="Vielleicht kann ich dich auf andere Gedanken bringen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That's kind of you. But this topic is really on my mind right now." text_de="Nett von dir. Aber das Thema lässt mich gerade nicht ganz los."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Then tell me what makes it so tricky." text_de="Dann erzähl mal, was daran so knifflig ist."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="It's more a question of whether the investment is worthwhile when managing only a few hectares." text_de="Es ist eher die Frage, ob sich die Investition lohnt, wenn man nur ein paar Hektar bewirtschaftet." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="But talking about work is also not a way to relax after work." text_de="Über Arbeit zu reden ist aber auch kein Feierabend."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="You're right. I really should switch gears." text_de="Da hast du recht. Ich sollte wirklich mal umschalten." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="How long do you think it will take until it's approved?" text_de="Was meinst du, wie lange das dauert, bis das genehmigt ist?"/>
+  <entry id="43" previousId="42" speaker="npc" text_en="I can't say yet. But I don't want to overtalk it." text_de="Das kann ich noch nicht sagen. Aber ich will es nicht zerreden." relationship="plus"/>
+</conversation>

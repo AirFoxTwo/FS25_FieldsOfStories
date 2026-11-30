@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you work the hay season too?" text_de="Arbeitest du in der Heusaison auch mit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Hay season pays for the whole rest of the year. I'm on the trailer for whoever asks first." text_de="Die Heusaison zahlt den Rest des Jahres. Ich stehe auf dem Anhänger bei dem, der zuerst fragt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Is that hard work?" text_de="Ist das harte Arbeit?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="It's just throwing bales, isn't it?" text_de="Das ist doch nur Ballenwerfen, oder?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's the hardest work I know and I'd do it for free. Almost." text_de="Es ist die härteste Arbeit, die ich kenne, und ich würde sie fast umsonst machen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Just throwing bales, six hundred times, with a grin on. Don't say that in front of a farmer." text_de="Nur Ballenwerfen, sechshundert Mal, mit einem Grinsen. Sag das nicht vor einem Landwirt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep my mouth shut and my gloves on." text_de="Dann halte ich den Mund und ziehe die Handschuhe an."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Smart. Gloves, water, and no opinions about the bale weight." text_de="Klug. Handschuhe, Wasser und keine Meinung zum Ballengewicht." relationship="plus"/>
+</conversation>

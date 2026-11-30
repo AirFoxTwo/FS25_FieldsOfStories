@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The signposts at the forest edge should be checked at some point." text_de="Die Wegweiser am Waldrand müssten mal kontrolliert werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Whether they still stand and can be read." text_de="Ob sie noch stehen und lesbar sind." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you want me to have a look?" text_de="Und das soll ich mir anschauen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="If you'd like. Drive over, take a look, and give me a call afterwards." text_de="Wenn du magst. Fahr hin, schau's dir an und ruf mich danach an." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do that. I'll drive over and get back to you." text_de="Mach ich. Ich fahr hin und melde mich." startQuest="lukas_signpost_check" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt's mir nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. I'll ask you again later." text_de="Kein Problem. Dann frag ich dich später nochmal." />
+</conversation>

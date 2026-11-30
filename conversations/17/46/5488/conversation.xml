@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="During the last tilling after the cover crop, the soil was really loose. The tiller went through almost without resistance." text_de="Beim letzten Grubbern nach der Zwischenfrucht war der Boden richtig locker. Der Grubber lief fast ohne Widerstand durch."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What was different this time than usual?" text_de="Was war denn diesmal anders als sonst?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The cover crop developed strong roots. That loosens the soil and leaves fine crumbs." text_de="Die Zwischenfrucht hat ordentlich Wurzeln geschoben. Das lockert den Boden auf und hinterlässt feine Krümel."/>
+  <entry id="4" previousId="3" speaker="player" text_en="So, the greening is mainly worth it for you because of the easier work?" text_de="Also lohnt sich die Begrünung für dich vor allem wegen der leichteren Arbeit?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Not just that. The soil structure improves in the long term, which also helps with the subsequent crops." text_de="Nicht nur. Die Bodenstruktur verbessert sich langfristig, das hilft auch bei den Folgekulturen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="That sounds almost too good to be true." text_de="Das klingt ja fast zu gut, um wahr zu sein."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, the results speak for themselves." text_de="Ja, die Ergebnisse sprechen für sich." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Then that would be something for other farms in the area as well." text_de="Dann wäre das ja auch was für andere Betriebe in der Gegend."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="If it helps someone, why not." text_de="Wenn's jemandem hilft, warum nicht." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="And how often would you need to intersperse such a cover crop?" text_de="Und wie oft müsste man so eine Zwischenfrucht dazwischenschalten?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="We could take a look at that. But not today." text_de="Könnte man sich ansehen. Aber nicht heute." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Sounds like you're really satisfied with the result." text_de="Klingt, als wärst du echt zufrieden mit dem Ergebnis."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, you could say that." text_de="Ja, kann man so sagen." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="And what about the costs for the seeds? You have to plan for that too." text_de="Und was ist mit den Kosten für das Saatgut? Die musst du ja auch einplanen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's true, but if it makes the work easier, it's worth it." text_de="Stimmt, aber wenn's die Arbeit erleichtert, ist es das wert." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Yes, cover crops are supposed to really loosen the soil." text_de="Ja, Zwischenfrüchte sollen den Boden ja richtig auflockern."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Sure, everyone says that. But when you see it for yourself, it's a whole different thing. The machine just pulls through better." text_de="Klar, das sagt jeder. Aber wenn du es selbst siehst, ist das schon was anderes. Die Maschine zieht einfach besser durch."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Do you feel that this also has an impact on the yield?" text_de="Hast du das Gefühl, dass sich das auch im Ertrag bemerkbar macht?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Hard to say, but it feels better." text_de="Schwer zu sagen, aber es fühlt sich besser an." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Maybe you should really recommend it more often." text_de="Vielleicht solltest du es echt öfter empfehlen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, maybe I will." text_de="Ja, vielleicht mache ich das." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="That's nice, but in the end, the customer only cares about the cost." text_de="Ist ja schön, aber am Ende juckt es den Kunden nur, was es kostet."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="You're right, in the end, the customer decides." text_de="Da hast du recht, am Ende entscheidet der Kunde." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="And now you want to push the greening on every customer, right?" text_de="Und jetzt willst du jedem Kunden die Begrünung aufschwatzen, oder?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Push? I'm just saying what I've observed. If it helps the soil and makes my work easier, why not?" text_de="Aufschwatzen? Ich sag nur, was ich beobachtet hab. Wenn's dem Boden hilft und mir die Arbeit erleichtert, warum nicht?"/>
+  <entry id="26" previousId="25" speaker="player" text_en="Alright, sounds reasonable." text_de="Na gut, klingt vernünftig."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="You see, it's that simple." text_de="Siehst du, so einfach ist das." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="You won't suddenly turn into an eco-fan, will you?" text_de="Du wirst doch nicht auf einmal zum Öko-Fan?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Now don't exaggerate." text_de="Jetzt übertreib mal nicht." relationship="minus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="The main thing is that your machines can handle it too." text_de="Hauptsache, deine Maschinen halten das auch durch."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="My machines can handle that." text_de="Meine Maschinen halten das schon aus." relationship="plus"/>
+</conversation>

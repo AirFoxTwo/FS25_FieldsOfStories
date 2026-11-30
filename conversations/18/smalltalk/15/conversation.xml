@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the first cut hard on the machines?" text_de="Ist der erste Schnitt hart für die Maschinen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Dust, heat and full load. Bearings hate all three." text_de="Staub, Hitze und Volllast. Lager hassen alle drei."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's why you grease everything twice." text_de="Deshalb schmierst du alles doppelt."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Machines are built for that, though." text_de="Dafür sind Maschinen doch gebaut."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Built for it, yes. Maintained for it, rarely." text_de="Gebaut dafür, ja. Gewartet dafür, selten." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="They're built for the brochure. Not for a dry swath at full width." text_de="Sie sind für den Prospekt gebaut. Nicht für einen trockenen Schwad in voller Breite." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll keep an ear on the bearings." text_de="Ich höre mal auf die Lager."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Listen for the whine before it starts screaming. That's the whole skill." text_de="Hör auf das Jaulen, bevor es kreischt. Das ist die ganze Kunst." relationship="plus"/>
+</conversation>

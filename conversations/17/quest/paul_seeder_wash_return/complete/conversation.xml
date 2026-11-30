@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The seeder is clean and back at your yard." text_de="Die Sämaschine ist sauber und wieder auf deinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. That closes the outstanding job with the seeder." text_de="Gut. Damit ist der offene Punkt mit der Sämaschine erledigt." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="That works; the job is done." text_de="Passt, der Auftrag ist durch." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. I can carry on with the seeder now." text_de="Danke. So kann ich mit der Sämaschine wieder weitermachen." />
+</conversation>

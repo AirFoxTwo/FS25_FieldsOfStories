@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you ever say no to a job?" text_de="Sagst du eigentlich jemals Nein zu einer Arbeit?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Rarely. That's why my calendar is a pile of notes in the truck." text_de="Selten. Deshalb ist mein Kalender ein Haufen Zettel im Pick-up."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you still turn up." text_de="Und du tauchst trotzdem auf."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You'll burn out like that." text_de="So brennst du irgendwann aus."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I turn up. And I'd rather be tired than be the one nobody asks for." text_de="Ich tauche auf. Und ich bin lieber müde, als derjenige zu sein, nach dem keiner mehr fragt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Burn out is for people who stop moving. I haven't tried that yet." text_de="Ausbrennen ist was für Leute, die aufhören, sich zu bewegen. Das habe ich noch nicht probiert." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then let me take one of those jobs off you." text_de="Dann lass mich dir eine von diesen Arbeiten abnehmen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You're serious? Then take the one with the fence. It's the boring one." text_de="Ernsthaft? Dann nimm die mit dem Zaun. Das ist die langweilige." relationship="plus"/>
+</conversation>

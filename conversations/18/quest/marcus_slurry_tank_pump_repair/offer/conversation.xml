@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My slurry tank needs a repair, and I am juggling enough already." text_de="Die Pumpe meines Güllefasses ist fällig, und ich hab gerade schon genug auf dem Zettel." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to the slurry tank, collect it, hitch it up and take it to the workshop. Have the pump repaired, wash out the tank and return it to my yard. Unhitch it in its own spot." text_de="Fahr zum Güllefass, hol es ab, kupple es an und bring es zur Werkstatt. Lass die Pumpe reparieren, wasch das Fass aus und bring es zurück auf meinen Hof. Dort kuppelst du es an seinem Platz ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yes, I can fit the slurry tank in and handle it." text_de="Ja, ich schieb das dazwischen und übernehme das Güllefass." startQuest="marcus_slurry_tank_pump_repair" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot take on the slurry tank as well right now." text_de="Ich kann das Güllefass gerade nicht auch noch übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that takes some pressure off me about the slurry tank." text_de="Danke, das nimmt bei dem Güllefass gerade etwas Druck raus." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Okay, I will have to pick the slurry tank up again later myself." text_de="Na gut, dann muss ich das Güllefass später selbst wieder aufgreifen." />
+</conversation>

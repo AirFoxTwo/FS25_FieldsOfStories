@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The photos show the dumping, but not who did it." text_de="Die Fotos zeigen die Ablagerungen, aber nicht, wer sie verursacht hat." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Right. There's no number plate in them, and I haven't seen anyone dumping the waste." text_de="Genau. Auf den Fotos ist kein Kennzeichen zu erkennen, und ich habe niemanden beim Abladen gesehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="You reported it to the office twice already, didn't you?" text_de="Du hast es schon zweimal beim Amt gemeldet, oder?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. They said there's little they can do without a witness or a number plate." text_de="Ja. Sie meinten, ohne Zeugen oder Kennzeichen könnten sie kaum etwas machen." />
+  <entry id="5" previousId="4" speaker="player" text_en="And you don't want to turn a guess into an accusation." text_de="Und du willst aus einer Vermutung keinen Vorwurf machen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly. Before I go back to the office, I want to know if anyone else saw a trailer. Mary may remember one behind her hedge at night." text_de="Genau. Bevor ich wieder beim Amt nachhake, möchte ich wissen, ob noch jemand einen Hänger gesehen hat. Vielleicht erinnert sich Mary an einen hinter ihrer Hecke." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll ask her what she actually remembers and pass it on without adding anything." text_de="Ich frage sie, woran sie sich wirklich erinnert, und gebe es weiter, ohne etwas dazuzudichten." />
+  <entry id="8" previousId="7" speaker="npc" text_en="Thanks. I need an honest account, not just someone to agree with me." text_de="Danke. Ich brauche eine ehrliche Erinnerung, keine bloße Bestätigung." relationship="plus" />
+</conversation>

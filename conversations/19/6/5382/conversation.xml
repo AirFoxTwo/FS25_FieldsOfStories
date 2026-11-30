@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I just heard a strange noise. I'm going to take a quick look under the car." text_de="Hey Joe, ich hab da gerade ein komisches Geräusch gehört. Ich schau kurz unter den Wagen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Doesn't sound good. Should I take a look too?" text_de="Klingt nicht gut. Soll ich mit reinschauen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Feel free to check from the other side. I heard a rattling noise, like something is scraping the underside." text_de="Kannst gern mal von der anderen Seite schauen. Ich hab da so ein Rasseln gehört, als ob was am Unterboden schleift."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe a wire got caught from the fence." text_de="Vielleicht hat sich ein Draht vom Zaun verheddert."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That could be it. Yesterday I fixed up the young cattle paddock." text_de="Das kann gut sein. Gestern hab ich noch die Jungrinderkoppel ausgebessert." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Show me where exactly." text_de="Zeig mal, wo genau."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="It's over by the right rear wheel. But I don't see anything yet." text_de="Da hinten beim rechten Hinterrad klingt es. Aber ich seh noch nichts." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Hopefully, it's nothing serious with the car." text_de="Hoffentlich nichts Ernstes am Auto."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="The Kodiaq is getting on in years. But I'll have it properly checked out later." text_de="Der Kodiaq hat schon 'ne Weile auf dem Buckel. Aber ich lass das nachher gleich mal anständig prüfen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Probably just a branch or something." text_de="Wahrscheinlich nur ein Ast oder so."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I don't know, it sounded more metallic. As if something is being dragged along." text_de="Ich weiß nicht, klang eher metallisch. Als ob da was mitfährt."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Maybe you ran over something." text_de="Vielleicht hast du was überfahren."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Quite possible, the paths aren't always clean. But I didn't notice anything." text_de="Gut möglich, die Wege sind ja nicht immer sauber. Aber ich hab nichts gemerkt." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Should I drive it and you can listen from outside?" text_de="Soll ich mal fahren und du hörst von draußen?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's an idea. But first, let's see if it's just a stone in the tread." text_de="Das ist 'ne Idee. Aber erst mal schauen, ob's nicht nur ein Stein im Profil ist." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Does it rattle only when driving or also when stationary?" text_de="Rasselt es nur beim Fahren oder auch im Stand?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Only when driving, everything is quiet when stationary. That's why I'm guessing it's a piece of wire." text_de="Nur beim Fahren, im Stand ist alles ruhig. Deshalb tipp ich ja auf ein Stück Draht." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Did you load the fencing wire yesterday?" text_de="Hast du gestern nicht den Zaundraht geladen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Exactly, that's what I thought too. A piece of wire that got caught somewhere." text_de="Genau, das hab ich auch schon gedacht. Ein Stück Draht, das irgendwo hängen geblieben ist."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Then you're lucky if it's just wire." text_de="Dann hast du ja Glück, wenn's nur Draht ist."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, a wire is harmless. But if it damages the tire, it can get expensive." text_de="Ja, so ein Draht ist harmlos. Aber wenn er das Rad beschädigt, wird's teuer."/>
+  <entry id="22" previousId="21" speaker="player" text_en="True, that could be scraping on the tire." text_de="Stimmt, das könnte am Reifen schaben."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Exactly, that's why you should always drive slowly when it sounds suspicious." text_de="Genau, deshalb immer langsam fahren, wenn's verdächtig klingt." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="You always worry right away." text_de="Du machst dir immer gleich Sorgen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Those who don't pay attention end up paying the price. I've seen that too many times." text_de="Wer nicht aufpasst, der zahlt drauf. Das hab ich schon zu oft gesehen." relationship="plus"/>
+  <entry id="26" previousId="19" speaker="player" text_en="Do you have to repair the fences often?" text_de="Musst du die Zäune öfter reparieren?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="The barbed wire fences cause trouble more often. Maybe I should switch to woven wire in the spring." text_de="Die Stacheldrahtzäune machen öfter Ärger. Vielleicht sollte ich im Frühjahr mal auf Knotengeflecht umsteigen."/>
+  <entry id="28" previousId="27" speaker="player" text_en="I think that's a good idea, woven wire lasts forever and the animals don't get hurt." text_de="Find ich gut, Knotengeflecht hält ewig und die Tiere verletzen sich nicht."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Exactly, you save on repairs in the long run. But the initial investment is quite a bit of money." text_de="Genau, man spart sich langfristig Reparaturen. Aber die Anschaffung ist erst mal 'ne Stange Geld." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="That does cost a lot." text_de="Das kostet aber ordentlich."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, I'm still thinking about that. Maybe first replace the worst pieces." text_de="Ja, das überleg ich noch. Vielleicht erst mal die schlimmsten Stücke ersetzen." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="That might also be something for the other willows." text_de="Wäre vielleicht auch für die anderen Weiden was."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Step by step. You can't do everything at once." text_de="Schritt für Schritt. Man kann ja nicht alles auf einmal machen." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="Could be a piece of fence wire. I might have taken a thicker one when I patched the paddock." text_de="Könnte ein Stück Zaundraht sein. Ich hätte da vielleicht einen dickeren genommen, als ich die Koppel geflickt hab."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="The old barbed wire has been lying there forever. But sometimes it just doesn't want to anymore." text_de="Der alte Stacheldraht liegt da schon ewig. Aber manchmal will er einfach nicht mehr."/>
+  <entry id="36" previousId="35" speaker="player" text_en="The wire has served you well." text_de="Der Draht hat dir gute Dienste geleistet."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That's true, but everything comes to an end eventually. Maybe it's time for something new." text_de="Das stimmt, aber alles hat mal ein Ende. Vielleicht wird's Zeit für was Neues." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Maybe it's enough to secure the loose ends." text_de="Vielleicht reicht es ja, die losen Enden zu sichern."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="For the time being yes, but in the long run, patching it up is more expensive than a new fence." text_de="Fürs Erste ja, aber auf Dauer ist das Flickwerk teurer als ein neuer Zaun." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="The main thing is it hasn't gotten wrapped around the drive shaft." text_de="Hauptsache, er hat sich nicht in die Antriebswelle gewickelt."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="That would be a nightmare. But I think it's just a short piece." text_de="Das wäre der Albtraum. Ich glaub aber, es ist nur ein kurzes Stück." relationship="plus"/>
+</conversation>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey, Joe. I'm sitting here right now and letting the day settle a bit." text_de="Hey, Joe. Ich sitz hier grad und lass den Tag ein bisschen sacken."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What happened today that has you so deep in thought?" text_de="Was ist heut passiert, dass du so nachdenklich bist?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, I saw something strange this morning while feeding. One of the hens suddenly started laying eggs with really dark shells." text_de="Ach, ich hab heut Morgen beim Füttern was Komisches gesehen. Eine von den Hennen legt plötzlich Eier mit richtig dunkler Schale."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Dark shells? That's odd." text_de="Dunkle Schale? Das ist ja seltsam."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, especially since the hen always laid light eggs before. I wonder if it's due to the new grain mix." text_de="Ja, vor allem weil die Henne vorher immer helle Eier gelegt hat. Ich frag mich, ob das an der neuen Getreidemischung liegt."/>
+  <entry id="6" previousId="5" speaker="player" text_en="The new grain mix? That could be it." text_de="Die neue Getreidemischung? Da könnte schon was dran sein."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'll keep my eyes open. Maybe it'll change back once the mix is gone." text_de="Ich werd die Augen offen halten. Vielleicht gibt sich das wieder, wenn die Mischung weg ist." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe you should switch the feed and see if it goes back to light." text_de="Vielleicht solltest du mal das Futter wechseln und schauen, ob es wieder hell wird."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yeah, that would be worth a try. Let's see if the shell gets lighter again." text_de="Ja, das wär einen Versuch wert. Mal sehen, ob die Schale dann wieder heller wird." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="It's interesting that the shell changes like that." text_de="Ist doch interessant, dass sich die Schale so verändert."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Definitely. Nature can sometimes surprise us." text_de="Auf jeden Fall. Die Natur hat schon manchmal ihre Überraschungen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe she ate something that changes the color." text_de="Vielleicht hat sie was gefressen, was die Farbe ändert."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Exactly what I think too. The new grain mix is the only difference from before." text_de="Genau das denk ich auch. Die neue Getreidemischung ist der einzige Unterschied zu vorher."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Then monitor it for a few weeks." text_de="Dann beobachte das mal über ein paar Wochen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's exactly what I plan to do. I'll jot it down so I don't lose track." text_de="Genau das hab ich vor. Ich notiere mir das mal, damit ich nicht den Überblick verlier." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Have you had the mix for more than a few days?" text_de="Hast du die Mischung schon länger als ein paar Tage?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Only for a few days. That's why the quick change surprises me." text_de="Erst seit ein paar Tagen. Deshalb wundert mich die schnelle Veränderung ja so." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Maybe the dark eggs are even better." text_de="Vielleicht sind die dunklen Eier sogar besser."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Could be. They probably won't taste different, but who knows." text_de="Könnte sein. Im Geschmack werden sie wohl kaum anders sein, aber wer weiß." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="What do you think it is?" text_de="Und was meinst du, woran das liegt?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Probably the new grain mix. I'll keep an eye on it, we'll see." text_de="Wahrscheinlich die neue Getreidemischung. Ich werds beobachten, mal sehen." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="So, everything okay with you? You look tired." text_de="Na, alles klar bei dir? Du siehst müde aus."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Tired? No, I'm just a bit lost in thought. Something caught my attention today that won't let go of me." text_de="Müde? Nee, eher so im Kopf unterwegs. Heut ist mir was aufgefallen, das mich nicht loslässt."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then tell me what's bothering you." text_de="Dann erzähl mal, was dich so umtreibt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Well, it's not just the eggs. I'm sitting here wondering if I can even keep everything in check anymore." text_de="Na ja, es ist nicht nur das mit den Eiern. Ich sitz hier und denk, ob ich das überhaupt noch richtig hinkriege, das alles im Blick zu behalten."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Come on, you're doing fine." text_de="Ach komm, du machst das doch gut."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Thanks, Joe. Sometimes it helps to hear that from you." text_de="Danke, Joe. Manchmal hilft es, das von dir zu hören." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="You don't have to do it all alone, we're here for you." text_de="Du musst nicht alles allein schaffen, wir sind doch da."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I know, I know. It's just hard for me when I can't do it like I used to." text_de="Ich weiß, ich weiß. Es fällt mir nur schwer, wenn ich nicht so kann wie früher." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="What do you mean exactly by 'can't get it right'?" text_de="Was meinst du genau mit 'nicht richtig hinkriegen'?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Oh, that's hard to explain. I just don't want you to have extra work because of me." text_de="Ach, das ist schwer zu erklären. Ich will einfach nicht, dass ihr wegen mir extra Arbeit habt." relationship="plus"/>
+  <entry id="32" previousId="23" speaker="player" text_en="Sounds serious." text_de="Hört sich nach was Ernstem an."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Serious is an exaggeration. But it's occupying my mind more than I thought it would." text_de="Ernst ist übertrieben. Aber es beschäftigt mich halt mehr, als ich gedacht hätte." relationship="plus"/>
+  <entry id="34" previousId="23" speaker="player" text_en="I thought you wanted to relax today." text_de="Ich dachte, du wolltest heute mal abschalten."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Relaxing was the plan. But sometimes the mind just won't settle down, you know?" text_de="Abschalten war der Plan. Aber manchmal kommt der Kopf nicht zur Ruhe, weißte?" relationship="plus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="I just wanted to stop by briefly. What are you up to?" text_de="Ich wollt nur kurz vorbeischauen. Was treibst du so?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I'm sitting here thinking about the chickens. Sounds silly, but one just started laying dark eggs." text_de="Ich sitz hier und denk über die Hühner nach. Klingt blöd, aber eine legt auf einmal dunkle Eier."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Dark-shelled eggs? I've never seen that." text_de="Eier mit dunkler Schale? Das hab ich noch nie gesehen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Neither have I, until today. It's quite strange." text_de="Ich auch nicht, bis heute. Ist schon merkwürdig." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Well, then you have something to observe." text_de="Na, dann hast du ja was zu beobachten."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yeah, I want to see if it stays that way. It could just be a whim of the hen." text_de="Ja, ich will mal schauen, ob das so bleibt. Könnte ja auch nur eine Laune von der Henne sein." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="It doesn't matter, as long as they lay." text_de="Ist doch egal, Hauptsache, sie legen."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Sure, basically. But as if I don't already have enough to think about." text_de="Klar, im Grunde schon. Aber als ob ich nicht schon genug hätte, über das ich nachdenken muss." relationship="plus"/>
+</conversation>

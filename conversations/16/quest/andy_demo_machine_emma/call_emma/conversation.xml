@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I've parked Andy's demo tractor in your yard." text_de="Ich hab den Vorführtraktor von Andy in deinem Hof abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Oh, that was quick." text_de="Oh, das ist ja schnell gegangen." />
+  <entry id="3" previousId="2" speaker="player" text_en="The tractor is in the yard and the key is in it. You can take a look at it right away." text_de="Der Traktor steht im Hof, der Schlüssel steckt. Du kannst ihn dir direkt ansehen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And who takes care of collecting it?" text_de="Und wer kümmert sich um das Abholen?" />
+  <entry id="5" previousId="4" speaker="player" text_en="The dealer, later. Andy says you can try it out in peace until then." text_de="Der Händler, später. Andy sagt, du kannst ihn bis dahin in Ruhe testen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you for bringing it, that's quite a service!" text_de="Danke dir fürs Bringen, das ist ja ein Service!" />
+</conversation>

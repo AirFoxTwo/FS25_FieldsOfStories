@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you actually enjoy the work?" text_de="Macht dir die Arbeit eigentlich Spaß?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="When a dead engine starts again, yes. The rest is paperwork and people asking when it'll be done." text_de="Wenn ein toter Motor wieder anspringt, ja. Der Rest ist Papierkram und Leute, die fragen, wann es fertig ist."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That moment must be worth something." text_de="Dieser Moment muss einiges wert sein."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like the stress outweighs it." text_de="Klingt, als überwiege der Stress."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's a simple trade. Broken goes in, working comes out. Not many jobs are that honest." text_de="Es ist ein einfaches Geschäft. Kaputt rein, lauffähig raus. Nicht viele Berufe sind so ehrlich." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Some weeks it does. I still get up." text_de="In manchen Wochen ja. Ich stehe trotzdem auf." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you wouldn't swap it." text_de="Du würdest also nicht tauschen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Not for a desk. I'd break the chair." text_de="Nicht für einen Schreibtisch. Ich würde den Stuhl kaputt machen." relationship="plus"/>
+</conversation>

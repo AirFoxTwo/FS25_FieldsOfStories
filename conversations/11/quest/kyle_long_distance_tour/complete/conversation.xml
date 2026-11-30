@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The whole round is driven and it's standing back at your place." text_de="Die Runde ist komplett gefahren und er steht wieder bei dir." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You did the whole round? Strong. And it held up?" text_de="Du bist die ganze Runde gefahren? Stark. Und er hat durchgehalten?" relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="All driven, not a single complaint." text_de="Ist alles gefahren, ohne Mucken." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's what I wanted to hear. Then I know I can rely on it." text_de="Das wollte ich hören. Dann weiß ich, dass ich mich auf ihn verlassen kann." />
+  <entry id="5" previousId="4" speaker="player" text_en="It held up well." text_de="Hat gut durchgehalten." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Strong. Thanks, buddy, honestly." text_de="Stark. Danke, Kumpel, ehrlich." relationship="plus" />
+</conversation>

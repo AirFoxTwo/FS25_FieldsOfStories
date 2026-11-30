@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you plan your day right through?" text_de="Planst du deinen Tag eigentlich durch?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Down to the hour. And then someone turns up with a torn belt, and the whole plan is paper." text_de="Bis zur Stunde. Und dann kommt einer mit einem gerissenen Riemen, und der ganze Plan ist Papier."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you keep planning anyway." text_de="Und trotzdem planst du weiter."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then you don't need the plan at all." text_de="Dann brauchst du den Plan ja gar nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I do. Without a plan I wouldn't know what to push back when something comes up." text_de="Weiter, ja. Ohne Plan wüsste ich nicht, was ich verschiebe, wenn etwas dazwischenkommt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I need it to know who has to wait. That's not up to chance." text_de="Den brauche ich, um zu wissen, wer warten muss. Das entscheidet nicht der Zufall." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then tell me where I am in your plan." text_de="Dann sag mir, wo ich in deinem Plan stehe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Pretty far up. You haven't torn anything yet." text_de="Ziemlich weit vorn. Du hast bisher nichts gerissen." relationship="plus"/>
+</conversation>

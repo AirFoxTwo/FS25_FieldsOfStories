@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Mary here." text_de="Hallo, Mary hier."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Hi Mary, just a quick call — is now alright?" text_de="Hallo Mary, ich wollte nur kurz stören – passt es gerade?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Of course. Tell me, what is it?" text_de="Natürlich. Sag, was gibt's?"/>
+</conversation>

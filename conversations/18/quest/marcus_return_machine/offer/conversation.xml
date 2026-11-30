@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tractor is still standing out there and has to get back to my yard." text_de="Der Traktor steht noch draußen und muss zurück auf meinen Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I won't get round to fetching it today." text_de="Ich komm heute nicht dazu, ihn zu holen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Is anything wrong with it?" text_de="Ist irgendwas damit?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="No, it's fine. It's just in the wrong place, and I need it here tomorrow morning." text_de="Nein, der ist in Ordnung. Er steht nur am falschen Platz, und morgen früh brauche ich ihn hier." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring it back to your farm and park it." text_de="Ich bring ihn zu deinem Hof zurück und stell ihn ab." startQuest="marcus_return_machine" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, tut mir leid." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Park it where it usually stands, then I'll find it in the morning." text_de="Danke. Stell ihn hin, wo er sonst steht, dann finde ich ihn morgen früh." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay, then I'll have to run out early tomorrow." text_de="Okay, dann muss ich morgen früh raus." />
+</conversation>

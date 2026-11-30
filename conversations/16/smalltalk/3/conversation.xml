@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is there a machine you'll never forget?" text_de="Gibt es eine Maschine, die du nie vergisst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="That old six-cylinder with the square cab. Loud, thirsty, and you could fix everything yourself." text_de="Der alte Sechszylinder mit dem eckigen Dach. Laut, durstig, und man konnte alles selbst reparieren."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What about the new ones?" text_de="Und was ist mit den Neuen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds like nostalgia." text_de="Klingt nach Nostalgie."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The new ones are better at everything you can measure. The old one was better at everything you can feel." text_de="Die Neuen sind besser in allem, was man messen kann. Der Alte war besser in allem, was man fühlt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Say nostalgia if you like. I say it's experience with machines that still worked." text_de="Nenn es Nostalgie. Ich nenne es Erfahrung mit Maschinen, die noch funktioniert haben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then keep an eye out for a six-cylinder for me." text_de="Dann halte mal einen Sechszylinder für mich im Auge."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="If one turns up, you'll hear about it first. That's a promise between professionals." text_de="Wenn einer auftaucht, sage ich es dir zuerst. Das ist ein Versprechen unter Fachleuten." relationship="plus"/>
+</conversation>

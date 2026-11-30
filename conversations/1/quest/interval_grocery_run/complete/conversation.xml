@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your two pallets are at the farm." text_de="Deine zwei Paletten stehen im Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I kept looking over at the road the whole time. Now I can carry on." text_de="Ich hab die ganze Zeit zur Straße rübergeschaut. Jetzt kann ich weiter." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="They would have waited until tomorrow, too." text_de="Sie hätten auch bis morgen gewartet." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Probably. But half my week is in that veg — if it sits around, I end up cooking nothing but pasta." text_de="Wahrscheinlich. Aber in dem Gemüse steckt die halbe Woche — wenn das rumsteht, koch ich nur noch Nudeln." />
+  <entry id="5" previousId="4" speaker="player" text_en="Punctual it is, then." text_de="Dann lieber pünktlich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly. Thank you — and next week you're up again." text_de="Genau. Danke dir — und nächste Woche bist du wieder dran." relationship="plus" />
+</conversation>

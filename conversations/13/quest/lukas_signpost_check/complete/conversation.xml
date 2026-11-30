@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The signposts are all still where they belong." text_de="Die Wegweiser sind alle noch da, wo sie hingehören." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good to know, then I can tick it off." text_de="Gut zu wissen, dann kann ich's abhaken." />
+  <entry id="3" previousId="2" speaker="player" text_en="It wasn't much effort." text_de="War ja kein großer Aufwand." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Not for you. For me it means I don't have to go out there again." text_de="Für dich nicht. Für mich heißt es, ich muss nicht nochmal rausfahren." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's done." text_de="Dann ist es ja erledigt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. Now I can rest easy again." text_de="Danke dir. Jetzt kann ich wieder ruhig schlafen." relationship="plus" />
+</conversation>

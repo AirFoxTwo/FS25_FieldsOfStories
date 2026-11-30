@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My sprayer doesn't build up pressure any more, the pump is worn." text_de="Meine Spritze baut keinen Druck mehr auf, die Pumpe ist verschlissen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's at the yard." text_de="Sie steht am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="And it has to go to the workshop?" text_de="Und sie muss in die Werkstatt?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. Hitch it up, take it over, have the pump repaired, wash it and back on its spot. I can't manage that myself." text_de="Ja, bitte. Anhängen, rüberbringen, die Pumpe reparieren lassen, abwaschen und wieder auf ihren Platz. Ich schaffe das nicht selbst." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the sprayer to the workshop and wash it." text_de="Ich bring die Spritze in die Werkstatt und wasch sie ab." startQuest="emma_sprayer_repair_return" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! And put it back on its spot at the end, yes?" text_de="Danke dir! Und stell sie am Ende wieder auf ihren Platz, ja?" relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem, really. Then I'll ask again later." text_de="Kein Problem, wirklich. Dann frag ich später noch mal." />
+</conversation>

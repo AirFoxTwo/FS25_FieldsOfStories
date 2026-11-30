@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello. You're here about Martin's survey, I heard." text_de="Hallo. Du bist wegen Martins Umfrage da, hab ich gehört." />
+  <entry id="2" previousId="1" speaker="player" text_en="That's right. If it's a bad time, just say so." text_de="Richtig. Wenn es gerade nicht passt, sag es einfach." />
+  <entry id="3" previousId="2" speaker="npc" text_en="It's fine. I've just come out of the barn, give me a moment." text_de="Passt schon. Ich komm gerade aus dem Stall, einen Moment." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Ask, then. I can't promise I'll have an answer for everything." text_de="Dann frag. Ich versprech dir nicht, dass ich auf alles eine Antwort hab." />
+  <entry id="5" previousId="4" speaker="player" text_en="How happy are you with the village, first of all?" text_de="Wie zufrieden bist du mit dem Dorf, erst mal ganz allgemein?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Hm. Happy is a big word. Let's say: I've got no reason to complain." text_de="Hm. Zufrieden ist ein großes Wort. Sagen wir: Ich hab keinen Grund zu klagen." />
+  <entry id="7" previousId="6" speaker="player" text_en="That sounds different from happy." text_de="Das klingt aber anders als zufrieden." />
+  <entry id="8" previousId="7" speaker="npc" text_en="It's not meant badly. When you've been here this long, you see what works and what doesn't." text_de="Ist nicht bös gemeint. Wenn man hier so lange ist, sieht man, was läuft und was nicht." />
+  <entry id="9" previousId="8" speaker="npc" text_en="What works is the neighbours. If something breaks, someone comes." text_de="Was läuft, sind die Nachbarn. Wenn was kaputtgeht, kommt einer." />
+  <entry id="10" previousId="9" speaker="player" text_en="And what doesn't work?" text_de="Und was läuft nicht?" />
+  <entry id="11" previousId="10" speaker="npc" text_en="Mostly that you only hear about changes once they're decided." text_de="Hauptsächlich, dass man von Veränderungen erst hört, wenn sie entschieden sind." />
+  <entry id="12" previousId="11" speaker="player" text_en="Is that about the village or about your farm?" text_de="Geht es da ums Dorf oder um deinen Hof?" />
+  <entry id="13" previousId="12" speaker="npc" text_en="Both. At the farm it's the technology, in the village it's the pace." text_de="Um beides. Am Hof ist es die Technik, im Dorf das Tempo." />
+  <entry id="14" previousId="13" speaker="player" text_en="What do you mean by the pace?" text_de="Was meinst du mit dem Tempo?" />
+  <entry id="15" previousId="14" speaker="npc" text_en="Everything has to be faster. But a farm doesn't get faster because someone decides it should." text_de="Alles muss schneller gehen. Aber ein Hof wird nicht schneller, weil jemand beschließt, dass er es sein soll." />
+  <entry id="16" previousId="15" speaker="player" text_en="Do your sons see it the same way?" text_de="Sehen das deine Söhne auch so?" />
+  <entry id="17" previousId="16" speaker="npc" text_en="One does. The other would like to try more. That's how it is - one day they'll decide it among themselves." text_de="Der eine schon. Der andere würde gern mehr ausprobieren. So ist das - eines Tages entscheiden sie es unter sich." />
+  <entry id="18" previousId="17" speaker="player" text_en="That stays between us." text_de="Das bleibt unter uns." />
+  <entry id="19" previousId="18" speaker="npc" text_en="No need. I don't say anything I'd have to take back." text_de="Nicht nötig. Ich sag nichts, was ich zurücknehmen müsste." />
+  <entry id="20" previousId="19" speaker="player" text_en="Fair enough. What should the council tackle next, in your view?" text_de="In Ordnung. Was sollte die Gemeinde als Nächstes anpacken, deiner Meinung nach?" />
+  <entry id="21" previousId="20" speaker="npc" text_en="Nothing big. Please, nothing big." text_de="Nichts Großes. Bitte nichts Großes." />
+  <entry id="22" previousId="21" speaker="player" text_en="That's a clear answer." text_de="Das ist eine klare Antwort." />
+  <entry id="23" previousId="22" speaker="npc" text_en="I've seen enough big things come and go. The small ones stay." text_de="Ich hab genug Große kommen und gehen sehen. Die kleinen bleiben." />
+  <entry id="24" previousId="23" speaker="npc" text_en="And before something's planned, ask the people it affects. That's my whole wish." text_de="Und bevor was geplant wird, frag die Leute, die es betrifft. Das ist mein ganzer Wunsch." />
+  <entry id="25" previousId="24" speaker="player" text_en="I'll tell him that." text_de="Das richt ich ihm aus." />
+  <entry id="26" previousId="25" speaker="npc" text_en="Do that. And thank you for listening properly. That's not a given these days." text_de="Mach das. Und danke, dass du richtig zugehört hast. Das ist heutzutage nicht selbstverständlich." relationship="plus" />
+</conversation>

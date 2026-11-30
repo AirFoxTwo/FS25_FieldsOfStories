@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Just a quick word from me. The mail is delivered, all of it." text_de="Nur kurz von mir. Die Post ist abgegeben, alles davon." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Oh, thank you for calling. Are you only just back? Then the mail is really gone." text_de="Oh, danke, dass du anrufst. Bist du grad erst zurück? Dann ist die Post wirklich weg." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It was a short trip." text_de="War ein kurzer Weg." />
+  <entry id="4" previousId="3" speaker="npc" text_en="For you perhaps. I sit here and get nothing done, and it's sometimes enough to drive me up the wall." text_de="Für dich vielleicht. Ich sitze hier und komme zu nichts, das ist manchmal zum Verzweifeln." />
+  <entry id="5" previousId="4" speaker="player" text_en="You only had to ask." text_de="Du hättest nur fragen müssen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I'll ask right away next time. Thank you." text_de="Dann frage ich beim nächsten Mal gleich. Danke." relationship="plus" />
+</conversation>

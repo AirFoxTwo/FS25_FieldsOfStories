@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you keep track of everything being built around here?" text_de="Bekommst du mit, was hier alles gebaut wird?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I do, because I'm usually there for it. A foundation needs an excavator, and an excavator needs a driver." text_de="Ich bekomme es mit, weil ich meistens dabei bin. Ein Fundament braucht einen Bagger, und einen Bagger braucht einen Fahrer."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then you know what's planned before anyone else." text_de="Dann weißt du vor allen anderen, was geplant ist."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And you don't talk about it." text_de="Und du redest nicht darüber."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I know early, yes. And I don't talk about it. That's why people still ask me." text_de="Ich weiß es früh, ja. Und ich rede nicht darüber. Das ist der Grund, warum man mich noch fragt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Knowing is not the same as telling. You should know that too." text_de="Wissen ist nicht dasselbe wie weitererzählen. Das solltest du auch wissen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'd better not ask." text_de="Dann frage ich lieber nicht."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Ask. I'll tell you whether I'm allowed to say." text_de="Frag. Ich sage dir, ob ich es sagen darf." relationship="plus"/>
+</conversation>

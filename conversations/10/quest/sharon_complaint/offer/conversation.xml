@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Since spring, green waste and rubble have been dumped at the edge of my field five times, always at night. Will you come to my home at three so I can show you the photos?" text_de="Seit dem Frühjahr wurde fünfmal nachts Grünschnitt und Bauschutt an meinem Feldrand abgeladen. Kommst du um drei zu mir nach Hause, damit ich dir die Fotos zeigen kann?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="I reported it twice and got no useful answer. I want a second person to hear what happened before I go back to the office." text_de="Ich habe es zweimal gemeldet und keine brauchbare Antwort bekommen. Bevor ich wieder zum Amt gehe, soll noch jemand hören, was passiert ist." />
+  <entry id="3" previousId="2" speaker="player" text_en="What do you need me to do?" text_de="Was soll ich dabei machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Nothing official. I want you to hear me out and look at the photos with me." text_de="Nichts Amtliches. Ich möchte, dass du dir anhörst, was ich erlebt habe, und die Fotos mit mir ansiehst." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right. I'll come at three and hear you out." text_de="Gut. Ich komm um drei und hör mir alles an." startQuest="sharon_complaint" />
+  <entry id="6" previousId="4" speaker="player" text_en="Three o'clock won't work for me." text_de="Um drei wird das bei mir nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. It helps not to have to explain it all on my own." text_de="Danke. Es hilft mir, das nicht allein erklären zu müssen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. I'll have to take it up with the office on my own." text_de="Versteh ich. Dann muss ich mich allein wieder ans Amt wenden." />
+</conversation>

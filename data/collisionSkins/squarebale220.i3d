@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="squarebale220.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.13"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert1" materialId="5" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="squarebale220.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="squarebale220" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x40000" collisionFilterMask="0xfe3dfb83" staticFriction="1.3" dynamicFriction="1.3" density="0.2" clipDistance="300" nodeId="13" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="5"/>
+  </Scene>
+
+</i3D>

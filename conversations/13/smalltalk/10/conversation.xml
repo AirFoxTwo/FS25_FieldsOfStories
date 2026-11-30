@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Did you ever have a dog?" text_de="Hattest du eigentlich mal einen Hund?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="One. He followed me into the forest and never learned to stay behind." text_de="Einen. Er ist mir in den Wald gefolgt und hat nie gelernt, zurückzubleiben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="What was his name?" text_de="Wie hieß er?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That must have been good company." text_de="Das war bestimmt gute Gesellschaft."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Bracke. Best company I've had. He'd sit by the trailer and wait, without a word." text_de="Bracke. Die beste Gesellschaft, die ich hatte. Er saß am Anhänger und wartete, ohne ein Wort." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd rather not talk about the end of it. The rest was good." text_de="Über das Ende rede ich lieber nicht. Der Rest war gut." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then we'll leave it at the good part." text_de="Dann lassen wir es beim Guten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you. He was a good dog." text_de="Danke dir. Er war ein guter Hund." relationship="plus"/>
+</conversation>

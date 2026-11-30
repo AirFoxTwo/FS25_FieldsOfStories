@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="顯示地圖相對目標"/>
+            <text name="input_IAMapNodeFocus" text="聚焦下一個目標"/>
+            <text name="input_IAMapNodeFocusBack" text="聚焦上一個目標"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="聚焦下一個具有 i3d 項目的目標"/>
             <text name="gui_dialog_title" text="對話："/>
             <text name="gui_dialog_answerlabel" text="你："/>
             <text name="gui_dialog_button_ok" text="確定"/>
             <text name="gui_dialog_button_cancel" text="取消"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="對話 / 電話"/>
+            <text name="input_IAStartConversation" text="交談 / 開啟手機"/>
             <text name="input_IAUsePhone" text="使用電話"/>
             <text name="gui_hud_start_conversation" text="開始對話"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – 語音包"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="布萊恩·溫特（鄰居，農民）"/>
             <text name="fos_char_homebase_desc_21" text="布萊恩·溫特的家。"/>
             <text name="gui_phone_message" text="來電"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="接聽"/>
             <text name="gui_phone_decline" text="拒接"/>
             <text name="gui_phone_close" text="關閉"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="相遇與對話"/>
             <text name="gui_help_conversations_body" text="鄰居們散居在地圖各處，過著各自的生活。遇見並與他們交談，加上逼真的行為模式，是本模組的核心部分。&#10;&#10;如何開始對話：&#10;1. 步行走向一個角色。當足夠接近時（約 5 米），你就可以執行「開始對話」動作。&#10;2. 按 Shift+R 開始對話。&#10;3. 聆聽對話或閱讀字幕。&#10;4. 當出現多句台詞時，選擇你想說的那一句。你的選擇會塑造對話以及關係如何變化。&#10;5. 將來，你將既能閒聊，也能談論真實行動（例如借用機械）。&#10;&#10;尋找人物：角色會出現在地圖各處。坐在載具中的農民通常很難接近，但如果你步行接近到約 20 米，他會停下、熄火，片刻後下車，這樣你就可以與他交談。&#10;&#10;安裝語音包後會播放有聲對話；如果沒有，你只需閱讀文字即可。"/>
             <text name="gui_help_controls_title" text="操作"/>
-            <text name="gui_help_controls_body" text="Shift+R：與附近的人開始對話。如果附近沒有人，則改為開啟電話。&#10;Shift+F3：開啟 Fields of Stories 的故事與設定選單。&#10;&#10;在建造選單中（放置 Fields of Stories 標記時）：&#10;Shift+Q：更改地點尺寸。&#10;Shift+Delete：移除選定類型的所有地點。"/>
+            <text name="gui_help_controls_body" text="Shift+R：與附近的人開始對話。如果附近沒有人，則改為開啟電話。&#10;SHIFT+F3 會開啟手機（電話、社交、設定和 Setup 應用程式）。&#10;&#10;在建造選單中（放置 Fields of Stories 標記時）：&#10;Shift+Q：更改地點尺寸。&#10;Shift+Delete：移除選定類型的所有地點。"/>
             <text name="gui_help_relationships_title" text="關係"/>
             <text name="gui_help_relationships_body" text="每個鄰居都會記得他們對你的感受。好的相遇會隨著時間建立信任；糟糕的相遇會讓你付出代價。&#10;&#10;運作方式：&#10;- 每個角色都有一個關係等級（從 1 開始）和朝下一等級累積的點數。&#10;- 一次友善的對話會獲得點數（以及一筆相應的小額現金獎勵）。&#10;- 當點數條滿時，關係等級提升，點數會為下一等級重置。更高等級需要更多點數，但達成時也會給予更大獎勵。&#10;- 粗魯或輕蔑的回應可能會損失點數。有時，即使是看似友善的回應也可能引發負面情緒並使關係惡化。點數永遠不會低於零，也永遠不會降低已達成的等級。&#10;&#10;田地合約也算在內：完成的合約會改善你與該農民的關係，而失敗、取消或過期則會等量降低。&#10;&#10;對話結束時會出現「關係改善」或「關係等級提升」之類的訊息。"/>
             <text name="gui_help_story_title" text="故事標籤頁"/>
             <text name="gui_help_story_body" text="故事標籤頁讓你快速概覽每個角色以及你與他們的關係。按 Shift+F3 開啟選單並選擇故事標籤頁。&#10;&#10;左側是所有鄰居的可捲動列表——點擊姓名即可選擇。右側你可以看到所選角色的肖像、你當前的關係（如認識、朋友或家人）、關係等級，以及顯示你朝下一等級已獲得多少關係點數的進度條。&#10;&#10;用它一眼看出你已經與誰熟悉，以及應該更常拜訪誰。關於點數與等級的獲得和失去方式，請參閱關係主題。"/>
-            <text name="gui_help_contracts_title" text="田地合約與電話"/>
+                        <text name="gui_help_quests_title" text="任務"/>
+            <text name="gui_help_quests_body" text="任務是鄰居和其他角色交給你的個人委託。可接取的任務會透過電話提供；有些任務也可以在對話中開始。在對話中選擇接受或拒絕。任務是否出現取決於角色、你們的關係以及任務條件，因此並非所有任務隨時都能接取。&#10;&#10;接受後，可在遊戲的合約/任務清單中查看任務，並透過清單和 HUD 追蹤目前目標與進度。任務步驟可能包括田間作業、交付、會面或使用/歸還借用的設備；請以目前目標顯示的具體要求為準。部分任務有時間限制。&#10;&#10;完成任務可獲得列出的獎勵，例如金錢、關係點數、物品或車輛。若在合約清單中取消任務或超過期限，任務可能失敗，並降低與委託人的關係。借用或預留的設備會被歸還或釋出。"/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 會開啟手機（電話、社交、設定和 Setup 應用程式）。下方提到開啟選單的舊說明，指的是傳統選單：請前往「設定 &gt; 開啟舊選單」。社交應用程式會顯示鄰居資訊、關係和每日行程；Setup 會開啟建造選單。"/>
+            <text name="gui_help_call_limits_note" text="你可以在手機設定或遊戲設定中，分別設定田間工作來電和任務邀請的每日上限。"/>
+<text name="gui_help_contracts_title" text="田地合約與電話"/>
             <text name="gui_help_contracts_body" text="農民有時會有超出他們處理能力的田間作業，於是打電話向你求助。這些邀約是他們田地上的真實有償工作。他們可能會交給你一整套田地讓你完成。&#10;&#10;來電：&#10;1. 農民可能在白天（大約 08:00 至 15:00 之間）給你打電話。你會聽到鈴聲並看到來電通知。&#10;2. 開啟電話並按接聽以聽取邀約，或按拒接 / Esc 拒絕。&#10;3. 同一位農民可能稍後再試。合約電話每天有上限（可在遊戲設定中設定）。如果你完全不接聽，總共還會有三次額外的撥打嘗試。&#10;&#10;選擇工作：在電話交談中，你通常可以接受整塊田地的面積或僅前半部分，並選擇使用自己的設備還是借用鄰居的機器。這需要農民能夠騰出自己的機器。當然，你也可以直接拒絕請求。&#10;&#10;不借用：你用自己的機器完成合約。工作按公頃計酬，一旦田地達到所需狀態即視為完成。田地透過採樣點檢查，完成閾值可在遊戲設定中設定。&#10;&#10;這些合約始終透過電話提出，只有接受後才會顯示在常規任務選單中。&#10;&#10;獎勵與聲望：完成的合約會支付報酬並改善你與該農民的關係。失敗、取消或過期則相反。"/>
             <text name="gui_help_contracts_body2" text="借用：鄰居會借給你恰好所需的機具（不過配重和拖拉機不予出借）。在需要時，借來的機器一開始就已裝好種子、噴灑液、肥料、糞肥或糞漿，必要時可在鄰居的農場補充。&#10;借用意味著比使用自己的設備稍低的報酬。重要：借用設備的合約會保持在 99%，直到你將每台借來的機器開回鄰居農場並在那裡解掛。只有到那時合約才算完成。&#10;&#10;如果你借用設備，你會在地圖上找到一個標記，顯示在哪裡領取機器。在那裡你可以補充耗材（例如糞漿、種子或除草劑），並在合約結束時將機器重新停好。"/>
             <text name="gui_help_contracts_body3" text="收穫與交付合約&#10;&#10;一些田間作業合約還要求交付收成：&#10;&#10;收成交付：收穫一種作物（例如玉米、小麥、油菜），並將穀物交付到農民的筒倉。遊戲會追蹤你的聯合收割機收集了什麼，並與你交付的東西進行比較。你必須交付至少 99% 的收穫量。&#10;&#10;割草交付：割草並將草（成捆或散裝）交付到農民的筒倉。&#10;&#10;取貨與交付：收穫或割下作物，將其運到地圖上用紅圈標出的農民筒倉。筒倉在合約期間臨時對你開放——在其他地方卸下（例如出售收成）不計入。&#10;&#10;耗材作業（石灰、肥料、糞漿、噴灑、種子、糞肥）：農民的筒倉已裝好所需耗材，因此你可以在那裡為機具補充，而不必購買。&#10;&#10;如果多個交付合約共用同一個筒倉和作物類型，交付會在它們之間按比例分配。&#10;&#10;任務列表：任務詳情會將田間作業、交付，以及（如果你借了機器）設備歸還顯示為單獨的任務，並附有當前交付進度。&#10;&#10;強制完成：合約選單中的「強制完成」按鈕會結束一個幾乎完成的合約（超過 70%）。&#10;&#10;進度顯示：&#10;0-80% 覆蓋田間作業，80-99% 表示田間作業已完成但交付仍在等待。100% 時兩者都完成——在任務選單中領取合約即可獲得報酬。&#10;&#10;額外交付獎勵：&#10;農民期望全部收成都被交付——不要為自己留下任何東西。合約達到 100% 後你仍可繼續交付。領取時，任何超出完成時筒倉內數量的盈餘都會給予 +50 關係獎勵。"/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="對話可以完全有聲。語音以單獨的語音包形式提供，以使模組本身保持輕量。&#10;&#10;安裝語音包：下載語音包（確切下載位置見模組 GitHub 頁面：AirFoxTwo/FS25_FieldsOfStories），然後將其解壓，使其「conversations」資料夾位於模組的 modSettings 資料夾（modSettings/FS25_FIELDS_OF_STORIES）中。如果包缺失或過舊，會出現帶有「重新檢查」和「忽略」按鈕的警告對話方塊。沒有它你也可以繼續遊玩；對話仍會顯示字幕，只是沒有語音。&#10;&#10;語言：模組已完整翻譯為英語和德語。顯示文字會自動跟隨你的遊戲語言。語音包提供相應的英語和德語版本，模組會播放與已安裝包相匹配的聲音，否則與遊戲語言相匹配。&#10;&#10;對話生成（進階）：每個角色都有與你進行的個人化對話文字。總共加起來超過 10,000 段書面和有聲對話片段。每段對話都經過人工檢查（至少在合理性方面）。不過，措辭或語法錯誤無法完全排除。&#10;&#10;語音生成（進階）：每個角色都有自己獨特的聲音，由文字轉語音的聲音設計生成。隨後透過本地 NVIDIA RTX 5080 上的聲音克隆，為所有對話文字錄製這些聲音。計畫透過進一步優化甚至真人配音演員來提高品質，但這需要相當大的努力。"/>
             <text name="gui_help_support_title" text="支援與意見回饋"/>
             <text name="gui_help_support_body" text="發現 bug 或有改進模組的想法？歡迎提供意見回饋。&#10;&#10;意見回饋、bug 報告和功能請求最好透過模組的 GitHub 頁面發送：AirFoxTwo/FS25_FieldsOfStories&#10;&#10;報告問題時，如果包含以下內容會非常有幫助：&#10;- 發生了什麼以及你期望什麼的簡短描述，&#10;- 重現步驟，&#10;- 你正在遊玩的地圖，&#10;- 如果可以的話附上日誌檔案。&#10;&#10;清晰、詳細的報告能極大地加快修復速度。感謝你幫助改進 Fields of Stories。"/>
+            <text name="gui_help_autodrive_title" text="AutoDrive 行駛"/>
+            <text name="gui_help_autodrive_body" text="選用：安裝 AutoDrive 模組後，鄰居會在活動之間沿著 AutoDrive 路網駕駛車輛，而不是直接出現在下一個地點。&#10;&#10;需求：&#10;- 已安裝並啟用 AutoDrive 模組。&#10;- 地圖上有至少 100 個路徑點的 AutoDrive 路網，連接鄰居的據點與他們前往的地點（工坊、商店、田地等）。你可以自行建立路網，或在 AutoDrive 中載入現成的路線包。&#10;- 設定「AutoDrive 同時行駛上限」未設為「停用」（預設值）。此設定位於手機的設定 App 以及遊戲設定中。&#10;&#10;載入存檔後，「FoS:」通知會告訴你是否偵測到 AutoDrive 與路網。&#10;&#10;運作方式：&#10;- 當鄰居的活動結束且下一個活動在其他地點時，鄰居會使用 AutoDrive 開車前往。&#10;- 若下一個活動需要其他機具或農具，鄰居會先回家，在據點更換裝備後再前往新地點。&#10;- 「AutoDrive 同時行駛上限」限制同時在路上的鄰居數量。數值越高越熱鬧，但也越耗效能。&#10;- 如果找不到路線或車輛卡住，行駛會結束，鄰居會直接在下一個地點繼續活動。"/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="注意：此後必須儲存遊戲。"/>
             <text name="gui_mapinit_remove_mod" text="移除模組資料"/>
             <text name="gui_mapinit_open_construction_menu" text="開啟建造選單"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="領取借來的設備"/>
             <text name="ia_mission_borrow_yard_marker" text="借來的設備——領取與歸還"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="每日田間工作電話"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="所有鄰居合計每天可接收的田間工作電話上限。"/>
+            <text name="ia_settings_questCallsPerDay_title" text="每日任務電話"/>
+            <text name="ia_settings_questCallsPerDay_info" text="所有鄰居合計每天可接收的任務邀約電話上限。"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="AutoDrive 同時行駛上限"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="所有 NPC 同時進行的 AutoDrive 行駛數量上限。停用 = 不會啟動任何行駛。無限制 = 沒有上限。"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="停用"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="無限制"/>
             <text name="ia_settings_contractCallsPerDay_title" text="每日合約電話"/>
             <text name="ia_settings_contractCallsPerDay_info" text="所有鄰居合計每個遊戲日的最大合約電話次數。"/>
             <text name="ia_settings_contractCallsPerDay_none" text="無"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="不限"/>
             <text name="ia_settings_missionOfferMode_title" text="任務提供模式"/>
-            <text name="ia_settings_missionOfferMode_info" text="經典：原版任務保留在地圖上，沒有合約電話。真實：僅鄰居合約電話，原版任務被移除。"/>
+            <text name="ia_settings_missionOfferMode_info" text="經典：標準田間合約會保留在地圖上。寫實：鄰居會來電提供田間工作；標準合約會停用。"/>
             <text name="ia_settings_missionOfferMode_classic" text="經典"/>
             <text name="ia_settings_missionOfferMode_realistic" text="真實"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="每位鄰居的合約田地"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text="（不可用）"/>
             <text name="gui_language" text="ct"/>
+            <text name="gui_phone_settings_advanced" text="開啟舊版選單"/>
+            <text name="ia_quest_started" text="任務已開始：%s"/>
+            <text name="ia_quest_title" text="任務"/>
+            <text name="ia_quest_exit_vehicle" text="下車"/>
+            <text name="ia_quest_completed" text="任務已完成：%s"/>
+            <text name="ia_quest_failed" text="任務失敗：%s"/>
+            <text name="ia_quest_reward" text="任務獎勵：%s"/>
+            <text name="ia_quest_mission_title" text="%s 的任務"/>
+            <text name="ia_quest_character_fallback" text="角色 %s"/>
+            <text name="ia_quest_unknown_giver" text="未知"/>
+            <text name="ia_quest_mission_not_acceptable" text="只能在與鄰居交談時接受此合約。"/>
+            <text name="ia_quest_loan_vehicle_label" text="借用車輛"/>
+            <text name="ia_quest_loading_world_objects" text="正在搜尋物件…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="正在背景掃描地圖，遊戲會繼續執行。"/>
+            <text name="ia_quest_details_steps" text="進度"/>
+            <text name="ia_quest_details_task" text="目前任務"/>
+            <text name="ia_quest_details_relationship" text="關係"/>
+            <text name="gui_phone_call_contact" text="撥打給 %s"/>
+            <text name="gui_phone_quest_call_hint" text="按下聯絡人按鈕即可立即撥打給 %s。"/>
+            <text name="gui_phone_contacts_heading" text="聯絡人"/>
+            <text name="gui_phone_missed_call" text="未接來電"/>
+            <text name="gui_phone_idle_greeting" text="目前沒有來電。鄰居們都在田裡忙碌。"/>
+            <text name="gui_phone_idle_contacts_empty" text="目前沒有聯絡人。先在地圖上認識鄰居吧。"/>
+            <text name="gui_phone_contact_level" text="%s 級"/>
+            <text name="gui_phone_list_prev" text="上一頁"/>
+            <text name="gui_phone_list_next" text="下一頁"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="正在接通…"/>
+            <text name="gui_phone_no_answer" text="無人接聽"/>
+            <text name="gui_phone_hangup" text="掛斷"/>
+            <text name="gui_phone_menu_help" text="有什麼可以幫你？"/>
+            <text name="gui_phone_decline_offer" text="我現在不方便"/>
+            <text name="gui_phone_decline_offer_reply" text="好，沒問題。下次再說吧。"/>
+            <text name="gui_phone_missed_callback_greeting" text="你好，你剛才打給我嗎？"/>
+            <text name="gui_phone_app_back" text="返回"/>
+            <text name="gui_phone_app_phone" text="電話"/>
+            <text name="gui_phone_app_social" text="社交"/>
+            <text name="gui_phone_app_settings" text="設定"/>
+            <text name="gui_phone_app_setup" text="建造"/>
+            <text name="gui_phone_app_map" text="地圖"/>
+            <text name="gui_phone_map_place_size" text="地點大小"/>
+            <text name="gui_phone_map_character" text="角色（基地）"/>
+            <text name="gui_phone_map_types_heading" text="地點類型"/>
+            <text name="gui_phone_map_save" text="儲存地點"/>
+            <text name="gui_phone_map_save_fmt" text="儲存地點：%s"/>
+            <text name="gui_phone_map_generate" text="產生地點"/>
+            <text name="gui_phone_map_nudge" text="將車輛向左微調"/>
+            <text name="gui_phone_map_generated" text="地點標記已產生。"/>
+            <text name="gui_phone_map_nudged" text="車輛已向左移動 5 公尺。"/>
+            <text name="gui_phone_map_unavailable" text="地圖工具目前無法使用。"/>
+            <text name="gui_phone_social_heading" text="鄰居"/>
+            <text name="gui_phone_social_empty" text="尚未找到鄰居。"/>
+            <text name="gui_phone_social_relationship" text="關係"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="車輛"/>
+            <text name="gui_phone_social_situation" text="目前情況"/>
+            <text name="gui_phone_social_schedule" text="田間工作計畫"/>
+            <text name="ia_autodrive_startup_absent" text="未偵測到 AutoDrive。沒有可用的 AutoDrive 路線／網路。"/>
+            <text name="ia_autodrive_startup_course" text="已偵測到 AutoDrive。已有可用的路線／網路（%s 個路徑點）。"/>
+            <text name="ia_autodrive_startup_no_course" text="已偵測到 AutoDrive，但沒有可用的路線／網路。"/>
 	</texts>
 </l10n>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got my tractor sitting on one of my fields." text_de="Mein Traktor steht noch auf einem meiner Felder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Take it, wash it and drive it back to my homebase. Just park it there." text_de="Nimm ihn, wasch ihn und fahr ihn zurück zu meiner Homebase. Stell ihn dort einfach ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Got it. I'll sort it." text_de="Alles klar. Ich regel das." startQuest="brian_tractor_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, I'm afraid." text_de="Heute leider nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Perfect, cheers for helping out." text_de="Perfekt, danke fürs Mithelfen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No stress. I'll leave it there for now." text_de="Kein Stress. Dann lass ich ihn erst mal dort." />
+</conversation>

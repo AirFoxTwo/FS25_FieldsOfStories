@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The workshop needs to repair the sprayer." text_de="Die Werkstatt muss die Spritze reparieren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Collect it, hitch it up, take it for repair, wash it, return it to my yard, unhitch it and park it in its place." text_de="Bitte abholen, ankuppeln, zur Werkstatt bringen und reparieren lassen; anschließend reinigen, auf meinen Hof zurückbringen, abkuppeln und auf dem Platz parken." />
+  <entry id="3" previousId="2" speaker="player" text_en="Agreed. I will take responsibility for the sprayer." text_de="Einverstanden. Ich kümmere mich um die Spritze." startQuest="brian_sprayer_repair_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I have to decline; I cannot fit the sprayer in today." text_de="Ich muss ablehnen; die Spritze bekomme ich heute nicht unter." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I will mark the sprayer as taken care of." text_de="Danke. So kann ich die Spritze als übernommen einplanen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Understood. I will make a new plan for the sprayer." text_de="Verstanden. Ich plane für die Spritze neu." />
+</conversation>

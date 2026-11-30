@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two fields need to be visited for the documentation." text_de="Für die Dokumentation müssen zwei Felder abgefahren werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="One with grain, one with grass." text_de="Eines mit Getreide, eines mit Gras." />
+  <entry id="3" previousId="2" speaker="player" text_en="And what am I supposed to do there?" text_de="Und was soll ich da machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Drive there and make sure you've been to both spots. Then give me a call." text_de="Hinfahren und schauen, dass du an beiden Stellen warst. Danach rufst du mich an." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive to both fields." text_de="Ich fahr beide Felder ab." startQuest="martin_fields_documentation" />
+  <entry id="6" previousId="4" speaker="player" text_en="I've got no head for that today." text_de="Dafür hab ich heute keinen Kopf." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That saves my week." text_de="Danke dir! Das rettet mir die Woche." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. I'll ask again later." text_de="Kein Problem. Ich frag später nochmal." />
+</conversation>

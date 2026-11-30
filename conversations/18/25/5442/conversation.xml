@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. I'm just considering whether to wait with the second application." text_de="Na, Joe. Ich bin gerade am Überlegen, ob ich mit der zweiten Gabe noch warte."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, I see it. Some are doing well, others are lagging behind." text_de="Ja, ich seh's. Die einen stehen gut, die anderen hängen durch."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly, that's the problem. Some shoots are strong, others hardly anything." text_de="Genau das ist das Problem. Manche Triebe sind kräftig, andere kaum was."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe the weak ones will catch up if you wait a few days." text_de="Vielleicht holen die Schwachen noch auf, wenn du ein paar Tage wartest."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be, but the strong shoots will just grow more. Then it will be even more unequal." text_de="Kann sein, aber die starken Triebe legen dann noch mehr zu. Dann wird's noch ungleicher."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then you have to weigh what is more important to you." text_de="Dann musst du halt abwägen, was dir wichtiger ist."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="What's more important to me is that something comes out of it at all. But okay, I'll think about it some more." text_de="Wichtiger ist mir, dass überhaupt was bei rumkommt. Aber gut, ich überleg's mir noch mal." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="But if you wait too long, the strong plants will miss out on the nutrients." text_de="Aber wenn du zu lange wartest, fehlt den starken Pflanzen der Saft."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly, and especially the strong ones should actually provide the yield." text_de="Eben, und gerade die Starken sollten eigentlich den Ertrag bringen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Maybe it's enough if you treat the weak spots separately." text_de="Vielleicht reicht's, wenn du die schwachen Stellen separat behandelst."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, that would mean extra work. But better than ruining everything evenly." text_de="Ja, das wär nochmal extra Arbeit. Aber besser als alles gleichmäßig zu verhunzen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="I would just go over it and hope it grows out." text_de="Ich würd einfach drübergehen und hoffen, dass es sich auswächst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Hoping is good, but if it doesn't grow out, that's it for the harvest." text_de="Hoffen ist gut, aber wenn's nicht auswächst, war's das mit der Ernte."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Then a weaker application might be a compromise." text_de="Dann wäre eine schwächere Gabe vielleicht ein Kompromiss."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Compromise? I'm not bargaining here. Well, we'll see." text_de="Kompromiss? Ich bin doch nicht beim Handeln. Na ja, mal sehen." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="And what does your gut feeling say?" text_de="Und was sagt dein Bauchgefühl?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="My gut says I should wait. But my head says the nitrogen needs to go in now." text_de="Mein Bauch sagt, ich soll warten. Aber der Kopf sagt, der Stickstoff muss jetzt rein."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Why not just fertilize the weak spots first?" text_de="Warum nicht erstmal nur die schwachen Stellen nachdüngen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Because I can't get precise application with the old spreader." text_de="Weil ich mit dem alten Streuer keine punktgenaue Ausbringung hinkriege."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Then you'd just have to help by hand." text_de="Dann müsstest du halt von Hand nachhelfen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="By hand, sure, and then I'll be going around all day with the bucket." text_de="Von Hand, klar, und dann bin ich den ganzen Tag nur mit dem Eimer unterwegs." relationship="minus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Your gut is usually right." text_de="Dein Bauch hat doch meistens recht."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, but this time I'm not sure. The pressure is just too high." text_de="Ja, aber diesmal bin ich mir nicht sicher. Der Druck ist einfach zu groß."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then sleep on it one more night. The wheat won't run away that quickly." text_de="Dann schlaf noch eine Nacht drüber. So schnell läuft der Weizen nicht weg."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Easy to say. But you're right, I'm pushing myself too hard." text_de="Leicht gesagt. Aber du hast recht, ich hetz mich selbst zu sehr." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="And what makes you so uncertain?" text_de="Und was macht dich so unsicher?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="That I just can't keep up this year. Everything takes longer than usual." text_de="Dass ich dieses Jahr einfach nicht hinterherkomme. Alles dauert länger als sonst."/>
+  <entry id="28" previousId="27" speaker="player" text_en="That's the case for everyone when the technology doesn't cooperate." text_de="Das ist doch bei jedem so, wenn die Technik nicht mitspielt."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I'm telling you, the old mill is holding me back. But whatever, I have to decide something now." text_de="Sag ich doch, die alte Mühle hält mich auf. Aber egal, ich muss jetzt was entscheiden." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Well, if you think about it any longer, the wheat will already be ripe." text_de="Na, wenn du noch länger drüber nachdenkst, ist der Weizen schon reif."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Just laugh. If this continues, I might as well sell the wheat as straw." text_de="Lach du nur. Wenn's so weitergeht, kann ich den Weizen gleich als Stroh verkaufen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="It won't be that bad." text_de="So schlimm wird's schon nicht werden."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="It always sounds easy for you. But my existence is at stake." text_de="Für dich klingt das immer alles einfach. Bei mir hängt aber die Existenz dran."/>
+  <entry id="34" previousId="33" speaker="player" text_en="I know it's not easy. Don't put even more pressure on yourself." text_de="Ich weiß, dass es nicht einfach ist. Mach dir nicht noch mehr Druck."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="The pressure doesn't make the decision any better, that's true." text_de="Der Druck macht die Entscheidung nicht besser, das stimmt schon." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Maybe it's the soil, not the fertilizer." text_de="Vielleicht liegt's am Boden, nicht am Dünger."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I haven't done any soil samples this year. So it could be that something is wrong." text_de="Bodenproben hab ich noch keine gemacht dieses Jahr. Kann also sein, dass da was schief ist."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Then fertilizing might even be counterproductive." text_de="Dann wäre Düngen vielleicht sogar kontraproduktiv."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Counterproductive? Don't get any more theoretical, or I'll lose it." text_de="Kontraproduktiv? Jetzt werd nicht noch theoretischer, sonst dreh ich durch." relationship="minus"/>
+</conversation>

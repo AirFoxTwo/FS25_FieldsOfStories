@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Afișează ținte relative pe hartă"/>
+            <text name="input_IAMapNodeFocus" text="Focalizează următoarea țintă"/>
+            <text name="input_IAMapNodeFocusBack" text="Focalizează ținta anterioară"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Focalizează următoarea țintă cu intrare i3d"/>
             <text name="gui_dialog_title" text="Conversație cu"/>
             <text name="gui_dialog_answerlabel" text="Tu:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Anulează"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Conversație / Telefon"/>
+            <text name="input_IAStartConversation" text="Vorbește / Deschide telefonul"/>
             <text name="input_IAUsePhone" text="Folosește telefonul"/>
             <text name="gui_hud_start_conversation" text="Începe conversația"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Pachet de voci"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Vecin, Fermier)"/>
             <text name="fos_char_homebase_desc_21" text="Casa lui Brian Winter."/>
             <text name="gui_phone_message" text="Apel primit"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Răspunde"/>
             <text name="gui_phone_decline" text="Respinge"/>
             <text name="gui_phone_close" text="Închide"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Întâlniri și conversații"/>
             <text name="gui_help_conversations_body" text="Vecinii sunt împrăștiați pe hartă trăindu-și viața. Întâlnirea lor și discuțiile cu ei sunt, alături de modelele de comportament realiste, o parte centrală a modului.&#10;&#10;Cum începi o conversație:&#10;1. Apropie-te pe jos de un personaj. Când ești suficient de aproape (aproximativ 5 metri), poți efectua acțiunea „Începe conversația”.&#10;2. Apasă Shift+R pentru a începe conversația.&#10;3. Ascultă conversația sau citește subtitrările.&#10;4. Când apar mai multe replici, alege cea pe care vrei să o spui. Alegerea ta modelează conversația și modul în care se schimbă relația.&#10;5. În viitor, vei putea discuta atât conversații de complezență, cât și acțiuni reale (de ex. împrumutarea utilajelor).&#10;&#10;Găsirea oamenilor: personajele apar pe toată harta. Un fermier într-un vehicul este de obicei greu de ajuns, dar dacă te apropii pe jos la aproximativ 20 de metri, se va opri, va opri mașina și va coborî după puțin timp pentru a putea vorbi cu el.&#10;&#10;Conversațiile cu voce sunt redate când este instalat un pachet de voci; dacă nu, poți pur și simplu citi textul."/>
             <text name="gui_help_controls_title" text="Comenzi"/>
-            <text name="gui_help_controls_body" text="Shift+R: Începe o conversație cu o persoană din apropiere. Dacă nu este nimeni aproape, se deschide telefonul în schimb.&#10;Shift+F3: Deschide meniul de poveste și setări pentru Fields of Stories.&#10;&#10;În meniul de construcție (în timp ce plasezi un marcator Fields of Stories):&#10;Shift+Q: Schimbă dimensiunea locului.&#10;Shift+Delete: Elimină toate locurile de tipul selectat."/>
+            <text name="gui_help_controls_body" text="Shift+R: Începe o conversație cu o persoană din apropiere. Dacă nu este nimeni aproape, se deschide telefonul în schimb.&#10;SHIFT+F3 deschide telefonul (aplicațiile Telefon, Social, Setări și Setup).&#10;&#10;În meniul de construcție (în timp ce plasezi un marcator Fields of Stories):&#10;Shift+Q: Schimbă dimensiunea locului.&#10;Shift+Delete: Elimină toate locurile de tipul selectat."/>
             <text name="gui_help_relationships_title" text="Relații"/>
             <text name="gui_help_relationships_body" text="Fiecare vecin își amintește ce simte despre tine. Întâlnirile bune construiesc încredere în timp; cele rele te costă.&#10;&#10;Cum funcționează:&#10;- Fiecare personaj are un nivel de relație (începe de la 1) și puncte care se umplu spre următorul nivel.&#10;- O conversație prietenoasă câștigă puncte (și o mică recompensă în bani corespunzătoare).&#10;- Când bara de puncte este plină, nivelul de relație crește, iar punctele se resetează pentru următorul nivel. Nivelurile superioare necesită mai multe puncte, dar acordă și bonusuri mai mari când le atingi.&#10;- Replicile nepoliticoase sau disprețuitoare pot costa puncte. Uneori, chiar și o replică aparent prietenoasă poate declanșa un sentiment negativ și îți poate înrăutăți relația. Punctele nu scad niciodată sub zero și nu coboară niciodată un nivel deja atins.&#10;&#10;Contractele de câmp contează și ele: un contract finalizat îmbunătățește relația cu acel fermier, în timp ce eșecul, anularea sau expirarea o scade cu aceeași cantitate.&#10;&#10;La sfârșitul unei conversații apar mesaje precum „Relație îmbunătățită” sau „Nivel de relație crescut”."/>
             <text name="gui_help_story_title" text="Fila Poveste"/>
             <text name="gui_help_story_body" text="Fila Poveste îți oferă o imagine rapidă a fiecărui personaj și a relației tale cu acesta. Deschide meniul cu Shift+F3 și alege fila Poveste.&#10;&#10;În stânga se află o listă derulantă cu toți vecinii – dă clic pe un nume pentru a-l selecta. În dreapta vezi portretul personajului selectat, relația ta actuală (cum ar fi Cunoscut, Prieten sau Familie), nivelul de relație și o bară de progres care arată câte puncte de relație ai câștigat spre următorul nivel.&#10;&#10;Folosește-o pentru a vedea dintr-o privire pe cine cunoști deja bine și pe cine ar trebui să vizitezi mai des. Vezi subiectul Relații pentru modul în care punctele și nivelurile sunt câștigate și pierdute."/>
-            <text name="gui_help_contracts_title" text="Contracte de câmp și apeluri"/>
+                        <text name="gui_help_quests_title" text="Misiuni"/>
+            <text name="gui_help_quests_body" text="Misiunile sunt sarcini personale oferite de vecini și de alte personaje. Ofertele sosesc prin telefon când sunt disponibile; unele misiuni pot începe și în timpul unei conversații. Acceptă sau refuză în conversație. Ofertele depind de personaj, de relația voastră și de condițiile misiunii, așadar nu toate sunt disponibile oricând.&#10;&#10;După acceptare, găsești misiunea în lista de contracte/misiuni din joc. Urmărește obiectivul curent și progresul acolo și pe HUD. Etapele pot include lucrări agricole, livrări, întâlniri sau folosirea/returnarea echipamentului împrumutat; obiectivul afișează cerințele exacte. Unele misiuni au limită de timp.&#10;&#10;Finalizarea oferă recompensele indicate, precum bani, puncte de relație, obiecte sau vehicule. Anularea din lista de contracte sau depășirea termenului poate duce la eșecul misiunii și la scăderea relației cu cel care a oferit-o. Echipamentul împrumutat sau rezervat este returnat ori eliberat."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 deschide telefonul (aplicațiile Telefon, Social, Setări și Setup). Instrucțiunile mai vechi de mai jos despre deschiderea meniului se referă la meniul clasic: deschide-l din Setări &gt; Deschide meniul vechi. Social afișează informații despre vecini, relații și programul zilnic; Setup deschide meniul de construcție."/>
+            <text name="gui_help_call_limits_note" text="În Setările telefonului sau în setările jocului poți configura limite zilnice separate pentru apelurile de lucru agricol și ofertele de misiuni."/>
+<text name="gui_help_contracts_title" text="Contracte de câmp și apeluri"/>
             <text name="gui_help_contracts_body" text="Fermierii au uneori mai multă muncă de câmp decât pot face și te sună pentru ajutor. Aceste oferte sunt lucrări reale, plătite, pe câmpurile lor. Îți pot oferi o serie întreagă de câmpuri de finalizat.&#10;&#10;Apelul:&#10;1. Un fermier te poate suna în timpul zilei (aproximativ între 08:00 și 15:00). Auzi un sunet și vezi o notificare de apel.&#10;2. Deschide telefonul și apasă Răspunde pentru a auzi oferta, sau Respinge / Esc pentru a o respinge.&#10;3. Același fermier poate încerca din nou mai târziu. Există o limită zilnică de apeluri de contract (configurabilă în setările jocului). Dacă nu răspunzi deloc, vor exista în total trei încercări suplimentare de a te suna.&#10;&#10;Alegerea muncii: în conversația telefonică poți accepta de obicei întreaga suprafață a câmpului sau doar prima jumătate și poți alege dacă folosești echipamentul propriu sau împrumuți utilajele vecinului. Acest lucru necesită ca fermierul să-și poată ceda utilajele. Bineînțeles, poți și pur și simplu să respingi cererea.&#10;&#10;Fără împrumut: finalizezi contractul cu propriile utilaje. Munca este plătită la hectar și este gata de îndată ce câmpul atinge starea necesară. Câmpul este verificat cu puncte de sondare, iar pragul de finalizare este configurabil în setările jocului.&#10;&#10;Aceste contracte sunt solicitate întotdeauna telefonic și vor fi vizibile în meniul obișnuit de misiuni doar după acceptare.&#10;&#10;Recompensă și reputație: un contract finalizat te plătește și îți îmbunătățește relația cu fermierul. Eșecul, anularea sau expirarea fac contrariul."/>
             <text name="gui_help_contracts_body2" text="Cu împrumut: vecinul îți împrumută exact utilajele necesare (greutățile și tractorul nu sunt însă împrumutate). Acolo unde este nevoie, utilajele împrumutate pornesc deja umplute cu semințe, soluție de stropit, îngrășământ, gunoi de grajd sau dejecții lichide, care pot fi reumplute la ferma vecinului.&#10;Împrumutul înseamnă o plată puțin mai mică decât utilizarea propriului echipament. Important: un contract cu echipament împrumutat rămâne la 99 la sută până când duci fiecare utilaj împrumutat înapoi la ferma vecinului și îl decuplezi acolo. Abia atunci contractul este considerat finalizat.&#10;&#10;Dacă împrumuți echipamentul, vei găsi un marcator pe hartă care arată unde pot fi ridicate utilajele. Acolo poți reumple consumabilele (de ex. dejecții lichide, semințe sau erbicid) și, la sfârșitul contractului, poți parca din nou utilajele."/>
             <text name="gui_help_contracts_body3" text="Contracte de recoltare și livrare&#10;&#10;Unele contracte de muncă de câmp necesită și livrarea recoltei:&#10;&#10;Livrarea recoltei: recoltează o cultură (de ex. porumb, grâu, rapiță) și livrează boabele la silozul fermierului. Jocul urmărește ce colectează combina ta și compară cu ceea ce livrezi. Trebuie să livrezi cel puțin 99 % din ce ai recoltat.&#10;&#10;Livrarea cosirii ierbii: cosește iarba și livreaz-o (în baloți sau vrac) la silozul fermierului.&#10;&#10;Ridicare și livrare: recoltează sau cosește cultura și adu-o la silozul fermierului, marcat pe hartă cu un cerc roșu. Silozul îți este temporar accesibil pe durata contractului – descărcarea în altă parte (de ex. vânzarea recoltei) nu contează.&#10;&#10;Lucrări cu consumabile (var, îngrășământ, dejecții lichide, stropire, semințe, gunoi de grajd): silozul fermierului este aprovizionat cu consumabilul necesar, astfel încât să poți reumple utilajul acolo în loc să-l cumperi.&#10;&#10;Dacă mai multe contracte de livrare împart același siloz și tip de cultură, livrările sunt împărțite proporțional între ele.&#10;&#10;Lista de sarcini: detaliile misiunii arată Munca de câmp, Livrarea și (dacă ai împrumutat utilaje) Returnarea echipamentului ca sarcini separate, cu progresul curent al livrării.&#10;&#10;Finalizare forțată: un buton „Finalizare forțată” în meniul de contracte încheie un contract aproape finalizat (peste 70 %).&#10;&#10;Afișarea progresului:&#10;0-80 % acoperă munca de câmp, 80-99 % înseamnă că munca de câmp este gata, dar livrarea este încă în așteptare. La 100 % ambele sunt finalizate – ridică contractul din meniul de misiuni pentru a primi plata.&#10;&#10;Bonus suplimentar de livrare:&#10;fermierul se așteaptă ca întreaga recoltă să fie livrată – nu păstra nimic pentru tine. Poți continua să livrezi după ce contractul atinge 100 %. La ridicare, orice surplus peste ceea ce era în siloz la finalizare aduce un bonus de relație de +50."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Conversațiile pot fi complet sonorizate. Sunetul vorbit vine ca un pachet de voci separat, astfel încât modul în sine să rămână mic.&#10;&#10;Instalarea unui pachet de voci: descarcă pachetul de voci (vezi pagina GitHub a modului pentru locația exactă de descărcare: AirFoxTwo/FS25_FieldsOfStories), apoi dezarhivează-l astfel încât folderul său „conversations” să fie în folderul modSettings al modului (modSettings/FS25_FIELDS_OF_STORIES). Dacă pachetul lipsește sau este învechit, apare un dialog de avertizare cu butoanele „Verifică din nou” și „Ignoră”. Poți continua să joci fără el; conversațiile vor afișa în continuare subtitrări, doar fără sunet vorbit.&#10;&#10;Limbi: modul este complet tradus în engleză și germană. Textul afișat urmează automat limba jocului tău. Pachetele de voci vin în versiuni corespunzătoare în engleză și germană, iar modul redă sunetul care corespunde pachetului instalat, altfel limbii jocului.&#10;&#10;Generarea conversațiilor (avansat): fiecare personaj are texte de conversație individuale cu tine. În total, acest lucru se adună la peste 10.000 de părți de conversație scrise și sonorizate. Fiecare conversație a fost verificată manual (cel puțin pentru plauzibilitate). Totuși, greșelile de formulare sau gramatică nu pot fi excluse.&#10;&#10;Generarea vocilor (avansat): fiecare personaj are propria voce, generată dintr-un design de voce text-to-speech. Aceste voci sunt apoi înregistrate pentru toate textele de conversație prin clonarea vocii pe un NVIDIA RTX 5080 local. Planul este de a îmbunătăți calitatea prin optimizări suplimentare sau chiar actori de voce reali, ceea ce implică însă un efort considerabil."/>
             <text name="gui_help_support_title" text="Suport și feedback"/>
             <text name="gui_help_support_body" text="Ai găsit un bug sau ai o idee pentru a îmbunătăți modul? Feedback-ul tău este foarte binevenit.&#10;&#10;Feedback-ul, rapoartele de erori și cererile de funcții se trimit cel mai bine prin pagina GitHub a modului: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;La raportarea unei probleme, ajută foarte mult să incluzi:&#10;- o scurtă descriere a ceea ce s-a întâmplat și a ceea ce te așteptai,&#10;- pașii pentru a o reproduce,&#10;- harta pe care joci,&#10;- fișierul de jurnal dacă îl poți atașa.&#10;&#10;Rapoartele clare și detaliate accelerează enorm corecturile. Mulțumim că ajuți la îmbunătățirea Fields of Stories."/>
+            <text name="gui_help_autodrive_title" text="Deplasări cu AutoDrive"/>
+            <text name="gui_help_autodrive_body" text="Opțional: cu modul AutoDrive, vecinii își conduc vehiculele pe rețeaua AutoDrive între activități, în loc să apară pur și simplu în locul următor.&#10;&#10;Cerințe:&#10;- Modul AutoDrive este instalat și activ.&#10;- Harta are o rețea AutoDrive cu cel puțin 100 de puncte de traseu care leagă bazele vecinilor de locurile pe care le vizitează (atelier, magazin, câmpuri, ...). Creează-ți propria rețea sau încarcă în AutoDrive un pachet de rute gata făcut.&#10;- Setarea „Max. deplasări AutoDrive simultane” nu este pe „Dezactivat” (implicit). O găsești în aplicația Setări a telefonului și în setările jocului.&#10;&#10;După încărcarea unei salvări, o notificare „FoS:” îți spune dacă au fost detectate AutoDrive și o rețea.&#10;&#10;Cum funcționează:&#10;- Când activitatea unui vecin se încheie și următoarea are loc în altă parte, vecinul merge acolo cu AutoDrive.&#10;- Dacă următoarea activitate necesită altă mașină sau alt utilaj, vecinul merge întâi acasă, schimbă echipamentul la bază și apoi merge la noul loc.&#10;- „Max. deplasări AutoDrive simultane” limitează câți vecini sunt pe drum în același timp. Valorile mai mari par mai vii, dar costă mai multă performanță.&#10;- Dacă nu se găsește niciun traseu sau un vehicul se blochează, deplasarea se încheie, iar vecinul continuă pur și simplu în locul următor."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Notă: După aceasta, jocul trebuie salvat."/>
             <text name="gui_mapinit_remove_mod" text="Elimină datele modului"/>
             <text name="gui_mapinit_open_construction_menu" text="Deschide meniul de construcție"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Ridicarea echipamentului împrumutat"/>
             <text name="ia_mission_borrow_yard_marker" text="Echipament împrumutat — ridicare și returnare"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Apeluri pentru lucrări pe câmp pe zi"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Limita zilnică a apelurilor pentru lucrări pe câmp de la toți vecinii."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Apeluri pentru misiuni pe zi"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Limita zilnică a apelurilor cu oferte de misiuni de la toți vecinii."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Max. deplasări AutoDrive simultane"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Numărul maxim de deplasări AutoDrive simultane pentru toate NPC-urile. Dezactivat = nu pornește nicio deplasare. Nelimitat = fără limită."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Dezactivat"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Nelimitat"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Apeluri de contract pe zi"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Numărul maxim de apeluri de contract pe zi de joc, la toți vecinii."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Niciunul"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Nelimitat"/>
             <text name="ia_settings_missionOfferMode_title" text="Mod de ofertă a misiunilor"/>
-            <text name="ia_settings_missionOfferMode_info" text="Clasic: misiunile vanilla rămân pe hartă, fără apeluri de contract. Realist: doar apeluri de contract de la vecini, misiunile vanilla eliminate."/>
+            <text name="ia_settings_missionOfferMode_info" text="Clasic: contractele agricole standard rămân pe hartă. Realist: vecinii sună cu oferte de muncă la câmp; contractele standard sunt dezactivate."/>
             <text name="ia_settings_missionOfferMode_classic" text="Clasic"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realist"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Câmpuri de contract per vecin"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Indisponibil)"/>
             <text name="gui_language" text="ro"/>
+            <text name="ia_quest_started" text="Misiune începută: %s"/>
+            <text name="ia_quest_title" text="Misiune"/>
+            <text name="ia_quest_exit_vehicle" text="ieși"/>
+            <text name="ia_quest_completed" text="Misiune încheiată: %s"/>
+            <text name="ia_quest_failed" text="Misiune eșuată: %s"/>
+            <text name="ia_quest_reward" text="Recompensă pentru misiune: %s"/>
+            <text name="ia_quest_mission_title" text="Misiune pentru %s"/>
+            <text name="ia_quest_character_fallback" text="Personajul %s"/>
+            <text name="ia_quest_unknown_giver" text="Necunoscut"/>
+            <text name="ia_quest_mission_not_acceptable" text="Acest contract poate fi acceptat doar în timpul conversației cu vecinul."/>
+            <text name="ia_quest_loan_vehicle_label" text="Vehicul împrumutat"/>
+            <text name="ia_quest_loading_world_objects" text="Se caută obiecte …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Harta este scanată în fundal — jocul continuă să ruleze."/>
+            <text name="ia_quest_details_steps" text="Progres"/>
+            <text name="ia_quest_details_task" text="Sarcina curentă"/>
+            <text name="ia_quest_details_relationship" text="Relație"/>
+            <text name="gui_phone_call_contact" text="Sună-l pe %s"/>
+            <text name="gui_phone_quest_call_hint" text="Apasă butonul de contact pentru a-l suna acum pe %s."/>
+            <text name="gui_phone_contacts_heading" text="Contacte"/>
+            <text name="gui_phone_missed_call" text="Apel pierdut"/>
+            <text name="gui_phone_idle_greeting" text="Nu ai apeluri momentan. Vecinii tăi sunt pe câmp."/>
+            <text name="gui_phone_idle_contacts_empty" text="Nu ai încă niciun contact. Întâlnește-ți mai întâi vecinii pe hartă."/>
+            <text name="gui_phone_contact_level" text="Nivelul %s"/>
+            <text name="gui_phone_list_prev" text="Anterior"/>
+            <text name="gui_phone_list_next" text="Următor"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Se conectează apelul …"/>
+            <text name="gui_phone_no_answer" text="Fără răspuns"/>
+            <text name="gui_phone_hangup" text="Închide apelul"/>
+            <text name="gui_phone_menu_help" text="Cu ce te pot ajuta?"/>
+            <text name="gui_phone_decline_offer" text="Nu se potrivește acum"/>
+            <text name="gui_phone_decline_offer_reply" text="Sigur, nicio problemă. Poate altă dată."/>
+            <text name="gui_phone_missed_callback_greeting" text="Salut, ai încercat să mă suni?"/>
+            <text name="gui_phone_app_back" text="Înapoi"/>
+            <text name="gui_phone_app_phone" text="Telefon"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="Setări"/>
+            <text name="gui_phone_app_setup" text="Configurare"/>
+            <text name="gui_phone_app_map" text="Hartă"/>
+            <text name="gui_phone_map_place_size" text="Dimensiunea locului"/>
+            <text name="gui_phone_map_character" text="Personaj (bază)"/>
+            <text name="gui_phone_map_types_heading" text="Tipuri de locuri"/>
+            <text name="gui_phone_map_save" text="Salvează locul"/>
+            <text name="gui_phone_map_save_fmt" text="Salvează locul: %s"/>
+            <text name="gui_phone_map_generate" text="Generează locuri"/>
+            <text name="gui_phone_map_nudge" text="Mută vehiculul la stânga"/>
+            <text name="gui_phone_map_generated" text="Marcajele locurilor au fost generate."/>
+            <text name="gui_phone_map_nudged" text="Vehiculul a fost mutat cu 5 m la stânga."/>
+            <text name="gui_phone_map_unavailable" text="Instrumentele hărții nu sunt disponibile momentan."/>
+            <text name="gui_phone_social_heading" text="Vecini"/>
+            <text name="gui_phone_social_empty" text="Nu a fost găsit niciun vecin încă."/>
+            <text name="gui_phone_social_relationship" text="Relație"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Vehicule"/>
+            <text name="gui_phone_social_situation" text="Situația curentă"/>
+            <text name="gui_phone_social_schedule" text="Planul de lucru pe câmp"/>
+            <text name="gui_phone_settings_advanced" text="Deschide meniul vechi"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive nu a fost detectat. Nu este disponibil niciun traseu/o rețea AutoDrive."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive a fost detectat. Este disponibil un traseu/o rețea (%s puncte de traseu)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive a fost detectat, dar nu este disponibil niciun traseu/o rețea."/>
 	</texts>
 </l10n>

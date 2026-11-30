@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is there something in the business that genuinely annoys you?" text_de="Gibt es etwas, das dich im Geschäft wirklich ärgert?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Prices I can't influence. I can deliver quality and keep dates, and someone else still decides the value." text_de="Preise, die ich nicht beeinflussen kann. Ich kann Qualität liefern und Termine halten, und trotzdem entscheidet jemand anderes über den Wert."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's true of everyone who sells." text_de="Das ist bei jedem so, der verkauft."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then just be better than the others." text_de="Dann machst du es einfach besser als die anderen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I do. And that's why it annoys me less than it used to, because I earn my prices." text_de="Das tue ich. Und deshalb ärgert es mich weniger als früher, weil ich mir die Preise verdiene." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Being better helps with a lot, but not with a market. That's not comfort, it's a fact." text_de="Besser sein hilft gegen vieles, aber nicht gegen einen Markt. Das ist kein Trost, das ist eine Tatsache." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then it stays with quality and dates." text_de="Dann bleibt es bei Qualität und Terminen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It stays. Anything else would be gambling." text_de="Es bleibt dabei. Alles andere wäre Glücksspiel." relationship="plus"/>
+</conversation>

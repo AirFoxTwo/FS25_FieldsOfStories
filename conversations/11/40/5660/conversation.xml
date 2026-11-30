@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, good to see you stopping by. I was just about to ask about the car here, but my head is still on this morning's training plan." text_de="Hey Joe, gut, dass du vorbeischaust. Ich wollte gerade wegen dem Wagen hier fragen, aber mein Kopf ist noch beim Trainingsplan von heute Morgen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's up with the car?" text_de="Was ist denn mit dem Wagen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, it's been making strange noises lately. I thought I should have it checked." text_de="Ach, der macht in letzter Zeit komische Geräusche. Ich dachte, ich lass das mal checken."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds serious?" text_de="Klingt nach was Ernstem?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I have no idea, I hope not. But better safe than sorry." text_de="Keine Ahnung, ich hoffe nicht. Aber sicher ist sicher."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Hopefully it's nothing expensive." text_de="Hoffentlich ist es nichts Teures."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I hope so too. The workshop will tell me what's wrong." text_de="Das hoffe ich auch. Die Werkstatt wird mir schon sagen, was los ist." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="You and your old cars, it never gets boring." text_de="Du und deine alten Autos, das wird nie langweilig."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="True, but I like the car. It has charm." text_de="Stimmt, aber ich mag den Wagen. Er hat Charme." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Should I come in and ask some questions?" text_de="Soll ich mit reinkommen und Fragen stellen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="That's nice, but I'll manage. You know me." text_de="Das ist lieb, aber ich komm schon klar. Du kennst mich ja." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Do you have any idea what it could be?" text_de="Hast du schon eine Idee, was es sein könnte?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="No, I'm really not an expert. That's why I'm here." text_de="Nee, ich bin da echt kein Fachmann. Deshalb bin ich ja hier." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="You and your cars, there's always something going on." text_de="Du und deine Autos, immer was los."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, the car is old, but I like it. It gets me around reliably." text_de="Ja, der Wagen ist alt, aber ich mag ihn. Er bringt mich zuverlässig rum." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You seem lost in thought, everything okay with you?" text_de="Du wirkst so in Gedanken, alles klar bei dir?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yeah, all good. I was just thinking about the training plan for a client I created this morning." text_de="Ja, alles gut. Ich hab nur über den Trainingsplan für einen Kunden nachgedacht, den ich heute Morgen erstellt hab."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What kind of client? Someone with special needs?" text_de="Was für ein Kunde? Jemand mit besonderen Bedürfnissen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, he has limited hip mobility. I put together a few mobilization exercises." text_de="Ja, er hat eingeschränkte Hüftbeweglichkeit. Ich hab ein paar Mobilisationsübungen zusammengestellt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Sounds like a challenge." text_de="Klingt nach einer Herausforderung."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="It was, but I'm satisfied with the plan. Maybe I'll incorporate some exercises into my own warm-up routine." text_de="War es auch, aber ich bin zufrieden mit dem Plan. Vielleicht übernehme ich ein paar Übungen in mein eigenes Aufwärmprogramm."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That makes sense. What kind of exercises are they?" text_de="Das klingt sinnvoll. Was für Übungen sind das?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Not much, a few dynamic stretching exercises and mobility drills for the hips." text_de="Nicht viel, ein paar dynamische Dehnübungen und Mobilitätsdrills für die Hüfte." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="You really are constantly optimizing, aren't you?" text_de="Du optimierst echt ständig, oder?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I try. You never stop learning." text_de="Ich versuch's. Man lernt nie aus." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Maybe I should do something for my hips too." text_de="Vielleicht sollte ich auch mal was für meine Hüfte tun."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Can't hurt. Let me know, and I'll show you something." text_de="Kann nicht schaden. Sag Bescheid, dann zeig ich dir was." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="You probably never think about anything else but training, do you?" text_de="Du denkst wohl nie an was anderes als Training, oder?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Sometimes I do, but it's my job. And I enjoy it." text_de="Manchmal schon, aber es ist mein Job. Und es macht mir Spaß." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Is the training still going well?" text_de="Läuft das Training noch gut?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, it's going. But right now I'm more focused on the car." text_de="Ja, läuft. Aber im Moment hab ich eher den Kopf bei dem Wagen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="What's up with the car? Is there something wrong again?" text_de="Was ist denn mit dem Wagen? Wieder was?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="No, just a check-up. I want to make sure everything is alright." text_de="Nee, nur eine Kontrolle. Ich will sichergehen, dass alles in Ordnung ist." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="You're worrying too much about the car." text_de="Du machst dir zu viele Gedanken um das Auto."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Maybe, but I'd rather go to the shop once too many than break down." text_de="Vielleicht, aber lieber einmal zu viel in die Werkstatt als liegen bleiben." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="And I thought you were just here to chat." text_de="Und ich dachte, du bist nur zum Quatschen hier."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No, not today. But it's nice that you're here." text_de="Nee, heute nicht. Aber schön, dass du da bist." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The combine has to get to the workshop with its header trailer." text_de="Der Mähdrescher muss samt Schneidwerkswagen zur Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to the combine, take it, attach the header trailer and bring the convoy to the workshop." text_de="Fahr zum Mähdrescher, nimm ihn mit und häng den Schneidwerkswagen an. Bring das Gespann zur Werkstatt." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the combine." text_de="Gut, den Mähdrescher nehme ich mir vor." startQuest="paul_combine_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the combine today." text_de="Heute schaffe ich den Mähdrescher nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the combine is being handled." text_de="Gut. Dann ist den Mähdrescher in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the combine will have to wait for now." text_de="Alles klar, dann bleibt der Mähdrescher erst einmal offen." />
+</conversation>

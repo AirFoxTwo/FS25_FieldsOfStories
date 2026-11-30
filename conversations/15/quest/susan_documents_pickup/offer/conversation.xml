@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There are documents at my yard." text_de="Es liegen Unterlagen bei mir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to get to the selling point, and complete." text_de="Die müssen zur Verkaufsstelle, und zwar vollständig." />
+  <entry id="3" previousId="2" speaker="player" text_en="What kind of documents?" text_de="Was für Unterlagen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Statements. Nothing you'd have to read, just don't lose anything." text_de="Abrechnungen. Nichts, was Sie lesen müssten, nur nichts verlieren." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll collect them and bring them over." text_de="Ich hole sie ab und bringe sie hin." startQuest="susan_documents_pickup" />
+  <entry id="6" previousId="4" speaker="player" text_en="I really have no time for that right now." text_de="Dafür habe ich jetzt wirklich keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Complete, that's what matters." text_de="Danke. Vollständig, darauf kommt es an." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. I'll ask again later." text_de="Verstehe. Ich frage später noch einmal." />
+</conversation>

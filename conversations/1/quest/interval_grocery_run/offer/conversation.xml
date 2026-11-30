@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="As every week, two pallets of vegetables are standing at the shop in my name." text_de="Wie jede Woche stehen im Laden zwei Paletten Gemüse auf meinen Namen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="If you're passing the shop anyway, would you take them along? Otherwise I'll go myself, I just have to move the day around." text_de="Wenn du sowieso am Laden vorbeikommst, würdest du sie mitnehmen? Sonst fahr ich selbst, ich muss mir nur den Tag anders legen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Still the same order?" text_de="Immer noch dieselbe Bestellung?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Always the same. I wrote it down once, since then I just type it in again — otherwise I'd forget something different every week." text_de="Immer dieselbe. Ich hab sie mir einmal aufgeschrieben, seitdem tippe ich sie nur noch ab — sonst würde ich jede Woche was anderes vergessen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take them along." text_de="Ich nehme sie mit." startQuest="interval_grocery_run" />
+  <entry id="6" previousId="4" speaker="player" text_en="I'm not passing the shop this week." text_de="Diese Woche komme ich nicht am Laden vorbei." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Then I don't have to write that trip into my head." text_de="Danke. Dann muss ich mir die Tour nicht in den Kopf schreiben." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then I'll go myself, there's something else I need anyway." text_de="Passt. Dann fahr ich selbst, ich hab sowieso noch was zu besorgen." />
+</conversation>

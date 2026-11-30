@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The area is mowed, it's all down." text_de="Die Fläche ist gemäht, ist alles runter." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That was quicker than announced. Then I can tick the area off for today." text_de="Das ging schneller als angekündigt. Dann kann ich die Fläche für heute abhaken." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="The edges too." text_de="Auch an den Rändern." />
+  <entry id="4" previousId="3" speaker="npc" text_en="If the edges are clean, I have nothing to complain about. No follow-up work needed." text_de="Wenn die Ränder sauber sind, habe ich nichts zu beanstanden. Man muss nicht nacharbeiten." />
+  <entry id="5" previousId="4" speaker="player" text_en="Just tell me when it starts again." text_de="Sag mir einfach Bescheid, wenn es wieder losgeht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. Thank you." text_de="Das werde ich. Danke." relationship="plus" />
+</conversation>

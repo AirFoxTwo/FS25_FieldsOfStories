@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe! I'm filling up and was thinking about this morning." text_de="Hey Joe! Ich tanke gerade und hab dabei an heute Vormittag gedacht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What happened? You look thoughtful." text_de="Na, was war denn los? Du siehst ja nachdenklich aus."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, one of my clients tried a new mobility exercise today. He was totally enthusiastic right away." text_de="Ach, einer meiner Kunden hat heute eine neue Mobilitätsübung ausprobiert. Der war sofort total begeistert."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds good. What kind of exercise is it?" text_de="Das klingt gut. Was ist das für eine Übung?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="A mobility exercise for the hips that I saw in an online course recently. Simple but effective." text_de="Eine Mobilitätsübung für die Hüfte, die ich neulich in einem Onlinekurs gesehen hab. Einfach, aber effektiv."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Sounds interesting. I could use that too." text_de="Klingt interessant. Könnte ich auch mal gebrauchen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I can show it to you sometime. Maybe it will help you as well." text_de="Ich kann sie dir ja bei Gelegenheit zeigen. Vielleicht hilft sie dir ja auch." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Well, if the client was so excited, it must be good." text_de="Na, wenn der Kunde begeistert war, muss es ja was taugen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, I was also surprised at how quickly he felt comfortable with it. Maybe I'll include it in the program more often." text_de="Ja, ich war auch überrascht, wie schnell er sich damit wohlgefühlt hat. Vielleicht nehm ich die öfter ins Programm."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Sounds like a good idea. Your clients will like it." text_de="Klingt nach einer guten Idee. Deine Kunden werden's mögen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Hopefully. If it continues like this, it will become a regular part." text_de="Hoffentlich. Wenn's so weitergeht, wird das ein fester Bestandteil." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Have you tried it yourself?" text_de="Hast du sie auch selbst ausprobiert?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Not yet today, but I'm working on it. I wanted to show it to you anyway." text_de="Heute noch nicht, aber ich bin dran. Ich wollte sie dir sowieso mal zeigen."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Well then, I'm curious. When is good for you?" text_de="Na dann, ich bin gespannt. Wann passt's dir?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Let's do it at the next opportunity. Right now, I just need to finish filling up." text_de="Lass uns das bei nächster Gelegenheit machen. Jetzt muss ich erst mal fertig tanken." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Filling up is always so inspiring." text_de="Tanken ist ja auch immer so inspirierend."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, sometimes you really get some thoughts while filling up. There was something interesting going on this morning." text_de="Ja, manchmal kommen einem beim Tanken echt Gedanken. Heute früh war was Interessantes los."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What happened this morning?" text_de="Was war denn heute früh los?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Like I said, a client tested this new exercise. It really motivated me to do it more often." text_de="Wie gesagt, ein Kunde hat diese neue Übung getestet. Das hat mich echt motiviert, das öfter zu machen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Then tell me what's been on your mind." text_de="Dann erzähl mal, was dich so beschäftigt."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Actually only positive things. I'm considering including the exercise in my standard program." text_de="Eigentlich nur Positives. Ich überleg, ob ich die Übung fest in mein Standardprogramm aufnehme."/>
+  <entry id="22" previousId="21" speaker="player" text_en="That's a good consideration. I think it fits you." text_de="Das ist doch mal eine gute Überlegung. Ich denke, das passt zu dir."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Thank you. I think it really benefits the people." text_de="Danke. Ich denk, das bringt echt was für die Leute." relationship="plus"/>
+  <entry id="24" previousId="17" speaker="player" text_en="Hopefully nothing bad?" text_de="Hoffentlich nichts Schlimmes?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="No, on the contrary. The client was totally happy with the new mobility exercise." text_de="Nein, im Gegenteil. Der Kunde war total happy mit der neuen Mobilitätsübung."/>
+  <entry id="26" previousId="25" speaker="player" text_en="That's great. Then the online course was worth it." text_de="Das ist doch super. Dann hat sich der Onlinekurs ja gelohnt."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Definitely. Such success stories are always motivating." text_de="Auf jeden Fall. Solche Erfolgserlebnisse sind immer motivierend." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="Tell me, I'm listening." text_de="Erzähl, ich hör zu."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="In short: A client tried something new after warming up and thought it was great." text_de="Kurz zusammengefasst: Ein Kunde hat nach dem Aufwärmen was Neues getestet und fand's super."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Sounds like you're convinced." text_de="Klingt, als wärst du überzeugt."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, if it works like that, it would be a good addition for many people." text_de="Ja, wenn die so anschlägt, wäre sie eine gute Ergänzung für viele Leute."/>
+  <entry id="32" previousId="31" speaker="player" text_en="You're right. Exercise is important for many." text_de="Da hast du recht. Bewegung ist für viele wichtig."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Exactly. And if it's easy, people are more likely to do it." text_de="Genau. Und wenn's einfach ist, machen's die Leute auch eher." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="And what kind of exercise is that?" text_de="Und was ist das für eine Übung?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="One for hip mobility, from an online course. I thought you could try it out too." text_de="Eine für die Hüftmobilität, aus einem Onlinekurs. Ich dachte, du könntest die auch mal testen."/>
+  <entry id="36" previousId="35" speaker="player" text_en="I'd be happy to give it a try. It doesn't sound bad." text_de="Ich probier's gern mal aus. Hört sich nicht schlecht an."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Great, then I'll show it to you soon. But now I have to go, the tank is almost full." text_de="Super, dann zeig ich sie dir demnächst. Aber jetzt muss ich weiter, der Tank ist gleich voll." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="Do you plan to incorporate it more often?" text_de="Hast du vor, die öfter einzubauen?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I'm considering adding it to the standard program if the feedback stays this good." text_de="Ich überleg, die ins Standardprogramm aufzunehmen, wenn die Resonanz so bleibt." relationship="plus"/>
+</conversation>

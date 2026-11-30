@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's still a log lying at my farm that has to go." text_de="Bei mir am Hof liegt noch ein Baumstamm, der weg muss." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Too heavy to just pick up, and on my own I can't move it." text_de="Zu schwer, um ihn einfach anzupacken, und allein kriege ich ihn nicht bewegt." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll pick up the log and take it to the selling point." text_de="Ich hol den Stamm und bring ihn zur Verkaufsstelle." startQuest="emma_log_delivery" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not a good time, sorry." text_de="Gerade schlecht, tut mir leid." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! Then the log is finally off the yard." text_de="Danke! Dann ist der Stamm endlich vom Hof." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's fine, then it'll stay lying there for now." text_de="Alles gut, dann bleibt er noch liegen." />
+</conversation>

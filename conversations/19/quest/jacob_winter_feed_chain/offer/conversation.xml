@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's about the winter feed." text_de="Es geht um das Winterfutter." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Four hay bales are waiting for me at the shop, and they have to get to my farm before winter really sets in." text_de="Vier Heuballen liegen im Laden für mich bereit, die müssen zu mir auf den Hof, und zwar bevor der Winter richtig da ist." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why so early?" text_de="Warum jetzt schon?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because later I won't have a quiet minute. I'd rather do it now than at the last moment." text_de="Weil ich später keine ruhige Minute mehr habe. Lieber jetzt als im letzten Moment." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine, I'll fetch the bales from the shop and bring them over." text_de="Gut, ich hol die Ballen im Laden und bring sie rüber." startQuest="jacob_winter_feed_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't fit that in today." text_de="Das passt heute nicht rein." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Then the winter can come as far as I'm concerned." text_de="Danke dir. Dann kann der Winter meinetwegen kommen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay. Then I'll have to keep pushing it." text_de="Okay. Dann muss ich es weiter vor mir herschieben." />
+</conversation>

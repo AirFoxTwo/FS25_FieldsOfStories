@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's Brenner. Have you got a moment for me?" text_de="Hier Brenner. Hast du kurz Zeit für mich?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, it's fine. What is it?" text_de="Ja, passt. Was gibt's?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="A small matter. I'd rather say it plainly." text_de="Eine Kleinigkeit. Ich sag's lieber direkt." relationship="plus"/>
+</conversation>

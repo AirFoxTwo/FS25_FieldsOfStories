@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="This rain is relentless." text_de="Dieser Regen hört gar nicht mehr auf."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. The drainage has to hold up, or we'll hear about it." text_de="In der Tat. Die Entwässerung muss halten, sonst bekommen wir es zu hören."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Better to check it now than later." text_de="Lieber jetzt nachsehen als später."/>
+  <entry id="4" previousId="2" speaker="player" text_en="It feels like the whole town grumbles when it rains." text_de="Bei Regen scheint die ganze Stadt zu murren."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Grumbling is normal. What matters is that things keep running." text_de="Murren ist normal. Wichtig ist, dass alles weiterläuft." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Not now. Today I'd rather not discuss the town." text_de="Nicht jetzt. Heute möchte ich nicht über die Stadt sprechen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Of course. Let's keep it simple today." text_de="Natürlich. Halten wir es heute einfach."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Agreed. Even a mayor is allowed a quiet day." text_de="Einverstanden. Auch ein Bürgermeister darf einen ruhigen Tag haben." relationship="plus"/>
+</conversation>

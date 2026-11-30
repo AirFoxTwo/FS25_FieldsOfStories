@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="A fine day for the cows to be out." text_de="Ein schöner Tag, um die Kühe auf die Weide zu lassen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The best kind of day for it. They're calmer in the sunshine." text_de="Der beste Tag dafür. In der Sonne sind sie ruhiger."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Calm cows give better milk, they say." text_de="Ruhige Kühe geben bessere Milch, sagt man."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'm not sure you can trust a day that looks this good." text_de="Ich weiß nicht, ob man einem Tag trauen kann, der so gut aussieht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe not. But I've learned to enjoy the good days while they last." text_de="Mag sein. Aber ich habe gelernt, die guten Tage zu genießen, solange sie da sind." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Caution is wise. Still, let's not spoil a good morning." text_de="Vorsicht ist weise. Trotzdem sollten wir einen guten Morgen nicht verderben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="You're right. Let's enjoy it." text_de="Du hast recht. Genießen wir ihn."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Careful and content. That's the way." text_de="Bedächtig und zufrieden. So soll es sein." relationship="plus"/>
+</conversation>

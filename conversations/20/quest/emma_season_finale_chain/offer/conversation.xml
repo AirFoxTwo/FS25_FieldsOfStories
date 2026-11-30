@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The season is winding down and I still have something open." text_de="Die Saison geht zu Ende und ich hab noch was offen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Seven pallets are standing in my yard and have to go to the selling point. That's the rest of the year, I don't want to drag it through the winter." text_de="Sieben Paletten stehen bei mir im Hof und müssen zur Verkaufsstelle. Das ist der Rest vom Jahr, den will ich nicht durch den Winter schleppen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Seven at once?" text_de="Sieben auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="All at once, otherwise I'll be standing in front of them again in spring." text_de="Alle auf einmal, sonst steh ich im Frühjahr wieder davor." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then I'll take all seven over." text_de="Dann bring ich alle sieben rüber." startQuest="emma_season_finale_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me today." text_de="Das ist mir heute zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That's the season closed off properly." text_de="Danke dir! Damit ist die Saison richtig abgeschlossen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then it stays standing for now." text_de="Verstehe. Dann bleibt es erst mal stehen." />
+</conversation>

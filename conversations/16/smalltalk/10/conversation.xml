@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What worries you most in the business?" text_de="Was macht dir im Geschäft am meisten Sorgen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Delivery dates I don't control. I make a promise, and then a haulier three towns over decides about it." text_de="Liefertermine, die ich nicht selbst bestimme. Ich verspreche etwas, und dann entscheidet ein Spediteur drei Orte weiter darüber."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then promise less." text_de="Dann versprich eben weniger."/>
+  <entry id="4" previousId="2" speaker="player" text_en="But customers want a date." text_de="Aber die Kunden wollen einen Termin."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They want a date that holds. Better a later one that holds." text_de="Sie wollen einen Termin, der stimmt. Lieber einen späteren, der hält." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Promising less means selling less. It's not that simple." text_de="Weniger versprechen heißt weniger verkaufen. So einfach ist das nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then give me the later one." text_de="Dann sag mir den späteren."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good attitude. That helps me sleep too." text_de="Gute Einstellung. Damit schlafe ich auch besser." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The three logs are through, all handed over clean." text_de="Die drei Stämme sind durch, alle sauber abgegeben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then the spot at the forest edge is free again." text_de="Dann ist der Platz am Waldrand wieder frei." />
+  <entry id="3" previousId="2" speaker="player" text_en="It all fitted, nothing in the way." text_de="Hat alles gepasst, nichts im Weg." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's what I say. That's how it should run." text_de="Sag ich ja. So soll das laufen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then until the next load." text_de="Dann bis zur nächsten Ladung." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. This works well between us." text_de="Danke dir. Das läuft gut mit uns." relationship="plus" />
+</conversation>

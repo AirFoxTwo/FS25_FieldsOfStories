@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Oh, Joe. Wait a second, I just need to check the trailer hitch here." text_de="Ach, Joe. Warte kurz, ich muss hier bloß die Anhängerkupplung kontrollieren."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No problem. Do you need a hand?" text_de="Kein Problem. Brauchst du eine Hand?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="No, I'm fine. It just takes longer, like always." text_de="Nee, geht schon. Dauert nur wieder, wie immer."/>
+  <entry id="4" previousId="3" speaker="player" text_en="You seem pretty annoyed. Everything okay?" text_de="Du wirkst ziemlich genervt. Alles okay?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Oh, all this stuff is annoying. First the technology, then the time pressure. It's getting to be too much." text_de="Ach, der ganze Kram nervt. Erst die Technik, dann der Zeitdruck. Es reicht langsam." relationship="minus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Should I take a look? Maybe it's just the pin." text_de="Soll ich mal schauen? Vielleicht ist es nur der Splint."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="If you want. But I'm telling you, it won't help, that thing has had play from the start." text_de="Wenn du willst. Aber ich sag dir, das bringt nichts, das Ding hat von Anfang an Spiel." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I'll leave you alone if it's too much." text_de="Ich lass dich mal in Ruhe, wenn's zu viel ist."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Thanks, Joe. But it's not your fault, I just have too much on my plate." text_de="Danke, Joe. Aber es ist nicht deine Schuld, ich hab nur zu viel um die Ohren." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Looks like the bolt is loose again?" text_de="Sieht aus, als ob der Bolzen wieder locker ist?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Could be, that thing has play. But as long as it holds, I'll leave it." text_de="Könnte sein, das Ding hat Spiel. Aber solange es hält, lass ich das."/>
+  <entry id="12" previousId="11" speaker="player" text_en="That's risky, isn't it?" text_de="Das ist aber riskant, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Oh please, it will last forever. You know me, I only repair things when it's really necessary." text_de="Ach was, der hält noch ewig. Du kennst mich, ich reparier erst, wenn's wirklich nötig ist." relationship="minus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Maybe it can be temporarily secured until you have time." text_de="Vielleicht kann man das provisorisch sichern, bis du Zeit hast."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="If you want, as long as it's quick. But I'm telling you, it won't hold for long anyway." text_de="Meinetwegen, wenn's schnell geht. Aber ich sag's gleich, das hält trotzdem nicht lange." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I understand that you don't have time. But safety is safety." text_de="Ich versteh schon, dass du keine Zeit hast. Aber sicher ist sicher."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Safety is boring. But maybe you're right, I should take this a bit more seriously." text_de="Sicher ist langweilig. Aber vielleicht hast du recht, ich sollte das mal ernster nehmen." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="I just wanted to ask if you still want to go to the lower field today." text_de="Ich wollte nur kurz fragen, ob du heute noch aufs untere Feld willst."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I wanted to, but the ground is probably still too wet. The rain last night soaked the field completely." text_de="Wollte ich, aber der Boden ist wahrscheinlich noch zu nass. Der Regen letzte Nacht hat das Feld komplett durchgeweicht."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Maybe it will dry out over the course of the day." text_de="Vielleicht trocknet es ja noch im Laufe des Tages."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="With that heavy soil, it takes forever. I'll check it out again this afternoon." text_de="Bei dem schweren Boden dauert das ewig. Ich schau mir das heute Nachmittag nochmal an." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="If you go over it too early, you'll ruin the ground." text_de="Wenn du zu früh drübergehst, machst du dir den Boden kaputt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I know that. But if I wait, time will run out. It's always the same." text_de="Weiß ich doch. Aber wenn ich warte, wird die Zeit knapp. Immer dasselbe." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Maybe it's worth waiting until tomorrow?" text_de="Vielleicht lohnt es sich, bis morgen zu warten?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Maybe tomorrow will be better. I'll wait a bit, today it's too wet anyway." text_de="Vielleicht ist morgen besser. Ich warte noch mal ab, heute ist es eh zu nass." relationship="plus"/>
+</conversation>

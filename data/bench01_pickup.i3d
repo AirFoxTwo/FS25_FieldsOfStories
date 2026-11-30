@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="bench01_pickup" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+
+  <!--
+    Fields of Stories — hand-pickup variant of the base-game bench prop.
+    Source: $data/maps/mapEU/textures/props/bench01.i3d
+    Changes: the static collision shape ("col") is made dynamic with a low density so the
+    "hands" tool can pick it up (getCanPickUpNode requires a dynamic rigid body with a small
+    mass), its collision group is switched to the dynamic pickup group, and the visual LODs are
+    moved under it so the whole bench moves when lifted. Textures stay in $data; the binary
+    shapes file (bench01.i3d.shapes) must sit next to this i3d.
+  -->
+
+  <Files>
+    <File fileId="1" filename="$data/maps/mapEU/textures/props/bench01_diffuse.png" />
+    <File fileId="2" filename="$data/maps/mapEU/textures/props/bench01_normal.png" />
+    <File fileId="3" filename="$data/maps/mapEU/textures/props/bench01_specular.png" />
+    <File fileId="4" filename="$data/shaders/placeableShader.xml" />
+  </Files>
+
+  <Materials>
+    <Material name="lambert1" materialId="2" diffuseColor="0.5 0.5 0.5 1">
+    </Material>
+    <Material name="bench01_mat" materialId="1" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+  <Shapes externalShapesFile="bench01.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="bench01_col" shapeId="3" dynamic="true" compound="true" density="0.1" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="2" clipDistance="130" nodeId="1">
+      <TransformGroup name="visual_lod" lodDistance="0 15" lodBlending="false" nodeId="2">
+        <Shape name="LOD0" shapeId="1" castsShadows="true" receiveShadows="true" materialIds="1" nodeId="3"/>
+        <Shape name="LOD1" shapeId="2" castsShadows="true" receiveShadows="true" materialIds="1" nodeId="4"/>
+      </TransformGroup>
+    </Shape>
+  </Scene>
+
+  <UserAttributes>
+  </UserAttributes>
+</i3D>

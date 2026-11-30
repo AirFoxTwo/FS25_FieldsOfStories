@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wheels are delivered. They're already standing at the selling point." text_de="Die Räder sind abgeliefert. Sie stehen schon an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All four arrived?" text_de="Sind alle vier angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All four, none of them tipped over." text_de="Alle vier, nichts umgekippt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Wonderful, then that corner is free at last." text_de="Wunderbar, dann ist die Ecke endlich frei." />
+  <entry id="5" previousId="4" speaker="player" text_en="They fitted on the trailer nicely." text_de="Hat gut auf den Anhänger gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="You're a treasure. Thank you!" text_de="Du bist ein Schatz. Danke dir!" relationship="plus" />
+</conversation>

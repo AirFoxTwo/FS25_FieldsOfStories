@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you ever stop thinking about the farm?" text_de="Hörst du eigentlich nie auf, an den Hof zu denken?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No. But I've learned to put it somewhere. There's a notebook in the drawer for worries." text_de="Nein. Aber ich habe gelernt, es wegzulegen. Für Sorgen gibt es ein Heft in der Schublade."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what happens to the notebook?" text_de="Und was passiert mit dem Heft?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a trick." text_de="Das klingt nach einem Trick."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is one. Half of it never happens. And the other half I can't change anyway." text_de="Ist es auch. Die Hälfte davon passiert nie. Und die andere Hälfte kann ich sowieso nicht ändern." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't tell me to relax. Somebody has to keep an eye on things." text_de="Sag mir nicht, ich soll mich entspannen. Irgendwer muss ein Auge auf die Dinge haben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then keep writing, and when a page is full you show it to me." text_de="Dann schreib weiter, und wenn eine Seite voll ist, zeigst du sie mir."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Deal. You read it and tell me I was being silly." text_de="Abgemacht. Du liest sie und sagst mir, dass ich mir umsonst Sorgen gemacht habe." relationship="plus"/>
+</conversation>

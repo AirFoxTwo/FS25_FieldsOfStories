@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There are open wooden crates standing in my yard that have to go." text_de="Bei mir stehen offene Holzkisten, die müssen weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A stack of crates has to go to the selling point. With a loader or a trailer." text_de="Ein Stapel Holzkisten muss zur Verkaufsstelle. Mit dem Frontlader oder einem Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load the crates and bring them over." text_de="Ich lad die Kisten auf und bring sie rüber." startQuest="deliver_wooden_crates" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today doesn't fit for me." text_de="Heute passt es mir nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! They're open, so take it slow on the road." text_de="Danke dir! Sie sind offen, also fahr langsam auf der Straße." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then they stay standing." text_de="Alles klar, dann bleiben sie stehen." />
+</conversation>

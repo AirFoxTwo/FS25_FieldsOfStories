@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The electricity house is standing cleanly at the selling point." text_de="Das Elektrizitätshaus steht sauber an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Cleanly and straight?" text_de="Sauber und gerade?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Set down straight, nothing crooked." text_de="Gerade hingestellt, nichts schief." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was no small job." text_de="Das war keine Kleinigkeit." />
+  <entry id="5" previousId="4" speaker="player" text_en="No, it wasn't." text_de="Nein, war es nicht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="And you got it there anyway. Thank you, honestly!" text_de="Und du hast es trotzdem hingebracht. Danke, ehrlich!" relationship="plus" />
+</conversation>

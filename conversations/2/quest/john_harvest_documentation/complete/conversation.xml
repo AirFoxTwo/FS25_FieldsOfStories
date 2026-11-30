@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is harvested and the combine is back where I got it." text_de="Das Feld ist abgeerntet und der Drescher ist zurückgebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You're calling to tell me? That fast? Then the field must be bare already." text_de="Du rufst an, um es mir zu sagen? So schnell? Dann ist das Feld ja schon kahl." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Bare, right up to the edge, and the machine is handed back." text_de="Kahl, bis an den Rand, und die Maschine ist zurückgegeben." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Now I can fill in my paperwork without making anything up." text_de="Dann kann ich meine Unterlagen ausfüllen, ohne mir etwas auszudenken." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it worked out." text_de="Dann hat es ja gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="More than that. Thank you for taking the time." text_de="Mehr als das. Danke, dass du dir die Zeit genommen hast." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The forest path is blocked." text_de="Der Waldweg ist zu." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The snow is so deep that I can't get through with the trailer anymore. And the logs are still lying in it." text_de="Der Schnee liegt so hoch, dass ich mit dem Hänger nicht mehr durchkomm. Und die Stämme liegen auch noch drin." />
+  <entry id="3" previousId="2" speaker="player" text_en="Should I go at it with the blade?" text_de="Soll ich mit dem Schild ran?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Just clear it through so there's a track again." text_de="Genau. Einfach durchräumen, dass wieder eine Spur da ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll clear the path." text_de="Ich mach den Weg frei." startQuest="lukas_forest_path_clear" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage it right now." text_de="Im Moment schaff ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. Then I'll go around the outside." text_de="Kein Ding. Dann fahr ich eben weiter außen rum." />
+</conversation>

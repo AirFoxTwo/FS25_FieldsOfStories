@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I had to pull over for a moment, my phone was ringing. What brings you here?" text_de="Hey Joe. Musste kurz ranfahren, das Handy hat geklingelt. Was führt dich hierher?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Everything alright with you? Hopefully nothing serious." text_de="Alles klar bei dir? Hoffentlich nichts Schlimmes."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, just a schedule change. A client postponed, nothing wild." text_de="Ja, nur eine Terminänderung. Ein Kunde hat verschoben, nichts Wildes."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds like a relaxed day then." text_de="Klingt nach einem entspannten Tag dann."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, it could be worse. A little time for myself." text_de="Ja, könnte schlimmer sein. Ein bisschen Zeit für mich." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Who postponed? Someone I know?" text_de="Wer hat verschoben? Jemand, den ich kenne?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="No, just a client. You don't know him." text_de="Nee, nur ein Kunde. Du kennst ihn nicht." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Then you have some free time now. Do you want to do something?" text_de="Dann hast du ja jetzt frei. Willst du was unternehmen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Sounds tempting, but I still have a few things to take care of." text_de="Klingt verlockend, aber ich muss noch ein paar Dinge erledigen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="What do you still have to do?" text_de="Was musst du denn noch machen?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="A few errands and then some paperwork. Nothing exciting." text_de="Ein paar Besorgungen und dann noch Papierkram. Nichts Aufregendes." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="Too bad, it could have been fun." text_de="Schade, hätte sein können."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yeah, maybe next week." text_de="Ja, vielleicht nächste Woche mal." relationship="plus"/>
+  <entry id="14" previousId="9" speaker="player" text_en="No problem, another time." text_de="Kein Problem, ein andermal."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, let's do it." text_de="Ja, machen wir." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Good spot to stop. I thought you had a breakdown." text_de="Guter Platz zum Anhalten. Ich dachte schon, du hast eine Panne."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="No, all good. The old car is still running. But sometimes it's better to stay put." text_de="Nee, alles gut. Der alte Wagen läuft noch. Aber manchmal ist es besser, stehen zu bleiben."/>
+  <entry id="18" previousId="17" speaker="player" text_en="The car looks solid though." text_de="Der Wagen macht aber einen soliden Eindruck."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, it's reliable. It has never let me down." text_de="Ja, der ist zuverlässig. Hat mich noch nie im Stich gelassen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="I thought you were more of a sports car type." text_de="Ich dachte, du bist eher der Typ für Sportwagen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="What matters to me is that it gets me from A to B. Plus, I need space for my gym bag." text_de="Für mich zählt, dass er mich von A nach B bringt. Außerdem brauche ich Platz für meine Sporttasche." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Should I take a look under the hood?" text_de="Soll ich mal unter die Haube schauen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Not necessary, but thanks. I know a bit about it." text_de="Nicht nötig, aber danke. Ich kenn mich ein bisschen aus." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Long time no see! How's it going at the studio?" text_de="Lange nicht gesehen! Wie läuft's im Studio?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Oh, stressful as always. But I don't want to complain." text_de="Ach, stressig wie immer. Aber ich will mich nicht beschweren."/>
+  <entry id="26" previousId="25" speaker="player" text_en="You'll do fine. People enjoy coming to you." text_de="Du machst das schon. Die Leute kommen doch gerne zu dir."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Thanks, that's encouraging. Some days are just packed." text_de="Danke, das baut auf. Manche Tage sind halt voll." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="I should get back to training too. Do you have any tips?" text_de="Ich sollte auch mal wieder trainieren. Hast du einen Tipp?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Sure, just come by. We'll find something that suits you." text_de="Klar, komm einfach vorbei. Wir finden was, das zu dir passt."/>
+  <entry id="30" previousId="29" speaker="player" text_en="That sounds good. I really need to get some exercise again." text_de="Das klingt gut. Ich brauche echt mal wieder Bewegung."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Exactly, a little sweating is good for you." text_de="Genau, ein bisschen Schwitzen tut gut." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="I've never been to your studio. What's it like there?" text_de="Ich war noch nie in deinem Studio. Wie ist es da so?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Very casual, no pretentious atmosphere. You'll feel comfortable." text_de="Ganz locker, keine Schickimicki-Atmosphäre. Du wirst dich wohlfühlen." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Maybe I'll bring someone with me?" text_de="Vielleicht bringe ich noch jemanden mit?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Sure, the more the merrier. We'll find something for everyone." text_de="Klar, je mehr, desto besser. Wir finden für jeden was." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="Stress? You're the most relaxed trainer I know." text_de="Stress? Du bist doch der entspannteste Trainer, den ich kenne."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="One stays relaxed only if one keeps calm." text_de="Entspannt bleibt man nur, wenn man die Ruhe bewahrt." relationship="plus"/>
+</conversation>

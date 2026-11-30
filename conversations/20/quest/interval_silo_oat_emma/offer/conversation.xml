@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my oat harvest to the grain dealer. The roughly 15,000 litres are still in my farm silo; would you take the loan truck and semi-trailer, load them there and unload everything at the official unloading station?" text_de="Ich habe einen Teil meiner Haferernte an den Getreidehändler verkauft. Die rund 15.000 Liter liegen noch in meinem Hofsilo; würdest du den Leih-LKW samt Sattelauflieger nehmen, dort laden und alles an der offiziellen Annahmestelle abkippen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="You do like having a clear list to work through." text_de="Du hast wohl gern eine klare Liste vor dir." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Guilty! Getting the business side settled is one less thing rattling around in my head. The sale is billed through me, and your time will be paid." text_de="Erwischt! Wenn das Geschäftliche geregelt ist, schwirrt mir eine Sache weniger im Kopf herum. Der Verkauf läuft über meine Abrechnung, und deine Zeit wird bezahlt." />
+  <entry id="4" previousId="3" speaker="player" text_en="Sure, that works for me." text_de="Klar, das passt für mich." startQuest="interval_silo_oat_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="I won't manage that today, I'm sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. That gives the day a little more breathing room." text_de="Danke dir. Das bringt ein bisschen Ruhe in den Tag." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No need to apologize; I know how quickly a day fills up." text_de="Du musst dich nicht entschuldigen; ich weiß, wie schnell ein Tag voll ist." />
+</conversation>

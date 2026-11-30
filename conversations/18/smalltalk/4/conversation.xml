@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you ever find anything in your workshop?" text_de="Wie findest du in deiner Werkstatt überhaupt irgendwas?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="There's a system. It's just not written down." text_de="Es gibt ein System. Es steht nur nirgends geschrieben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="A note on the wall would help other people." text_de="Ein Zettel an der Wand würde anderen helfen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Looks like pure chaos to me." text_de="Für mich sieht das nach reinem Chaos aus."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Other people don't need to find anything. That's the whole system." text_de="Andere müssen nichts finden. Das ist das ganze System." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not chaos. It's sorted by how often I need it." text_de="Das ist kein Chaos. Das ist nach Häufigkeit sortiert." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fine, I'll keep my hands off your shelves." text_de="Gut, ich lasse die Finger von deinen Regalen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then we understand each other." text_de="Dann verstehen wir uns." relationship="plus"/>
+</conversation>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out and about too? I just wanted to quickly grab a few things." text_de="Hey Joe, auch unterwegs? Ich wollte nur schnell ein paar Sachen holen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yeah, I needed something too. But you look like your mind is somewhere else." text_de="Ja, ich brauchte auch was. Aber du siehst aus, als wärst du mit den Gedanken ganz woanders."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="That's true, I still have yesterday's drone test on my mind. The footage was really insightful." text_de="Stimmt, ich hab noch den Drohnentest von gestern im Kopf. Die Aufnahmen waren echt aufschlussreich."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Insightful? What did you see?" text_de="Aufschlussreich? Was hast du denn gesehen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Mostly deer trails and a few dead spruces. You can see that much better from above." text_de="Vor allem die Wildwechsel und ein paar abgestorbene Fichten. Von oben sieht man das viel besser." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="So? Is a drone worth it for your area?" text_de="Und? Lohnt sich so eine Drohne für dein Revier?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That's exactly the question I'm asking myself right now. It would be more efficient." text_de="Das ist genau die Frage, die ich mir gerade stelle. Es wäre schon effizienter." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Sounds exciting. I've also thought about getting one." text_de="Klingt spannend. Ich hab auch schon über eine nachgedacht."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I'm also considering whether it's worth the investment. But the costs aren't insignificant." text_de="Ich überlege auch, ob sich die Anschaffung lohnt. Aber die Kosten sind nicht ohne."/>
+  <entry id="10" previousId="9" speaker="player" text_en="What would be the biggest advantage for you?" text_de="Was wäre denn der größte Vorteil für dich?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Time savings. I could see much faster what's happening in the forest." text_de="Die Zeitersparnis. Ich könnte viel schneller sehen, wo was im Wald passiert." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="Maybe you can share one with someone." text_de="Vielleicht kannst du dir ja mit jemandem eine teilen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That's an option. But using it together isn't always easy." text_de="Das wäre eine Option. Aber gemeinsam nutzen ist auch nicht immer einfach." relationship="plus"/>
+  <entry id="14" previousId="1" speaker="player" text_en="Hello Lukas. Did you do the drone test yesterday? How was it?" text_de="Hallo Lukas. Hast du gestern noch den Drohnentest gemacht? Wie war's?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yeah, exactly. We went out yesterday afternoon and took some aerial footage. It really made me think." text_de="Ja, genau. Wir sind gestern Mittag raus und haben ein paar Luftaufnahmen gemacht. Hat mich ganz schön ins Grübeln gebracht."/>
+  <entry id="16" previousId="15" speaker="player" text_en="What exactly did you test?" text_de="Was habt ihr denn genau getestet?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="We flew over a few designated forest areas and compared the footage afterwards." text_de="Wir sind ein paar festgelegte Waldstücke abgeflogen und haben die Aufnahmen nachher verglichen." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="So, was it worth the effort?" text_de="Und, war es die Mühe wert?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I think so, but I want to compile all the numbers first." text_de="Ich denke ja, aber ich will erst mal alle Zahlen zusammenstellen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="What do you think a drone costs?" text_de="Was meinst du, was so eine Drohne kostet?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I don't have exact figures yet. But for a decent model, you have to spend some money." text_de="Ich hab noch keine genauen Zahlen. Aber für ein vernünftiges Modell muss man schon was hinlegen." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I'm not really familiar with it, but the technology keeps getting better." text_de="Ich kenn mich da nicht so aus, aber die Technik wird ja immer besser."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, the development is rapid. But the operation also needs to be learned." text_de="Ja, die Entwicklung ist rasant. Aber die Bedienung will auch gelernt sein." relationship="plus"/>
+  <entry id="24" previousId="15" speaker="player" text_en="Drones are pretty practical. But they're not cheap either." text_de="Drohnen sind schon praktisch. Aber auch nicht billig."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's true, it's not cheap. But if you calculate the time, it could pay off." text_de="Stimmt, billig ist es nicht. Aber wenn man die Zeit rechnet, könnte es sich rechnen." relationship="plus"/>
+  <entry id="26" previousId="15" speaker="player" text_en="You and your colleague are always experimenting." text_de="Du und dein Kollege, ihr seid ja immer am Rumprobieren."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Well, we like to try something new. Always just on foot is tedious." text_de="Na ja, wir probieren halt gern mal was Neues aus. Immer nur zu Fuß ist mühsam." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="Hi! Shopping is always such a hassle. Are you here with the pickup?" text_de="Hi! Einkaufen ist echt immer so ein Kram. Bist du mit dem Pickup da?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yeah, it's outside. But I actually just wanted to grab a few little things." text_de="Ja, der steht draußen. Aber eigentlich wollte ich nur ein paar Kleinigkeiten holen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Little things? I figured as much." text_de="Kleinigkeiten? Das dachte ich mir."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, I don't need much. Just a few things for the cabin." text_de="Ja, ich brauch nicht viel. Nur ein paar Sachen für die Hütte." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="I wanted to ask you something about the drone test anyway." text_de="Ich wollte dich eh mal was zum Drohnentest fragen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, feel free to ask. I'm not sure myself yet." text_de="Ja, frag ruhig. Ich bin mir ja selbst noch nicht sicher."/>
+  <entry id="34" previousId="33" speaker="player" text_en="Do you have a specific drone in mind?" text_de="Hast du schon eine bestimmte Drohne im Auge?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I've looked at a few models, but I don't want to rush into anything." text_de="Ein paar Modelle hab ich mir angeschaut, aber ich will nichts überstürzen." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="I could imagine that it saves you a lot of trips." text_de="Ich könnte mir vorstellen, dass das bei dir viele Wege spart."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, especially in remote areas. But I have to weigh everything first." text_de="Ja, gerade in den entlegenen Ecken. Aber ich muss erst mal alles abwägen." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="Is the pickup still running well?" text_de="Der Pickup läuft noch gut?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="It's running fine, a reliable vehicle." text_de="Der macht keine Probleme, ein zuverlässiges Fahrzeug." relationship="plus"/>
+</conversation>

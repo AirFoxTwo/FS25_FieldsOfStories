@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Any plans beyond the stall?" text_de="Hast du Pläne über den Stand hinaus?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd like a little shop at the yard. Jam, eggs, whatever the garden gives too much of." text_de="Ich hätte gern einen kleinen Laden am Hof. Marmelade, Eier, was der Garten zu viel hergibt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You'd have half the village in your yard." text_de="Dann hättest du das halbe Dorf im Hof."/>
+  <entry id="4" previousId="2" speaker="player" text_en="The stall is enough, surely." text_de="Der Stand reicht doch."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Half the village is the business plan." text_de="Das halbe Dorf ist der Geschäftsplan." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Enough is a word I never got along with." text_de="Genug ist ein Wort, mit dem ich mich nie verstanden habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd come and buy something." text_de="Ich würde vorbeikommen und was kaufen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then I'll put the good jam at the front." text_de="Dann stelle ich die gute Marmelade nach vorn." relationship="plus"/>
+</conversation>

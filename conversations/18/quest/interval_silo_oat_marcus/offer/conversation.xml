@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grain dealer has bought part of my oat harvest. Take the loan truck and semi-trailer and haul about 15,000 litres from my silo to the official unloading station." text_de="Der Getreidehändler hat einen Teil meines Hafers gekauft. Bring den Leih-LKW samt Sattelauflieger und rund 15.000 Liter von meinem Silo zur offiziellen Annahmestelle." />
+  <entry id="2" previousId="1" speaker="player" text_en="You look like you're trying to sort out three things at once." text_de="Du wirkst, als würdest du gedanklich schon drei Dinge zugleich sortieren." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Could be. One thing at a time is better; your time will be paid, and the sale proceeds stay on my books." text_de="Kann sein. Ich mach's lieber Schritt für Schritt; deine Zeit wird bezahlt, der Erlös bleibt auf meiner Abrechnung." />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll handle it." text_de="Ich übernehm das." startQuest="interval_silo_oat_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="I'll have to pass this time." text_de="Ich muss diesmal ablehnen." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks. That takes one thing off my mind." text_de="Danke. Das nimmt mir einen Punkt aus dem Kopf." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="All right. I'll manage somehow." text_de="Alles klar. Ich krieg das schon hin." />
+</conversation>

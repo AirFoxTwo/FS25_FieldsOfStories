@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my wheat harvest to the grain dealer, but about 15,000 litres are still in my farm silo. Would you take the loan truck and semi-trailer, load it there and unload the whole lot at the official unloading station?" text_de="Ich habe einen Teil meiner Weizenernte an den Getreidehändler verkauft, aber rund 15.000 Liter liegen noch in meinem Hofsilo. Würdest du den Leih-LKW samt Sattelauflieger nehmen, dort laden und die ganze Ladung an der offiziellen Annahmestelle abkippen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="You always seem to keep the whole operation in view." text_de="Du hast den ganzen Betrieb immer schön im Blick." />
+  <entry id="3" previousId="2" speaker="npc" text_en="I like to tie up the loose ends once a sale is settled. The sale goes through my account, and of course I'll pay you for your time." text_de="Wenn ein Verkauf geregelt ist, bringe ich gern auch den Rest ordentlich zu Ende. Der Verkauf läuft über meine Abrechnung, und für deine Zeit bezahle ich dich natürlich." />
+  <entry id="4" previousId="3" speaker="player" text_en="Gladly, I'm happy to help." text_de="Gern, ich helfe dir." startQuest="interval_silo_wheat_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="Today it won't work, unfortunately." text_de="Heute wird das leider nichts." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks! One more thing neatly crossed off my list." text_de="Danke! Ein Punkt weniger auf meiner Liste." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No worries. It can stay on my list for now." text_de="Kein Problem. Dann bleibt es erst mal auf meiner Liste." />
+</conversation>

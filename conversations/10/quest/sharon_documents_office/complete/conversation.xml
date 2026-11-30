@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The documents arrived at the office, both deliveries." text_de="Die Unterlagen sind im Amt angekommen, beide Lieferungen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good that you call. Complete, without missing pages?" text_de="Gut, dass du anrufst. Vollständig, ohne fehlende Seiten?" relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="All handed in there, without any questions." text_de="Sind alle dort abgegeben worden, ohne Nachfragen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's more than I expected." text_de="Das ist mehr, als ich erwartet habe." />
+  <entry id="5" previousId="4" speaker="player" text_en="They were labelled well, that helps." text_de="War ja gut beschriftet." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still. Thank you." text_de="Trotzdem. Danke." relationship="plus" />
+</conversation>

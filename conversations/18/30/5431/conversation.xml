@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm just at the clutch, I have to go to the hay soon." text_de="Hey Joe. Bin grad an der Kupplung, muss gleich los zum Heu."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Do you have to go down the road? The washed-out spots are really nasty." text_de="Musst du den Weg runter? Die ausgewaschenen Stellen sind echt fies."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, exactly. The brake has to hold, otherwise it won't work." text_de="Ja, genau. Die Bremse muss halten, sonst wird das nix."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you have the differential lock engaged? That helps with the holes." text_de="Hast du die Differentialsperre drin? Das hilft bei den Löchern."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I'll put that in right away. But it doesn't save everything." text_de="Die mach ich gleich rein. Aber das rettet auch nicht alles."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Well then, take care of yourself." text_de="Na dann pass auf dich auf."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I will. It'll be fine." text_de="Mach ich. Wird schon." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Should I give you a hand for a moment? Then you'll be done faster." text_de="Soll ich dir kurz zur Hand gehen? Dann bist du schneller fertig."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="No, I'll manage it on my own. It's just routine." text_de="Lass mal, ich schaff das schon alleine. Ist nur Routine." relationship="minus"/>
+  <entry id="10" previousId="3" speaker="player" text_en="The rear brake has been weak for a while, hasn't it?" text_de="Die Bremse hinten ist doch schon länger schwach, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, it's not the best anymore. But somehow it's working." text_de="Ja, die ist nicht mehr die Beste. Aber irgendwie geht's schon."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Hopefully it holds." text_de="Hoffentlich hält sie."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="So far it has always held." text_de="Bisher hat sie immer gehalten." relationship="plus"/>
+  <entry id="14" previousId="1" speaker="player" text_en="Take your time, the hay won't run away." text_de="Lass dir Zeit, das Heu läuft nicht weg."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I don't have much time. The old clunker is already causing problems anyway." text_de="Zeit hab ich nicht viel. Der alte Hobel macht eh schon Probleme."/>
+  <entry id="16" previousId="15" speaker="player" text_en="What is it doing now?" text_de="Was macht er denn jetzt schon wieder?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Oh, the clutch is sticky, and the brake is worrying. The whole mess." text_de="Ach, die Kupplung ist hakelig, die Bremse macht Sorgen. Der ganze Krempel."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Sounds exhausting." text_de="Klingt anstrengend."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It is. But it has to be done." text_de="Is' es auch. Aber muss ja." relationship="minus"/>
+  <entry id="20" previousId="15" speaker="player" text_en="Maybe you should get something newer." text_de="Vielleicht solltest du mal was Neueres anschaffen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="As if I had the money for that. And the new technology is no good anyway." text_de="Als ob ich das Geld dafür hätte. Und die neue Technik taugt eh nichts." relationship="minus"/>
+  <entry id="22" previousId="15" speaker="player" text_en="The hay won't go bad if you come an hour later." text_de="Das Heu wird schon nicht schlecht, wenn du eine Stunde später kommst."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Maybe not. But I just want to get it over with." text_de="Vielleicht nicht. Aber ich will's einfach hinter mich bringen."/>
+  <entry id="24" previousId="23" speaker="player" text_en="You're driving yourself crazy." text_de="Du machst dich verrückt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Maybe. But that's how it is." text_de="Vielleicht. Aber ist halt so." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="You look quite annoyed today." text_de="Du siehst heute wieder reichlich genervt aus."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yeah, no wonder with this old junk. I don't need to explain that to you." text_de="Ja, kein Wunder bei dem alten Krempel. Muss ich dir nicht erklären."/>
+  <entry id="28" previousId="27" speaker="player" text_en="I understand. A lot went wrong for me last week too." text_de="Kann ich verstehen. Bei mir lief letzte Woche auch einiges schief."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Then you know how it is. Always something to fix." text_de="Dann weißt du ja, wie das ist. Immer was zu flicken."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Do you need help later?" text_de="Brauchst du später Hilfe?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="We'll see. Maybe, if things really don't work out." text_de="Mal sehen. Vielleicht, wenn's gar nicht läuft." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="What exactly is bothering you the most right now?" text_de="Was genau ärgert dich denn gerade am meisten?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="The clutch is really spongy again today. And the back brake is uneven." text_de="Die Kupplung ist heute wieder total schwammig. Und die Bremse hinten zieht ungleich."/>
+  <entry id="34" previousId="33" speaker="player" text_en="That sounds like it will take a while." text_de="Das klingt nach längerer Fummelei."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yeah, but I have to head out soon. It'll work out somehow." text_de="Ja, aber ich muss ja bald los. Wird schon irgendwie." relationship="minus"/>
+  <entry id="36" previousId="27" speaker="player" text_en="If you want, I can come by later again." text_de="Wenn du magst, schaue ich später nochmal vorbei."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No idea if I'll be back by then. It's a long day." text_de="Keine Ahnung, ob ich da schon zurück bin. Ist ein langer Tag." relationship="plus"/>
+</conversation>

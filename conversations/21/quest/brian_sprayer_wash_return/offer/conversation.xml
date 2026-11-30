@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My sprayer is still sitting on one of my fields." text_de="Meine Spritze steht noch auf einem meiner Felder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Can you fetch it, clean it and return it to my homebase? It needs unhitching there." text_de="Kannst du sie holen, reinigen und zu meiner Homebase zurückbringen? Dort muss sie abgekoppelt werden." />
+  <entry id="3" previousId="2" speaker="player" text_en="Yep, I'll sort it out." text_de="Ja, ich regel das." startQuest="brian_sprayer_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, I can't manage it today." text_de="Sorry, heute schaffe ich das nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Awesome, thanks for taking it on." text_de="Super, danke, dass du das übernimmst." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No worries, I'll deal with it another time." text_de="Kein Problem, dann kümmer ich mich ein andermal darum." />
+</conversation>

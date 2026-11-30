@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Could you handle a field inspection for me? I need three samples from each of three fields. Give me a call when you're done." text_de="Hast du kurz Zeit für die Ackerkontrollfahrt? Ich bräuchte von drei Feldern jeweils drei Proben. Ruf mich an, wenn du durch bist." />
+  <entry id="2" previousId="1" speaker="player" text_en="Sure. I'll take care of it and call you afterward." text_de="Klar. Ich kümmere mich drum und ruf dich danach an." startQuest="marcus_ackerkontrollfahrt_poc" />
+  <entry id="3" previousId="1" speaker="player" text_en="I'd like to, but I can't right now." text_de="Würde ich gern, aber gerade schaffe ich es nicht." />
+  <entry id="4" previousId="2" speaker="npc" text_en="Thanks, I appreciate it." text_de="Danke, das weiß ich zu schätzen." relationship="plus" />
+  <entry id="5" previousId="3" speaker="npc" text_en="No worries. Maybe another time." text_de="Kein Problem. Vielleicht ein andermal." />
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Rain like this can ruin a harvest." text_de="Solcher Regen kann eine Ernte ruinieren."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It can. Moisture drives the price down, and everyone feels it." text_de="Kann er. Feuchtigkeit drückt den Preis, und das spüren alle."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Let's hope it stops before the fields are ready." text_de="Hoffen wir, dass es aufhört, bevor die Felder reif sind."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Weather always finds a way to spoil the best plans." text_de="Das Wetter durchkreuzt eben immer die besten Pläne."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's the business. We plan for it and keep the contracts clear." text_de="Das ist das Geschäft. Wir planen damit und halten die Verträge klar." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't deal in speculation, only in what's certain." text_de="Ich handle nicht mit Spekulationen, nur mit dem, was sicher ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Understood. We'll wait for the numbers." text_de="Verstanden. Warten wir auf die Zahlen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. I'll have them ready when you need them." text_de="Gut. Ich habe sie bereit, wenn du sie brauchst." relationship="plus"/>
+</conversation>

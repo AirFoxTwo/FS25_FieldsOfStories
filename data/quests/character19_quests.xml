@@ -1,0 +1,2514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="jacob_feed">
+    <name>
+      <de>Futter holen</de>
+      <en>Fetch feed</en>
+    </name>
+    <description>
+      <de>Jacob braucht Futter. Hole die Mineralfutter-Paletten im Laden ab und bringe sie zu seinem Hof.</de>
+      <en>Jacob needs feed. Pick up the mineral feed pallets from the shop and deliver them to his farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_feed" type="spawn_item">
+        <name>
+          <de>Lade das Futter im Laden auf</de>
+          <en>Load the feed at the shop</en>
+        </name>
+        <position selector="placeType" excludeOccupied="true">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/mineralFeedPallet/mineralFeedPallet.xml</palletFilename>
+        <fillType>MINERAL_FEED</fillType>
+        <itemName>mineralFeedPallet</itemName>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_feed" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+      </step>
+      <step id="deliver_feed" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_slurry">
+    <name>
+      <de>Gülle ausbringen</de>
+      <en>Spread slurry</en>
+    </name>
+    <description>
+      <de>Jacob bittet dich, Gülle auf seinem Feld auszubringen.</de>
+      <en>Jacob asks you to spread slurry on his field.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request (2026-11-08).</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>800</money>
+      <relationship>260</relationship>
+    </reward>
+    <steps>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Feld</de>
+          <en>Drive to the field</en>
+        </name>
+        <position selector="field">
+          <fieldType>GRASS</fieldType>
+          <character>19</character>
+        </position>
+      </step>
+      <step id="spread_slurry" type="fieldwork">
+        <name>
+          <de>Bringe die Gülle aus</de>
+          <en>Spread the slurry</en>
+        </name>
+        <position selector="field">
+          <fieldType>GRASS</fieldType>
+          <character>19</character>
+        </position>
+        <fieldworkType>slurry_spreading</fieldworkType>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_milking_parlour_tech">
+    <name>
+      <de>Melkstand-Technik</de>
+      <en>Milking parlour technology</en>
+    </name>
+    <description>
+      <de>Jacob modernisiert den Melkstand. Hole die Teile im Laden ab und bringe sie zu seinem Hof.</de>
+      <en>Jacob is modernizing the milking parlour. Collect the parts from the shop and deliver them to his farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>380</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_parts" type="spawn_item">
+        <name>
+          <de>Lade die Teile im Laden auf</de>
+          <en>Load the parts at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+          <placeSizes>
+            <item>large_area</item>
+            <item>oversize_vehicle</item>
+            <item>vehicle_attachment</item>
+            <item>vehicle</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/bucketPallet/bucketPallet.xml</palletFilename>
+        <fillType>BUCKET</fillType>
+        <itemName>bucketPallet</itemName>
+        <amount>4</amount>
+      </step>
+      <step id="pickup_parts" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_parts</itemStepRef>
+        <itemName>bucketPallet</itemName>
+      </step>
+      <step id="deliver_parts" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_parts</itemStepRef>
+        <itemName>bucketPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_fence_check">
+    <name>
+      <de>Zaun prüfen</de>
+      <en>Check the fence</en>
+    </name>
+    <description>
+      <de>Jacob bittet dich, den Weidezaun zu prüfen.</de>
+      <en>Jacob asks you to check the pasture fence.</en>
+    </description>
+    <type>transport</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_fence" type="goto">
+        <name>
+          <de>Fahre zur Weide</de>
+          <en>Drive to the pasture</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_bedding">
+    <name>
+      <de>Einstreu bringen</de>
+      <en>Bring bedding</en>
+    </name>
+    <description>
+      <de>Jacob braucht Strohballen als Einstreu. Hole sie im Laden ab und bringe sie zu seinem Hof.</de>
+      <en>Jacob needs straw bales for bedding. Pick them up at the shop and deliver them to his farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>130</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_bales" type="spawn_item">
+        <name>
+          <de>Lade Strohballen im Laden</de>
+          <en>Load the straw bales at the shop</en>
+        </name>
+        <position selector="relative">
+          <stepRef>goto_pickup</stepRef>
+        </position>
+        <itemType>bale</itemType>
+        <fillType>straw</fillType>
+        <baleShape>round</baleShape>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_bales" type="pickup_item">
+        <name>
+          <de>Nimm die Strohballen auf</de>
+          <en>Pick up the straw bales</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <itemName>straw</itemName>
+      </step>
+      <step id="deliver_bales" type="deliver_item">
+        <name>
+          <de>Liefere die Strohballen ab</de>
+          <en>Deliver the straw bales</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <itemName>straw</itemName>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_feed_stock">
+    <name>
+      <de>Futter-Vorrat</de>
+      <en>Feed stock</en>
+    </name>
+    <description>
+      <de>Jacob bittet dich, den Futter-Vorrat aufzufüllen.</de>
+      <en>Jacob asks you to restock the feed supply.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>700</money>
+      <relationship>230</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_feed" type="spawn_item">
+        <name>
+          <de>Lade das Futter im Laden auf</de>
+          <en>Load the feed at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/mineralFeedPallet/mineralFeedPallet.xml</palletFilename>
+        <fillType>MINERAL_FEED</fillType>
+        <itemName>mineralFeedPallet</itemName>
+        <amount>5</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_feed" type="pickup_item">
+        <name>
+          <de>Nimm das Futter auf</de>
+          <en>Pick up the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+      </step>
+      <step id="deliver_feed" type="deliver_item">
+        <name>
+          <de>Liefere das Futter ab</de>
+          <en>Deliver the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_winter_feed_chain">
+    <name>
+      <de>Winterfutter-Kette</de>
+      <en>Winter feed chain</en>
+    </name>
+    <description>
+      <de>Jacob braucht Winterfutter. Hole im Oktober oder November Heuballen im Laden ab und bringe sie zu seinem Hof.</de>
+      <en>Jacob needs winter feed. Pick up hay bales at the shop in October or November and deliver them to his farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>10</item>
+          <item>11</item>
+        </months>
+      </condition>
+    </conditions>
+    <reward>
+      <money>900</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_bales" type="spawn_item">
+        <name>
+          <de>Lade die Heuballen im Laden auf</de>
+          <en>Load the hay bales at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>bale</itemType>
+        <fillType>dryGrass</fillType>
+        <baleShape>round</baleShape>
+        <amount>4</amount>
+      </step>
+      <step id="pickup_bales" type="pickup_item">
+        <name>
+          <de>Nimm die Heuballen auf</de>
+          <en>Pick up the hay bales</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <itemName>dryGrass</itemName>
+      </step>
+      <step id="deliver_bales" type="deliver_item">
+        <name>
+          <de>Liefere die Heuballen ab</de>
+          <en>Deliver the hay bales</en>
+        </name>
+        <itemStepRef>spawn_bales</itemStepRef>
+        <itemName>dryGrass</itemName>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_birth_emergency">
+    <name>
+      <de>Geburts-Notfall</de>
+      <en>Birth emergency</en>
+    </name>
+    <description>
+      <de>Jacob braucht dringend Hilfe bei einer schwierigen Geburt. Triff ihn am Hof.</de>
+      <en>Jacob needs urgent help with a difficult birth. Meet him at the farm.</en>
+    </description>
+    <type>social</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>6</timeLimitHours>
+    <reward>
+      <money>600</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="meet_jacob_before" type="meet_character">
+        <name>
+          <de>Sprich mit Jacob</de>
+          <en>Talk to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+        </position>
+        <conversation ref="conversations/19/quest/jacob_birth_emergency/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+      </step>
+      <step id="attend_birth" type="check">
+        <name>
+          <de>Die Kuh beruhigen</de>
+          <en>Calm the cow</en>
+        </name>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+        </position>
+        <checkDurationSeconds>15</checkDurationSeconds>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>12</cinematicSeconds>
+        <cinematicLines>
+          <line>ia_cinematic_jacob_birth_1</line>
+          <line>ia_cinematic_jacob_birth_2</line>
+          <line>ia_cinematic_jacob_birth_3</line>
+        </cinematicLines>
+      </step>
+      <step id="meet_jacob_after" type="meet_character">
+        <name>
+          <de>Sprich noch einmal mit Jacob</de>
+          <en>Talk to Jacob again</en>
+        </name>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+        </position>
+        <conversation ref="conversations/19/quest/jacob_birth_emergency/complete/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>attend_birth</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_feed_year_stock">
+    <name>
+      <de>Futter-Jahresvorrat</de>
+      <en>Yearly feed stock</en>
+    </name>
+    <description>
+      <de>Jacob bittet dich, den Futter-Jahresvorrat mit vielen Lieferungen aufzufüllen.</de>
+      <en>Jacob asks you to restock the yearly feed supply with many deliveries.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>1400</money>
+      <relationship>400</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_feed" type="spawn_item">
+        <name>
+          <de>Lade das Futter im Laden auf</de>
+          <en>Load the feed at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/mineralFeedPallet/mineralFeedPallet.xml</palletFilename>
+        <fillType>MINERAL_FEED</fillType>
+        <itemName>mineralFeedPallet</itemName>
+        <amount>8</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_feed" type="pickup_item">
+        <name>
+          <de>Nimm das Futter auf</de>
+          <en>Pick up the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+      </step>
+      <step id="deliver_feed" type="deliver_item">
+        <name>
+          <de>Liefere das Futter ab</de>
+          <en>Deliver the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_grain_trailer_washout">
+    <name>
+      <de>Anhänger mit Getreideresten auswaschen</de>
+      <en>Wash out the trailer with grain leftovers</en>
+    </name>
+    <description>
+      <de>Jakobs Anhänger hat noch Getreidereste von der letzten Fuhre. Hol ihn, wasche ihn gründlich aus und stell ihn wieder an Jakobs Hof ab.</de>
+      <en>Jacob's trailer still has grain leftovers from the last load. Collect it, wash it out thoroughly and park it back at Jacob's yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>140</relationship>
+    </reward>
+    <steps>
+      <step id="goto_trailer" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Anhänger</de>
+          <en>Drive to Jacob's trailer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <attachmentCategory>Trailer</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Anhänger</de>
+          <en>Get the trailer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <attachmentCategory>Trailer</attachmentCategory>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="wash_trailer" type="wash_vehicle">
+        <name>
+          <de>Wasche den Anhänger aus</de>
+          <en>Wash out the trailer</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="detach_trailer_end" type="detach_vehicle">
+        <name>
+          <de>Hänge den Anhänger ab</de>
+          <en>Unhitch the trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="park_trailer" type="park_vehicle">
+        <name>
+          <de>Anhänger zu Jakob</de>
+          <en>Return trailer to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_sprayer_clean_return">
+    <name>
+      <de>Feldspritze reinigen und zurückbringen</de>
+      <en>Clean and return the sprayer</en>
+    </name>
+    <description>
+      <de>Jakobs Feldspritze ist nach dem Einsatz verschmutzt. Hol sie, reinige sie gründlich und stell sie wieder an Jakobs Hof ab.</de>
+      <en>Jacob's sprayer is dirty after the last job. Collect it, clean it thoroughly and park it back at Jacob's yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_sprayer" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Feldspritze</de>
+          <en>Drive to Jacob's sprayer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <attachmentCategory>Sprayer</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="prepare_sprayer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol die Feldspritze</de>
+          <en>Get the sprayer</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <attachmentCategory>Sprayer</attachmentCategory>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="wash_sprayer" type="wash_vehicle">
+        <name>
+          <de>Reinige die Feldspritze</de>
+          <en>Clean the sprayer</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="detach_sprayer_end" type="detach_vehicle">
+        <name>
+          <de>Kuppel die Feldspritze ab</de>
+          <en>Unhitch the sprayer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Sprayer</attachmentCategory>
+      </step>
+      <step id="park_sprayer" type="park_vehicle">
+        <name>
+          <de>Spritze zu Jakob</de>
+          <en>Return sprayer to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_spreader_workshop">
+    <name>
+      <de>Düngerstreuer in die Werkstatt und zurück</de>
+      <en>Fertiliser spreader to the workshop and back</en>
+    </name>
+    <description>
+      <de>Jakobs Düngerstreuer streut ungleichmäßig — die Streuscheiben sind ausgeschlagen. Häng ihn an, bring ihn zur Werkstatt, lass ihn reparieren, wasche ihn ab und kuppel ihn wieder an Jakobs Hof ab.</de>
+      <en>Jacob's fertiliser spreader throws unevenly — the spreading discs are worn. Hitch it up, bring it to the workshop, have it repaired, wash it and unhitch it back at Jacob's yard.</en>
+    </description>
+    <type>maintenance</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>36</timeLimitHours>
+    <reward>
+      <money>750</money>
+      <relationship>240</relationship>
+    </reward>
+    <steps>
+      <step id="goto_spreader" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Düngerstreuer</de>
+          <en>Find Jacob's spreader</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <attachmentCategory>Fertilizer Spreader</attachmentCategory>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="attach_spreader" type="attach_vehicle">
+        <name>
+          <de>Häng den Düngerstreuer an</de>
+          <en>Hitch up the fertiliser spreader</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Fertilizer Spreader</attachmentCategory>
+      </step>
+      <step id="goto_workshop" type="goto">
+        <name>
+          <de>Zur Werkstatt</de>
+          <en>To the workshop</en>
+        </name>
+        <position selector="workshopTrigger" />
+        <goalDistanceThreshold>20</goalDistanceThreshold>
+      </step>
+      <step id="repair_spreader" type="repair_vehicle">
+        <name>
+          <de>Lass Scheiben reparieren</de>
+          <en>Repair spreading discs</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+        <requireWorkshop>true</requireWorkshop>
+      </step>
+      <step id="wash_spreader" type="wash_vehicle">
+        <name>
+          <de>Wasche den Düngerstreuer ab</de>
+          <en>Wash off the fertiliser spreader</en>
+        </name>
+        <maxAmount>0.05</maxAmount>
+      </step>
+      <step id="goto_home" type="goto">
+        <name>
+          <de>Bring Düngerstreuer zu Jakob</de>
+          <en>Bring spreader to Jacob</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_spreader" type="detach_vehicle">
+        <name>
+          <de>Kupple Düngerstreuer ab</de>
+          <en>Unhitch the spreader</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Fertilizer Spreader</attachmentCategory>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_canola_harvest">
+    <name>
+      <de>Raps-Ernte für Jacob</de>
+      <en>Canola harvest for Jacob</en>
+    </name>
+    <description>
+      <de>Jacob Miller bittet dich, sein Rapsfeld zu ernten und das Korn zu seinem Hof zu bringen. Beim Händler steht ein Leih-Mähdrescher samt Mähwerk und Anhänger bereit.</de>
+      <en>Jacob Miller asks you to harvest his canola field and deliver the grain to his farm. A loaned combine with header and trailer waits at the dealer.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>7</item>
+          <item>8</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2800</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_dealer" type="goto">
+        <name>
+          <de>Fahre zur Händler-Spawnfläche</de>
+          <en>Drive to the dealer spawn area</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_harvester" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Leih-Mähdrescher</de>
+          <en>Collect the loaned combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <vehicleSource>loan</vehicleSource>
+        <vehicles>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/seriess7/seriess7.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/johndeere/headerrd35f/headerrd35f.xml</xmlFilename>
+          </vehicle>
+          <vehicle>
+            <xmlFilename>data/vehicles/nardi/n60_35/n60_35.xml</xmlFilename>
+          </vehicle>
+        </vehicles>
+      </step>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Rapsfeld</de>
+          <en>Drive to the canola field</en>
+        </name>
+        <position selector="field">
+          <fieldType>CANOLA</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>19</character>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="harvest_canola" type="fieldwork">
+        <name>
+          <de>Ernte den Raps</de>
+          <en>Harvest the canola</en>
+        </name>
+        <position selector="field">
+          <fieldType>CANOLA</fieldType>
+          <fieldState>READY_TO_HARVEST</fieldState>
+          <character>19</character>
+        </position>
+        <fieldworkType>harvest</fieldworkType>
+      </step>
+      <step id="return_harvester" type="deliver_vehicle">
+        <name>
+          <de>Bringe den Mähdrescher zurück</de>
+          <en>Return the combine</en>
+        </name>
+        <position selector="shopSpawn" />
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <conditions>
+          <condition type="fieldworkComplete" />
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_silo_maize_haul">
+    <name>
+      <de>Mais zur offiziellen Annahmestelle fahren</de>
+      <en>Haul corn to the official unloading station</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat 14 Tonnen Mais an den Getreidehändler verkauft. Hol Jakobs Traktor samt Anhänger, belade ihn an seinem Silo (ca. 17.000 Liter) und entlade ihn vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt.</de>
+      <en>Jacob Miller sold 14 tonnes of corn to the grain dealer. Collect Jacob's tractor and trailer, load about 17,000 litres at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2400</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Hol den Traktor bei Jakob</de>
+          <en>Get the tractor from Jacob</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Übernimm Jakobs Traktor</de>
+          <en>Take Jacob's tractor</en>
+        </name>
+        <character>19</character>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Anhänger an</de>
+          <en>Attach the trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_maize" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Mais</de>
+          <en>Load the trailer with corn</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_tractor</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>17000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zum Sammelsilo</de>
+          <en>Drive to the collection silo</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_maize" type="deliver_bulk">
+        <name>
+          <de>Entlade Mais an der Annahme</de>
+          <en>Unload corn at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_tractor</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>17000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring Traktor und Hänger zurück</de>
+          <en>Return tractor and trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Anhänger ab</de>
+          <en>Detach the trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor ab</de>
+          <en>Park the tractor</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_silo_canola_haul">
+    <name>
+      <de>Raps zur offiziellen Annahmestelle fahren</de>
+      <en>Haul canola to the official unloading station</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat 10 Tonnen Raps an den Getreidehändler verkauft. Hol Jakobs Traktor samt Anhänger, belade ihn an seinem Silo (ca. 14.000 Liter) und entlade ihn innerhalb von 3 Stunden vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt.</de>
+      <en>Jacob Miller sold 10 tonnes of canola to the grain dealer. Collect Jacob's tractor and trailer, load about 14,000 litres at his silo and unload it all at the official unloading station within 3 hours — the sale proceeds go through the farmer's own invoice, but you get paid for your time.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>3</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1900</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Hol den Traktor bei Jakob</de>
+          <en>Get the tractor from Jacob</en>
+        </name>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Übernimm Jakobs Traktor</de>
+          <en>Take Jacob's tractor</en>
+        </name>
+        <character>19</character>
+        <position selector="neighbourVehicle">
+          <character>19</character>
+          <vehicleType>tractor</vehicleType>
+        </position>
+        <vehicleSource>character</vehicleSource>
+        <vehicleType>tractor</vehicleType>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Anhänger an</de>
+          <en>Attach the trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_canola" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Raps</de>
+          <en>Load the trailer with canola</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_tractor</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>14000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_canola" type="deliver_bulk">
+        <name>
+          <de>Entlade Raps an der Annahme</de>
+          <en>Unload canola at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_tractor</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>14000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring Traktor und Hänger zurück</de>
+          <en>Return tractor and trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Anhänger ab</de>
+          <en>Detach the trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den Traktor ab</de>
+          <en>Park the tractor</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="jacob_cultivator_wash_return">
+    <name><de>Kultivator vom Feld reinigen und zurückbringen</de><en>Wash and return the cultivator from the field</en></name>
+    <description><de>Hol Jakobs Kultivator vom Feld, wasche ihn und stelle ihn wieder auf seinem Hof ab.</de><en>Collect Jacob's cultivator from the field, wash it and return it to his yard.</en></description>
+    <type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours>
+    <reward><money>600</money><relationship>200</relationship></reward>
+    <steps>
+      <step id="goto_cultivator" type="goto"><name><de>Fahre zum Kultivator</de><en>Go to the cultivator</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement></position><goalDistanceThreshold>15</goalDistanceThreshold></step>
+      <step id="collect_cultivator" type="spawn_vehicle"><character>19</character><name><de>Hol den Kultivator</de><en>Collect the cultivator</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Cultivator</attachmentCategory><placement>field</placement></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Cultivator</attachmentCategory></step>
+      <step id="wash_cultivator" type="wash_vehicle"><name><de>Wasche den Kultivator</de><en>Wash the cultivator</en></name><maxAmount>0.05</maxAmount></step>
+      <step id="return_home" type="goto"><name><de>Bring Kultivator zu Jakob</de><en>Return cultivator to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step>
+      <step id="detach_cultivator" type="detach_vehicle"><name><de>Kupple den Kultivator ab</de><en>Unhitch the cultivator</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Cultivator</attachmentCategory></step>
+    </steps>
+  </quest>
+  <quest id="jacob_sprayer_repair_return">
+    <name><de>Spritze reparieren und zurückbringen</de><en>Repair and return the sprayer</en></name><description><de>Repariere Jakobs Spritze in der Werkstatt, wasche sie ab und bringe sie an ihren Platz auf dem Hof zurück.</de><en>Repair Jacob's sprayer at the workshop, wash it and return it to its place at the yard.</en></description><type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>780</money><relationship>240</relationship></reward>
+    <steps><step id="goto_sprayer" type="goto"><name><de>Fahre zu Jakobs Spritze</de><en>Drive to Jacob's sprayer</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Sprayer</attachmentCategory></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="prepare_sprayer" type="spawn_vehicle"><character>19</character><name><de>Hol die Spritze</de><en>Get the sprayer</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Sprayer</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Sprayer</attachmentCategory></step><step id="attach_sprayer" type="attach_vehicle"><name><de>Häng die Spritze an</de><en>Hitch up the sprayer</en></name><character>19</character><attachmentCategory>Sprayer</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Bringe die Spritze zur Werkstatt</de><en>Take the sprayer to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="repair_sprayer" type="repair_vehicle"><name><de>Lass die Spritze reparieren</de><en>Have the sprayer repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step><step id="wash_sprayer" type="wash_vehicle"><name><de>Wasche die Spritze ab</de><en>Wash off the sprayer</en></name><maxAmount>0.05</maxAmount></step><step id="goto_home" type="goto"><name><de>Bringe die Spritze zu Jakobs Hof</de><en>Bring sprayer to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_sprayer" type="detach_vehicle"><name><de>Kupple die Spritze ab</de><en>Unhitch the sprayer</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Sprayer</attachmentCategory></step><step id="park_sprayer" type="park_vehicle"><name><de>Spritze zurück</de><en>Return sprayer</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position></step></steps>
+  </quest>
+  <quest id="jacob_tractor_wash_return">
+    <name><de>Traktor waschen und zurückbringen</de><en>Wash and return the tractor</en></name>
+    <description><de>Wasche Jakobs Traktor und bringe ihn zu seinem Hof zurück.</de><en>Wash Jacob's tractor and return it to his yard.</en></description>
+    <type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>1</minRelationshipLevel><timeLimitHours>24</timeLimitHours>
+    <reward><money>350</money><relationship>110</relationship></reward>
+    <steps>
+      <step id="collect_tractor" type="spawn_vehicle"><character>19</character><name><de>Hol den Traktor</de><en>Collect the tractor</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>tractor</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>tractor</vehicleType></step>
+      <step id="wash_tractor" type="wash_vehicle"><name><de>Wasche den Traktor</de><en>Wash the tractor</en></name><maxAmount>0.05</maxAmount></step>
+      <step id="return_home" type="goto"><name><de>Fahre mit Traktor zu Jakob</de><en>Return tractor to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step>
+      <step id="park_tractor" type="park_vehicle"><name><de>Stelle den Traktor ab</de><en>Park the tractor</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle</minPlaceSize></position></step>
+    </steps>
+  </quest>
+  <quest id="jacob_plough_wash_return">
+    <name><de>Pflug reinigen und zurückbringen</de><en>Wash and return the plough</en></name>
+    <description><de>Wasche Jakobs Pflug nach dem Feldeinsatz und bringe ihn zu seinem Hof zurück.</de><en>Wash Jacob's plough after fieldwork and return it to his yard.</en></description>
+    <type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>650</money><relationship>210</relationship></reward>
+    <steps><step id="collect_plough" type="spawn_vehicle"><character>19</character><name><de>Hol den Pflug</de><en>Collect the plough</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Plow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Plow</attachmentCategory></step><step id="wash_plough" type="wash_vehicle"><name><de>Wasche den Pflug</de><en>Wash the plough</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Pflug zu Jakobs Hof</de><en>Return plough to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_plough" type="detach_vehicle"><name><de>Kupple den Pflug ab</de><en>Unhitch the plough</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Plow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="jacob_disc_harrow_wash_return">
+    <name><de>Grubber reinigen und zurückbringen</de><en>Wash and return the disc harrow</en></name><description><de>Reinige Jakobs Scheibenegge und bringe sie zu seinem Hof zurück.</de><en>Wash Jacob's disc harrow and return it to his yard.</en></description><type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_disc_harrow" type="spawn_vehicle"><character>19</character><name><de>Hol die Scheibenegge</de><en>Collect the disc harrow</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Disc Harrow</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Disc Harrow</attachmentCategory></step><step id="wash_disc_harrow" type="wash_vehicle"><name><de>Wasche die Scheibenegge</de><en>Wash the disc harrow</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Scheibenegge zu Jakob</de><en>Return disc harrow to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_disc_harrow" type="detach_vehicle"><name><de>Kupple die Scheibenegge ab</de><en>Unhitch the disc harrow</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Disc Harrow</attachmentCategory></step></steps>
+  </quest>
+  <quest id="jacob_seeder_wash_return">
+    <name><de>Sämaschine reinigen und zurückbringen</de><en>Wash and return the seeder</en></name><description><de>Reinige Jakobs Sämaschine und bringe sie zu seinem Hof zurück.</de><en>Wash Jacob's seeder and return it to his yard.</en></description><type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_seeder" type="spawn_vehicle"><character>19</character><name><de>Hol die Sämaschine</de><en>Collect the seeder</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Seeder</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Seeder</attachmentCategory></step><step id="wash_seeder" type="wash_vehicle"><name><de>Wasche die Sämaschine</de><en>Wash the seeder</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring Sämaschine zu Jakob</de><en>Return seeder to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_seeder" type="detach_vehicle"><name><de>Kupple die Sämaschine ab</de><en>Unhitch the seeder</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Seeder</attachmentCategory></step></steps>
+  </quest>
+  <quest id="jacob_manure_spreader_wash_return">
+    <name><de>Stalldungstreuer reinigen und zurückbringen</de><en>Wash and return the manure spreader</en></name><description><de>Reinige Jakobs Stalldungstreuer nach dem Einsatz und bringe ihn zu seinem Hof zurück.</de><en>Wash Jacob's manure spreader after use and return it to his yard.</en></description><type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>600</money><relationship>190</relationship></reward>
+    <steps><step id="collect_manure_spreader" type="spawn_vehicle"><character>19</character><name><de>Hol den Stalldungstreuer</de><en>Collect the manure spreader</en></name><position selector="neighbourVehicle"><character>19</character><attachmentCategory>Manure Spreader</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Manure Spreader</attachmentCategory></step><step id="wash_manure_spreader" type="wash_vehicle"><name><de>Wasche den Stalldungstreuer</de><en>Wash the manure spreader</en></name><maxAmount>0.05</maxAmount></step><step id="return_home" type="goto"><name><de>Bring den Streuer zu Jakobs Hof</de><en>Return spreader to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><goalDistanceThreshold>25</goalDistanceThreshold></step><step id="detach_manure_spreader" type="detach_vehicle"><name><de>Kupple den Streuer ab</de><en>Unhitch the spreader</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle_attachment</minPlaceSize></position><character>19</character><attachmentCategory>Manure Spreader</attachmentCategory></step></steps>
+  </quest>
+  <quest id="jacob_combine_workshop">
+    <name><de>Mähdrescher zur Werkstatt</de><en>Combine to the workshop</en></name><description><de>Bring Jakobs Mähdrescher mit Schneidwerk und Schneidwerkswagen zur Werkstatt.</de><en>Take Jacob's combine with its header and header trailer to the workshop.</en></description><type>transport</type><character>19</character><repeatable>true</repeatable><repeatableCooldownMonths>6</repeatableCooldownMonths><timeLimitHours>48</timeLimitHours><reward><money>2000</money><relationship>200</relationship></reward>
+    <steps><step id="goto_combine" type="goto"><name><de>Fahre zum Mähdrescher</de><en>Drive to the combine</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>combine</vehicleType></position><goalDistanceThreshold>10</goalDistanceThreshold></step><step id="prepare_combine" type="spawn_vehicle"><character>19</character><name><de>Nimm den Mähdrescher</de><en>Take the combine</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>combine</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>combine</vehicleType></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>19</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="bring_convoy_to_workshop" type="vehicles_near_place"><name><de>Bringe den Zug zur Werkstatt</de><en>Bring the convoy to the workshop</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><vehicleType>combine</vehicleType></vehicle><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="jacob_header_to_workshop">
+    <name><de>Schneidwerk waschen und zur Werkstatt bringen</de><en>Wash and take the header to the workshop</en></name><description><de>Hol Jakobs Schneidwerk ab, wasche es, hänge den Schneidwerkswagen an und bring beides zur Werkstatt.</de><en>Collect Jacob's header, wash it, attach the header trailer and take both to the workshop.</en></description><type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>2</minRelationshipLevel><timeLimitHours>24</timeLimitHours><reward><money>800</money><relationship>260</relationship></reward>
+    <steps><step id="goto_farm" type="goto"><name><de>Fahre zu Jakobs Schneidwerk</de><en>Drive to Jacob's header</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><goalDistanceThreshold>15</goalDistanceThreshold></step><step id="collect_header" type="spawn_vehicle"><character>19</character><name><de>Hol das Schneidwerk</de><en>Collect the header</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></position><vehicleSource>character</vehicleSource><vehicleType>attachment</vehicleType><attachmentCategory>Header / Cutter</attachmentCategory></step><step id="wash_header" type="wash_vehicle"><name><de>Wasche das Schneidwerk</de><en>Wash the header</en></name><maxAmount>0.05</maxAmount></step><step id="attach_header_trailer" type="attach_vehicle"><name><de>Hänge den Schneidwerkswagen an</de><en>Attach the header trailer</en></name><character>19</character><attachmentCategory>cutterTrailers</attachmentCategory></step><step id="goto_workshop" type="goto"><name><de>Bring beides zur Werkstatt</de><en>Take both to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step><step id="deliver_header_convoy" type="vehicles_near_place"><name><de>Bring beide zur Werkstatt</de><en>Bring both to the workshop</en></name><position selector="placeType"><placeType>workshop</placeType><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>30</goalDistanceThreshold><vehicles><vehicle><attachmentCategory>Header / Cutter</attachmentCategory></vehicle><vehicle><attachmentCategory>cutterTrailers</attachmentCategory></vehicle></vehicles><requirePlayerExit>true</requirePlayerExit></step></steps>
+  </quest>
+  <quest id="jacob_tractor_workshop_repair">
+    <name><de>Traktor in der Werkstatt reparieren lassen</de><en>Take the tractor for workshop repair</en></name>
+    <description><de>Bring Jakobs Traktor zur Werkstatt, lass ihn reparieren und stelle ihn wieder auf seinem Hof ab.</de><en>Take Jacob's tractor to the workshop, have it repaired and park it back at his yard.</en></description>
+    <type>maintenance</type><character>19</character><repeatable>false</repeatable><minRelationshipLevel>1</minRelationshipLevel><timeLimitHours>36</timeLimitHours><reward><money>450</money><relationship>140</relationship></reward>
+    <steps>
+      <step id="goto_tractor" type="goto"><name><de>Fahre zu Jakobs Traktor</de><en>Drive to Jacob's tractor</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>tractor</vehicleType></position><goalDistanceThreshold>10</goalDistanceThreshold></step>
+      <step id="prepare_tractor" type="spawn_vehicle"><character>19</character><name><de>Nimm den Traktor</de><en>Take the tractor</en></name><position selector="neighbourVehicle"><character>19</character><vehicleType>tractor</vehicleType></position><vehicleSource>character</vehicleSource><vehicleType>tractor</vehicleType></step>
+      <step id="goto_workshop" type="goto"><name><de>Fahre zur Werkstatt</de><en>Drive to the workshop</en></name><position selector="workshopTrigger"/><goalDistanceThreshold>20</goalDistanceThreshold></step>
+      <step id="repair_tractor" type="repair_vehicle"><name><de>Lass den Traktor reparieren</de><en>Have the tractor repaired</en></name><maxAmount>0.05</maxAmount><requireWorkshop>true</requireWorkshop></step>
+      <step id="return_home" type="goto"><name><de>Bring den Traktor zu Jakobs Hof</de><en>Return tractor to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle</minPlaceSize></position><goalDistanceThreshold>20</goalDistanceThreshold></step>
+      <step id="park_tractor" type="park_vehicle"><name><de>Traktor zu Jakob</de><en>Return tractor to Jacob</en></name><position selector="placeType"><placeType>character_homebase</placeType><character>19</character><minPlaceSize>vehicle</minPlaceSize></position></step>
+    </steps>
+  </quest>
+  <quest id="jacob_ackerkontrollfahrt">
+    <name>
+      <de>Feldkontrolle</de>
+      <en>Field check</en>
+    </name>
+    <description>
+      <de>Schau dir drei meiner Felder zu Fuß an und prüfe auf jedem drei Stellen. Ruf mich danach an.</de>
+      <en>Inspect three of my fields on foot, checking three spots in each. Call me afterward.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>19</character>
+    <repeatable>false</repeatable>
+    <skipCompletionCall>true</skipCompletionCall>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>450</money>
+      <relationship>180</relationship>
+    </reward>
+    <steps>
+      <step id="inspect_fields" type="field_sample">
+        <name>
+          <de>Feldkontrolle</de>
+          <en>Field check</en>
+        </name>
+        <character>19</character>
+        <worldMarkerStyle>downwardArrow</worldMarkerStyle>
+        <fieldSamplePlan growthState="greenMiddle" fieldCount="3" pointsPerField="3"/>
+        <cinematic>true</cinematic>
+        <cinematicSeconds>10</cinematicSeconds>
+        <cinematicTargetTimeScale>10</cinematicTargetTimeScale>
+        <cinematicLines>
+          <line>ia_cinematic_field_check_1</line>
+          <line>ia_cinematic_field_check_2</line>
+          <line>ia_cinematic_field_check_3</line>
+          <line>ia_cinematic_field_check_4</line>
+        </cinematicLines>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+        <position selector="fieldSamplePoint" stepRef="inspect_fields" />
+      </step>
+      <step id="call_jacob" type="phone_call">
+        <name>
+          <de>Jakob nach der Kontrolle anrufen</de>
+          <en>Call Jacob after the inspection</en>
+        </name>
+        <character>19</character>
+        <outgoing>true</outgoing>
+        <playerDial>true</playerDial>
+        <conversation ref="conversations/19/quest/jacob_ackerkontrollfahrt/call/conversation.xml" />
+        <conditions>
+          <condition type="questStepComplete">
+            <stepRef>inspect_fields</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_feed">
+    <name>
+      <de>Futter</de>
+      <en>Feed</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Futterlieferung: Hole die Mineralfutter-Paletten im Laden ab und bringe sie zu Jakobs Hof.</de>
+      <en>Recurring feed delivery: pick up mineral feed pallets at the shop and deliver them to Jacob's farm.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>110</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Laden</de>
+          <en>Drive to the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+      </step>
+      <step id="spawn_feed" type="spawn_item">
+        <name>
+          <de>Lade das Futter im Laden auf</de>
+          <en>Load the feed at the shop</en>
+        </name>
+        <position selector="placeType">
+          <placeType>shop</placeType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/mineralFeedPallet/mineralFeedPallet.xml</palletFilename>
+        <itemName>mineralFeedPallet</itemName>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_feed" type="pickup_item">
+        <name>
+          <de>Nimm das Futter auf</de>
+          <en>Pick up the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+      </step>
+      <step id="deliver_feed" type="deliver_item">
+        <name>
+          <de>Liefere das Futter ab</de>
+          <en>Deliver the feed</en>
+        </name>
+        <itemStepRef>spawn_feed</itemStepRef>
+        <itemName>mineralFeedPallet</itemName>
+        <position selector="placeType">
+          <character>19</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_slurry_spreading">
+    <name>
+      <de>Gülle ausbringen</de>
+      <en>Spread slurry</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Jacobs Gülle ausbringen.</de>
+      <en>Recurring task: spread Jacob's slurry.</en>
+    </description>
+    <type>fieldwork</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Disabled on user request recorded in quest_catalog.md (R27).</disabledReason>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>800</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="goto_field" type="goto">
+        <name>
+          <de>Fahre zum Feld</de>
+          <en>Drive to the field</en>
+        </name>
+        <position selector="field">
+          <character>19</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+      </step>
+      <step id="spread_slurry" type="fieldwork">
+        <name>
+          <de>Bringe die Gülle aus</de>
+          <en>Spread the slurry</en>
+        </name>
+        <position selector="field">
+          <character>19</character>
+          <fieldType>GRASS</fieldType>
+        </position>
+        <fieldworkType>slurry_spreading</fieldworkType>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_wheat_jacob">
+    <name>
+      <de>Weizen von Jakobs Silo zum Handelssilo</de>
+      <en>Wheat from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Weizenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Weizen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his wheat harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of wheat at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Weizen</de>
+          <en>Load the trailer with wheat</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Weizen an der Annahme</de>
+          <en>Unload wheat at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>wheat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>wheat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_barley_jacob">
+    <name>
+      <de>Gerste von Jakobs Silo zum Handelssilo</de>
+      <en>Barley from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Gerstenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Gerste und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his barley harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of barley at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2300</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>barley</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Gerste</de>
+          <en>Load the trailer with barley</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>barley</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>barley</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>barley</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Gerste an der Annahme</de>
+          <en>Unload barley at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>barley</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>barley</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_oat_jacob">
+    <name>
+      <de>Hafer von Jakobs Silo zum Handelssilo</de>
+      <en>Oat from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Haferernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Hafer und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his oat harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of oat at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2200</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>oat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Hafer</de>
+          <en>Load the trailer with oat</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>oat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>oat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>oat</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Hafer an der Annahme</de>
+          <en>Unload oat at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>oat</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>oat</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_canola_jacob">
+    <name>
+      <de>Raps von Jakobs Silo zum Handelssilo</de>
+      <en>Canola from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Rapsernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Raps und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his canola harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of canola at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2600</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Raps</de>
+          <en>Load the trailer with canola</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Raps an der Annahme</de>
+          <en>Unload canola at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>canola</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>canola</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_soybean_jacob">
+    <name>
+      <de>Sojabohnen von Jakobs Silo zum Handelssilo</de>
+      <en>Soybeans from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Sojaernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Sojabohnen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his soybean harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of soybeans at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2550</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>soybean</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Lade Sojabohnen auf</de>
+          <en>Load the trailer with soybeans</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>soybean</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>soybean</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>soybean</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Sojabohnen</de>
+          <en>Unload soybeans at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>soybean</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>soybean</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_sunflower_jacob">
+    <name>
+      <de>Sonnenblumen von Jakobs Silo zum Handelssilo</de>
+      <en>Sunflowers from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Sonnenblumenernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Sonnenblumen und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his sunflower harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of sunflowers at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2500</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>sunflower</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Lade Sonnenblumen auf</de>
+          <en>Load the trailer with sunflowers</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>sunflower</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>sunflower</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>sunflower</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Sonnenblumen</de>
+          <en>Unload sunflowers at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>sunflower</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>sunflower</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_silo_maize_jacob">
+    <name>
+      <de>Mais von Jakobs Silo zum Handelssilo</de>
+      <en>Maize from Jacob's silo to the trade silo</en>
+    </name>
+    <description>
+      <de>Jacob Miller hat einen Teil seiner Maisernte an den Getreidehändler verkauft. Hol den Leih-LKW samt Sattelauflieger, belade an seinem Silo rund 15.000 Liter Mais und entlade alles vollständig an der offiziellen Annahmestelle — der Verkaufserlös läuft über seine Abrechnung, deine Zeit wird dir aber bezahlt. Für diese Fuhre gilt eine Abklingzeit von 48 Spielmonaten.</de>
+      <en>Jacob Miller sold part of his maize harvest to the grain dealer. Collect the dealer-loaned truck and semi-trailer, load about 15,000 litres of maize at his silo and unload it all at the official unloading station — the sale proceeds go through the farmer's own invoice, but you get paid for your time. This run has a cooldown of 48 in-game months.</en>
+    </description>
+    <type>delivery</type>
+    <character>19</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownMonths>48</repeatableCooldownMonths>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>20</timeLimitHours>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>3</item>
+          <item>4</item>
+          <item>5</item>
+          <item>6</item>
+          <item>7</item>
+          <item>8</item>
+          <item>9</item>
+          <item>10</item>
+        </months>
+      </condition>
+      <condition type="time">
+        <daytime>day</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>2350</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="goto_giver" type="goto">
+        <name>
+          <de>Fahre zum Händler</de>
+          <en>Go to the dealer</en>
+        </name>
+        <position selector="shopSpawn"><index>1</index></position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="prepare_tractor" type="spawn_vehicle">
+        <name>
+          <de>Hol den Leih-LKW</de>
+          <en>Collect the loaned truck</en>
+        </name>
+        <character>19</character>
+        <position selector="shopSpawn"><index>1</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/volvo/fh16/fh16.xml</xmlFilename>
+        <vehicleType>truck</vehicleType>
+      </step>
+      <step id="prepare_trailer" type="spawn_vehicle">
+        <character>19</character>
+        <name>
+          <de>Hol den Sattelauflieger</de>
+          <en>Collect the semi-trailer</en>
+        </name>
+        <position selector="shopSpawn"><index>2</index></position>
+        <vehicleSource>loan</vehicleSource>
+        <xmlFilename>data/vehicles/lodeKing/distinctionTripleHopper/distinctionTripleHopper.xml</xmlFilename>
+        <vehicleType>attachment</vehicleType>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="attach_trailer" type="attach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger an</de>
+          <en>Attach the semi-trailer</en>
+        </name>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="goto_source" type="goto">
+        <name>
+          <de>Fahre zu Jakobs Silo</de>
+          <en>Drive to Jacob's silo</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="load_grain" type="load_bulk">
+        <name>
+          <de>Belade den Anhänger mit Mais</de>
+          <en>Load the trailer with maize</en>
+        </name>
+        <position selector="siloSource">
+          <siloOwner>19</siloOwner>
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="goto_target" type="goto">
+        <name>
+          <de>Fahre zur Annahme</de>
+          <en>Drive to unloading station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <goalDistanceThreshold>15</goalDistanceThreshold>
+      </step>
+      <step id="deliver_grain" type="deliver_bulk">
+        <name>
+          <de>Entlade Mais an der Annahme</de>
+          <en>Unload maize at station</en>
+        </name>
+        <position selector="officialUnloading">
+          <fillType>maize</fillType>
+        </position>
+        <vehicleRef>prepare_trailer</vehicleRef>
+        <fillType>maize</fillType>
+        <amount>15000</amount>
+      </step>
+      <step id="return_home" type="goto">
+        <name>
+          <de>Bring LKW und Sattelauflieger zurück</de>
+          <en>Return the truck and semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+      </step>
+      <step id="detach_trailer" type="detach_vehicle">
+        <name>
+          <de>Hänge den Sattelauflieger ab</de>
+          <en>Detach the semi-trailer</en>
+        </name>
+        <position selector="placeType">
+          <placeType>character_homebase</placeType>
+          <character>19</character>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+        <character>19</character>
+        <attachmentCategory>Trailer Semi</attachmentCategory>
+      </step>
+      <step id="park_tractor" type="park_vehicle">
+        <name>
+          <de>Stelle den LKW ab</de>
+          <en>Park the truck</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+</quests>

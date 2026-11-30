@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The folder is handed in and confirmed." text_de="Die Mappe ist abgegeben und bestätigt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You really took it there? I've been wondering about it the whole time." text_de="Du hast es wirklich hingebracht? Ich hab mich die ganze Zeit gefragt." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It wasn't half as bad." text_de="War doch halb so wild." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I sat over that folder all week and didn't dare to go." text_de="Ich hab die ganze Woche an der Mappe gesessen und mich nicht getraut." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the mountain is gone now." text_de="Dann ist der Berg jetzt weg." />
+  <entry id="6" previousId="5" speaker="npc" text_en="For me it was a mountain. Thank you, sweetheart." text_de="Für mich war es ein Berg. Danke, Schatz." relationship="plus" />
+</conversation>

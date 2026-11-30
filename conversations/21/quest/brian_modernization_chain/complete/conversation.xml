@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="All eight pallets are at the installation site." text_de="Alle acht Paletten stehen an der Montage." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All eight?" text_de="Alle acht?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Every single one, nothing missing." text_de="Jede einzelne, nichts fehlt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the refit can run now." text_de="Dann kann der Umbau jetzt laufen." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was a good chunk of work." text_de="War ein gutes Stück Arbeit." />
+  <entry id="6" previousId="5" speaker="npc" text_en="And that's the part that usually eats a whole day. Thank you, honestly." text_de="Und genau das ist der Teil, der sonst einen ganzen Tag frisst. Danke, ehrlich." relationship="plus" />
+</conversation>

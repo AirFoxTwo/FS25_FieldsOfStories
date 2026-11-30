@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The five pallets are in the forest where you wanted them." text_de="Die fünf Paletten stehen im Wald, wo du sie haben wolltest." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then I can start planting." text_de="Dann kann ich mit dem Setzen anfangen." />
+  <entry id="3" previousId="2" speaker="player" text_en="All in one piece, none tipped over." text_de="Alle heil, keine umgefallen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. That's exactly what was missing." text_de="Gut. Das hat nämlich genau gefehlt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good luck with it." text_de="Viel Erfolg dabei." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. It'd be lovely if something comes of it in a few years." text_de="Danke dir. Das wär fein, wenn in ein paar Jahren was draus wird." relationship="plus" />
+</conversation>

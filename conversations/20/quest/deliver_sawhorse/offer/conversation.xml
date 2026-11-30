@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="A sawhorse has to go to the selling point." text_de="Ein Sägebock muss zur Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at my farm and I don't get round to it." text_de="Er steht bei mir am Hof, und ich komm nicht dazu." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it along." text_de="Ich nehm ihn mit." startQuest="deliver_sawhorse" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today." text_de="Heute nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! It's light, you can carry it." text_de="Danke dir! Er ist leicht, du kannst ihn tragen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then next time." text_de="Kein Problem, dann beim nächsten Mal." />
+</conversation>

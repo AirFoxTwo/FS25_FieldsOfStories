@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="So, have you managed to get out too? I'm just loosening my wrists for a bit, otherwise they get so stiff." text_de="Na, auch mal rausgekommen? Ich lockere kurz meine Handgelenke, die werden sonst so steif."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Do the exercises help at all?" text_de="Helfen die Übungen denn was?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="A little. I need the rotation, for example, when I'm securing the tarps on the hay wagon; I need to get the knots tight." text_de="Ein bisschen. Die Drehung brauche ich zum Beispiel, wenn ich die Planen am Heuwagen festzurre, da muss ich die Knoten stramm kriegen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That's true, the knots can be quite tricky if your hands aren't cooperating." text_de="Stimmt, die Knoten können schon fies sein, wenn die Hände nicht mitmachen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, and if the hands are stiff, it won't work for clean knots. That's why I'm doing the exercise." text_de="Ja, und wenn die Hände steif sind, wird das nichts mit sauberen Knoten. Deshalb mach ich die Übung ja auch." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds like you really mean it." text_de="Hört sich an, als ob du das echt ernst meinst."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I have to. Especially when I'm securing the tarps on the hay wagon, I don't want to run out of strength." text_de="Muss ich ja. Gerade wenn ich am Heuwagen die Planen festzurre, will ich nicht, dass mir die Kraft ausgeht." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I've never really paid attention to that." text_de="Ich hab da nie so drauf geachtet."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Not everyone does. For me, it just turned out that I need to pay more attention to my joints." text_de="Macht ja auch nicht jeder. Bei mir hat sich das einfach so ergeben, dass ich mehr auf die Gelenke achten muss." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Are you doing gymnastics now or what?" text_de="Machst du jetzt auch noch Gymnastik, oder was?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Call it what you want. When I'm securing the tarps, I just notice that my wrists need to be more flexible." text_de="Nenn es, wie du willst. Wenn ich die Planen festzurre, merke ich halt, dass die Handgelenke geschmeidiger sein müssen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="You sound really disciplined." text_de="Du klingst ja richtig diszipliniert."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Oh, I'm just trying. If I don't do anything, it just gets worse." text_de="Ach, ich versuch's halt. Wenn ich nichts tue, wird's nur schlimmer." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="If it helps, that's great." text_de="Wenn's hilft, ist doch gut."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, better than sitting around and getting frustrated. And it doesn't take much time." text_de="Ja, besser als rumzusitzen und sich zu ärgern. Und es kostet nicht viel Zeit." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="Is this because of your condition?" text_de="Ist das wegen der Krankheit?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Partially. But it also just helps to move, even if it's just the wrists." text_de="Teilweise. Aber es hilft auch einfach, sich zu bewegen, selbst wenn's nur die Handgelenke sind." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Maybe I should do that too." text_de="Vielleicht sollte ich das auch mal machen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Can't hurt. I do it regularly now, otherwise I have problems when securing things." text_de="Kann nicht schaden. Ich mach das jetzt regelmäßig, weil ich sonst beim Festzurren Probleme kriege."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I can imagine, you need strength in your fingers for the tarps." text_de="Das kann ich mir vorstellen, bei den Planen braucht man Kraft in den Fingern."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly, and when the joints are warm, everything goes much easier. That's why I've been paying more attention to it lately." text_de="Genau, und wenn die Gelenke warm sind, geht das alles viel leichter. Deshalb achte ich da in letzter Zeit mehr drauf." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="You used to manage it without exercises." text_de="Früher hast du das doch auch ohne Übungen hingekriegt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, but today it's different. I've learned that I have to listen to my body." text_de="Ja, aber heute ist es anders. Ich hab gelernt, dass ich auf meinen Körper hören muss." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="And do you do that every day?" text_de="Und machst du das jeden Tag?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Pretty much. A few minutes are enough; they make the difference." text_de="So ziemlich. Ein paar Minuten reichen ja schon, die machen den Unterschied." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is done and the loaned combine is back at the dealer." text_de="Das Feld ist durch und der Leih-Drescher steht wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The field is done? I can hardly believe it." text_de="Das Feld ist durch? Ich kann es noch kaum glauben." />
+  <entry id="3" previousId="2" speaker="player" text_en="Done. The grain is off the field too." text_de="Durch. Das Korn ist auch vom Feld runter." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's the part I was most afraid of." text_de="Genau davor hatte ich am meisten Schiss." />
+  <entry id="5" previousId="4" speaker="player" text_en="Took a while, but it's all down." text_de="Hat sich gezogen, aber es ist alles runter." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, honestly. You pulled my whole week out of the mud." text_de="Danke, ehrlich. Du hast mir die ganze Woche aus dem Dreck gezogen." relationship="plus" />
+</conversation>

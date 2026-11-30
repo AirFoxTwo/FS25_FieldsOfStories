@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's about forms for the farm." text_de="Es geht um Formulare für den Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They're in a folder at the yard and they have to get to the office, and soon." text_de="Sie liegen beim Hof in einer Mappe und müssen ins Amt, und zwar zügig." />
+  <entry id="3" previousId="2" speaker="player" text_en="Forms for whom?" text_de="Formulare für wen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="For the farm here. Subsidies, proof, the usual. Without the papers nothing happens at all." text_de="Für den Hof hier. Beihilfen, Nachweise, das Übliche. Ohne die Papiere passiert gar nichts." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring them to the office." text_de="Ich bring sie ins Amt." startQuest="martin_farm_forms" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaff ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! That really helps me." text_de="Danke dir! Damit ist mir wirklich geholfen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. Then I'll have to get the deadline extended." text_de="Schon gut. Dann muss ich die Frist verlängern lassen." />
+</conversation>

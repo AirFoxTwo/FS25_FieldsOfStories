@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Fourteen tonnes of corn, sold to the grain dealer." text_de="Vierzehn Tonnen Mais, verkauft an den Getreidehändler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The corn is in my silo. My tractor and the trailer are at the yard." text_de="Der Mais liegt in meinem Silo. Mein Traktor und der Anhänger stehen am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="And where does it go?" text_de="Und wohin damit?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="To the official unloading station. Load seventeen thousand litres of corn at the silo, then unload it all there." text_de="An die offizielle Annahmestelle. Am Silo siebzehntausend Liter Mais laden, dort vollständig abladen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the corn to the unloading station." text_de="Ich fahre den Mais zur Annahmestelle." startQuest="jacob_silo_maize_haul" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And bring the rig back to my yard afterwards, trailer unhitched." text_de="Danke. Und das Gespann danach wieder zu mir an den Hof, Anhänger abgehängt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right. Then I'll have to plan it differently." text_de="Schon gut. Dann muss ich es anders einplanen." />
+</conversation>

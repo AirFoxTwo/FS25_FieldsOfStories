@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The sale of part of my sunflower harvest to the grain dealer is settled, but about 15,000 litres are still in my farm silo. Could you take the loan truck and semi-trailer, load them there and unload the whole lot at the official unloading station?" text_de="Der Verkauf eines Teils meiner Sonnenblumenernte an den Getreidehändler ist geregelt, aber rund 15.000 Liter liegen noch in meinem Hofsilo. Könntest du den Leih-LKW samt Sattelauflieger nehmen, dort laden und die ganze Ladung an der offiziellen Annahmestelle abladen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="You have a knack for keeping things simple and practical." text_de="Du findest immer einen einfachen, praktischen Weg." />
+  <entry id="3" previousId="2" speaker="npc" text_en="A straightforward conversation usually gets us further than a fuss. The sale is on my account, and I'll pay you for your time." text_de="Mit einem unkomplizierten Gespräch kommt man meist weiter als mit großem Tamtam. Der Verkauf läuft über meine Abrechnung, und deine Zeit bezahle ich." />
+  <entry id="4" previousId="3" speaker="player" text_en="Yes, that can be arranged." text_de="Ja, das lässt sich einrichten." startQuest="interval_silo_sunflower_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="Nothing will come of it today, sorry." text_de="Heute wird das nichts, entschuldige." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. A friendly hand makes the day feel lighter." text_de="Danke dir. Mit freundlicher Hilfe läuft der Tag gleich leichter." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No worries, there's no need to apologize." text_de="Alles gut, du musst dich nicht entschuldigen." />
+</conversation>

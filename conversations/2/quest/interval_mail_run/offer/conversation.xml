@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The mail is piling up at my place, and I simply never get around to taking it away." text_de="Bei mir stapelt sich die Post, und ich komm einfach nicht dazu, sie wegzubringen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you take it with you and drop it off? I'd be really grateful." text_de="Würdest du sie mitnehmen und wegbringen? Ich wäre dir wirklich dankbar." />
+  <entry id="3" previousId="2" speaker="player" text_en="The mail from the mailbox?" text_de="Die Post vom Briefkasten?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes. It's lying at my yard, all together. If you took it with you, I'd be very grateful." text_de="Ja. Sie liegt bei mir im Hof, alles beisammen. Wenn du sie mitnimmst, wäre mir sehr geholfen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it and bring it to the sale." text_de="Ich nehme sie mit und bringe sie zum Verkauf." startQuest="interval_mail_run" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today it doesn't suit me, unfortunately." text_de="Heute passt es leider nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="I thank you. That's really kind of you." text_de="Ich danke dir. Das ist wirklich freundlich von dir." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Of course, I understand. Then another time." text_de="Natürlich, ich verstehe das. Dann eben ein anderes Mal." />
+</conversation>

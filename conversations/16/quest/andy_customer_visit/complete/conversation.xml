@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The talk with the customer is done." text_de="Das Gespräch mit dem Kunden ist durch." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That was worth its weight in gold. You asked the right question." text_de="Das war Gold wert. Du hast die richtige Frage gestellt." />
+  <entry id="3" previousId="2" speaker="player" text_en="I only listened." text_de="Ich hab nur zugehört." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's exactly it. The customer talks to me differently since then." text_de="Eben drum. Der Kunde redet seitdem anders mit mir." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it was worth it." text_de="Dann hat's ja was gebracht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="More than that. Thanks, really." text_de="Mehr als das. Danke, echt." relationship="plus" />
+</conversation>

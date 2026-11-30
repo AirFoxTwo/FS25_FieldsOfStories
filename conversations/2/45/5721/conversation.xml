@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Look at this, Joe. It's buzzing and humming everywhere here." text_de="Schau dir das an, Joe. Hier summt und brummt es ja überall."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, the wild bees are really busy. I wouldn't have expected that here." text_de="Ja, die Wildbienen sind echt fleißig unterwegs. Hätte ich hier gar nicht erwartet."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="They must be finding enough food here. And the many flowers attract them." text_de="Die finden hier wohl genug Nahrung. Und die vielen Blüten locken sie an."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you think a strip like that would attract so many insects to us as well?" text_de="Meinst du, so ein Streifen würde bei uns auch so viele Insekten anlocken?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be. Our crops would certainly benefit from more pollination." text_de="Könnte sein. Unsere Kulturen würden sicher von mehr Bestäubung profitieren."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then we should really take care of this. I can handle the order for the seeds." text_de="Dann sollten wir das wirklich angehen. Ich kann mich um die Bestellung vom Saatgut kümmern."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That would be great. I could then prepare the area; it's not hard work." text_de="Das wäre super. Ich könnte dann die Fläche herrichten, das ist ja keine schwere Arbeit." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Do you think it's worth it if we only make a small strip?" text_de="Glaubst du, das lohnt sich auch, wenn wir nur einen kleinen Streifen machen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Every square meter helps. Even if it's just a few more flowers." text_de="Jeder Quadratmeter hilft. Selbst wenn es nur ein bisschen mehr Blüten sind." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="The main thing is that you don't take on too much." text_de="Hauptsache, du übernimmst dich dabei nicht."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Don't worry, I'll take care of myself. And I have you to step in when needed." text_de="Keine Sorge, ich pass schon auf mich auf. Und ich hab ja dich, der einspringt, wenn es nötig ist." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="The butterflies are also hard to miss. Really beautiful." text_de="Die Schmetterlinge sind auch nicht zu übersehen. Echt schön."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, I like them too. I barely noticed them before." text_de="Ja, die mag ich auch. Früher hab ich sowas kaum beachtet." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="We could try it if it doesn't take too much work." text_de="Wir könnten das mal ausprobieren, wenn es nicht zu viel Arbeit macht."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="It's work, but maybe not the heaviest. I could take that on." text_de="Arbeit ist es schon, aber vielleicht nicht die schwerste. Ich könnte das übernehmen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You've been standing here for a while, haven't you? Are you thinking about whether we could have this on the farm as well?" text_de="Du stehst hier schon eine Weile, oder? Überlegst du, ob wir das auch am Hof haben könnten?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, I'm looking at it and thinking a wider flowering strip might be good for us." text_de="Ja, ich schau mir das an und denke, ein breiterer Blühstreifen bei uns wäre vielleicht gut."/>
+  <entry id="18" previousId="17" speaker="player" text_en="And what do you think, would that really help the bees?" text_de="Und was meinst du, würde das den Bienen wirklich helfen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Definitely. More flowers, more food. And our crops would benefit from it too." text_de="Bestimmt. Mehr Blüten, mehr Nahrung. Und unsere Kulturen hätten auch was davon." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="We already have a few edge strips, right?" text_de="Wir haben doch schon ein paar Randstreifen, oder?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yes, but they are quite narrow. A wider strip could bring more." text_de="Ja, aber die sind ziemlich schmal. Ein breiterer Streifen könnte mehr bringen." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="I know you like to take care of things like this. Would that be something for you?" text_de="Ich weiß, dass du dich gern um sowas kümmerst. Wäre das was für dich?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Maybe. Light work is fine for me. And I could contribute something." text_de="Vielleicht. Leichte Arbeit ist ja okay für mich. Und ich könnte was beitragen."/>
+  <entry id="24" previousId="23" speaker="player" text_en="That would be really helpful. We could set the strip at the edge of the field." text_de="Das wäre echt hilfreich. Wir könnten den Streifen am Rand vom Feld anlegen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, that would be ideal. It won't interfere with the big machines there." text_de="Ja, das wäre ideal. Da stört er auch nicht die großen Maschinen." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="But you don't have to take anything on just because you feel obligated." text_de="Du musst aber nichts übernehmen, nur weil du dich verpflichtet fühlst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I know, but I also want to contribute my part. Even if it's just light things." text_de="Ich weiß, aber ich will auch meinen Teil dazu beitragen. Auch wenn es nur leichte Sachen sind." relationship="plus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="I think that's good. Then you have a task that you enjoy." text_de="Ich find das gut. Dann hast du eine Aufgabe, die dir Spaß macht."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, that would be something different. And it's good for nature." text_de="Ja, das wäre mal was anderes. Und es tut der Natur gut." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Looks nice, but I hope you haven't gotten lost." text_de="Sieht schön aus, aber ich hoffe, du hast dich nicht verlaufen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Nonsense, I know the paths here. But the bloom is really impressive." text_de="Quatsch, ich kenn die Wege hier. Aber die Blütenpracht ist schon beeindruckend."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Do you plan to tackle that soon?" text_de="Hast du vor, das demnächst anzugehen?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I'm thinking about it. Nothing is decided yet." text_de="Ich denke drüber nach. Ist ja noch nichts entschieden." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Nature does this here all on its own. We just need to help a little." text_de="Die Natur macht das hier ganz von allein. Wir müssten nur ein bisschen nachhelfen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Exactly. Just sow some wild herbs and let them grow." text_de="Genau. Einfach ein paar Wildkräuter aussäen und wachsen lassen." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="If you like, I'll plan that together with you." text_de="Wenn du magst, plane ich das mit dir zusammen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That would be nice. I could prepare the area when the time comes." text_de="Das wär nett. Ich könnte die Fläche vorbereiten, wenn es soweit ist." relationship="plus"/>
+</conversation>

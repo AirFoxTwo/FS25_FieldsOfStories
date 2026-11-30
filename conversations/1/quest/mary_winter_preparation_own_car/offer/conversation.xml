@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car has been standing in the yard for weeks, and last winter's salt and field-track dirt is stuck all over the paint." text_de="Mein Auto steht seit Wochen im Hof, und auf dem Lack sitzt der ganze Salz- und Feldwegdreck vom letzten Winter." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I secured the workshop appointment back in October, it's in two days. All that's still missing is someone to wash it, take it there and put it back." text_de="Den Werkstatttermin hab ich mir im Oktober gesichert, der ist in zwei Tagen. Es fehlt nur noch einer, der es wäscht, hinbringt und wieder hinstellt." />
+  <entry id="3" previousId="2" speaker="player" text_en="And why don't you take it there yourself?" text_de="Und warum bringst du es nicht selbst hin?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because then I'd be standing there without a car. It's too far to walk back, and there's no replacement standing in this yard." text_de="Weil ich dann ohne Auto dastehe. Der Weg zurück ist zu weit, und ein Ersatzwagen steht hier nicht im Hof." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine. Then at least you'll have a chauffeur that day." text_de="Gut. Dann hast du an dem Tag wenigstens einen Chauffeur." startQuest="mary_winter_preparation_own_car" />
+  <entry id="6" previousId="4" speaker="player" text_en="This week won't work for me." text_de="Diese Woche wird das nichts." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Then October wasn't for nothing." text_de="Danke dir. Dann war der Oktober nicht umsonst." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="A shame about the appointment. But I already have a plan B in my head, I won't let that annoy me." text_de="Schade um den Termin. Aber ich hab schon einen Plan B im Kopf, ich lass mich davon nicht ärgern." />
+</conversation>

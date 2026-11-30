@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="You know your way around offices, don't you?" text_de="Du kennst dich doch mit Ämtern aus, oder?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="I have the paperwork for the farm together here. It has to go to the office, and I can't get away." text_de="Ich hab hier die Unterlagen für den Hof zusammen. Die müssen zum Amt, und ich komm hier nicht weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Is anything still missing?" text_de="Fehlt denn noch was?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Nothing, it's all signed and in one folder. I just want it to arrive before the deadline." text_de="Nichts, alles unterschrieben und in einer Mappe. Ich will nur, dass es ankommt, bevor die Frist um ist." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll pick up the documents and bring them in." text_de="Ich hol die Unterlagen und bring sie hin." startQuest="mary_farm_paperwork" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't make it there today." text_de="Heute schaffe ich das nicht mehr." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. You have no idea how much that takes off my mind." text_de="Danke dir. Du ahnst nicht, wie sehr mir das vom Kopf fällt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No drama. Then I'll have to try it myself somehow." text_de="Kein Drama. Dann muss ich es wohl selbst versuchen." />
+</conversation>

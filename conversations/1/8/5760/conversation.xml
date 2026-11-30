@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, look here. The tracks in the mud are still quite fresh." text_de="Hey Joe, schau mal hier. Die Abdrücke im Matsch sind noch ganz frisch."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What kind of tracks are those?" text_de="Was für Spuren sind das denn?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Looks like a deer. They have been heading towards the pastures more often lately." text_de="Sieht nach Reh aus. Die ziehen neuerdings öfter Richtung Weidekoppeln."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you think they come for the young shoots in the pasture?" text_de="Meinst du, die kommen wegen der jungen Triebe auf die Weide?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be. The young willows are particularly attractive in spring." text_de="Kann gut sein. Die jungen Weiden sind im Frühjahr besonders attraktiv für die."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then we should maybe close the pasture at night." text_de="Dann sollten wir die Koppel vielleicht nachts zumachen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That would be worth considering. Although the fences would have to be secure enough for that." text_de="Das wäre eine Überlegung wert. Wobei die Zäune dafür dicht genug sein müssten." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe it helps to move the sheep around more often." text_de="Vielleicht hilft es, die Schafe öfter umzutreiben."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, or we adjust the grazing times, as you suggested." text_de="Ja, oder wir passen die Weidezeiten an, so wie du meintest." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I wonder if it's deer or something else." text_de="Ich frage mich, ob das Rehwild oder was anderes ist."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Based on the size, I would guess deer, but that's not certain." text_de="Anhand der Größe würde ich auf Reh tippen, aber sicher ist das nicht." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Then we might not want to leave the sheep out too long." text_de="Dann sollten wir die Schafe vielleicht nicht mehr so lang draußen lassen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, I've been thinking about whether we should adjust the grazing times too." text_de="Ja, ich habe auch schon überlegt, ob wir die Weidezeiten anpassen sollten."/>
+  <entry id="14" previousId="13" speaker="player" text_en="It would be best to observe this for a few more days." text_de="Am besten beobachten wir das noch ein paar Tage."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Good idea. I'll mark the spots." text_de="Gute Idee. Ich markier mir die Stellen mal." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Maybe we should check the fence to see if it's still secure." text_de="Vielleicht sollten wir den Zaun kontrollieren, ob der noch dicht ist."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that can't hurt. The bottom wire is loose in some places." text_de="Ja, das kann nicht schaden. Der untere Draht ist an manchen Ecken locker." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Or we can drive the sheep in at night." text_de="Oder wir treiben die Schafe abends rein."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="That would be safer, but more work." text_de="Das wäre sicherer, aber mehr Arbeit." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="I also saw droppings at the edge of the forest recently." text_de="Ich hab neulich auch Losung am Waldrand gesehen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That suggests they feel more comfortable here. The cover has also improved." text_de="Das spricht dafür, dass sie sich hier wohler fühlen. Die Deckung ist auch besser geworden."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Hopefully they won't become a problem." text_de="Hoffentlich nehmen sie nicht überhand."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Oh, it won't be that bad. A little wildlife is part of it here." text_de="Ach, so schlimm wird es schon nicht. Ein bisschen Wild gehört hier dazu." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="The dog seems to sense something too." text_de="Der Hund scheint auch was zu wittern."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, he's quite excited. He's picked up the scent already." text_de="Ja, der ist ganz aufgeregt. Der hat die Fährte längst aufgenommen."/>
+  <entry id="26" previousId="25" speaker="player" text_en="The dog is really wild. Do you think he saw the animal?" text_de="Der Hund ist ja ganz wild. Meinst du, er hat das Tier gesehen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Hard to say, but he's pulling quite a bit on the leash. Something's up ahead." text_de="Schwer zu sagen, aber er zieht ganz schön an der Leine. Irgendwas ist da vorne."/>
+  <entry id="28" previousId="27" speaker="player" text_en="I'm curious what kind of animal that is." text_de="Ich bin gespannt, was das für ein Tier ist."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="We might find out at some point. The tracks are fresh." text_de="Das werden wir vielleicht irgendwann herausfinden. Die Spuren sind ja frisch." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="Do you think the dog can smell it?" text_de="Meinst du, der Hund kann das riechen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Sure, he has a much finer nose than we do. He probably knows by now what was out there." text_de="Klar, der hat eine viel feinere Nase als wir. Der weiß wahrscheinlich längst, was da vorne war." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="Maybe it's just a hare or something." text_de="Vielleicht ist es nur ein Hase oder so."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Could be, but the tracks are larger than those of a hare. More like a deer." text_de="Kann sein, aber die Trittsiegel sind größer als die eines Hasen. Eher ein Reh." relationship="plus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="The dog is quite nervous." text_de="Der Hund ist ja ganz schön nervös."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="He'll calm down again soon. He's just curious." text_de="Der beruhigt sich gleich wieder. Der ist nur neugierig." relationship="plus"/>
+  <entry id="36" previousId="1" speaker="player" text_en="Again? Lately, you see wild animals here more often." text_de="Schon wieder? In letzter Zeit sieht man öfter Wild hier."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Exactly, I've noticed that too. The shifts are changing." text_de="Genau, das ist mir auch aufgefallen. Die Wechsel verlagern sich."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Do you have any idea why that is?" text_de="Hast du eine Ahnung, warum das so ist?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Maybe because it's gotten quieter here. Fewer walkers, more underbrush." text_de="Vielleicht weil es hier ruhiger geworden ist. Weniger Spaziergänger, mehr Unterholz." relationship="plus"/>
+</conversation>

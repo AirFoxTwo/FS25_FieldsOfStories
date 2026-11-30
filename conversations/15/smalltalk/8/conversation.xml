@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you have a rule you never break?" text_de="Hast du eigentlich eine Regel, die du nie brichst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No negotiating at the table. Not a word about quantities, prices or dates." text_de="Beim Essen wird nicht verhandelt. Kein Wort über Mengen, Preise oder Termine."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That must be hard to keep up." text_de="Das dürfte schwer durchzuhalten sein."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And when it's urgent?" text_de="Und wenn es dringend ist?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Something is always urgent. Which is exactly why I need the one hour where nothing is." text_de="Es ist immer irgendetwas dringend. Genau deshalb brauche ich die eine Stunde, in der nichts dringend ist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then it can't be solved at the table either. Urgent matters get settled where the paperwork is." text_de="Dann ist es am Tisch auch nicht zu lösen. Dringendes klärt man dort, wo die Unterlagen liegen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll eat at your place in silence." text_de="Dann esse ich bei dir schweigend."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That would be the most pleasant business meal of my year." text_de="Das wäre das angenehmste Geschäftsessen meines Jahres." relationship="plus"/>
+</conversation>

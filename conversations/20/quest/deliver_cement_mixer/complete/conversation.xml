@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The old mixer is standing at the selling point." text_de="Der alte Mischer steht an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And it arrived in one piece?" text_de="Und heil angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="In one piece, it only wobbled a bit on the way." text_de="Heil, hat nur unterwegs etwas gewackelt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="But it's standing there properly now?" text_de="Aber er steht jetzt ordentlich da?" />
+  <entry id="5" previousId="4" speaker="player" text_en="Standing just as it should." text_de="Steht, wie er soll." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, now I can manoeuvre again!" text_de="Danke, jetzt kann ich wieder rangieren!" relationship="plus" />
+</conversation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm clearing out the yard here, and two things have to go: an old bench and a wooden crate." text_de="Ich räum hier den Hof auf, und zwei Sachen müssen weg: eine alte Bank und eine Holzkiste." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Both are ready at my place and need to get to the selling point." text_de="Beide stehen bei mir bereit und müssen zur Verkaufsstelle." />
+  <entry id="3" previousId="2" speaker="npc" text_en="They're not heavy, you can just carry them — but I can't get away today." text_de="Schwer sind sie nicht, die kann man tragen — aber ich komm heute nicht weg." />
+  <entry id="4" previousId="3" speaker="player" text_en="Sure, I'll take the bench and the crate over, one after the other." text_de="Klar, ich bring Bank und Kiste rüber, eins nach dem anderen." startQuest="emma_bench_delivery" />
+  <entry id="5" previousId="3" speaker="player" text_en="I can't manage that today, sorry." text_de="Heute schaffe ich das nicht, tut mir leid." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you! And take your time, the bench isn't in a hurry." text_de="Danke dir! Und lass dir Zeit, die Bank hat es nicht eilig." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No worries, then it'll just stay there a little longer." text_de="Kein Ding, dann bleibt es eben noch etwas liegen." />
+</conversation>

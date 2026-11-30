@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are! The crates are out of the way, so I've got a few minutes now." text_de="Da bist du ja! Die Kisten sind gerade raus, jetzt hab ich ein paar Minuten." />
+  <entry id="2" previousId="1" speaker="player" text_en="Thanks for squeezing me in. Martin sends his regards - he's asking a few people in the village at the moment." text_de="Danke, dass du mich dazwischenschiebst. Martin lässt grüßen - er fragt gerade ein paar Leute im Dorf." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Then ask away. I like talking about the village, that's no secret." text_de="Dann frag los. Ich red gern über das Dorf, das ist kein Geheimnis." />
+  <entry id="4" previousId="3" speaker="player" text_en="First question: how happy are you with the village right now?" text_de="Erste Frage: Wie zufrieden bist du gerade mit dem Dorf?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Quite happy, honestly. It's a place where you don't have to explain yourself for long." text_de="Ziemlich zufrieden, ehrlich. Es ist ein Ort, an dem man sich nicht lange erklären muss." />
+  <entry id="6" previousId="5" speaker="npc" text_en="And when something's up, the phone doesn't stay quiet for long." text_de="Und wenn was ist, bleibt das Telefon nicht lange still." />
+  <entry id="7" previousId="6" speaker="player" text_en="That's roughly what I hear everywhere. And what's missing, in your view?" text_de="Das hör ich fast überall. Und wo fehlt dir was?" />
+  <entry id="8" previousId="7" speaker="npc" text_en="At the market. We sell a good part of our vegetables there, so I notice who still buys locally." text_de="Am Markt. Wir verkaufen einen guten Teil unseres Gemüses dort, da merkt man, wer noch vor Ort kauft." />
+  <entry id="9" previousId="8" speaker="npc" text_en="People from outside are loyal. It's the village itself I'd like to see there more often." text_de="Die Leute von auswärts sind treu. Es sind eher die aus dem Dorf, die ich dort öfter sehen würde." />
+  <entry id="10" previousId="9" speaker="player" text_en="And what would help with that?" text_de="Und was würde da helfen?" />
+  <entry id="11" previousId="10" speaker="npc" text_en="Nothing big. It has to be known, and it has to be easy. Nobody takes a detour for a purchase if they don't have to." text_de="Nichts Großes. Es muss bekannt sein, und es muss einfach sein. Niemand macht für einen Einkauf einen Umweg, wenn er nicht muss." />
+  <entry id="12" previousId="11" speaker="player" text_en="So you're not asking the council for money." text_de="Du willst also kein Geld von der Gemeinde." />
+  <entry id="13" previousId="12" speaker="npc" text_en="No. Money gets eaten up and then it's gone. A bit of attention lasts longer." text_de="Nein. Geld ist schnell weggefressen. Ein bisschen Aufmerksamkeit hält länger." />
+  <entry id="14" previousId="13" speaker="player" text_en="That's noted. What should the council tackle next, in your opinion?" text_de="Ist notiert. Was sollte die Gemeinde deiner Meinung nach als Nächstes anpacken?" />
+  <entry id="15" previousId="14" speaker="npc" text_en="The small things first. The tracks between the farms, for example - everybody has them under their wheels every day." text_de="Erst die kleinen Sachen. Die Wege zwischen den Höfen zum Beispiel - die hat jeder täglich unter den Rädern." />
+  <entry id="16" previousId="15" speaker="npc" text_en="Big projects look good on a photo. In everyday life nobody notices them." text_de="Große Projekte machen sich auf dem Foto gut. Im Alltag merkt sie keiner." />
+  <entry id="17" previousId="16" speaker="player" text_en="Does your husband see it the same way?" text_de="Sieht dein Mann das auch so?" />
+  <entry id="18" previousId="17" speaker="npc" text_en="Same way, only louder. He's the one standing at the market all morning." text_de="Genauso, nur lauter. Er ist derjenige, der den ganzen Vormittag am Markt steht." />
+  <entry id="19" previousId="18" speaker="player" text_en="Then I've got everything. Anything else I should pass on?" text_de="Dann hab ich alles. Soll ich sonst noch was weitergeben?" />
+  <entry id="20" previousId="19" speaker="npc" text_en="Only that nobody here is waiting for a monument. We just want it to work." text_de="Nur, dass hier keiner auf ein Denkmal wartet. Wir wollen einfach, dass es funktioniert." />
+  <entry id="21" previousId="20" speaker="player" text_en="I'll put it to him exactly like that." text_de="So werd ich es ihm sagen." />
+  <entry id="22" previousId="20" speaker="player" text_en="He'll want to hear a clear wish, though." text_de="Er wird aber einen klaren Wunsch hören wollen." />
+  <entry id="23" previousId="21" speaker="npc" text_en="Then tell him: keep it simple and do it properly. Half measures help nobody." text_de="Dann sag ihm: einfach halten und richtig machen. Halbe Sachen helfen keinem." />
+  <entry id="24" previousId="23" speaker="player" text_en="I'll do that. Thanks, Emma - that was more than I expected." text_de="Mach ich. Danke, Emma - das war mehr, als ich erwartet hatte." />
+  <entry id="25" previousId="24" speaker="npc" text_en="You're welcome. Say hello to Martin, and tell him I'm in if he needs people." text_de="Gern. Grüß Martin, und sag ihm, ich bin dabei, wenn er Leute braucht." relationship="plus" />
+  <entry id="26" previousId="22" speaker="npc" text_en="A clear wish? Fine: ask us first, then decide. That's all most of us want." text_de="Einen klaren Wunsch? Bitte: erst fragen, dann entscheiden. Mehr wollen die meisten von uns nicht." />
+  <entry id="27" previousId="26" speaker="player" text_en="That I can pass on word for word." text_de="Das kann ich wortwörtlich weitergeben." />
+  <entry id="28" previousId="27" speaker="npc" text_en="Do that. And if he wants to know how it lands, he can come by himself sometime." text_de="Mach das. Und wenn er wissen will, wie es ankommt, kann er selbst mal vorbeikommen." relationship="plus" />
+</conversation>

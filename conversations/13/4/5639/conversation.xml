@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, nice to see you. I'm making myself a coffee, do you want one too?" text_de="Hey Joe, schön dich zu sehen. Ich mach mir gerade nen Kaffee, willst du auch einen?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Sure, coffee sounds good. Was there a lot going on in the forest?" text_de="Klar, Kaffee klingt gut. War viel los bei dir im Wald?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, it's okay. Today was a bit busy, but I'm glad to be here now. The coffee will be ready soon." text_de="Ach, geht. Heute war einiges los, aber jetzt bin ich froh, hier zu sein. Der Kaffee ist gleich durch."/>
+  <entry id="4" previousId="3" speaker="player" text_en="What happened? More fallen trees again?" text_de="Was war denn los? Wieder irgendwelche umgestürzten Bäume?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, a few have fallen, but nothing serious. Just a bit of cleanup, that's all." text_de="Ja, ein paar sind umgefallen, aber nichts Wildes. Ein bisschen Aufräumarbeit, das war's."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Did you have to clear the paths? That's no easy task." text_de="Musstest du die Wege freischneiden? Das ist ja auch nicht ohne."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly, clearing is the exhausting part. But you get used to it." text_de="Genau, das Freischneiden ist das Anstrengende. Aber man gewöhnt sich dran." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Was it a storm or just old trees?" text_de="War das ein Sturm oder einfach alte Bäume?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It was old trees that just got rotten. That happens from time to time." text_de="Waren alte Bäume, die einfach morsch wurden. Das passiert immer mal." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="As long as no one got hurt, it's not so bad." text_de="Solange niemand verletzt wurde, ist es halb so wild."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Fortunately not. That's the most important thing." text_de="Zum Glück nicht. Das ist das Wichtigste." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Sounds like a tiring day. You earned that coffee." text_de="Klingt nach einem anstrengenden Tag. Da hast du dir den Kaffee verdient."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Thanks, I think so too. The day was long, so the coffee is nice." text_de="Danke, das sehe ich auch so. Der Tag war lang, da tut der Kaffee gut." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I thought it would be quieter in the forest this time of year?" text_de="Ich dachte, im Wald ist es um diese Jahreszeit ruhiger?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Actually, yes, but there's always something to do. Quiet doesn't mean boring." text_de="Eigentlich schon, aber es gibt immer irgendwas zu tun. Ruhig heißt nicht langweilig." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Thanks, but I'm not really a coffee person right now. How are you doing?" text_de="Danke, aber ich bin gerade nicht so der Kaffee-Typ. Wie läuft's bei dir?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="That's fine, just for me then. Things are going well, the forest doesn't worry me." text_de="Passt schon, dann eben nur für mich. Läuft gut, der Wald macht mir keine Sorgen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="That's good to hear. Do you have anything new?" text_de="Das ist gut zu hören. Hast du sonst was Neues?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="New? Not much, just everyday life. Tomorrow I have to get up early again to go to the forest." text_de="Neues? Nicht viel, der Alltag eben. Morgen muss ich wieder früh raus in den Wald." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Well then. And what else do you do when you're home?" text_de="Na dann. Und was machst du sonst so, wenn du zu Hause bist?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="At home? I like to read or listen to music. Sometimes I also repair something." text_de="Zu Hause? Ich lese gern oder hör Musik. Manchmal reparier ich auch was."/>
+  <entry id="22" previousId="21" speaker="player" text_en="What are you reading right now? Something exciting?" text_de="Was liest du denn gerade? Irgendwas Spannendes?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="A book about forest history. Sounds dry, but it's actually really interesting." text_de="Ein Buch über Waldgeschichte. Klingt trocken, aber ist echt interessant." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Listening to music is good. What genre?" text_de="Musik hören ist gut. Was für eine Richtung?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Mostly calm stuff, singer-songwriters or so. It fits the evening." text_de="Meistens ruhige Sachen, Singer-Songwriter oder so. Passt zum Feierabend." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Repairing? I have a broken device, maybe you could take a look." text_de="Reparieren? Ich hab da ein kaputtes Gerät, vielleicht könntest du mal schauen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Sure, bring it by, and I'll check it out. But not today anymore." text_de="Klar, bring's mal vorbei, dann schau ich's mir an. Aber heute nicht mehr." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I wanted to ask you something about the wood, but maybe later." text_de="Ich wollte dich mal was wegen dem Holz fragen, aber vielleicht später."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Sure, just ask tomorrow or whenever it suits. I'm happy to help." text_de="Klar, frag einfach morgen oder wann's passt. Ich helf dir gern." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Actually, I just wanted to stop by for a moment, I'll be gone soon." text_de="Eigentlich wollte ich nur kurz vorbeischauen, bin gleich wieder weg."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="No stress, will you stop by later?" text_de="Kein Stress, kommst du später nochmal vorbei?"/>
+  <entry id="32" previousId="31" speaker="player" text_en="Yes, maybe. I just wanted to say hello for a moment." text_de="Ja, vielleicht. Ich wollte nur mal kurz Hallo sagen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Nice that you were here. See you later, if it works out." text_de="Schön, dass du da warst. Dann bis später, wenn's klappt." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="We'll see, I'm on my way to an appointment." text_de="Mal schauen, bin auf dem Weg zu einem Termin."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Alright, go to your appointment. We'll see each other." text_de="Alles klar, mach deinen Termin. Wir sehen uns." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Probably not, I still have a lot to do." text_de="Eher nicht, ich hab noch viel zu tun."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I understand, sounds stressful. Then don't let me hold you up." text_de="Verstehe, klingt stressig. Dann lass dich nicht aufhalten." relationship="plus"/>
+</conversation>

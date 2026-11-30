@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The parts are at the barn. All four pallets." text_de="Die Teile stehen am Stall. Alle vier Paletten." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All four, nothing missing?" text_de="Alle vier, nichts fehlt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All four. The last one was a bit awkward." text_de="Alle vier. Die letzte war etwas sperrig." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Doesn't matter, it's here. Now I can actually get started." text_de="Egal, sie ist da. Jetzt kann ich wirklich anfangen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then off you go." text_de="Dann mal ran." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks, that's a good step forward." text_de="Danke, das ist ein guter Schritt nach vorn." relationship="plus" />
+</conversation>

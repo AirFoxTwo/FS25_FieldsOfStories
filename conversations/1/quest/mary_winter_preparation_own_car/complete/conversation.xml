@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It's standing in the yard again, washed and back from the workshop." text_de="Es steht wieder im Hof, gewaschen und aus der Werkstatt zurück." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It looks so much better clean, and it's back from the workshop too. That's a relief." text_de="Sauber sieht es gleich viel besser aus, und aus der Werkstatt ist es auch zurück. Das ist eine Erleichterung." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="So the winter prep is taken care of." text_de="Dann ist die Wintervorbereitung erledigt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. My car is clean and ready to use again." text_de="Genau. Mein Auto ist sauber und wieder einsatzbereit." />
+  <entry id="5" previousId="4" speaker="player" text_en="And back where you wanted it." text_de="Und steht wieder da, wo du es haben wolltest." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Yes, just right. Thanks for taking care of the wash and the workshop trip for me." text_de="Ja, genau richtig. Danke, dass du das Waschen und den Werkstattweg für mich übernommen hast." relationship="plus" />
+</conversation>

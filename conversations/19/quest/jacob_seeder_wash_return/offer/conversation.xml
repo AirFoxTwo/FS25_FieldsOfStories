@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The seeder is waiting to be cleaned; I would rather have it done carefully." text_de="Die Sämaschine wartet noch auf die Wäsche. Ich möchte das nicht überstürzen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="After collecting it, give it a proper wash and return it to my yard. It can be unhitched there." text_de="Wasch sie nach dem Abholen gründlich und bring sie zurück zu meinem Hof. Dort kannst du sie abkuppeln." />
+  <entry id="3" previousId="2" speaker="player" text_en="If it helps, I can take on the seeder." text_de="Wenn es dir hilft, übernehme ich die Sämaschine." startQuest="jacob_seeder_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, I cannot accept the seeder this time." text_de="Es tut mir leid, aber ich kann die Sämaschine diesmal nicht annehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I am relieved the seeder will not be left waiting." text_de="Danke. Es beruhigt mich, dass die Sämaschine nicht liegen bleibt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand. I will work out another way with the seeder." text_de="Verstanden. Ich überlege in Ruhe, wie ich die Sämaschine anders löse." />
+</conversation>

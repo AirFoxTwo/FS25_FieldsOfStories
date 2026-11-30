@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The oats have to come off now, and you know it as well as I do." text_de="Der Hafer muss jetzt runter, das weißt du so gut wie ich." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My field is thick and ripe, and I don't have a combine that still runs. I've arranged a loaned one at the dealer, with header and trailer." text_de="Mein Feld steht dick und reif, und ich hab keinen Drescher, der noch läuft. Beim Händler hab ich einen Leih-Drescher klargemacht, mit Mähwerk und Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm supposed to do the field?" text_de="Und ich soll das Feld machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Harvest it, bring the grain over to my farm, and take the combine back afterwards." text_de="Genau. Ernten, das Korn zu mir auf den Hof fahren und den Drescher hinterher wieder zurückbringen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the combine and do the field." text_de="Ich hol den Drescher und mach das Feld." startQuest="mary_oat_harvest" />
+  <entry id="6" previousId="4" speaker="player" text_en="I don't have the time for the field right now." text_de="Für das Feld fehlt mir gerade die Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you, sweetheart. You can always be relied on." text_de="Danke, Schatz. Auf dich ist einfach Verlass." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. But the oats won't wait forever, you know that." text_de="Verstehe. Aber der Hafer wartet nicht ewig, das weißt du." />
+</conversation>

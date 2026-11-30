@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My field sprayer is still out on one of my fields." text_de="Meine Feldspritze steht noch auf einem meiner Felder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick it up, wash it and bring it back to my homebase. Unhitch it there, please." text_de="Hol sie, wasch sie und bring sie zu meiner Homebase zurück. Kupple sie dort bitte ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Okay, I'll take care of the sprayer." text_de="Okay, ich kümmere mich um die Spritze." startQuest="marcus_sprayer_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't take that on right now." text_de="Das kann ich gerade nicht übernehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks, that helps a lot." text_de="Danke, das hilft mir sehr." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right. I'll leave it for later." text_de="Alles klar. Dann lass ich es später angehen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Ten tonnes of canola to the grain dealer. It has to be there in three hours." text_de="Zehn Tonnen Raps zum Getreidehändler. In drei Stunden muss es dort sein." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The canola is in my silo. The tractor and trailer are at the yard." text_de="Der Raps liegt in meinem Silo. Traktor und Anhänger stehen am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="Fourteen thousand litres?" text_de="Vierzehntausend Liter?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Fourteen thousand, yes. Load at the silo, unload completely at the official station. Ten tonnes." text_de="Vierzehntausend, ja. Am Silo laden, an der offiziellen Annahmestelle vollständig abladen. Zehn Tonnen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the canola to the unloading station." text_de="Ich fahre den Raps zur Annahmestelle." startQuest="jacob_silo_canola_haul" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't do it in three hours." text_de="In drei Stunden schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And do hurry, yes? The rig back to me afterwards." text_de="Danke. Und beeil dich, ja? Das Gespann danach wieder zu mir." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then I'll ask whether they'll give me more time." text_de="Verstehe. Dann frag ich, ob sie mir mehr Zeit geben." />
+</conversation>

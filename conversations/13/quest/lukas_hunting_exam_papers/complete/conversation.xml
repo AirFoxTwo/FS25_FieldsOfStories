@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The papers for the exam are handed in, all in one piece." text_de="Die Unterlagen für die Prüfung sind abgegeben, alles heil." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They arrived? That's the main thing." text_de="Die sind angekommen? Das ist die Hauptsache." />
+  <entry id="3" previousId="2" speaker="player" text_en="All in one piece, nothing creased." text_de="Alles heil, nichts geknickt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Now I can deal with the exam." text_de="Gut. Jetzt kann ich mich um die Prüfung kümmern." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then I'll keep my fingers crossed for you." text_de="Dann drück ich dir die Daumen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. That was a night, I can tell you." text_de="Danke dir. Das war eine Nacht, sag ich dir." relationship="plus" />
+</conversation>

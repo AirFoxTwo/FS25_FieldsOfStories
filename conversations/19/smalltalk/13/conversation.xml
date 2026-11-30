@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is winter hard on the herd?" text_de="Ist der Winter hart für die Herde?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The cold less than the ice. A frozen trough means carrying water twice a day." text_de="Die Kälte weniger als das Eis. Ein zugefrorener Trog heißt zweimal am Tag Wasser tragen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And more bedding, I'd guess." text_de="Und mehr Einstreu, schätze ich."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Cattle are hardy. They'd manage." text_de="Rinder sind robust. Die schaffen das."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They'd manage. I'd still rather they were comfortable." text_de="Sie schaffen das. Trotzdem ist es mir lieber, sie haben es bequem." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Hardy is what people say from a warm kitchen." text_de="Robust sagt man aus einer warmen Küche." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you have calves in the cold?" text_de="Hast du Kälber in der Kälte?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Sometimes. Those are the weeks I don't sleep much." text_de="Manchmal. Das sind die Wochen, in denen ich wenig schlafe." relationship="plus"/>
+</conversation>

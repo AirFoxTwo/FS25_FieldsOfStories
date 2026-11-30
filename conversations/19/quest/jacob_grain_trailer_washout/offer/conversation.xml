@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My trailer still has grain leftovers from the last load." text_de="Mein Anhänger hat noch Getreidereste von der letzten Fuhre." />
+  <entry id="2" previousId="1" speaker="npc" text_en="If that dries on, I'll hardly get it out." text_de="Wenn das antrocknet, krieg ich es kaum noch raus." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you want it washed out?" text_de="Und du willst ihn auswaschen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. Pick it up at the yard, wash it out thoroughly and put it back. I'd do it myself, but I can't get away from here." text_de="Ja, bitte. Hol ihn am Hof, wasch ihn gründlich aus und stell ihn wieder hin. Ich würde es selbst machen, aber ich komm hier nicht weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="Is the trailer empty?" text_de="Ist der Anhänger leer?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Empty, just the leftovers in the corners. Those are exactly the problem." text_de="Leer, nur noch die Reste in den Ecken. Genau die sind das Problem." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll wash it out and put it back at your yard." text_de="Ich wasch ihn aus und stell ihn wieder an deinen Hof." startQuest="jacob_grain_trailer_washout" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you. And really thoroughly, yes?" text_de="Danke dir. Und wirklich gründlich, ja?" relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="That's all right. Then I'll have to do it myself later." text_de="Schon gut. Dann muss ich es später selbst machen." />
+</conversation>

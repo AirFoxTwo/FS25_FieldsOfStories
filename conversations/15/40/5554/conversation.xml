@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe. I'm currently planning tomorrow's tour. The pickup times don't match at all." text_de="Joe. Ich plan gerade die morgige Tour durch. Die Abholzeiten passen hinten und vorne nicht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What doesn't match?" text_de="Was passt denn nicht?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The farmer promised the load of feed barley too early, but the mill only accepts from ten. I have to push the pickup back." text_de="Der Landwirt hat die Ladung Futtergerste zu früh zugesagt, aber die Mühle nimmt erst ab zehn. Da muss ich die Abholung schieben."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Can't you just go later?" text_de="Kannst du nicht einfach später hinfahren?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Going later is possible, but then I'll be stuck in line at the mill. That costs even more time." text_de="Später fahren ginge, aber dann stehe ich bei der Mühle in der Warteschlange. Das kostet noch mehr Zeit." relationship="minus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Why don't you pick up the wheat at the neighboring business first?" text_de="Warum holst du nicht erst den Weizen beim Nachbarbetrieb?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I could push the wheat forward; I'll think about that as well. But then I have to replan the load of barley." text_de="Den Weizen könnte ich vorziehen, das überleg ich mir auch. Aber dann muss ich die Fuhre Gerste nochmal umplanen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Maybe you can pick up the barley in the afternoon." text_de="Vielleicht kannst du die Gerste am Nachmittag holen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Afternoon might work, but then I'll have scheduling stress all day. Let's see what I can arrange." text_de="Nachmittag könnte gehen, aber dann hab ich den ganzen Tag Terminstress. Mal sehen, was sich einrichten lässt." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Doesn't the farmer have other appointments?" text_de="Hat der Landwirt nicht auch andere Termine?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The farmer is only free in the morning, so he wanted to do it early. I can't just decide for him." text_de="Der Landwirt hat nur den Morgen frei, deshalb wollte er es früh machen. Ich kann nicht einfach über ihn verfügen." relationship="minus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="It's best if you call both of them again." text_de="Am besten, du rufst beide nochmal an."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I will call them anyway. But thanks for the tip." text_de="Anrufen tu ich sowieso noch. Aber danke für den Tipp." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="That sounds like a typical scheduling chaos." text_de="Das klingt nach einem typischen Terminchaos."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Chaos is the normal state when you work with different businesses and mills." text_de="Chaos ist der Normalzustand, wenn man mit verschiedenen Betrieben und Mühlen arbeitet." relationship="minus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You usually plan so meticulously." text_de="Du planst doch sonst immer so akribisch."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Meticulously is good. But when others don't stick to times, I can plan as well as I want." text_de="Akribisch ist gut. Aber wenn andere sich nicht an Zeiten halten, kann ich noch so gut planen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Who do you mean that doesn't stick to times?" text_de="Wen meinst du, der sich nicht an Zeiten hält?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I don't want to name names. It's tough when you have to rely on verbal commitments." text_de="Namen will ich keine nennen. Es ist halt mühsam, wenn man sich auf mündliche Zusagen verlassen muss."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Written contracts would be safer." text_de="Schriftliche Verträge wären da sicherer."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I prefer written contracts, but many insist on handshake agreements. You have to be careful." text_de="Schriftliche Verträge sind mir lieber, aber viele bestehen auf Handschlag. Da muss man vorsichtig sein." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe he just misunderstood something." text_de="Vielleicht hat er einfach was falsch verstanden."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Misunderstandings can always happen. But when it comes to full truckloads, you should secure things." text_de="Falsch verstehen kann immer passieren. Aber wenn es um volle Lkw-Ladungen geht, sollte man sich absichern." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="You seem quite annoyed today." text_de="Du wirkst heute ziemlich genervt."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Annoyed? No, that's just everyday life. You learn to live with such uncertainties." text_de="Genervt? Nein, das ist einfach Alltag. Man lernt, mit solchen Unsicherheiten zu leben." relationship="minus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Plans just change sometimes." text_de="Pläne ändern sich eben manchmal."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="They do change, but then at least you should let someone know. Reliability is everything in business." text_de="Ändern schon, aber dann sollte man wenigstens Bescheid geben. Verlässlichkeit ist im Geschäft alles." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Maybe you should plan more generously." text_de="Vielleicht solltest du großzügiger planen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Planning more generously means more downtime. I can't afford that." text_de="Großzügiger planen heißt mehr Leerlauf. Das kann ich mir nicht leisten." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I just wanted to say hi." text_de="Ich wollte nur kurz Hallo sagen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Hello. I'm a bit pressed for time right now, but what's up?" text_de="Hallo. Ich bin gerade etwas unter Zeitdruck, aber was gibt's?"/>
+  <entry id="32" previousId="31" speaker="player" text_en="I just wanted to chat briefly if you have time." text_de="Ich wollte nur kurz quatschen, wenn du Zeit hast."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Chatting is always fine as long as I'm waiting here. What's up?" text_de="Quatschen geht immer, solange ich hier warte. Was gibt's?" relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Do you have your pickup here for inspection?" text_de="Hast du deinen Pickup hier zur Inspektion?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, the pickup is here for inspection. I hope they don't find anything major." text_de="Ja, der Pickup ist zur Inspektion. Ich hoffe, sie finden nichts Großes."/>
+  <entry id="36" previousId="35" speaker="player" text_en="How long will it take?" text_de="Wie lange dauert das denn?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No idea, they're doing a standard inspection. Maybe a few hours." text_de="Keine Ahnung, die machen eine Standardinspektion. Vielleicht ein paar Stunden." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Hopefully, it's just a minor issue." text_de="Hoffentlich bleibt es bei einer Kleinigkeit."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I hope so too. I could really do without a breakdown this week." text_de="Hoffe ich auch. Ein Ausfall würde mir diese Woche noch fehlen." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="Do you urgently need the car tomorrow?" text_de="Brauchst du den Wagen morgen dringend?"/>
+  <entry id="41" previousId="40" speaker="npc" text_en="The car is scheduled for tomorrow, so it's a pain if they find something bigger." text_de="Morgen ist der Wagen eingeplant, deshalb ist es blöd, wenn sie was Größeres finden." relationship="plus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="I wanted to ask you about grain prices." text_de="Ich wollte dich was wegen Getreidepreisen fragen."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Prices? They're stable at the moment, but I'm expecting an upward correction." text_de="Preise? Die sind momentan stabil, aber ich rechne mit einer Korrektur nach oben." relationship="plus"/>
+</conversation>

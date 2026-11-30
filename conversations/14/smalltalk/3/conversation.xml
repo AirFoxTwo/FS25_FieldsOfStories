@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="So what's keeping the village council busy?" text_de="Und, was treibt den Gemeinderat gerade um?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A park bench. Three meetings now. First the spot, then the colour, then who's going to paint it." text_de="Eine Parkbank. Seit drei Sitzungen. Zuerst der Standort, dann die Farbe, dann die Frage, wer sie streicht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And in the end you'll paint it yourself." text_de="Und am Ende streichst du sie selbst."/>
+  <entry id="4" previousId="2" speaker="player" text_en="A bench can't be that much trouble." text_de="So schlimm kann eine Bank doch nicht sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'm afraid so. But that's what I'm there for: so everyone can say afterwards they had a say." text_de="Ich befürchte ja. Aber genau dafür bin ich da: damit am Ende alle sagen können, sie hätten mitgeredet." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then come to a meeting. We'll talk again after that." text_de="Dann komm mal in eine Sitzung. Danach reden wir weiter." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And who talks the longest?" text_de="Wer redet denn am längsten?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Old Hannes. He has never said anything shorter than five minutes." text_de="Der alte Hannes. Er hat noch nie etwas gesagt, was kürzer als fünf Minuten war." relationship="plus"/>
+</conversation>

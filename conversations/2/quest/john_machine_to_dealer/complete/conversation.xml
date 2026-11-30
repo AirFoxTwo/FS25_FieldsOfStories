@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The tractor is at the dealer, standing right where it should." text_de="Der Traktor ist beim Händler, er steht genau dort, wo er soll." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good that you call. I'd been putting it off all week and never managed it. Thank you." text_de="Gut, dass du anrufst. Ich hab mir das die ganze Woche vorgenommen und nicht geschafft. Danke." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It got there fine, nothing happened on the way." text_de="Ist gut angekommen, unterwegs ist nichts passiert." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can finally sleep peacefully again." text_de="Dann kann ich endlich wieder ruhig schlafen." />
+  <entry id="5" previousId="4" speaker="player" text_en="That's what I'm here for." text_de="Dafür bin ich doch da." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Yes. And I thank you from the bottom of my heart." text_de="Ja. Und ich danke dir von Herzen." relationship="plus" />
+</conversation>

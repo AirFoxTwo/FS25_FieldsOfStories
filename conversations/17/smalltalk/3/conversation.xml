@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Can you actually find people who can drive?" text_de="Findest du eigentlich Leute, die fahren können?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Many can drive. Few are reliable." text_de="Fahren können viele. Verlässlich sein können wenige."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the ones who can are already with you." text_de="Und die, die es können, sind schon bei dir."/>
+  <entry id="4" previousId="2" speaker="player" text_en="How many do you have, anyway?" text_de="Wie viele hast du überhaupt?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The good ones stay. That's no accident: they get their machine, their hours and my word." text_de="Die Guten bleiben. Das ist kein Zufall: Sie kriegen ihre Maschine, ihre Zeit und mein Wort." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Enough to cover the jobs. I don't need more, and I don't want more." text_de="Genug, um die Aufträge zu fahren. Mehr brauche ich nicht, und mehr will ich nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll treat your people well." text_de="Dann behandle ich deine Leute gut."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do that. A good driver is more expensive to replace than any machine." text_de="Das tu. Ein guter Fahrer ist teurer zu ersetzen als jede Maschine." relationship="plus"/>
+</conversation>

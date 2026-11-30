@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In summer you probably don't even recognise your customers anymore." text_de="Im Sommer kennst du deine Kunden wahrscheinlich gar nicht mehr."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I know them by tonnage. Anyone delivering too much moisture comes twice." text_de="Ich kenne sie an der Tonnage. Wer zu feucht abliefert, kommt zweimal."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then you tell them straight." text_de="Und dann sagst du es ihnen geradeheraus."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Have you had any days off this summer at all?" text_de="Hattest du diesen Sommer überhaupt freie Tage?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Straight, yes. One conversation costs less than one rejected load." text_de="Geradeheraus, ja. Ein Gespräch kostet weniger als eine abgelehnte Ladung." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I make up for days off in winter. Summer is an account that has to add up." text_de="Freie Tage hole ich im Winter nach. Der Sommer ist eine Rechnung, die aufgehen muss." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll do the sums together with you." text_de="Dann rechne ich mit dir gemeinsam."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. Bring your figures along, and I'll have an opinion ready." text_de="Gut. Bring deine Zahlen mit, dann habe ich schon eine Meinung dazu." relationship="plus"/>
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the harvest give you more data than you can use?" text_de="Liefert dir die Ernte mehr Daten, als du brauchen kannst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="More than I can use, less than I want. Moisture in the corn is the one that matters." text_de="Mehr als ich brauchen kann, weniger als ich will. Feuchte im Korn ist die, die zählt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you test before you store." text_de="Du prüfst also vor dem Einlagern."/>
+  <entry id="4" previousId="2" speaker="player" text_en="One reading is as good as another." text_de="Ein Wert ist so gut wie der andere."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="One reading is a guess with a number attached. I take three." text_de="Ein Wert ist ein Raten mit einer Zahl dran. Ich nehme drei." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No. One reading is one spot in one trailer." text_de="Nein. Ein Wert ist eine Stelle in einem Anhänger." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And the machines?" text_de="Und die Maschinen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Serviced by the hour, not by the feeling. The feeling lies when you're tired." text_de="Gewartet nach Stunden, nicht nach Gefühl. Das Gefühl lügt, wenn du müde bist." relationship="plus"/>
+</conversation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My field sprayer is still covered from the last job." text_de="Meine Feldspritze ist nach dem letzten Einsatz noch ganz belegt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't want to leave it standing like that." text_de="Ich will sie nicht so stehen lassen." />
+  <entry id="3" previousId="2" speaker="player" text_en="You want me to clean it?" text_de="Du willst, dass ich sie reinige?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. Pick it up at the yard, clean it thoroughly and put it back in its spot. I won't get to it today." text_de="Ja, bitte. Hol sie am Hof, reinige sie gründlich und stell sie wieder an ihren Platz. Ich komm heute nicht dazu." />
+  <entry id="5" previousId="4" speaker="player" text_en="And it's not in use any more?" text_de="Und sie ist nicht mehr im Einsatz?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="No, it's been standing since yesterday. It's only about cleaning it." text_de="Nein, sie steht seit gestern. Es geht nur ums Saubermachen." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll clean the sprayer and put it back at your yard." text_de="Okay, ich reinige die Spritze und stell sie wieder an deinen Hof." startQuest="jacob_sprayer_clean_return" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you. That matters to me." text_de="Danke dir. Das ist mir wichtig." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="That's all right. Then I'll do it later." text_de="Schon gut. Dann mach ich es später." />
+</conversation>

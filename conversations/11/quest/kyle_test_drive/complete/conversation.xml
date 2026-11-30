@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Car's back on your yard, the drive is done." text_de="Wagen steht wieder auf deinem Hof, die Fahrt ist durch." />
+  <entry id="2" previousId="1" speaker="npc" text_en="So how did it run? I want to hear everything, especially what happened on the way to the workshop." text_de="Und, wie lief er? Ich will alles hören, vor allem, was auf dem Weg zur Werkstatt passiert ist." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It was chaos in front of the workshop, but it stayed quiet the whole time." text_de="Vor der Werkstatt war die Hölle los, aber er war die ganze Zeit ruhig." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Quiet is good. Now I know it's worth keeping it a while longer." text_de="Ruhig ist gut. Dann weiß ich jetzt, dass es sich lohnt, ihn noch zu behalten." />
+  <entry id="5" previousId="4" speaker="player" text_en="On the road it felt really good, honestly." text_de="Auf der Strecke hat er sich richtig gut angefühlt, ehrlich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Before you go — I left something for you. Spend it on food, then it wasn't business." text_de="Bevor du gehst, ich hab dir was hingelegt. Kauf dir was zu essen davon, dann war das kein Geschäft." relationship="plus" />
+</conversation>

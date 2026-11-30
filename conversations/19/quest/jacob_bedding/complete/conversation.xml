@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The bales are delivered. All of them still in one piece." text_de="Die Ballen sind abgeliefert. Alle noch heil." />
+  <entry id="2" previousId="1" speaker="npc" text_en="In one piece, you say? That makes me happy." text_de="Heil, sagst du? Das freut mich." />
+  <entry id="3" previousId="2" speaker="player" text_en="Handled with care, like we said." text_de="Mit Gefühl angefasst, wie besprochen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I thought so when I saw them standing there." text_de="Das hab ich mir gedacht, als ich sie stehen sah." />
+  <entry id="5" previousId="4" speaker="player" text_en="It wasn't hard either." text_de="War auch nicht schwer." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still, thank you. That's one worry less in the barn." text_de="Trotzdem danke. Damit ist eine Sorge weniger im Stall." relationship="plus" />
+</conversation>

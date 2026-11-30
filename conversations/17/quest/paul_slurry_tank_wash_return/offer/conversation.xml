@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The slurry tank still needs a wash." text_de="Das Güllefass muss noch ausgespült werden." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Pick up the slurry tank, wash it out, return it to my yard and unhitch it there." text_de="Hol das Güllefass ab, wasch es aus und bring es auf meinen Hof zurück. Dort kuppelst du es ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the slurry tank." text_de="Gut, das Güllefass nehme ich mir vor." startQuest="paul_slurry_tank_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the slurry tank today." text_de="Heute schaffe ich das Güllefass nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the slurry tank is being handled." text_de="Gut. Dann ist das Güllefass in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the slurry tank will have to wait for now." text_de="Alles klar, dann bleibt das Güllefass erst einmal offen." />
+</conversation>

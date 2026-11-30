@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why does the office need quite so many forms?" text_de="Warum braucht das Amt eigentlich so viele Formulare?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every form is an old mistake that somebody wrote down. We keep them as a reminder." text_de="Jedes Formular ist ein alter Fehler, den jemand aufgeschrieben hat. Wir behalten sie als Erinnerung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the new ones?" text_de="Und die neuen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a defence." text_de="Das klingt wie eine Verteidigungsrede."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The new ones are this year's mistakes, being written down for next year." text_de="Die neuen sind die Fehler dieses Jahres, aufgeschrieben für das nächste." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not a defence, it's an explanation. There's a difference." text_de="Es ist keine Verteidigung, es ist eine Erklärung. Da gibt es einen Unterschied." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll remember that next time I fill one in." text_de="Daran denke ich, wenn ich das nächste Mal eins ausfülle."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Please do. It makes the queue much more pleasant." text_de="Bitte tu das. Das macht die Schlange am Schalter deutlich angenehmer." relationship="plus"/>
+</conversation>

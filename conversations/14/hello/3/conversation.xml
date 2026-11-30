@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Walker." text_de="Hallo, Walker."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Good evening, I'll keep it short." text_de="Guten Abend, ich halte mich kurz."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="There's always time for a short word. What is it?" text_de="Für ein kurzes Wort ist immer Zeit. Was gibt es?" relationship="plus"/>
+</conversation>

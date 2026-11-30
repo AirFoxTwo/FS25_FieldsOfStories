@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I was just thinking about leaving a corner fallow by the edge of the woods next year." text_de="Ich hab gerade überlegt, ob wir am Waldrand nächstes Jahr eine Ecke brach liegen lassen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What are you pondering over there?" text_de="Was grübelst du denn da?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I was thinking about a flowering strip with native wildflowers. It would be good for the bees and such." text_de="Ich dachte an einen Blühstreifen mit heimischen Wildblumen. Wäre gut für Bienen und so."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you really think that will help with pollination?" text_de="Meinst du, das bringt wirklich was für die Bestäubung?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I think so; the wild bees really love it. And it can't hurt the crops nearby either." text_de="Ich denke schon, die Wildbienen sind da ganz scharf drauf. Und für die Kulturen nebenan kann's auch nicht schaden." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="There's already quite a bit blooming at the edge." text_de="Da blüht doch eh schon einiges am Rand."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="There are a few flowers, but a proper strip attracts more. It would definitely be worth a try." text_de="Ein paar Blumen gibt's, aber so ein richtiger Streifen zieht mehr an. Das wäre mal einen Versuch wert." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="And who will create that?" text_de="Und wer soll das anlegen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Well, we could do it together. Preparing the soil and sowing isn't rocket science." text_de="Na, das könnten wir zusammen machen. Boden vorbereiten und einsäen ist ja kein Hexenwerk."/>
+  <entry id="10" previousId="9" speaker="player" text_en="I'd be happy to help, but first we need to get the seeds." text_de="Ich helfe dir da gerne, aber erst müssen wir das Saatgut besorgen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="No problem, I'll check what the dealer has. We can then sow it in the spring." text_de="Kein Problem, ich schau mal, was der Händler da hat. Wir können es dann im Frühjahr aussäen." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="You and me? It will surely be beautiful when it blooms." text_de="Du und ich? Das wird bestimmt schön, wenn's blüht."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, I imagine it will be pretty. And the bees will thank us." text_de="Ja, das stelle ich mir auch hübsch vor. Und die Bienen werden's uns danken." relationship="plus"/>
+  <entry id="14" previousId="1" speaker="player" text_en="Oh, you're thinking about the field again?" text_de="Ach, du denkst schon wieder an den Acker?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I can't help it; something is always on my mind." text_de="Kann ich nicht lassen, irgendwas geht mir immer durch den Kopf."/>
+  <entry id="16" previousId="15" speaker="player" text_en="You're overthinking it; it's still a while away." text_de="Du machst dir zu viele Gedanken, das ist doch noch hin."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="That may be, but when I'm out and about, ideas come to me. It's better than sitting at home." text_de="Mag sein, aber wenn ich unterwegs bin, kommen mir eben Ideen. Ist doch besser, als zu Hause zu sitzen." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Well, if it's something good, why not?" text_de="Na, wenn's was Gutes ist, warum nicht?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I think so too. I was thinking of a mix with cornflower, poppy, and daisy." text_de="Finde ich auch. Ich dachte an so eine Mischung mit Kornblume, Mohn und Margerite."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Cornflower and poppy only bloom in summer." text_de="Kornblume und Mohn, das blüht aber nur im Sommer."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="True, that's why I would add a few late-blooming species. Then there will be something going on for longer." text_de="Stimmt, deshalb würde ich noch ein paar spätblühende Arten dazunehmen. Dann ist länger was los." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Have you thought about what grows best in that soil?" text_de="Hast du schon überlegt, was auf dem Boden dort am besten wächst?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I think the soil isn't too heavy; many wildflowers can thrive there. But I still want to get informed." text_de="Ich denke, der Boden ist nicht zu schwer, da kommen viele Wildblumen klar. Aber ich will mich noch schlaumachen." relationship="plus"/>
+  <entry id="24" previousId="15" speaker="player" text_en="I thought you wanted to go for a walk." text_de="Ich dachte, du wolltest spazieren gehen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, walk and think at the same time. That's part of it for me." text_de="Ja, spazieren und nebenbei nachdenken. Das gehört für mich zusammen." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="I wanted to talk to you about the farm anyway." text_de="Ich wollte eh mal mit dir über den Hof reden."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Sure, but first let me finish my thoughts. What's on your mind?" text_de="Klar, aber erst lass mich kurz zu Ende denken. Was liegt dir auf dem Herzen?"/>
+  <entry id="28" previousId="27" speaker="player" text_en="Oh, nothing important; that can wait." text_de="Ach, nichts Wichtiges, das kann warten."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Okay, then I'll enjoy the peace a bit longer. We can talk later." text_de="Okay, dann genieß ich noch ein bisschen die Ruhe. Wir können später reden." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="I wanted to ask you something about the chickens." text_de="Ich wollte dich was zu den Hühnern fragen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="What's wrong with the chickens? Is something not right?" text_de="Was ist mit den Hühnern? Läuft da was nicht rund?"/>
+  <entry id="32" previousId="31" speaker="player" text_en="A hen hasn't laid eggs for days, maybe she's sick." text_de="Eine Henne legt seit Tagen keine Eier, vielleicht ist sie krank."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Oh dear, we need to check on that. I'll take a look at her later." text_de="Oh je, das müssen wir uns ansehen. Ich schau nachher mal nach ihr." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I just wanted to know if you collected any eggs today." text_de="Ich wollte nur wissen, ob du heute schon Eier eingesammelt hast."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, this morning there were six. Why do you ask?" text_de="Ja, heute Morgen waren's sechs. Warum fragst du?" relationship="plus"/>
+  <entry id="36" previousId="27" speaker="player" text_en="Actually, I just wanted to see where you were." text_de="Eigentlich wollte ich nur schauen, wo du steckst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Oh, I just walked around a bit. Nice that you found your way here." text_de="Ach, ich bin nur ein bisschen die Gegend abgelaufen. Schön, dass du hergefunden hast."/>
+  <entry id="38" previousId="37" speaker="player" text_en="I wanted to tell you that the fence at the pasture needs to be repaired." text_de="Ich wollte dir sagen, dass der Zaun an der Weide repariert werden muss."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Okay, we'll take a look at that tomorrow. Today I'll just leave the hammer alone." text_de="Okay, das schauen wir uns morgen an. Heute lass ich den Hammer mal liegen." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="I was worried because you were gone for so long." text_de="Ich hab mir Sorgen gemacht, weil du so lange weg warst."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Oh nonsense, I'm fine. But it's nice that you check on me." text_de="Ach Quatsch, mir geht's gut. Aber schön, dass du nach mir siehst." relationship="plus"/>
+</conversation>

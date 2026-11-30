@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car brakes spongily. I parked it yesterday and haven't driven it since." text_de="Mein Auto bremst schwammig. Ich hab es gestern abgestellt und bin seitdem nicht mehr damit gefahren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you take it to the workshop and put it back here afterwards? I need it back by tomorrow." text_de="Würdest du es in die Werkstatt bringen und danach wieder zu mir stellen? Bis morgen brauche ich es zurück." />
+  <entry id="3" previousId="2" speaker="player" text_en="Spongy meaning what exactly?" text_de="Schwammig heißt was genau?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The pedal goes in a long way before anything happens. And I'm leaving it standing until someone has looked at it — the workshop already knows it's coming." text_de="Das Pedal geht zu weit rein, bevor was passiert. Und ich bleib damit stehen, bis jemand nachgesehen hat — die Werkstatt weiß schon, dass es kommt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Fine. I'll take it in — but afterwards you get behind that wheel yourself once." text_de="Gut. Ich fahr es hin — aber danach setzt du dich selbst einmal hinters Lenkrad." startQuest="mary_car_inspection" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today and tomorrow don't work for me." text_de="Heute und morgen passt das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Yesterday I pressed that pedal three times while standing still, just to be sure I wasn't imagining it." text_de="Danke dir. Ich hab das Pedal gestern dreimal im Stand getreten, nur um sicher zu sein, dass ich mir das nicht einbilde." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's fine. Then it stays parked until it fits." text_de="Schon gut. Dann bleibt es stehen, bis es passt." />
+</conversation>

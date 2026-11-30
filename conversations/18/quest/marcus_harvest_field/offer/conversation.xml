@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The harvest is running and my combine is still in the workshop." text_de="Die Ernte läuft und mein Mähdrescher ist noch in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="There's a loaned machine standing at the dealer for the field." text_de="Für das Feld steht beim Händler eine Leihmaschine." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I should fetch it?" text_de="Und die soll ich holen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Get it, harvest the field and take the machine back to the dealer afterwards." text_de="Genau. Hol sie, ernte das Feld und bring die Maschine danach zurück zum Händler." />
+  <entry id="5" previousId="4" speaker="player" text_en="And your combine?" text_de="Und dein Drescher?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="It stays in the workshop. I can't just leave the field standing." text_de="Der bleibt in der Werkstatt. Ich kann das Feld nicht einfach stehen lassen." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll harvest the field with the loaned machine and take it back." text_de="Okay, ich ernte das Feld mit der Leihmaschine und bring sie zurück." startQuest="marcus_harvest_field" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't take that on right now." text_de="Das kann ich gerade nicht übernehmen." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. And don't forget the return, that's the part I keep messing up in my head." text_de="Danke. Und die Rückgabe nicht vergessen, das ist der Teil, an dem ich im Kopf dauernd hänge." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="Okay. Then the field will stand there a few more days." text_de="Okay. Dann steht das Feld noch ein paar Tage." />
+</conversation>

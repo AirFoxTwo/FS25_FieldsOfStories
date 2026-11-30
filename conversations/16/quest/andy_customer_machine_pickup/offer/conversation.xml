@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Marcus is trading in a tractor." text_de="Marcus gibt einen Traktor in Zahlung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's standing at his farm and has to come to the dealer lot." text_de="Der steht bei ihm am Hof und muss zu mir auf den Händlerplatz." />
+  <entry id="3" previousId="2" speaker="player" text_en="And you want me to fetch it?" text_de="Und du willst, dass ich ihn hol?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Pick it up at Marcus's and park it here on the dealer lot. I'll take care of the rest." text_de="Genau. Hol ihn bei Marcus ab und stell ihn hier auf dem Händlerplatz ab. Alles Weitere mach ich." />
+  <entry id="5" previousId="4" speaker="player" text_en="What about the paperwork?" text_de="Was ist mit dem Papierkram?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="I'll sort that out with Marcus. You only have to drive." text_de="Den mach ich mit Marcus. Du musst nur fahren." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll get the tractor from Marcus and bring it to the dealer." text_de="Okay, ich hol den Traktor bei Marcus und bring ihn zum Händler." startQuest="andy_customer_machine_pickup" />
+  <entry id="8" previousId="6" speaker="player" text_en="Not right now, sorry." text_de="Jetzt grad nicht, sorry." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Great. Then it'll be here today after all." text_de="Stark. Dann steht er heute doch noch hier." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="No worries. Then I'll ask around." text_de="Kein Ding. Dann frag ich anders." />
+</conversation>

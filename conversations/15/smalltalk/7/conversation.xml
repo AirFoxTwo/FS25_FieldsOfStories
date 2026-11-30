@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What makes you impatient?" text_de="Was macht dich eigentlich ungeduldig?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="People who name their price once the goods are already on the trailer." text_de="Leute, die den Preis erst nennen, wenn die Ware schon auf dem Anhänger liegt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="I'd be annoyed too." text_de="Da wäre ich auch ungehalten."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Maybe they just want to negotiate." text_de="Vielleicht wollen sie einfach nur verhandeln."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Anyone may negotiate. Just not after we've agreed." text_de="Verhandeln soll jeder. Aber nicht, nachdem wir uns geeinigt haben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Negotiating isn't a game. It costs time, and time costs money." text_de="Verhandeln ist kein Spiel. Es kostet Zeit, und Zeit kostet Geld." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then we'll say it beforehand." text_de="Dann sagen wir es vorher."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. Before, clearly, and then we stick to it." text_de="Genau so. Vorher, klar, und dann halten wir uns daran." relationship="plus"/>
+</conversation>

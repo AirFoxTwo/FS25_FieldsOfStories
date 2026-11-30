@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="I cleaned the header and parked it at the workshop." text_de="Ich habe das Schneidwerk gereinigt und in der Werkstatt abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Phew, that takes some pressure off me about the header." text_de="Puh, das nimmt mir bei dem Schneidwerk wirklich Druck von den Schultern." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You are welcome. You can cross that off now." text_de="Gern. Jetzt kannst du den Punkt abhaken." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. That is one less worry about the header on my mind." text_de="Danke dir. Mit dem Schneidwerk ist mir eine Sorge weniger im Kopf." />
+</conversation>

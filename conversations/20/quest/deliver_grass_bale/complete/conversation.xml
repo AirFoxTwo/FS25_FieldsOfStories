@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The grass bale is standing at Brian's farm." text_de="Der Grasballen steht bei Brian am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Did it work with the spike?" text_de="Hat es mit dem Spieß geklappt?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Went well, it sat first time." text_de="Ging gut, saß beim ersten Mal." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then that's done." text_de="Dann ist das erledigt." />
+  <entry id="5" previousId="4" speaker="player" text_en="All clean." text_de="Alles sauber." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

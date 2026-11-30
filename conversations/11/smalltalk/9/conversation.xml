@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What would you do with your own place?" text_de="Was würdest du mit einem eigenen Hof machen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Small. A yard, a trailer, a couple of machines, and my name on the door." text_de="Klein. Ein Hof, ein Anhänger, ein paar Maschinen und mein Name an der Tür."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's not small at all." text_de="Das ist überhaupt nicht klein."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And until then?" text_de="Und bis dahin?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's small enough to start. Everything big began as something small nobody noticed." text_de="Es ist klein genug für den Anfang. Alles Große hat klein angefangen, und keiner hat es bemerkt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Until then I work for everyone else and learn where all the corners are." text_de="Bis dahin arbeite ich für alle anderen und lerne, wo die Ecken sind." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'm not laughing. I'd hire you." text_de="Ich lache nicht. Ich würde dich anheuern."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Careful, I'll hold you to that and bring the trailer." text_de="Vorsicht, ich nehme dich beim Wort und bringe den Anhänger mit." relationship="plus"/>
+</conversation>

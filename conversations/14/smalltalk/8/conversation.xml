@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you manage to keep everybody happy?" text_de="Wie schaffst du es, dass am Ende alle zufrieden sind?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't. I only manage to keep the letters to the editor away." text_de="Gar nicht. Ich schaffe es nur, dass keiner einen Leserbrief schreibt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So politics is mostly listening." text_de="Also ist Politik vor allem Zuhören."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And when two people want opposite things?" text_de="Und wenn zwei Leute das Gegenteil wollen?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That is the job. Listening until you know where the real trouble sits." text_de="Genau das ist der Beruf. Zuhören, bis man weiß, wo der eigentliche Ärger sitzt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Not just that. And it's not as simple as you make it sound." text_de="Nicht nur. Und so einfach, wie du es sagst, ist es auch nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then next time I'll just listen longer." text_de="Dann höre ich beim nächsten Mal einfach länger zu."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="If you can keep that up, you have a future in local politics." text_de="Wenn du das durchhältst, hast du in der Gemeindepolitik eine Zukunft." relationship="plus"/>
+</conversation>

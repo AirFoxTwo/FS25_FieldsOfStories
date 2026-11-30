@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe... I'm just tidying up. It occurred to me that I've been meaning to sow herbs for winter for weeks." text_de="Joe... ich bin gerade am Aufräumen. Dabei ist mir eingefallen, dass ich schon seit Wochen Kräuter für den Winter aussäen wollte."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Oh really? What do you want to grow?" text_de="Ach ja? Was willst du denn anbauen?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Parsley and chives, in pots. That way I'll have something fresh in winter." text_de="Petersilie und Schnittlauch, in Töpfen. Dann hab ich im Winter was Frisches."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds reasonable. I could also grow herbs again." text_de="Das klingt vernünftig. Ich könnte auch mal wieder Kräuter anbauen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, it's not much effort. But I need to continue here first." text_de="Ja, ist nicht viel Aufwand. Aber ich muss erst mal hier weitermachen." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Herbs in pots? They never last long." text_de="Kräuter im Topf? Die halten doch nie lange."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="It depends. With the right location, it can work well." text_de="Kommt drauf an. Mit dem richtigen Standort klappt das schon." relationship="minus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I thought you had enough on your plate with your job." text_de="Ich dachte, du hast genug mit deinem Job zu tun."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Even in administration, you need a balance sometimes." text_de="Auch in der Verwaltung braucht man mal einen Ausgleich." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Sounds good, but I'm actually here for something else." text_de="Klingt gut, aber ich bin eigentlich wegen was anderem hier."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Then quickly say what you need. I don't have all day." text_de="Dann sag schnell, was du brauchst. Ich hab nicht den ganzen Tag Zeit."/>
+  <entry id="12" previousId="11" speaker="player" text_en="It's fine, it wasn't important. Forget it." text_de="Schon gut, war nicht wichtig. Vergiss es."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Okay... then I'll continue." text_de="Okay... dann mach ich weiter." relationship="minus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="I just wanted to check how you're doing." text_de="Ich wollte nur mal hören, wie's dir geht."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Pretty good, but like I said, a lot to do." text_de="Ganz gut, aber wie gesagt, viel zu tun." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="You could be a bit friendlier." text_de="Du könntest ruhig mal etwas freundlicher sein."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I'm not unfriendly, just busy." text_de="Ich bin nicht unfreundlich, nur beschäftigt." relationship="minus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You and herbs? I wouldn't have thought." text_de="Du und Kräuter? Hätte ich nicht gedacht."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I have a private life too, Joe." text_de="Auch ich hab ein Privatleben, Joe."/>
+  <entry id="20" previousId="19" speaker="player" text_en="True, sorry. I didn't mean it that way." text_de="Stimmt, sorry. War nicht so gemeint."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="It's fine. I'm just a bit tense right now." text_de="Schon gut. Ich bin nur gerade etwas angespannt." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Well then, good luck with the green thumb." text_de="Na dann viel Erfolg mit dem grünen Daumen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Thanks. But first, I need to clear this chaos." text_de="Danke. Aber erstmal das Chaos hier beseitigen." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Sounds more like a pastime than serious gardening." text_de="Klingt eher nach Zeitvertreib als nach ernsthaftem Gärtnern."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Maybe for you. I enjoy it." text_de="Für dich vielleicht. Ich mach das gern." relationship="minus"/>
+</conversation>

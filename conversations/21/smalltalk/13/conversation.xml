@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What does winter mean for your setup?" text_de="Was bedeutet der Winter für deine Anlage?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Calibration indoors, batteries out, and a lot of reading last season's numbers." text_de="Kalibrieren drinnen, Batterien raus und viel in den Zahlen der letzten Saison lesen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the season never really ends." text_de="Die Saison endet also nie richtig."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Winter is supposed to be the quiet part." text_de="Der Winter soll der ruhige Teil sein."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is quiet. It's also when I find out what went wrong." text_de="Er ist ruhig. Dann finde ich auch heraus, was schiefgelaufen ist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Quiet is what people say who've never cleaned a sensor in the frost." text_de="Ruhig sagt, wer noch nie einen Sensor im Frost geputzt hat." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And the planning?" text_de="Und die Planung?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the part I enjoy. In the plan, everything is still possible." text_de="Das ist der Teil, der mir gefällt. Im Plan ist noch alles möglich." relationship="plus"/>
+</conversation>

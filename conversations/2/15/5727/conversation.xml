@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out and about too? I just wanted to quickly get a few things, but somehow everything feels a bit sluggish today." text_de="Hey Joe, bist auch unterwegs? Ich wollte nur schnell ein paar Sachen besorgen, aber irgendwie ist heute alles etwas zäh."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Is everything okay with you? You seem stressed." text_de="Alles klar bei dir? Du wirkst gestresst."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, I'm fine. I just keep standing here trying to figure out what I need." text_de="Ach, es geht schon. Ich steh nur immer blöd da und überleg, was ich alles brauche."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Come on, I'll help you out briefly, it'll go faster." text_de="Komm, ich helf dir kurz, dann geht's schneller."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Oh, you probably have enough to do yourself. But thanks." text_de="Ach, du hast bestimmt selbst genug zu tun. Aber danke." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="You're overthinking it, it'll be fine." text_de="Du überlegst zu viel, das wird schon."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="You're probably right. I often worry more than necessary." text_de="Wahrscheinlich hast du recht. Ich mach mir oft mehr Gedanken als nötig." relationship="plus"/>
+  <entry id="8" previousId="1" speaker="player" text_en="Do you need help carrying?" text_de="Brauchst du Hilfe beim Tragen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Thanks, but I can manage. It's just frustrating when I can't do as much as I used to." text_de="Danke, aber das schaff ich schon. Es ist nur lästig, wenn man nicht mehr so kann wie früher."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Oh, you can still do plenty." text_de="Ach, du kannst doch noch genug."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, but it's still hard for me to watch when others are working hard." text_de="Ja, aber es fällt mir trotzdem schwer, zuzusehen, wenn andere schuften."/>
+  <entry id="12" previousId="11" speaker="player" text_en="I understand, but you're doing your part too." text_de="Das versteh ich, aber du machst doch auch deinen Teil."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yeah, I am. But it never feels like enough, you know?" text_de="Ja, schon. Aber es fühlt sich nie nach genug an, weißt du?" relationship="minus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Maybe you should look for smaller tasks that suit you." text_de="Vielleicht suchst du dir kleinere Aufgaben, die dir liegen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Maybe you're right. I should focus more on what I can do." text_de="Vielleicht hast du recht. Ich sollte mehr auf das schauen, was ich kann." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I wish you wouldn't put yourself down so much." text_de="Ich wünschte, du würdest dich nicht so runtermachen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="I'm trying. It's just sometimes hard when everything used to be so easy." text_de="Ich versuch's ja. Es ist nur manchmal schwer, wenn alles so selbstverständlich war." relationship="plus"/>
+  <entry id="18" previousId="9" speaker="player" text_en="Should I bring you something?" text_de="Soll ich dir was mitbringen?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Not really, but since you asked... maybe you could help me carry the heavy stuff for a moment." text_de="Eigentlich nicht, aber wenn du schon fragst... vielleicht hilfst du mir kurz, die schweren Sachen zu tragen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="Sure, no problem. What do you need that's heavy?" text_de="Klar, kein Problem. Was brauchst du denn Schweres?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="A few bottles and stuff. Nothing wild, but it's too much for me alone." text_de="Ein paar Flaschen und so. Nichts Wildes, aber alleine wird's mir zu viel." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="I have time, let's go get the things." text_de="Ich hab Zeit, lass uns die Sachen holen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Good, then at least I can go shopping relaxed for once." text_de="Gut, dann kann ich wenigstens einmal entspannt einkaufen gehen." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="You know, we can easily manage this together." text_de="Du, das schaffen wir locker zusammen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yeah, it's better together. Thanks, Joe." text_de="Ja, zusammen ist's besser. Danke, Joe." relationship="plus"/>
+  <entry id="26" previousId="9" speaker="player" text_en="Sometimes it's really annoying, right?" text_de="Manchmal nervt das echt, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Oh yes, and then there's this parking search here." text_de="Oh ja, und dann noch diese Parkplatzsucherei hier." relationship="minus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="What do you need to get?" text_de="Was musst du denn alles holen?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Oh, the usual. A few things for the house, maybe something to eat." text_de="Ach, das Übliche. Ein paar Sachen fürs Haus, vielleicht was zum Essen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="I also need to pick up a few things." text_de="Ich muss auch ein paar Dinge holen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Then let's go in together, it makes things easier." text_de="Dann lass uns doch zusammen reingehen, das macht's leichter." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="If you want, we can go in together." text_de="Wenn du willst, können wir zusammen reingehen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Sure, it's faster together. I'm glad you're coming along." text_de="Klar, zusammen geht's schneller. Ich freu mich, wenn du dabei bist."/>
+  <entry id="34" previousId="33" speaker="player" text_en="Then let's go, I'll grab a basket." text_de="Dann los, ich nehm mir einen Korb."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="One basket should be enough. I don't need much." text_de="Ein Korb reicht wahrscheinlich. Ich brauch nicht viel." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="Should we go for the drinks first?" text_de="Wollen wir zuerst zu den Getränken?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, they are the heaviest, we could get that done already." text_de="Ja, die sind am schwersten, das hätten wir schon mal geschafft." relationship="plus"/>
+  <entry id="38" previousId="33" speaker="player" text_en="Okay, but you have to tell me what you need." text_de="Okay, aber du musst mir sagen, was du brauchst."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="I'll try. But with you by my side, it's easier for me." text_de="Ich versuch's. Aber mit dir an meiner Seite fällt's mir leichter." relationship="plus"/>
+  <entry id="40" previousId="29" speaker="player" text_en="Do you have a shopping list?" text_de="Hast du eine Einkaufsliste?"/>
+  <entry id="41" previousId="40" speaker="npc" text_en="No, I never write anything down. That's why I always stand there clueless." text_de="Nee, ich schreib mir nie was auf. Darum steh ich dann immer ratlos da." relationship="minus"/>
+</conversation>

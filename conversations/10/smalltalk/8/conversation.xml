@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What do you do when someone says it's always been done this way?" text_de="Was machst du, wenn jemand sagt, das wurde schon immer so gemacht?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I ask them to show me where it's written. Usually nobody can." text_de="Ich bitte sie, mir zu zeigen, wo das steht. Meistens kann es keiner."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And when nobody can?" text_de="Und wenn es keiner kann?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That must make you popular." text_de="Das macht dich bestimmt beliebt."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then we write it down properly, and next time nobody has to argue." text_de="Dann schreiben wir es ordentlich auf, und beim nächsten Mal muss keiner streiten." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Popularity isn't in my job description. Accuracy is." text_de="Beliebtheit steht nicht in meiner Stellenbeschreibung. Genauigkeit schon." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring you the paperwork, not the opinion." text_de="Dann bringe ich dir die Unterlagen, nicht die Meinung."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the nicest thing anyone's said to me this week." text_de="Das ist das Netteste, was mir diese Woche gesagt wurde." relationship="plus"/>
+</conversation>

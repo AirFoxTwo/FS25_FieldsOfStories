@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you spend so much time on fences?" text_de="Warum steckst du so viel Zeit in Zäune?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because a fence is a conversation with the neighbour. You only have to have it once, if it's done properly." text_de="Weil ein Zaun ein Gespräch mit dem Nachbarn ist. Wenn er ordentlich ist, führt man es nur einmal."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And if it's not?" text_de="Und wenn nicht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds cheaper to just talk to them." text_de="Klingt billiger, einfach mit ihnen zu reden."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then you have it every year, twice, and never in a good mood." text_de="Dann führt man es jedes Jahr, zweimal, und nie gut gelaunt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Talking is cheaper until the cattle are in his wheat." text_de="Reden ist billiger, bis das Vieh in seinem Weizen steht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So the fence is the polite version." text_de="Der Zaun ist also die höfliche Variante."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The fence is the polite version. You've understood it faster than most." text_de="Der Zaun ist die höfliche Variante. Du hast es schneller verstanden als die meisten." relationship="plus"/>
+</conversation>

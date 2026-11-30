@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The water canisters are delivered at the sale, all of them." text_de="Die Wasserkanister sind am Verkauf abgeliefert, alle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Strong! I kept looking over there the whole time." text_de="Stark! Ich hab die ganze Zeit rübergeschaut." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="They're all gone, nothing tipped over." text_de="Sind alle weg, nichts umgekippt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Perfect. Now I can train without running dry halfway through." text_de="Perfekt. Jetzt kann ich trainieren, ohne zwischendurch trocken zu laufen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then get to it." text_de="Dann hau rein." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Will do. Thanks, buddy." text_de="Mach ich. Danke, Kumpel." relationship="plus" />
+</conversation>

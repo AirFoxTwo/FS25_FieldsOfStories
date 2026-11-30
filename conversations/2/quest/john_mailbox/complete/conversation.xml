@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The mail is handed in, all of it, nothing left lying around." text_de="Die Post ist abgegeben, alles, nichts liegen geblieben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you for calling. You're only just off the place? Then the box must be empty now." text_de="Danke, dass du anrufst. Du bist grad erst weg? Dann ist der Kasten jetzt leer." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="All together, nothing lost." text_de="Alles zusammen, nichts verloren." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's one worry less. And I have enough of those at the moment." text_de="Das ist eine Sorge weniger. Und davon habe ich im Moment genug." />
+  <entry id="5" previousId="4" speaker="player" text_en="Tell me if it piles up again." text_de="Wenn es wieder mehr wird, sag Bescheid." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. Thank you." text_de="Das mache ich. Danke." relationship="plus" />
+</conversation>

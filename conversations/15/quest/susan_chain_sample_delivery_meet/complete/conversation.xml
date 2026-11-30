@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Harvest, delivery and follow-up are done, all in one go." text_de="Ernte, Lieferung und Rückmeldung sind durch, alles an einem Stück." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. That was the agreement, and that's how it went. That's rare." text_de="Keller. So war es abgesprochen, und so ist es gelaufen. Das ist selten." />
+  <entry id="3" previousId="2" speaker="player" text_en="That was the agreement." text_de="So war es abgesprochen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And you stuck to it. I note that." text_de="Und Sie haben sich daran gehalten. Das notiere ich." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then we're done." text_de="Dann sind wir ja fertig." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. I'll keep you in mind for further orders." text_de="Danke. Ich behalte Sie für weitere Aufträge im Blick." relationship="plus" />
+</conversation>

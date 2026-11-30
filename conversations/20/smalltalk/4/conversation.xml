@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people buy by looks?" text_de="Kaufen die Leute nach Aussehen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Always. A crooked carrot tastes the same and sells half as well." text_de="Immer. Eine krumme Möhre schmeckt gleich und verkauft sich halb so gut."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a bit unfair, isn't it?" text_de="Das ist ein bisschen ungerecht, oder?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then sell straighter carrots." text_de="Dann verkauf halt gerade Möhren."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I've tried. The crooked ones end up in my own soup, so nothing is wasted." text_de="Habe ich versucht. Die krummen landen in meiner eigenen Suppe, also ist nichts verschwendet." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do sell straight ones. I also don't throw the others away." text_de="Ich verkaufe gerade. Ich werfe die anderen aber nicht weg." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So I should look for the ugly ones." text_de="Dann sollte ich nach den hässlichen suchen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do. They're cheaper and they taste better." text_de="Mach das. Sie sind billiger und schmecken besser." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The canola is ripe and I have a problem." text_de="Der Raps ist reif und ich hab ein Problem." />
+  <entry id="2" previousId="1" speaker="npc" text_en="My combine is in the workshop. At the dealer there's a loaned machine with header and trailer ready for me, but I won't get there." text_de="Mein Drescher steht in der Werkstatt. Beim Händler steht eine Leihmaschine mit Mähwerk und Anhänger für mich bereit, aber ich komm nicht hin." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the grain?" text_de="Und das Korn?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The grain has to come to my farm, and the machine goes back to the dealer afterwards. I can't do both." text_de="Das Korn muss zu meinem Hof, und die Maschine geht danach zurück zum Händler. Beides schaffe ich nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll harvest the canola and take the machine back." text_de="Ich ernte den Raps und bring die Maschine zurück." startQuest="jacob_canola_harvest" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't take that on right now." text_de="Das kann ich gerade nicht übernehmen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. The grain comes to my farm, not to the selling point, please." text_de="Danke dir. Das Korn kommt zu meinem Hof, nicht zur Verkaufsstelle, bitte." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's all right. Then the canola keeps standing." text_de="Schon gut. Dann bleibt der Raps stehen." />
+</conversation>

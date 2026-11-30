@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Marcus calling. Is now alright?" text_de="Marcus am Apparat. Passt es gerade?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="All fine, what is it?" text_de="Alles gut, was gibt's?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I need your opinion on something, that's all." text_de="Ich brauche deine Meinung zu was, mehr nicht."/>
+</conversation>

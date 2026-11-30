@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="lukas_tools">
+    <name>
+      <de>Werkzeug bringen</de>
+      <en>Bring the tools</en>
+    </name>
+    <description>
+      <de>Lukas braucht Werkzeug. Bringe die Palette vom Hof zur Werkstatt.</de>
+      <en>Lukas needs tools. Bring the pallet from the farm to the workshop.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>200</money>
+      <relationship>80</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType" excludeOccupied="true">
+          <placeType>character_homebase</placeType>
+          <character>13</character>
+          <minPlaceSize>vehicle</minPlaceSize>
+          <placeSizes>
+            <item>vehicle</item>
+          </placeSizes>
+          <fallbackPlaceType>dirt_road</fallbackPlaceType>
+        </position>
+      </step>
+      <step id="spawn_tools" type="spawn_item">
+        <name>
+          <de>Hol das Werkzeug</de>
+          <en>Get the tools</en>
+        </name>
+        <position selector="relative">
+          <stepRef>goto_pickup</stepRef>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/furnitureStackPallet/furnitureStackPallet.xml</palletFilename>
+        <itemName>furnitureStackPallet</itemName>
+        <fillType>FURNITURE</fillType>
+        <amount>1</amount>
+      </step>
+      <step id="pickup_tools" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_tools</itemStepRef>
+        <itemName>furnitureStackPallet</itemName>
+      </step>
+      <step id="deliver_tools" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_tools</itemStepRef>
+        <itemName>furnitureStackPallet</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>workshop</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_log_delivery">
+    <name>
+      <de>Stämme liefern</de>
+      <en>Deliver logs</en>
+    </name>
+    <description>
+      <de>Lukas hat Stämme an einem Feldweg liegen. Lade sie auf und liefere sie zur Verkaufsstelle.</de>
+      <en>Lukas left logs at a dirt road. Load them and deliver them to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>800</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Feldweg</de>
+          <en>Drive to the dirt road</en>
+        </name>
+        <position selector="placeType" excludeOccupied="true">
+          <placeType>dirt_road</placeType>
+          <minPlaceSize>vehicle_attachment</minPlaceSize>
+        </position>
+      </step>
+      <step id="spawn_logs" type="spawn_item">
+        <name>
+          <de>Lade die Stämme auf</de>
+          <en>Load the logs</en>
+        </name>
+        <position selector="relative">
+          <stepRef>goto_pickup</stepRef>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>6</logLength>
+        <amount>3</amount>
+        <!-- Three columns needed 4.2 m of width, exceeding the 3 m vehicle-attachment dirt-road
+             place box and causing the entire spawn group to be rejected. Two columns fit; the third
+             log occupies a second row with the log-length-safe pitch. -->
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_logs" type="pickup_item">
+        <name>
+          <de>Nimm die Stämme auf</de>
+          <en>Pick up the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_logs" type="deliver_item">
+        <name>
+          <de>Liefere die Stämme ab</de>
+          <en>Deliver the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+        <!-- tolerance until IAQuestItemProvisioning spaces logs by their length (all 3 must be
+             within the delivery radius; a trailer drop can be a few metres off) -->
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <deliveryPoint selector="officialUnloading">
+          <fillType>wood</fillType>
+          <unloadTriggerType>wood</unloadTriggerType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_windbreak">
+    <name>
+      <de>Windbruch aufräumen</de>
+      <en>Clear windbreak</en>
+    </name>
+    <description>
+      <de>Nach dem Sturm liegen Stämme am Waldweg im Weg. Räume sie weg und liefere sie zur Verkaufsstelle.</de>
+      <en>After the storm, logs block the forest road. Clear them and deliver them to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Unreliable windbreak spawn locations may place logs near water or beyond the world border; disabled until a safe location selector is verified (R24 playtest).</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>36</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="goto_windbreak" type="goto">
+        <name>
+          <de>Fahre zum Windbruch am Waldweg</de>
+          <en>Drive to the windbreak</en>
+        </name>
+        <position selector="placeType">
+          <placeType>dirt_road</placeType>
+        </position>
+      </step>
+      <step id="spawn_logs" type="spawn_item">
+        <name>
+          <de>Lade die Stämme auf</de>
+          <en>Load the logs</en>
+        </name>
+        <position selector="placeType">
+          <placeType>dirt_road</placeType>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>6</logLength>
+        <amount>6</amount>
+        <!-- one lane per log (R24 M7): 6 rows of 6 m trunks at the 2.5 m pallet pitch would
+             interpenetrate on every row pair -->
+        <itemColumns>6</itemColumns>
+      </step>
+      <step id="pickup_logs" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_logs" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_signpost_check">
+    <name>
+      <de>Wegweiser kontrollieren</de>
+      <en>Check the signposts</en>
+    </name>
+    <description>
+      <de>Lukas bittet dich, die Wegweiser am Waldrand zu kontrollieren.</de>
+      <en>Lukas asks you to check the signposts at the forest edge.</en>
+    </description>
+    <type>transport</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>250</money>
+      <relationship>90</relationship>
+    </reward>
+    <steps>
+      <step id="goto_forest" type="goto">
+        <name>
+          <de>Fahre zum Waldrand</de>
+          <en>Drive to the forest edge</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_hunting_stand_repair">
+    <name>
+      <de>Jagdhochsitz reparieren</de>
+      <en>Repair the hunting stand</en>
+    </name>
+    <description>
+      <de>Lukas bittet dich, den Jagdhochsitz abzubauen und wieder instand zu setzen.</de>
+      <en>Lukas asks you to dismantle the hunting stand and repair it.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_stand (dismantle_world_object): world object 'huntingstand' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <timeLimitHours>24</timeLimitHours>
+    <reward>
+      <money>600</money>
+      <relationship>200</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_stand" type="dismantle_world_object">
+        <name>
+          <de>Baue den Jagdhochsitz ab</de>
+          <en>Dismantle the hunting stand</en>
+        </name>
+        <worldObjectName>huntingstand</worldObjectName>
+      </step>
+      <step id="install_stand" type="install_world_object">
+        <name>
+          <de>Setze den Jagdhochsitz ein</de>
+          <en>Reinstall the hunting stand</en>
+        </name>
+        <worldObjectName>huntingstand</worldObjectName>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_forest_path_clear">
+    <name>
+      <de>Waldweg räumen</de>
+      <en>Clear the forest path</en>
+    </name>
+    <description>
+      <de>Lukas bittet dich, den Waldweg von Schnee und Stämmen zu räumen.</de>
+      <en>Lukas asks you to clear snow and logs from the forest path.</en>
+    </description>
+    <type>maintenance</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>700</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="goto_path" type="goto">
+        <name>
+          <de>Fahre zum Waldweg</de>
+          <en>Drive to the forest path</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+      <step id="clear_path" type="clear_snow">
+        <name>
+          <de>Räume den Waldweg</de>
+          <en>Clear the forest path</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_reforestation">
+    <name>
+      <de>Aufforstung</de>
+      <en>Reforestation</en>
+    </name>
+    <description>
+      <de>Lukas braucht Baumschul-Paletten für die Aufforstung. Bringe sie in den Wald.</de>
+      <en>Lukas needs tree nursery pallets for reforestation. Bring them to the forest.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <hideCharacterVehicles>
+      <item>car</item>
+    </hideCharacterVehicles>
+    <hideCharacterVehiclesAtHomebaseOnly>true</hideCharacterVehiclesAtHomebaseOnly>
+    <reward>
+      <money>900</money>
+      <relationship>300</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType" excludeOccupied="true">
+          <character>13</character>
+          <placeType>character_homebase</placeType>
+          <strictPlaceSize>true</strictPlaceSize>
+          <minPlaceSize>vehicle</minPlaceSize>
+          <placeSizes>
+            <item>vehicle</item>
+          </placeSizes>
+          <fallbackPlaceType>dirt_road</fallbackPlaceType>
+        </position>
+      </step>
+      <step id="spawn_pallets" type="spawn_item">
+        <name>
+          <de>Lade die Baumschul-Paletten auf</de>
+          <en>Load the tree nursery pallets</en>
+        </name>
+        <position selector="placeType" excludeOccupied="true">
+          <character>13</character>
+          <placeType>character_homebase</placeType>
+          <strictPlaceSize>true</strictPlaceSize>
+          <minPlaceSize>vehicle</minPlaceSize>
+          <placeSizes>
+            <item>vehicle</item>
+          </placeSizes>
+          <fallbackPlaceType>dirt_road</fallbackPlaceType>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/treeSaplingPallet02/treeSaplingPallet02.xml</palletFilename>
+        <fillType>TREESAPLINGS</fillType>
+        <itemName>treeSaplingPallet</itemName>
+        <amount>5</amount>
+        <itemColumns>2</itemColumns>
+      </step>
+      <step id="pickup_pallets" type="pickup_item">
+        <name>
+          <de>Nimm die Baumschul-Paletten auf</de>
+          <en>Pick up the tree nursery pallets</en>
+        </name>
+        <itemStepRef>spawn_pallets</itemStepRef>
+        <itemName>treeSaplingPallet</itemName>
+      </step>
+      <step id="deliver_pallets" type="deliver_item">
+        <name>
+          <de>Baumschul-Paletten in den Wald</de>
+          <en>Bring tree pallets to the forest</en>
+        </name>
+        <itemStepRef>spawn_pallets</itemStepRef>
+        <itemName>treeSaplingPallet</itemName>
+        <!-- the forest centre is inside the trees; allow the pallets to be dropped in the gap
+             around it (all 5 must stay inside the radius) -->
+        <goalDistanceThreshold>25</goalDistanceThreshold>
+        <!-- R24 M7: a real forest (50 m cell with >= 30 trees), not a selling point -->
+        <deliveryPoint selector="forest" />
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_hunting_exam_papers">
+    <name>
+      <de>Jagdprüfung-Unterlagen</de>
+      <en>Hunting exam papers</en>
+    </name>
+    <description>
+      <de>Lukas braucht nachts die Unterlagen für die Jagdprüfung. Triff ihn und bring die Dokumente zur Verkaufsstelle.</de>
+      <en>Lukas needs the hunting exam papers at night. Meet him and bring the documents to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>600</money>
+      <relationship>280</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>13</character>
+          <placeType>character_homebase</placeType>
+        </position>
+      </step>
+      <step id="meet_lukas" type="meet_character">
+        <name>
+          <de>Triff Lukas</de>
+          <en>Meet Lukas</en>
+        </name>
+        <position selector="placeType">
+          <character>13</character>
+          <placeType>character_homebase</placeType>
+        </position>
+        <conversation ref="conversations/13/quest/lukas_hunting_exam_papers/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Unterlagen</de>
+          <en>Get the papers</en>
+        </name>
+        <position selector="placeType">
+          <character>13</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Unterlagen auf</de>
+          <en>Pick up the papers</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Unterlagen zur Verkaufsstelle</de>
+          <en>Papers to the selling point</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="lukas_log_pickup">
+    <name>
+      <de>Holz abholen</de>
+      <en>Pick up wood</en>
+    </name>
+    <description>
+      <de>Lukas bittet dich, Holz abzuholen und zur Verkaufsstelle zu bringen.</de>
+      <en>Lukas asks you to pick up wood and bring it to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable; echte Wald-Logistik erst nach Wald-Selektor (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Waldrand</de>
+          <en>Drive to the forest edge</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+      <step id="spawn_logs" type="spawn_item">
+        <name>
+          <de>Lade die Stämme auf</de>
+          <en>Load the logs</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>6</logLength>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_logs" type="pickup_item">
+        <name>
+          <de>Nimm die Stämme auf</de>
+          <en>Pick up the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_logs" type="deliver_item">
+        <name>
+          <de>Liefere die Stämme ab</de>
+          <en>Deliver the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_wood_delivery">
+    <name>
+      <de>Holz liefern</de>
+      <en>Deliver wood</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Holzanlieferung: Stämme zur Verkaufsstelle bringen.</de>
+      <en>Recurring wood delivery: bring logs to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable; echte Wald-Logistik erst nach Wald-Selektor (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>500</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Waldrand</de>
+          <en>Drive to the forest edge</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+      <step id="spawn_logs" type="spawn_item">
+        <name>
+          <de>Lade die Stämme auf</de>
+          <en>Load the logs</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>6</logLength>
+        <amount>2</amount>
+      </step>
+      <step id="pickup_logs" type="pickup_item">
+        <name>
+          <de>Nimm die Ware auf</de>
+          <en>Pick up the goods</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_logs" type="deliver_item">
+        <name>
+          <de>Liefere die Ware ab</de>
+          <en>Deliver the goods</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+        <deliveryPoint selector="placeType">
+          <placeType>sell_point</placeType>
+        </deliveryPoint>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_firewood">
+    <name>
+      <de>Brennholz liefern</de>
+      <en>Deliver firewood</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Brennholz-Stämme zur Verkaufsstelle bringen.</de>
+      <en>Recurring task: bring firewood logs to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>13</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable; echte Wald-Logistik erst nach Wald-Selektor (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Waldrand</de>
+          <en>Drive to the forest edge</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+      </step>
+      <step id="spawn_logs" type="spawn_item">
+        <name>
+          <de>Lade die Stämme auf</de>
+          <en>Load the logs</en>
+        </name>
+        <position selector="placeType">
+          <placeType>roadside_trees</placeType>
+        </position>
+        <itemType>log</itemType>
+        <treeType>lodgepolePine</treeType>
+        <logLength>6</logLength>
+        <amount>3</amount>
+      </step>
+      <step id="pickup_logs" type="pickup_item">
+        <name>
+          <de>Nimm die Stämme auf</de>
+          <en>Pick up the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+      </step>
+      <step id="deliver_logs" type="deliver_item">
+        <name>
+          <de>Liefere die Stämme ab</de>
+          <en>Deliver the logs</en>
+        </name>
+        <itemStepRef>spawn_logs</itemStepRef>
+        <itemName>log</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+</quests>

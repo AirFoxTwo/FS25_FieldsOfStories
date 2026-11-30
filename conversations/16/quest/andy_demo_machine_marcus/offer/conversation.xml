@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got something for you: the demo tractor is waiting at the dealer, and Marcus wants to try it for a day at his farm. Pick it up, bring it to him and park it in his yard." text_de="Ich hab da was für dich: Der Vorführtraktor steht beim Händler bereit, und Markus will ihn einen Tag auf seinem Hof testen. Hol ihn ab, bring ihn zu ihm und stell ihn auf seinem Hof ab." />
+  <entry id="2" previousId="1" speaker="player" text_en="And then?" text_de="Und dann?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Then you call me, and afterwards you pass the hand-over on to Marcus so he knows the machine is with him. The dealer collects it again later." text_de="Dann rufst du mich an, und danach gibst du Markus die Übergabe durch, damit er weiß, dass die Maschine bei ihm steht. Der Händler holt sie später wieder ab." />
+  <entry id="4" previousId="3" speaker="player" text_en="Okay, I'll get the tractor and bring it to Marcus." text_de="Okay, ich hol den Traktor und bring ihn zu Markus." startQuest="andy_demo_machine_marcus" />
+  <entry id="5" previousId="3" speaker="player" text_en="Today doesn't suit me." text_de="Heute passt es mir nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Nice one. Marcus is waiting already, and you've got his number." text_de="Stark. Markus wartet schon, und seine Nummer hast du ja." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="No problem. Then I'll ask someone else." text_de="Kein Ding. Dann frag ich jemand anderen." />
+  <entry id="8" previousId="6" speaker="player" text_en="I'll head to the dealer then." text_de="Ich mach mich dann auf den Weg zum Händler." />
+</conversation>

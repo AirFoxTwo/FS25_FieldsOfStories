@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good morning, Joe. I wanted to leave the Enyaq here for a bit; it needs to be checked again." text_de="Morgen, Joe. Ich wollte den Enyaq kurz hier lassen, der will mal wieder durchgecheckt werden."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's wrong with it this time? Is it the electronics again?" text_de="Was fehlt ihm denn? Wieder die Elektronik?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The charging flap acts up occasionally. And the infotainment is slow to respond." text_de="Die Ladeklappe zickt ab und zu. Und das Infotainment reagiert träge."/>
+  <entry id="4" previousId="3" speaker="player" text_en="That sounds like a software issue. I had that with mine as well." text_de="Das klingt nach Software. Hatte ich bei meinem auch."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be. The workshop said there's an update available." text_de="Kann gut sein. Die Werkstatt meinte, da gäbe es ein Update." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Are you bringing it in for inspection or just for the current problem?" text_de="Bringst du ihn zur Inspektion oder nur wegen dem aktuellen Problem?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="An inspection is due anyway, so they can take care of that at the same time." text_de="Eine Inspektion steht eh an, dann können sie das gleich mitmachen." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Electric cars have their quirks." text_de="Elektroautos haben eben ihre Eigenheiten."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Well, if you drive electric, you have to get used to that kind of thing." text_de="Na ja, wenn man elektrisch fährt, muss man sich an so was gewöhnen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="But the drive is quite pleasant, isn't it?" text_de="Aber der Antrieb ist schon angenehm, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, it is. And most of the time the range is sufficient for the area." text_de="Ja, das schon. Und meistens reicht die Reichweite für den Ort." relationship="plus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="I'm sticking with diesel for now." text_de="Ich bleib erstmal beim Diesel."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It has its advantages. But the Enyaq is suitable for my trips." text_de="Hat auch seine Vorteile. Für meine Fahrten passt der Enyaq aber." relationship="plus"/>
+  <entry id="14" previousId="9" speaker="player" text_en="Maybe it'll get better with the updates." text_de="Vielleicht legt sich das mit den Updates."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I hope so. Otherwise, I'll have to stop by here more often." text_de="Das hoffe ich. Sonst muss ich öfter hier vorbeischauen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I heard you want to put forward the funding program for the industrial area." text_de="Ich hab gehört, du willst das Förderprogramm fürs Gewerbegebiet einbringen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that's on my mind. We need to finally get the industrial area in order." text_de="Ja, das liegt mir im Kopf. Wir müssen das Gewerbegebiet endlich auf Vordermann bringen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="The craft businesses are probably already waiting for that." text_de="Die Handwerksbetriebe warten da sicher schon drauf."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I hope so. Some may urgently need to expand." text_de="Das hoffe ich. Einige könnten dringend erweitern." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Do you already have an idea of how you will finance the contributions?" text_de="Hast du denn schon eine Idee, wie du die Eigenanteile finanzierst?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Financing is the key point. I don't want to touch the road maintenance reserves." text_de="Die Finanzierung ist der springende Punkt. Ich will die Straßenunterhalt-Rücklagen nicht anfassen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Maybe there are subsidies from the state." text_de="Vielleicht gibt es Zuschüsse vom Land."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That's exactly what I'm counting on. The application is the first step." text_de="Genau darauf setze ich. Der Antrag ist der erste Schritt." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Do you need to rearrange the budget then?" text_de="Musst du den Haushalt dann umschichten?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I want to try to solve it without touching the road reserves." text_de="Ich will versuchen, es ohne Eingriff in die Straßenrücklagen zu lösen." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Sounds like a sensible step for the area." text_de="Klingt nach einem sinnvollen Schritt für den Ort."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It would send a clear signal for the business location." text_de="Es wäre ein klares Signal für den Gewerbestandort." relationship="plus"/>
+  <entry id="28" previousId="1" speaker="player" text_en="Oh, are you off again? Looks like a busy day ahead." text_de="Na, bist du auch gleich wieder weg? Sieht nach einem vollen Tag aus."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Today is one of those days when the list just doesn't get shorter." text_de="Heute ist wieder einer dieser Tage, an denen die Liste einfach nicht kürzer wird."/>
+  <entry id="30" previousId="29" speaker="player" text_en="I know that. The work never stops." text_de="Das kenne ich. Die Arbeit hört nie auf."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's true. And then there are all the meetings on top of that." text_de="Stimmt. Und dann kommen noch die ganzen Besprechungen dazu."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Sounds like a meeting that's going to be long." text_de="Klingt nach einer Sitzung, die lang wird."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That may well be. The agenda is full." text_de="Das kann gut sein. Die Tagesordnung ist voll." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Well then, good luck with that." text_de="Na dann, viel Erfolg dabei."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Thanks. I hope there are no surprises." text_de="Danke. Ich hoffe, es gibt keine Überraschungen." relationship="plus"/>
+  <entry id="36" previousId="29" speaker="player" text_en="Do you have an appointment after this one today?" text_de="Hast du heute noch einen Termin nach dem hier?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, right at the town hall. A few documents are already waiting." text_de="Ja, gleich im Rathaus. Da warten schon ein paar Unterlagen." relationship="plus"/>
+  <entry id="38" previousId="29" speaker="player" text_en="At least the car has been dropped off, that's taken care of too." text_de="Wenigstens ist der Wagen abgegeben, das ist auch erledigt."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Right. One less item on the list." text_de="Richtig. Ein Punkt weniger auf der Liste." relationship="plus"/>
+</conversation>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Rain. That'll set the schedule back." text_de="Regen. Das wirft den Zeitplan zurück."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Only if we let it. The data still points to a good season." text_de="Nur wenn wir es zulassen. Die Daten deuten weiterhin auf eine gute Saison."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You always have a number for everything." text_de="Du hast für alles immer eine Zahl parat."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Numbers won't dry the fields, though." text_de="Zahlen trocknen die Felder aber auch nicht."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="No, but they tell me when to act. That's half the battle." text_de="Nein, aber sie sagen mir, wann ich handeln muss. Das ist die halbe Miete." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't have the patience for this today." text_de="Dafür habe ich heute nicht die Geduld." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Understood. I'll leave you to your data." text_de="Verstanden. Ich lasse dich mit deinen Daten allein."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Appreciated. There's a lot riding on this season." text_de="Das schätze ich. In dieser Saison steckt viel." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The stick is handed in at the lab. The measuring series are there." text_de="Der Stick ist im Labor abgegeben. Die Messreihen sind da." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And in time?" text_de="Und rechtzeitig?" />
+  <entry id="3" previousId="2" speaker="player" text_en="In time. I handed it in at the desk myself." text_de="Rechtzeitig. Ich hab ihn selbst am Empfang abgegeben." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the run is saved." text_de="Dann ist der Durchlauf gerettet." />
+  <entry id="5" previousId="4" speaker="player" text_en="That was close, wasn't it?" text_de="Das war knapp, oder?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="It was. Thank you!" text_de="War es. Danke!" relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car is nearly empty, and last week I drove the needle right into the red." text_de="Mein Auto ist fast leer, und letzte Woche hab ich die Nadel bis in den roten Bereich gefahren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you fill it up and put it back in its spot?" text_de="Würdest du es volltanken und wieder an seinen Platz stellen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="And it didn't give up on you?" text_de="Und da ist es nicht stehen geblieben?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="No. But I did the last few kilometres at walking pace, asking myself what I'd do if it died on me." text_de="Nein. Aber ich bin die letzten Kilometer im Schritttempo gefahren und hab mich gefragt, was ich mache, wenn es ausgeht." />
+  <entry id="5" previousId="4" speaker="player" text_en="Give me the key, I'll drive it to the fuel station." text_de="Gib mir den Schlüssel, ich fahr es zur Tankstelle." startQuest="john_refuel_car" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, I've still got something on." text_de="Heute nicht, bei mir steht noch was an." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Then I can drive all week without staring at the gauge." text_de="Danke. Dann fahr ich die Woche über, ohne auf die Anzeige zu starren." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's fine. I don't want to ask you for help over every tank of fuel." text_de="Schon gut. Ich will dich nicht wegen jedem Tank um Hilfe bitten." />
+</conversation>

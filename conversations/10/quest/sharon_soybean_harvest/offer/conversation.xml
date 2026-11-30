@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My soybean field is ripe, and I have no combine available." text_de="Mein Sojafeld steht reif, und ich habe keinen Drescher zur Verfügung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="There's a loaned one waiting for me at the dealer, with header and trailer." text_de="Beim Händler steht einer für mich bereit, samt Mähwerk und Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I'm to harvest it?" text_de="Und ich soll ernten?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Harvest it, bring the grain to my farm and return the combine afterwards. Properly and completely, I need the yield for my figures." text_de="Ernten, das Korn zu mir auf den Hof und den Drescher anschließend zurück. Sauber und vollständig, ich brauche die Ernte für meine Zahlen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the combine and do the field." text_de="Ich hole den Drescher und mache das Feld." startQuest="sharon_soybean_harvest" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that in the next few days." text_de="Das schaffe ich in den nächsten Tagen nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I won't forget that." text_de="Danke. Das rechne ich dir hoch an." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. But the field won't wait, you know that." text_de="Verstanden. Aber das Feld wartet nicht, das weißt du." />
+</conversation>

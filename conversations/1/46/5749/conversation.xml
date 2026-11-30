@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, come sit with us. We were just talking about the new water trough in the chicken run." text_de="Na, setz dich doch zu uns. Wir haben gerade über die neue Tränke im Hühnerauslauf gesprochen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="And? Are the hens managing with it?" text_de="Und? Kommen die Hennen damit zurecht?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Hard to say. I have the feeling they're drinking more, but I'm not sure." text_de="Schwer zu sagen. Ich hab das Gefühl, sie trinken mehr, aber sicher bin ich mir nicht."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe you should just check the water level." text_de="Vielleicht solltest du einfach mal nach dem Wasserstand schauen."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, I will. I'm curious to see if the water level is really different from the old bowl." text_de="Ja, das mach ich. Ich bin gespannt, ob der Wasserstand wirklich anders ist als bei der alten Schale." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="The old bowl might have been more familiar to them." text_de="Die alte Schale war ihnen vielleicht vertrauter."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Could be. But I have the feeling they've been to the new trough more often." text_de="Kann gut sein. Aber ich hab das Gefühl, sie sind schon öfter an der neuen Tränke." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="The main thing is that they have enough water, right?" text_de="Hauptsache, sie haben genug Wasser, oder?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, of course. As long as they're drinking, everything is fine. I just want to make sure they're not taking in less." text_de="Ja, klar. Solange sie trinken, ist alles gut. Ich will nur sichergehen, dass sie nicht weniger aufnehmen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="I saw a few hens at it this morning." text_de="Ich hab heute Morgen gesehen, dass ein paar Hennen dran waren."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, they were curious. I'm still not sure if they're really drinking more." text_de="Ja, sie waren neugierig. Ob sie wirklich mehr Wasser aufnehmen, weiß ich noch nicht."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Maybe they're just getting used to it." text_de="Vielleicht gewöhnen sie sich gerade um."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I think so too. At first, they're always a bit skeptical about new things." text_de="Das denke ich auch. Am Anfang sind sie ja immer etwas skeptisch bei Neuem." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Was the old bowl often empty?" text_de="War die alte Schale denn oft leer?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Not often, but sometimes I did have to refill it. The new one is just bigger." text_de="Nicht oft, aber manchmal musste ich schon nachfüllen. Die neue ist einfach größer."/>
+  <entry id="16" previousId="15" speaker="player" text_en="Then you have to go out less often. That's a good thing." text_de="Dann musst du weniger oft raus. Das ist doch gut."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, that's true. I'm curious to see if the water level confirms that." text_de="Ja, das stimmt. Ich bin gespannt, ob der Wasserstand das bestätigt." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="Maybe they're drinking more now because it's easier for them to reach." text_de="Vielleicht trinken sie jetzt mehr, weil sie es leichter erreichen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Could be. Maybe we should just observe if they go over more often." text_de="Kann sein. Vielleicht sollten wir einfach beobachten, ob sie öfter hingehen." relationship="plus"/>
+  <entry id="20" previousId="11" speaker="player" text_en="I found the old bowl a bit impractical because it got dirty so quickly." text_de="Ich fand die alte Schale manchmal unpraktisch, weil sie so schnell dreckig wurde."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's true, the old bowl really got dirty faster. The new one is easier to maintain." text_de="Stimmt, die alte Schale war wirklich schneller dreckig. Die neue ist da pflegeleichter."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Then the switch might be worth it after all." text_de="Dann lohnt sich die Umstellung ja vielleicht doch."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I think so. In the end, it matters that they are well taken care of." text_de="Ich denke schon. Am Ende zählt, dass sie gut versorgt sind." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="And clean water is also important for their health." text_de="Und sauberes Wasser ist auch wichtig für die Gesundheit."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Definitely. And if they bring less dirt into the water, that's a plus." text_de="Auf jeden Fall. Und wenn sie weniger Dreck ins Wasser bringen, ist das ein Plus." relationship="plus"/>
+  <entry id="26" previousId="1" speaker="player" text_en="The old bowl was perfectly fine, wasn't it?" text_de="Die alte Schale war doch völlig in Ordnung, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, but the new one is bigger, so I don't have to refill it as often. Let's see if they accept it." text_de="Ja, aber die neue ist größer, da muss ich nicht so oft nachfüllen. Mal sehen, ob sie sie annehmen."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Then the new one is more practical." text_de="Dann ist die neue ja praktischer."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, I hope it really saves me work. We will see." text_de="Ja, ich hoffe, sie spart mir wirklich Arbeit. Wir werden sehen."/>
+  <entry id="30" previousId="29" speaker="player" text_en="If they miss the old bowl, maybe they will still be okay with the new one." text_de="Wenn sie die alte Schale vermissen, finden sie die neue vielleicht trotzdem okay."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, I hope so. Maybe they will get used to it faster than you think." text_de="Ja, das hoffe ich. Vielleicht gewöhnen sie sich schneller dran, als man denkt." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="Do you still have the old bowl?" text_de="Hast du die alte Schale eigentlich noch?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I still have the old bowl standing in the corner. If they really don't like the new one, I can swap it back." text_de="Die alte Schale hab ich noch in der Ecke stehen. Falls sie die neue wirklich nicht mögen, kann ich zurücktauschen." relationship="plus"/>
+  <entry id="34" previousId="27" speaker="player" text_en="Maybe they will like the fresh water more if it stays clean longer." text_de="Vielleicht mögen sie das frische Wasser mehr, wenn es länger sauber bleibt."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="That would be nice. If the water stays fresh longer, it's better for the hens." text_de="Das wäre schön. Wenn das Wasser länger frisch bleibt, ist das für die Hennen besser."/>
+  <entry id="36" previousId="35" speaker="player" text_en="I could come to the barn with you next time and take a look at it." text_de="Ich könnte das nächste Mal mit in den Stall kommen und mir das ansehen."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Yes, I'm curious what you think about it. I'll check the water level first, then we'll see." text_de="Ja, ich bin gespannt, was du davon hältst. Ich schau mir zuerst den Wasserstand an, dann sehen wir weiter." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="The hens seem to be satisfied if they are not complaining." text_de="Die Hennen scheinen ja zufrieden, wenn sie nicht meckern."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="That's true, as long as they are satisfied, it's fine. I'll just keep observing that." text_de="Stimmt, solange sie zufrieden sind, passt es. Ich beobachte das einfach weiter." relationship="plus"/>
+</conversation>

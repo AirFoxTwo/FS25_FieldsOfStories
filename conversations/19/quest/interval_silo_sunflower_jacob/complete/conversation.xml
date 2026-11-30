@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The sunflower load is at the official station, and the loan truck and semi-trailer are back at your yard." text_de="Die Sonnenblumenfuhre ist an der offiziellen Annahmestelle, und Leih-LKW und Sattelauflieger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. Now I can follow up on the sale without wondering about the delivery." text_de="Gut. Jetzt kann ich den Verkauf weiter abwickeln, ohne mir um die Lieferung Gedanken zu machen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Everything is delivered, and your equipment is back." text_de="Alles ist abgeliefert, und dein Gespann ist wieder da." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thanks. I'll keep the sale on my account and pay you separately for your time." text_de="Danke. Der Verkauf läuft über meine Abrechnung, deine Zeit bezahle ich getrennt." relationship="plus" />
+</conversation>

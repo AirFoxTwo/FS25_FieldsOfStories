@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I got the quantities muddled when I ordered at the shop. Now five pallets are standing there in my name." text_de="Ich hab beim Bestellen im Laden die Mengen verdreht. Jetzt stehen dort fünf Paletten auf meinen Namen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you collect the whole stack and drive it over? It has to be at ours by this evening, otherwise my day's done for." text_de="Würdest du den ganzen Stapel holen und herfahren? Bis heute Abend muss es bei uns stehen, sonst ist mein Tag gelaufen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Five pallets? How does that even happen?" text_de="Fünf Paletten? Wie geht denn sowas?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Two lists, both typed in and both sent off — I only noticed when the confirmation came. At least I have clothes for a year now." text_de="Zwei Listen, beide abgetippt und abgeschickt — gemerkt hab ich es erst, als die Bestätigung kam. Immerhin hab ich jetzt Kleidung für ein Jahr." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do it. But next time you type that order twice, slowly." text_de="Ich mach das. Aber die nächste Bestellung tippst du zweimal langsam." startQuest="mary_big_shopping" />
+  <entry id="6" previousId="4" speaker="player" text_en="Five pallets is more than I can do today." text_de="Fünf Paletten schaffe ich heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And the dinner I owe you for this isn't coming out of a packet." text_de="Danke dir. Und das Essen, das ich dir dafür schulde, kommt nicht aus der Tüte." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I see. Then I'll call the shop and ask very meekly." text_de="Verstehe. Dann ruf ich im Laden an und frag ganz kleinlaut." />
+</conversation>

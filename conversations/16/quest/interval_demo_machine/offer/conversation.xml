@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The next demo machine is at the dealer lot." text_de="Die nächste Vorführmaschine steht am Händlerplatz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Bring it to my yard, I need it here." text_de="Bring sie mir in den Hof, ich brauch sie hier." />
+  <entry id="3" previousId="2" speaker="player" text_en="Same routine again?" text_de="Wieder dieselbe Nummer?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Same routine again. You know the way by now." text_de="Wieder dieselbe Nummer. Du kennst den Weg ja schon." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get it." text_de="Ich hol sie." startQuest="interval_demo_machine" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not this time." text_de="Diesmal nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. As always." text_de="Stark. Wie immer." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No worries. I'll ask again next time." text_de="Kein Ding. Frag ich beim nächsten Mal wieder." />
+</conversation>

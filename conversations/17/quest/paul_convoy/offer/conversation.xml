@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Tractor and trailer have to go to the workshop together." text_de="Traktor und Anhänger müssen zusammen zur Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The brake on the trailer pulls to one side." text_de="Die Bremse vom Anhänger zieht auf einer Seite." />
+  <entry id="3" previousId="2" speaker="player" text_en="Both at once?" text_de="Beides auf einmal?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, exactly." text_de="Ja, genau." />
+  <entry id="5" previousId="4" speaker="player" text_en="Sure, I'll take that on." text_de="Klar, das übernehme ich." startQuest="paul_convoy" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today's too tight for that, Paul." text_de="Heute wird das zu eng, Paul." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Take it easy on the road, the trailer brakes unevenly." text_de="Gut. Fahr ruhig, der Anhänger bremst ungleich." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then it'll have to wait until tomorrow." text_de="Verstanden. Dann muss es bis morgen warten." />
+</conversation>

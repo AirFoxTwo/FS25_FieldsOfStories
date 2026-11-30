@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Lovely sunshine today, isn't it?" text_de="Schöne Sonne heute, nicht wahr?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It is. On a day like this the work feels a lot lighter." text_de="Ja, wirklich. An so einem Tag geht die Arbeit gleich viel leichter von der Hand."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Then let's make the most of it." text_de="Dann machen wir das Beste daraus."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I can't really enjoy it, there's far too much to do." text_de="Ich kann das Wetter gerade nicht wirklich genießen, es ist einfach zu viel zu tun."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's true, but in this weather we get through far more than in the rain." text_de="Das stimmt, aber bei diesem Wetter schaffen wir viel mehr als im Regen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then I won't keep you. I'll take care of the rest inside." text_de="Dann halte ich dich nicht auf. Ich kümmere mich drinnen um den Rest." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Thanks. It's good to know someone's looking after things." text_de="Danke. Es ist gut zu wissen, dass sich jemand um alles kümmert."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Always. We're a team, after all." text_de="Immer doch. Wir sind schließlich ein Team." relationship="plus"/>
+</conversation>

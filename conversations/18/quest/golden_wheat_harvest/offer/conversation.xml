@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="This might be my best wheat in years." text_de="Das ist vielleicht mein bester Weizen seit Jahren." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And I can't bring it in myself. My combine is in the workshop, and at the dealer there's a loaned machine with header and trailer for that field." text_de="Und genau den kann ich nicht selbst einfahren. Mein Drescher ist in der Werkstatt, für das Feld steht beim Händler eine Leihmaschine samt Mähwerk und Anhänger." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the loaned machine goes back afterwards?" text_de="Und die Leihmaschine muss hinterher zurück?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, back to the dealer. I can't manage the field and the return, not with the way my week looks." text_de="Ja, zurück zum Händler. Ich schaffe weder das Feld noch die Rückgabe, nicht bei der Woche." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll harvest the wheat with the loaned machine and bring it back." text_de="Ich ernte den Weizen mit der Leihmaschine und bring sie zurück." startQuest="golden_wheat_harvest" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't take that on." text_de="Das kann ich nicht übernehmen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And the grain goes to my farm, not somewhere else." text_de="Danke dir. Und das Korn geht zu meinem Hof, nicht irgendwo anders hin." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Then that's the harvest I'm most worried about." text_de="Dann ist das die Ernte, um die ich mich am meisten sorge." />
+</conversation>

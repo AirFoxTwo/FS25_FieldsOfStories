@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do the other farms listen to your advice?" text_de="Hören die anderen Höfe auf deinen Rat?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Some do. The ones who don't usually come back with a question afterwards." text_de="Manche. Die anderen kommen danach meistens mit einer Frage zurück."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That must be satisfying." text_de="Das muss befriedigend sein."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must enjoy being right." text_de="Du genießt es sicher, recht zu haben."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'd rather they got it right the first time. Being right is expensive for everyone." text_de="Mir wäre lieber, sie hätten es gleich richtig gemacht. Recht zu haben ist für alle teuer." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't enjoy it. I just write it down." text_de="Ich genieße es nicht. Ich schreibe es nur auf." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you keep a record of that too." text_de="Das hältst du also auch fest."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Everything. It's the only way to learn from my own mistakes twice." text_de="Alles. Nur so lerne ich aus meinen Fehlern zweimal." relationship="plus"/>
+</conversation>

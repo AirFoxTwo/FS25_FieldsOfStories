@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm completely snowed under right now." text_de="Ich bin gerade völlig im Stress." />
+  <entry id="2" previousId="1" speaker="npc" text_en="There's a demo combine at the dealer that has to go to the workshop. I won't get out there today." text_de="Beim Händler steht ein Vorführmähdrescher, der in die Werkstatt muss. Ich schaff es heute nicht, da rauszufahren." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I should take it there?" text_de="Und ich soll ihn hinbringen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="If you'd be so kind. Pick it up at the dealer lot and take it to the workshop. That's all." text_de="Wenn du so nett wärst. Hol ihn am Händlerplatz ab und bring ihn zur Werkstatt. Das ist alles." />
+  <entry id="5" previousId="4" speaker="player" text_en="Is it ready?" text_de="Steht er bereit?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="It's ready, you only have to drive it. The workshop does the rest." text_de="Er steht bereit, du musst ihn nur fahren. Alles andere macht die Werkstatt." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll get the combine and take it to the workshop." text_de="Okay, ich hol den Drescher und bring ihn zur Werkstatt." startQuest="marcus_combine_workshop_pool" />
+  <entry id="8" previousId="6" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. That really takes something off me." text_de="Danke. Das nimmt mir wirklich was ab." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="I understand. Then I'll have to see how I fit it in." text_de="Verstehe. Dann muss ich sehen, wie ich es dazwischen schiebe." />
+</conversation>

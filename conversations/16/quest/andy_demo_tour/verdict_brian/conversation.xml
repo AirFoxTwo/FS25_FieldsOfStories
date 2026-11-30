@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Morning. The tractor's back in the yard, I just parked it." text_de="Morgen. Der Traktor steht wieder im Hof, ich hab ihn gerade abgestellt." />
+  <entry id="2" previousId="1" speaker="player" text_en="Morning. Then tell me straight - what did you make of it?" text_de="Morgen. Dann sag es mir direkt - was hältst du von ihm?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Better than I expected. It pulls cleanly under load." text_de="Besser, als ich erwartet hätte. Er zieht sauber unter Last." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And it stays steady on the headland, it doesn't start hopping when you turn in." text_de="Und er bleibt am Vorgewende ruhig, er fängt beim Eindrehen nicht an zu hüpfen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Anything you didn't like?" text_de="Gab es was, das dir nicht gefallen hat?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="The display. I want my data out of it, not just nice numbers on the screen. That would have to work first." text_de="Das Display. Ich will meine Daten da raus haben, nicht nur schöne Zahlen auf dem Bildschirm. Das müsste zuerst funktionieren." />
+  <entry id="7" previousId="6" speaker="player" text_en="And otherwise?" text_de="Und sonst?" />
+  <entry id="8" previousId="7" speaker="npc" text_en="Otherwise nothing. It ran the way I run mine, and it didn't complain." text_de="Sonst nichts. Er lief so, wie ich meine laufen lasse, und hat sich nicht beschwert." />
+  <entry id="9" previousId="8" speaker="player" text_en="Would you take it, then?" text_de="Würdest du ihn dann nehmen?" />
+  <entry id="10" previousId="9" speaker="npc" text_en="If the data side fits, yes. But I'd want it here for a proper test, not just an afternoon." text_de="Wenn die Datenseite passt, ja. Aber ich will ihn für einen richtigen Test hier haben, nicht nur für einen Nachmittag." />
+  <entry id="11" previousId="10" speaker="player" text_en="I'll pass that on. Thanks - I'll take it with me now." text_de="Das geb ich weiter. Danke - dann nehm ich ihn jetzt mit." />
+  <entry id="12" previousId="11" speaker="npc" text_en="Do that. And if Andy wants a serious test, he knows where I am." text_de="Mach das. Und wenn Andy einen ernsthaften Test will, weiß er, wo ich bin." relationship="plus" />
+</conversation>

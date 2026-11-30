@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is sowing your favourite part of the year?" text_de="Ist die Aussaat dein liebster Teil des Jahres?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The seedlings on the windowsill are. All those little green promises." text_de="Die Setzlinge auf der Fensterbank sind es. All die kleinen grünen Versprechen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then they all need pricking out." text_de="Und dann müssen alle pikiert werden."/>
+  <entry id="4" previousId="2" speaker="player" text_en="It's just seeds in soil, isn't it?" text_de="Es sind doch nur Samen in Erde, oder?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Just seeds in soil. And a month later you can't keep up with the courgettes." text_de="Nur Samen in Erde. Und einen Monat später kommst du mit den Zucchini nicht mehr nach." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Seeds in soil is how every meal you've eaten started." text_de="Samen in Erde ist der Anfang von jedem Essen, das du je gegessen hast." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you ever sow too much?" text_de="Säst du manchmal zu viel?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Every year. Then I give the rest away and everyone's happy." text_de="Jedes Jahr. Dann verschenke ich den Rest und alle sind zufrieden." relationship="plus"/>
+</conversation>

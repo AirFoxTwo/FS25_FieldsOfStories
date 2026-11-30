@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The parts are at the parlour. All four pallets, nothing damaged." text_de="Die Teile stehen am Melkstand. Alle vier Paletten, nichts beschädigt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Nothing damaged? That was exactly my worry." text_de="Nichts beschädigt? Genau davor hatte ich Sorge." />
+  <entry id="3" previousId="2" speaker="player" text_en="All intact, I set down every one separately." text_de="Alles ganz, ich hab jede einzeln abgesetzt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That takes a lot of pressure off me." text_de="Das nimmt mir viel Druck." />
+  <entry id="5" previousId="4" speaker="player" text_en="They can have a look at it now." text_de="Die können es sich jetzt ansehen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, and if anything else comes up I'll ask you first." text_de="Danke, und wenn wieder was ansteht, frag ich dich zuerst." relationship="plus" />
+</conversation>

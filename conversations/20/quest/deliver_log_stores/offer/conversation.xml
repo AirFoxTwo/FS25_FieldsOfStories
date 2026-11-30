@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's a log store in my yard that really can't stay there." text_de="Bei mir im Hof steht ein Holzunterstand, der da wirklich nicht bleiben kann." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to go to the selling point. It's very heavy, nothing moves on its own there." text_de="Der muss zur Verkaufsstelle. Er ist sehr schwer, da bewegt sich von allein nichts." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll load it with a crane and bring it over." text_de="Ich lad ihn mit dem Kran und bring ihn rüber." startQuest="deliver_log_stores" />
+  <entry id="4" previousId="2" speaker="player" text_en="That's too big for me today." text_de="Das ist mir heute zu groß." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! With a crane or a loader it should work." text_de="Danke dir! Mit Kran oder Frontlader sollte es klappen." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand, then it stays for now." text_de="Verstehe, dann bleibt er erst mal." />
+</conversation>

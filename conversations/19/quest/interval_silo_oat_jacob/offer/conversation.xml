@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've sold part of my oat harvest to the grain dealer. The roughly 15,000 litres haven't left my silo yet; would you make the trip to the official unloading station with the loan truck and semi-trailer?" text_de="Einen Teil meiner Haferernte habe ich an den Getreidehändler verkauft. Die rund 15.000 Liter sind noch in meinem Silo; würdest du die Fahrt zur offiziellen Annahmestelle mit dem Leih-LKW samt Sattelauflieger übernehmen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="I'd just like to know how you'll account for my time." text_de="Ich möchte nur wissen, wie du meinen Zeitaufwand abrechnest." />
+  <entry id="3" previousId="2" speaker="npc" text_en="The sale proceeds stay on my account; I'll pay you separately for your time." text_de="Der Verkaufserlös läuft über meine Abrechnung; deine Zeit bezahle ich davon getrennt." />
+  <entry id="4" previousId="3" speaker="player" text_en="Good, then that's settled." text_de="Gut, dann ist das geklärt." startQuest="interval_silo_oat_jacob" />
+  <entry id="5" previousId="3" speaker="player" text_en="It won't work for me today, sorry." text_de="Heute geht es bei mir nicht, tut mir leid." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you. I appreciate your support." text_de="Danke. Ich schätze deine Unterstützung." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="I understand. No need to apologise." text_de="Das verstehe ich. Kein Grund, dich zu entschuldigen." />
+</conversation>

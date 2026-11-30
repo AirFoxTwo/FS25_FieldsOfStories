@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The six pallets are at the selling point." text_de="Die sechs Paletten sind an der Verkaufsstelle." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All six?" text_de="Alle sechs?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All six, as we discussed." text_de="Alle sechs, wie besprochen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then the market is safe." text_de="Dann ist der Markt gerettet." />
+  <entry id="5" previousId="4" speaker="player" text_en="I was there early enough." text_de="War früh genug dran." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you for being up that early!" text_de="Danke, dass du so früh dran warst!" relationship="plus" />
+</conversation>

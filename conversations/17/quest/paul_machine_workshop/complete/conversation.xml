@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The tractor is back at your yard. Repaired and parked." text_de="Der Traktor steht wieder bei dir im Hof. Repariert und abgestellt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And the clutch?" text_de="Und die Kupplung?" />
+  <entry id="3" previousId="2" speaker="player" text_en="They had a proper look at it. It doesn't grab any more." text_de="Die haben sie sich richtig vorgenommen. Rupft jetzt nicht mehr." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then the trip was worth it." text_de="Gut. Dann hat sich der Weg gelohnt." />
+  <entry id="5" previousId="4" speaker="player" text_en="Glad to hear it." text_de="Freut mich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="That's how I like it. Thanks - that saved me half a day." text_de="So mag ich das. Danke dir - das hat mir einen halben Tag gespart." relationship="plus" />
+</conversation>

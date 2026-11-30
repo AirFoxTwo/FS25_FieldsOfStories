@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What happens on the farm once the harvest is in?" text_de="Was passiert auf dem Hof, wenn die Ernte drin ist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The ground gets worked, the machines get serviced, and the seed gets ordered." text_de="Der Boden wird bearbeitet, die Maschinen werden gewartet, und die Saat wird bestellt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So it never really ends." text_de="Es hört also nie wirklich auf."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You could take a break now." text_de="Du könntest jetzt mal eine Pause machen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It ends when the frost comes. Until then, there's always one more field." text_de="Es endet, wenn der Frost kommt. Bis dahin gibt es immer noch ein Feld." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A break in autumn means a bad spring. I've tried it once." text_de="Eine Pause im Herbst bedeutet einen schlechten Frühling. Ich habe es einmal probiert." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep my break to myself." text_de="Dann behalte ich meine Pause für mich."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Keep it and enjoy it twice, for both of us." text_de="Behalte sie und genieße sie doppelt, für uns beide." relationship="plus"/>
+</conversation>

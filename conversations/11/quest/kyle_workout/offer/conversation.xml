@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two kilometres today, out from my yard and back — running with me?" text_de="Zwei Kilometer, heute, von meinem Hof aus und wieder zurück — läufst du mit?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Today I need someone who stops me from turning round at the halfway point." text_de="Ich brauche heute jemanden, der mich daran hindert, nach der Hälfte umzudrehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="And if I'm already gasping after one kilometre?" text_de="Und wenn ich nach einem Kilometer schon nach Luft schnappe?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I'll do the talking for two. I talk a lot when I run — that's the punishment." text_de="Dann rede ich für zwei. Ich rede beim Laufen viel — das ist die Strafe." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right. I'll come to your place, and then we'll see which of us does the talking." text_de="In Ordnung. Ich komm zu dir, und dann sehen wir, wer von uns beiden redet." startQuest="kyle_workout" />
+  <entry id="6" previousId="4" speaker="player" text_en="No running for me today." text_de="Bei mir wird heute nichts mit Laufen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And afterwards come back to me — I want to hear how it felt." text_de="Gut. Und danach kommst du nochmal zu mir, ich will hören, wie es sich angefühlt hat." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Pity. Then I'll do a short round and tell you how great it was." text_de="Schade. Dann mach ich eine kurze Runde und erzähl dir, wie toll sie war." />
+</conversation>

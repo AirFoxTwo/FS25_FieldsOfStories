@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The feed run for the chickens is due." text_de="Die Futterfuhre für die Hühner steht an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Fifteen tonnes of wheat from Emma. The wheat is in her silo, and it has to be in my silo in three hours." text_de="Fünfzehn Tonnen Weizen von Emma. Der Weizen liegt in ihrem Silo, und in drei Stunden muss er in meinem Silo sein." />
+  <entry id="3" previousId="2" speaker="player" text_en="What do you need from me?" text_de="Was brauchst du von mir?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="My tractor and the trailer. Load nineteen thousand litres at Emma's, unload it into my silo. Completely, I'm counting on the full quantity." text_de="Meinen Traktor und den Anhänger. Bei Emma neunzehntausend Liter laden, bei mir ins Silo abladen. Komplett, ich rechne mit der vollen Menge." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the tractor and trailer and bring the wheat over." text_de="Ich hol Traktor und Anhänger und bringe den Weizen rüber." startQuest="interval_silo_supply" />
+  <entry id="6" previousId="4" speaker="player" text_en="Three hours is too tight for me today." text_de="Drei Stunden sind mir heute zu knapp." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. Rig back at my yard afterwards, trailer unhitched." text_de="Gut. Gespann danach zurück an meinen Hof, Anhänger abgehängt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I'll have to schedule the load differently." text_de="Verstanden. Dann muss ich die Fuhre anders legen." />
+</conversation>

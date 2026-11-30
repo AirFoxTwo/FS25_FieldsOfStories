@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Emma has sold me twelve tonnes of wheat." text_de="Emma hat zwölf Tonnen Weizen an mich verkauft." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The grain is still in her silo, my truck is at my yard." text_de="Das Korn liegt noch in ihrem Silo, mein LKW steht bei mir am Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="What exactly am I driving?" text_de="Was genau soll ich fahren?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="My truck with the semi-trailer. Fifteen thousand litres go in at Emma's, and you tip the load off completely at the official unloading station." text_de="Meinen LKW mit dem Sattelauflieger. Bei Emma kommen fünfzehntausend Liter rein, an der offiziellen Annahmestelle kippst du die Ladung vollständig wieder ab." />
+  <entry id="5" previousId="4" speaker="player" text_en="And how much is it exactly?" text_de="Und wie viel sind es genau?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Twelve tonnes, not eleven and a half. And at the end I want exactly the quantity at the unloading station that went into the trailer at Emma's." text_de="Zwölf Tonnen, nicht elf und ein halb. Und ich will am Ende an der Annahmestelle genau die Menge wiederfinden, die bei Emma in den Auflieger gegangen ist." />
+  <entry id="7" previousId="6" speaker="player" text_en="I'll get the truck, load at Emma's and tip it all at the unloading station." text_de="Ich hol den LKW, lade bei Emma und kippe alles an der Annahmestelle ab." startQuest="susan_silo_grain_haul" />
+  <entry id="8" previousId="6" speaker="player" text_en="Today doesn't suit me." text_de="Heute passt mir das nicht." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thank you. At my yard then: unhitch the semi-trailer and park the truck on its spot. That's all I need." text_de="Danke. Bei mir am Hof dann Auflieger abhängen und den LKW auf seinen Platz stellen. Mehr brauche ich nicht." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="Understood. Then I'll have to plan it differently, and that costs me time." text_de="Verstanden. Dann muss ich anders disponieren, und das kostet mich Zeit." />
+</conversation>

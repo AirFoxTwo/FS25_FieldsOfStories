@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The scrap pile is growing again." text_de="Der Schrottberg wächst wieder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two old carts have to go to the selling point, or I won't have room to manoeuvre here soon." text_de="Zwei alte Karren müssen zur Verkaufsstelle, sonst hab ich hier bald keinen Platz mehr zum Rangieren." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take them over." text_de="Ich bring sie rüber." startQuest="interval_scrap_run" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today it doesn't fit." text_de="Heute passt das nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thanks. Two trips or one with a trailer, up to you." text_de="Danke. Zwei Fahrten oder eine mit Anhänger, wie du magst." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="Fine, then they stay standing." text_de="Gut, dann bleiben sie stehen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a proper lump of dirt standing in my yard." text_de="Ich hab da so einen Dreckklumpen stehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The tractor is caked in mud from the last job. Washed, it should be back in its spot at my place tonight." text_de="Der Traktor ist vom letzten Einsatz voll mit Schlamm. Gewaschen soll er heute Abend wieder auf seinem Platz bei mir stehen." />
+  <entry id="3" previousId="2" speaker="player" text_en="What happened to it?" text_de="Was war denn los?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Wet field, deep tracks, and I didn't pull it out any earlier. Now the dirt is everywhere, even in the cab." text_de="Nasser Acker, tiefe Spur, und ich hab ihn nicht eher rausgezogen. Jetzt hängt der Dreck überall, sogar in der Kabine." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it, wash it down and put it back in its spot." text_de="Ich hol ihn, wasch ihn und stell ihn dir wieder hin." startQuest="paul_machine_wash" />
+  <entry id="6" previousId="4" speaker="player" text_en="Can't manage that today." text_de="Heute schaff ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And park it back where it always stands, that's the important bit." text_de="Gut. Und stell ihn hinterher auf den Platz, wo er immer steht, das ist das Wichtige." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Alright, then it stays dirty a while longer." text_de="Alles klar, dann bleibt er eben noch etwas dreckig." />
+</conversation>

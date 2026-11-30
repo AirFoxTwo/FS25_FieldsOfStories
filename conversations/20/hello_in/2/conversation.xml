@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Emma here! Can you talk?" text_de="Emma hier! Kannst du reden?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, go ahead." text_de="Ja, leg los."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Lovely, because there's something on my mind." text_de="Wunderbar, mir geht nämlich was im Kopf rum." relationship="plus"/>
+</conversation>

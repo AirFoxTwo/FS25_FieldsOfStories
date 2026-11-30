@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The slurry tank is losing slurry, right at the pump. The seal has gone." text_de="Das Güllefass verliert Gülle, und zwar an der Pumpe. Die Dichtung ist hin." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Take it to the workshop, have the pump repaired and wash it afterwards." text_de="Bring es zur Werkstatt, lass die Pumpe reparieren und wasch es danach ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="And back to you afterwards?" text_de="Und danach zurück zu dir?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Unhitch it at my yard, on its spot. I'm up to my neck in jobs, I'm not driving that myself." text_de="Genau. Abkuppeln bei mir am Hof, auf seinen Platz. Ich steck in Aufträgen, ich fahr das nicht selbst." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll take the tank to the workshop." text_de="Gut, ich bring das Fass in die Werkstatt." startQuest="paul_slurry_tank_pump_repair" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today doesn't suit me." text_de="Heute passt mir das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="That works. And washed, yes?" text_de="Das passt so. Und gewaschen, ja?" relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="No problem. Then I'll drive it myself if it gets tight." text_de="Kein Ding. Dann fahr ich selbst, wenn's eng wird." />
+</conversation>

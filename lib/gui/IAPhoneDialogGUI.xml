@@ -1,0 +1,1459 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--
+    Phone shell of Fields of Stories (R19 / M5). Iteration 4 adds the wallpaper + scrim + "materials"
+    panels (readability on any background), a bigger type scale, the clickable contact rows with the
+    missed-call line, and drops the idle sentence. Iterations 1-3 built the iOS-like look on top of
+    the explicit iteration 2 geometry (group header + list spacing, run time in the upper block,
+    call buttons raised into the lower third, secondary "Incoming call" line, round avatars).
+    Iteration 6 is the last UI polish: the Home app tiles sit directly on the wallpaper in a 4-column
+    grid (no card behind them), the Settings app uses the gear of the atlas cell (3,1) and the Social
+    detail page is sized to its content instead of a fixed 600 px card (see IAPhoneDialogGUI.lua).
+
+    Geometry follows gui/phone_bezel_v2_spec.md (all numbers measured from gui/phone_bezel_v2.dds,
+    1024 x 2048 = portrait 1:2). The bezel element is 460 x 920 "px" (= GUI design px of the 1920x1080
+    reference), which is exactly 1:2, so the slice "iaPhoneV2.bezel" is drawn without distortion:
+
+        bezel element   460 x 920   at (0, 0)          - dialogs layer, unchanged
+        screen area     420 x 880   at (20, 20)        - the baked screen of the bezel texture
+        wallpaper       420 x 880   at ( 0,  0) inside the screen, scrim on top (black 55 %)
+        status band     420 x  26   at ( 0, 18) inside the screen  => bezel y 38 .. 64
+                        island of the texture is bezel y 35 .. 68, so the band is island height
+        safe area       392 x 797   at (14, 54) inside the screen  => bezel (34, 74)
+                        ends at bezel y 871 - the home indicator zone (871 .. 920) stays empty
+        header panel    392 x 128 at safe-area y 0      => bezel y 74 .. 202 (title + caller lines)
+        title            40 px high at safe-area y 0    => bezel y 74 .. 114 (28 dp type)
+        contacts panel  392 x 380 at safe-area y 128    => bezel y 202 .. 582
+        call dock       392 x 140 at bottom + 50        => bezel y 607 .. 747
+        call buttons     68 px circle + 22 px caption, bottom row ends at bezel y 803
+                        (68 px above the safe-area bottom, i.e. clear of the home zone)
+        footer panel    392 x  60 at bottom + 0         => close button (16 dp) above the home zone
+
+    IMPORTANT 1 - <margin> is dead weight (measured, "[PHONE_LAYOUT]" in test_logs/phone_look_states.log):
+    FS25 stores <margin> on a GuiElement but does NOT use it for the element's own frame - an element
+    with stretching anchors and <size 100% 100%> stays 100% x 100% of its parent whatever the margin
+    says. Iteration 1 relied on margins, so the screen ("margin 20") and the safe area
+    ("margin 14 54 14 29") were both 460 x 920 at (0, 0): the title sat on the dynamic island, the
+    contact rows ran out of the screen and the captions landed on the home indicator.
+    Everything below is positioned with explicit <position> + <size>; the probe in IAPhoneDialogGUI.lua
+    verifies it. Anchor y sign: with top anchors a negative y moves the element DOWN, with bottom
+    anchors (anchorBottom*) a positive y moves it UP.
+
+    IMPORTANT 2 - colours are LINEAR (measured on the rendered screenshot): a profile colour value is
+    gamma-encoded on output (0.1098 -> sRGB 0.35), so every colour below is the linear form of the
+    intended sRGB tone. The comment gives the intended tone.
+
+    IMPORTANT 3 - RoundCorner paints its fill from <color>, not from <imageColor> (iteration 1 set
+    <color> and got the linear-shifted tone, iteration 2a set <imageColor> and got plain white).
+    Rounded/plain fills therefore use <color> plus an untinted <imageColor 1 1 1 1>. A Button is the
+    opposite: it paints its background from the *image* overlay, so clickable rows/buttons use
+    imageSliceId "gui.colorPreset" with imageColor/imageHighlightedColor (the inherited emptyPanel
+    slice "noSlice" tinted white drew a patch of the base UI atlas - measured on the contact rows).
+
+    IAPhoneDialogGUI:applyArtVariant() swaps the *_legacy profiles in when the v2 textures could not be
+    registered (USE_V2_ART = false or addTextureConfigFile failed): then the shell is the old
+    420 x 780 / iaPhone.bezel shell with the old (explicit) screen box again.
+
+    Buttons: no profile here extends buttonOK / buttonCancel / buttonBack any more. Those carry
+    inputAction + the fs25_wideButton key glyph (the green ESC / Return tile), which was painted on top
+    of the round call buttons, the close button and the paging buttons. The profiles below extend
+    emptyPanel - a plain, transparent, clickable surface whose only content is our own icon + caption.
+    ESC still closes the shell: IAPhoneDialogGUI:inputEvent handles InputAction.MENU_BACK (FS25 has no
+    onEscPressed hook for dialogs, see docs/architecture.md §13.3).
+-->
+<GUI onOpen="onOpen" onClose="onClose">
+    <GuiElement profile="newLayer"/>
+    <Bitmap profile="dialogFullscreenBg"/>
+
+    <GuiElement profile="ia_phone_dialogBg" id="dialogElement">
+        <!-- Bezel: outer transparent reference, inner bitmap carries the overlay slice
+             (gui/IAPhoneTextureV2.xml registered as "iaPhoneV2"). -->
+        <Bitmap profile="ia_phone_frameOuter">
+            <Bitmap profile="ia_phone_frameInner" id="phoneFrameElement"/>
+        </Bitmap>
+
+        <GuiElement profile="ia_phone_screenArea" id="phoneScreenElement">
+            <!-- R19 iteration 4: wallpaper layer filling the whole screen (420 x 880) + dark scrim on
+                 top of it. Draw order = XML order, so everything below is drawn above the scrim.
+                 The image comes from IAPhoneDialogGUI:applyWallpaper (modSettings override ->
+                 gui/phone_wallpaper.dds -> flat colour); without an image only the flat dark fill of
+                 ia_phone_wallpaperFallback stays visible.
+                 R19 fix: the screen is 420 x 880 but the bezel opening is ROUNDED and its real arc
+                 (rect 23.4 / 436.6 dp, r = 38.2 dp) is smaller than this box, so the picture also
+                 covers the frame's inner rim. The mask element below is a sibling of this screen area
+                 (bezel-sized, drawn last): it repaints the frame - inner rim included - over the
+                 picture and crops it exactly on the inner arc, so nothing of the picture is left over
+                 the frame. Without a mask the elements switch to the inset profiles (16 dp). -->
+            <RoundCorner profile="ia_phone_wallpaperFallback" id="wallpaperFallbackElement"/>
+            <Bitmap profile="ia_phone_wallpaper" id="wallpaperElement" visible="false"/>
+            <RoundCorner profile="ia_phone_wallpaperScrim" id="wallpaperScrimElement"/>
+
+            <!-- Status band. The dynamic island is baked into the texture (250x74 px of the texture =
+                 bezel y 35..68) and stays empty: clock on the left, signal + battery on the right.
+                 The band is 26 px high and starts 18 px below the screen top, so its centre is at
+                 bezel y 51 = the island centre. R19 iteration 5: a subtle dark material strip behind
+                 clock/signal/battery (ia_phone_statusBand) so they stay readable on a bright
+                 wallpaper too - the scrim alone left them on the bare picture. -->
+            <GuiElement profile="ia_phone_statusBar" id="statusBarElement">
+                <RoundCorner profile="ia_phone_statusBand" id="statusBandElement"/>
+                <Text profile="ia_phone_statusClock" id="statusTimeElement" text=""/>
+                <GuiElement profile="ia_phone_statusSignal" id="statusSignalElement">
+                    <RoundCorner profile="ia_phone_statusSignalBar1"/>
+                    <RoundCorner profile="ia_phone_statusSignalBar2"/>
+                    <RoundCorner profile="ia_phone_statusSignalBar3"/>
+                </GuiElement>
+                <RoundCorner profile="ia_phone_statusBattery" id="statusBatteryElement">
+                    <RoundCorner profile="ia_phone_statusBatteryFill"/>
+                </RoundCorner>
+            </GuiElement>
+
+            <!-- Content safe area 392 x 797 at screen (14, 54) = bezel (34, 74). Nothing above it up to
+                 the island is used, nothing below bezel y 871 either. -->
+            <GuiElement profile="ia_phone_safeArea" id="safeAreaElement">
+                <!-- Header "materials" panel behind the big title / caller lines: keeps white text
+                     readable even on a white wallpaper (the 55 % scrim alone gives only ~2:1 contrast
+                     there). Same tone as the list panel, drawn before the texts. -->
+                <RoundCorner profile="ia_phone_headerPanel" id="headerPanelElement"/>
+                <Text profile="ia_phone_title" text="$l10n_gui_phone_title_default" id="titleElement"/>
+                <Text profile="ia_phone_subtitle" text="" id="subtitleElement"/>
+                <Text profile="ia_phone_message" text="" id="messageElement"/>
+
+                <!-- R19 / M6 app navigation: back chevron top-left on every app screen except Home (the
+                     same one-level-back as ESC, see IAPhoneDialogGUI:onClickAppBack). -->
+                <Button profile="ia_phone_appBackButton" text="" onClick="onClickAppBack" id="appBackButton" visible="false">
+                    <Bitmap profile="ia_phone_appBackChevron" id="appBackChevron"/>
+                    <Text profile="ia_phone_appBackLabel" text="$l10n_gui_phone_app_back" id="appBackLabel"/>
+                </Button>
+
+                <!-- R17: quest survey call contact. Visible only while a phone_call step with
+                     <playerDial>true</playerDial> waits for the player's press; the label is set
+                     from Lua to the localized "Call <name>" text. Nothing dials automatically. -->
+                <BoxLayout profile="ia_phone_questCallRow" id="questCallRow" visible="false">
+                    <Button profile="ia_phone_questCallButton" text="$l10n_gui_phone_call_contact" onClick="onClickCallQuestContact" id="callQuestButton" visible="false"/>
+                </BoxLayout>
+
+                <!-- Contacts: iOS grouped list on a translucent dark panel (ia_phone_contactsPanel).
+                     Rows are Buttons (click = call this contact, see IAPhoneDialogGUI.dialContact),
+                     64 px high with avatar + name/meta on the left and a chevron on the right;
+                     a missed call shows the red line instead of the meta line. Paginated with the two
+                     buttons below instead of a scrolling list, so the dialog/cursor flow is untouched. -->
+                <RoundCorner profile="ia_phone_contactsBlock" id="contactsBlockElement">
+                    <Text profile="ia_phone_contactsHeader" text="$l10n_gui_phone_contacts_heading" id="contactsHeaderElement"/>
+
+                    <Button profile="ia_phone_contactRow1" onClick="onClickContact1" id="contactRow1">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar1"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon1"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName1"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta1"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed1" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron1"/>
+                    </Button>
+                    <Button profile="ia_phone_contactRow2" onClick="onClickContact2" id="contactRow2">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar2"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon2"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName2"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta2"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed2" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron2"/>
+                    </Button>
+                    <Button profile="ia_phone_contactRow3" onClick="onClickContact3" id="contactRow3">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar3"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon3"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName3"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta3"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed3" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron3"/>
+                    </Button>
+                    <Button profile="ia_phone_contactRow4" onClick="onClickContact4" id="contactRow4">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar4"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon4"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName4"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta4"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed4" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron4"/>
+                    </Button>
+                    <Button profile="ia_phone_contactRow5" onClick="onClickContact5" id="contactRow5">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar5"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon5"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName5"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta5"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed5" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron5"/>
+                    </Button>
+                    <Button profile="ia_phone_contactRow6" onClick="onClickContact6" id="contactRow6">
+                        <RoundCorner profile="ia_phone_contactAvatar" id="contactAvatar6"/>
+                        <Bitmap profile="ia_phone_contactIcon" id="contactIcon6"/>
+                        <Text profile="ia_phone_contactName" text="" id="contactName6"/>
+                        <Text profile="ia_phone_contactMeta" text="" id="contactMeta6"/>
+                        <Text profile="ia_phone_contactMissed" text="" id="contactMissed6" visible="false"/>
+                        <Bitmap profile="ia_phone_contactChevron" id="contactChevron6"/>
+                    </Button>
+
+                    <!-- 1 px separators, right-aligned 312 px wide => left edge 64 px = text column. -->
+                    <RoundCorner profile="ia_phone_contactSeparator1" id="contactSeparator1"/>
+                    <RoundCorner profile="ia_phone_contactSeparator2" id="contactSeparator2"/>
+                    <RoundCorner profile="ia_phone_contactSeparator3" id="contactSeparator3"/>
+                    <RoundCorner profile="ia_phone_contactSeparator4" id="contactSeparator4"/>
+                    <RoundCorner profile="ia_phone_contactSeparator5" id="contactSeparator5"/>
+
+                    <Text profile="ia_phone_contactsEmpty" text="$l10n_gui_phone_idle_contacts_empty" id="contactsEmptyElement" visible="false"/>
+
+                    <GuiElement profile="ia_phone_contactsPaging" id="contactsPagingRow" visible="false">
+                        <Button profile="ia_phone_pagingButtonLeft" text="$l10n_gui_phone_list_prev" onClick="onClickContactsPrev" id="contactsPrevButton"/>
+                        <Text profile="ia_phone_contactsPageLabel" text="" id="contactsPageLabel"/>
+                        <Button profile="ia_phone_pagingButtonRight" text="$l10n_gui_phone_list_next" onClick="onClickContactsNext" id="contactsNextButton"/>
+                    </GuiElement>
+                </RoundCorner>
+
+                <!-- ================= R19 / M6: app screens ================= -->
+                <!-- Home (start screen): iOS-like grid of app tiles, 4 columns, icon tile + name below.
+                     R19 iteration 6: the tiles sit directly on the wallpaper (the header "materials"
+                     panel is hidden on Home, see IAPhoneDialogGUI:refreshAppScreens) and start right
+                     below the status band, like an iPhone home screen. Icon glyphs come from the
+                     iaPhoneIcons atlas (keypad = Phone, chat = Social, reserved = Settings - that
+                     atlas cell holds the gear since R19 iteration 6), no new asset is involved. -->
+                <GuiElement profile="ia_phone_appScreen" id="homeScreenElement">
+                    <Button profile="ia_phone_homeTile1" text="" onClick="onClickAppPhone" id="homeTile1">
+                        <RoundCorner profile="ia_phone_homeTileIcon" id="homeTileIconBg1"/>
+                        <Bitmap profile="ia_phone_homeTileGlyphPhone" id="homeTileGlyph1"/>
+                        <Text profile="ia_phone_homeTileLabel" text="$l10n_gui_phone_app_phone" id="homeTileLabel1"/>
+                    </Button>
+                    <Button profile="ia_phone_homeTile2" text="" onClick="onClickAppSocial" id="homeTile2">
+                        <RoundCorner profile="ia_phone_homeTileIcon" id="homeTileIconBg2"/>
+                        <Bitmap profile="ia_phone_homeTileGlyphSocial" id="homeTileGlyph2"/>
+                        <Text profile="ia_phone_homeTileLabel" text="$l10n_gui_phone_app_social" id="homeTileLabel2"/>
+                    </Button>
+                    <Button profile="ia_phone_homeTile3" text="" onClick="onClickAppSettings" id="homeTile3">
+                        <RoundCorner profile="ia_phone_homeTileIcon" id="homeTileIconBg3"/>
+                        <Bitmap profile="ia_phone_homeTileGlyphSettings" id="homeTileGlyph3"/>
+                        <Text profile="ia_phone_homeTileLabel" text="$l10n_gui_phone_app_settings" id="homeTileLabel3"/>
+                    </Button>
+                    <!-- R19 iteration 8: fourth app is "Setup" - it opens the base-game construction menu
+                         the way the old SHIFT+F3 menu does (IAMapInitDialogGUI:onClickOpenConstructionFoSMenu).
+                         Same grid position and the same glyph as the Map app it replaces; the Map screen
+                         itself is switched off (IAPhoneDialogGUI.ENABLE_MAP_APP = false). -->
+                    <Button profile="ia_phone_homeTile4" text="" onClick="onClickAppSetup" id="homeTile4">
+                        <RoundCorner profile="ia_phone_homeTileIcon" id="homeTileIconBg4"/>
+                        <Bitmap profile="ia_phone_homeTileGlyphSetup" id="homeTileGlyph4"/>
+                        <Text profile="ia_phone_homeTileLabel" text="$l10n_gui_phone_app_setup" id="homeTileLabel4"/>
+                    </Button>
+                </GuiElement>
+
+                <!-- Social app: list of all neighbours (same order as the contact list), one detail page
+                     per neighbour with the data of the former SHIFT+F3 "story" tab. -->
+                <GuiElement profile="ia_phone_appScreen" id="socialScreenElement" visible="false">
+                    <RoundCorner profile="ia_phone_listPanel" id="socialListPanel">
+                        <!-- The screen title in the header panel already names the app; the grouped-list
+                             caption would only repeat it, so it stays hidden. -->
+                        <Text profile="ia_phone_listHeader" text="$l10n_gui_phone_social_heading" id="socialHeaderElement" visible="false"/>
+                        <Button profile="ia_phone_socialRow1" onClick="onClickSocialRow1" id="socialRow1">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg1"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait1"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName1"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta1"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron1"/>
+                        </Button>
+                        <Button profile="ia_phone_socialRow2" onClick="onClickSocialRow2" id="socialRow2">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg2"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait2"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName2"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta2"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron2"/>
+                        </Button>
+                        <Button profile="ia_phone_socialRow3" onClick="onClickSocialRow3" id="socialRow3">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg3"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait3"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName3"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta3"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron3"/>
+                        </Button>
+                        <Button profile="ia_phone_socialRow4" onClick="onClickSocialRow4" id="socialRow4">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg4"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait4"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName4"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta4"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron4"/>
+                        </Button>
+                        <Button profile="ia_phone_socialRow5" onClick="onClickSocialRow5" id="socialRow5">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg5"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait5"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName5"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta5"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron5"/>
+                        </Button>
+                        <Button profile="ia_phone_socialRow6" onClick="onClickSocialRow6" id="socialRow6">
+                            <RoundCorner profile="ia_phone_socialPortraitBg" id="socialPortraitBg6"/>
+                            <Bitmap profile="ia_phone_socialPortrait" id="socialPortrait6"/>
+                            <Text profile="ia_phone_socialName" text="" id="socialName6"/>
+                            <Text profile="ia_phone_socialMeta" text="" id="socialMeta6"/>
+                            <Bitmap profile="ia_phone_contactChevron" id="socialChevron6"/>
+                        </Button>
+                        <RoundCorner profile="ia_phone_contactSeparator1" id="socialSeparator1"/>
+                        <RoundCorner profile="ia_phone_contactSeparator2" id="socialSeparator2"/>
+                        <RoundCorner profile="ia_phone_contactSeparator3" id="socialSeparator3"/>
+                        <RoundCorner profile="ia_phone_contactSeparator4" id="socialSeparator4"/>
+                        <RoundCorner profile="ia_phone_contactSeparator5" id="socialSeparator5"/>
+                        <Text profile="ia_phone_contactsEmpty" text="$l10n_gui_phone_social_empty" id="socialEmptyElement" visible="false"/>
+                        <GuiElement profile="ia_phone_contactsPaging" id="socialPagingRow" visible="false">
+                            <Button profile="ia_phone_pagingButtonLeft" text="$l10n_gui_phone_list_prev" onClick="onClickSocialPrev" id="socialPrevButton"/>
+                            <Text profile="ia_phone_contactsPageLabel" text="" id="socialPageLabel"/>
+                            <Button profile="ia_phone_pagingButtonRight" text="$l10n_gui_phone_list_next" onClick="onClickSocialNext" id="socialNextButton"/>
+                        </GuiElement>
+                    </RoundCorner>
+                </GuiElement>
+
+                <!-- Social detail: portrait (images/<id>.dds via the existing character portrait
+                     registration), role data, relationship level with a points progress bar and the
+                     vehicles / current situation / fieldwork plan of the neighbour. -->
+                <GuiElement profile="ia_phone_appScreen" id="socialDetailScreenElement" visible="false">
+                    <RoundCorner profile="ia_phone_detailPanel" id="socialDetailPanel">
+                        <RoundCorner profile="ia_phone_detailPortraitBg" id="socialDetailPortraitBg"/>
+                        <Bitmap profile="ia_phone_detailPortrait" id="socialDetailPortrait"/>
+                        <Text profile="ia_phone_detailName" text="" id="socialDetailName"/>
+                        <Text profile="ia_phone_detailRole" text="" id="socialDetailRole"/>
+                        <Text profile="ia_phone_detailLine" text="" id="socialDetailRelationship"/>
+                        <Text profile="ia_phone_detailLine2" text="" id="socialDetailLevel"/>
+                        <RoundCorner profile="ia_phone_detailProgressBg" id="socialDetailProgressBg"/>
+                        <RoundCorner profile="ia_phone_detailProgressFill" id="socialDetailProgressFill"/>
+                        <Text profile="ia_phone_detailProgressText" text="" id="socialDetailPoints"/>
+                        <Text profile="ia_phone_detailSectionLabel" text="$l10n_gui_phone_social_vehicles" id="socialDetailVehiclesLabel"/>
+                        <Text profile="ia_phone_detailBody" text="" id="socialDetailVehicles"/>
+                        <Text profile="ia_phone_detailSectionLabel2" text="$l10n_gui_phone_social_situation" id="socialDetailSituationLabel"/>
+                        <Text profile="ia_phone_detailBody2" text="" id="socialDetailSituation"/>
+                        <Text profile="ia_phone_detailSectionLabel3" text="$l10n_gui_phone_social_schedule" id="socialDetailScheduleLabel"/>
+                        <Text profile="ia_phone_detailBody3" text="" id="socialDetailSchedule"/>
+                    </RoundCorner>
+                </GuiElement>
+
+                <!-- Settings app: every IASettings option with label, current value and a ‹ / › pair
+                     (a click on the row also steps forward). Values go through the same IASettings
+                     setters the old menu uses, so settings.xml stays the single source of truth.
+                     The maintenance actions reuse the same cleanup handlers as the legacy menu. -->
+                <GuiElement profile="ia_phone_appScreen" id="settingsScreenElement" visible="false">
+                    <RoundCorner profile="ia_phone_listPanel" id="settingsPanel">
+                        <!-- Screen title only (see socialHeaderElement). -->
+                        <Text profile="ia_phone_listHeader" text="$l10n_gui_phone_app_settings" id="settingsHeaderElement" visible="false"/>
+                        <Button profile="ia_phone_settingsRow1" onClick="onClickSettingsRow1" id="settingsRow1">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel1"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue1"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow2" onClick="onClickSettingsRow2" id="settingsRow2">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel2"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue2"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow3" onClick="onClickSettingsRow3" id="settingsRow3">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel3"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue3"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow4" onClick="onClickSettingsRow4" id="settingsRow4">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel4"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue4"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow5" onClick="onClickSettingsRow5" id="settingsRow5">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel5"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue5"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow6" onClick="onClickSettingsRow6" id="settingsRow6">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel6"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue6"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsRow7" onClick="onClickSettingsRow7" id="settingsRow7">
+                            <Text profile="ia_phone_settingsLabel" text="" id="settingsLabel7"/>
+                            <Text profile="ia_phone_settingsValue" text="" id="settingsValue7"/>
+                        </Button>
+                        <Button profile="ia_phone_settingsArrowLeft1" text="&lt;" onClick="onClickSettingsPrev1" id="settingsPrev1"/>
+                        <Button profile="ia_phone_settingsArrowRight1" text="&gt;" onClick="onClickSettingsNext1" id="settingsNext1"/>
+                        <Button profile="ia_phone_settingsArrowLeft2" text="&lt;" onClick="onClickSettingsPrev2" id="settingsPrev2"/>
+                        <Button profile="ia_phone_settingsArrowRight2" text="&gt;" onClick="onClickSettingsNext2" id="settingsNext2"/>
+                        <Button profile="ia_phone_settingsArrowLeft3" text="&lt;" onClick="onClickSettingsPrev3" id="settingsPrev3"/>
+                        <Button profile="ia_phone_settingsArrowRight3" text="&gt;" onClick="onClickSettingsNext3" id="settingsNext3"/>
+                        <Button profile="ia_phone_settingsArrowLeft4" text="&lt;" onClick="onClickSettingsPrev4" id="settingsPrev4"/>
+                        <Button profile="ia_phone_settingsArrowRight4" text="&gt;" onClick="onClickSettingsNext4" id="settingsNext4"/>
+                        <Button profile="ia_phone_settingsArrowLeft5" text="&lt;" onClick="onClickSettingsPrev5" id="settingsPrev5"/>
+                        <Button profile="ia_phone_settingsArrowRight5" text="&gt;" onClick="onClickSettingsNext5" id="settingsNext5"/>
+                        <Button profile="ia_phone_settingsArrowLeft6" text="&lt;" onClick="onClickSettingsPrev6" id="settingsPrev6"/>
+                        <Button profile="ia_phone_settingsArrowRight6" text="&gt;" onClick="onClickSettingsNext6" id="settingsNext6"/>
+                        <Button profile="ia_phone_settingsArrowLeft7" text="&lt;" onClick="onClickSettingsPrev7" id="settingsPrev7"/>
+                        <Button profile="ia_phone_settingsArrowRight7" text="&gt;" onClick="onClickSettingsNext7" id="settingsNext7"/>
+                        <Button profile="ia_phone_settingsActionGate" text="$l10n_gui_mapinit_hide_nearest_gate" onClick="onClickSettingsRemoveNearestGate" id="settingsRemoveNearestGateButton"/>
+                        <Button profile="ia_phone_settingsActionRemoveMod" text="$l10n_gui_mapinit_remove_mod" onClick="onClickSettingsRemoveModData" id="settingsRemoveModDataButton"/>
+                        <Text profile="ia_phone_settingsDisclaimer" text="$l10n_gui_mapinit_remove_mod_disclaimer" id="settingsRemoveModDisclaimer"/>
+                        <Button profile="ia_phone_settingsAdvanced" text="$l10n_gui_phone_settings_advanced" onClick="onClickSettingsAdvanced" id="settingsAdvancedButton">
+                            <Bitmap profile="ia_phone_contactChevron" id="settingsAdvancedChevron"/>
+                        </Button>
+                    </RoundCorner>
+                </GuiElement>
+
+                <!-- Outgoing call: run time since dial start (IANeighbours._outgoingCallPayload.startedWallClockSec),
+                     in the upper block right below the status message (iOS style). -->
+                <Text profile="ia_phone_callRuntime" text="" id="callRuntimeElement" visible="false"/>
+
+                <!-- Translucent dark dock behind the round call buttons (iOs "materials" look) so the
+                     white captions stay readable on any wallpaper. Hidden in the idle layout. -->
+                <RoundCorner profile="ia_phone_callDock" id="callDockElement" visible="false"/>
+
+                <!-- Incoming call: two round buttons (decline left, accept right). -->
+                <GuiElement profile="ia_phone_callButtonRow" id="callButtonRow" visible="false">
+                    <Button profile="ia_phone_callButtonDecline" text="" onClick="onClickDecline" id="declineButton">
+                        <RoundCorner profile="ia_phone_callCircleDecline" id="declineCircleElement"/>
+                        <Bitmap profile="ia_phone_callIconDecline" id="declineIconElement"/>
+                        <Text profile="ia_phone_callCaption" text="$l10n_gui_phone_decline" id="declineCaptionElement"/>
+                    </Button>
+                    <Button profile="ia_phone_callButtonAccept" text="" onClick="onClickAnswer" id="answerButton">
+                        <RoundCorner profile="ia_phone_callCircleAccept" id="acceptCircleElement"/>
+                        <Bitmap profile="ia_phone_callIconAccept" id="acceptIconElement"/>
+                        <Text profile="ia_phone_callCaption" text="$l10n_gui_phone_answer" id="answerCaptionElement"/>
+                    </Button>
+                </GuiElement>
+
+                <!-- Outgoing call: one red hang-up button (cancels the dial through onClickDecline). -->
+                <GuiElement profile="ia_phone_callButtonRow" id="hangupRow" visible="false">
+                    <Button profile="ia_phone_callButtonHangup" text="" onClick="onClickDecline" id="hangupButton">
+                        <RoundCorner profile="ia_phone_callCircleDecline" id="hangupCircleElement"/>
+                        <Bitmap profile="ia_phone_callIconDecline" id="hangupIconElement"/>
+                        <Text profile="ia_phone_callCaption" text="$l10n_gui_phone_hangup" id="hangupCaptionElement"/>
+                    </Button>
+                </GuiElement>
+
+                <!-- Idle / contacts: close the shell (same handler as before: onClickDecline).
+                     The footer panel keeps the caption readable over the wallpaper. -->
+                <RoundCorner profile="ia_phone_footerPanel" id="footerPanelElement"/>
+                <Button profile="ia_phone_closeButton" text="$l10n_gui_phone_close" onClick="onClickDecline" id="closeButton"/>
+            </GuiElement>
+        </GuiElement>
+
+        <!-- R19 fix 2: screen mask, BEZEL-sized (0,0) 460 x 920 and drawn AFTER the screen area.
+             Its content is the bezel art itself with a transparent hole at the bezel's own baked
+             opening (gui/phone_screen_mask.dds, generated by gui/phone_screen_mask_build.py): the
+             frame - including its inner metal rim - is repainted on top of the screen content, so the
+             wallpaper is cropped exactly on the inner arc and nothing of the picture is left over the
+             frame. Only shown when IAPhoneDialogGUI.USE_SCREEN_MASK is on and the .dds loaded; without
+             it the wallpaper/scrim use the inset profiles (16 dp).
+             NOTE: a second bezel <Bitmap> instead of this mask cannot work - the bezel texture is
+             OPAQUE inside its opening (alpha 255, #0B0B0F baked screen), so it would paint the dark
+             screen over the wallpaper. Evidence: gui/phone_screen_mask_build.py output
+             (opening_opaque_px == opening_px). -->
+        <Bitmap profile="ia_phone_screenMask" id="screenMaskElement" visible="false"/>
+    </GuiElement>
+
+    <GUIProfiles>
+        <!-- ============================ shell ============================ -->
+        <Profile name="ia_phone_frameOuter" extends="emptyPanel" with="anchorStretchingYStretchingX">
+            <size value="100% 100%"/>
+            <position value="0px 0px"/>
+        </Profile>
+        <Profile name="ia_phone_frameInner" extends="fs25_helpLineImage" with="anchorStretchingYStretchingX">
+            <size value="100% 100%"/>
+            <position value="0px 0px"/>
+            <imageSliceId value="iaPhoneV2.bezel"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <!-- Fallback shell (iPhone art): same element, old slice. -->
+        <Profile name="ia_phone_frameInnerLegacy" extends="fs25_helpLineImage" with="anchorStretchingYStretchingX">
+            <size value="100% 100%"/>
+            <position value="0px 0px"/>
+            <imageSliceId value="iaPhone.bezel"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+
+        <Profile name="ia_phone_dialogBg" extends="emptyPanel" with="pivotMiddleCenter">
+            <size value="460px 920px"/>
+            <!-- R19 fix 2: NO fill. A square <color> fill was visible as a dark 90° box at the phone's
+                 four OUTER corners (the bezel art is transparent outside its rounded silhouette, so the
+                 backdrop showed through) - the reported "phone background overlapping at the corners".
+                 The silhouette is the bezel art alone; the dimmed world behind comes from
+                 dialogFullscreenBg. -->
+            <color value="0 0 0 0"/>
+        </Profile>
+        <Profile name="ia_phone_dialogBgLegacy" extends="emptyPanel" with="pivotMiddleCenter">
+            <size value="420px 780px"/>
+            <color value="0 0 0 0"/>
+        </Profile>
+
+        <!-- Explicit boxes (see the header comment: <margin> is not applied to the own frame).
+             Screen: 460 - 2*20 = 420 wide, 920 - 2*20 = 880 high, fully transparent so that the
+             #0B0B0F screen baked into the bezel texture shows through unchanged. -->
+        <Profile name="ia_phone_screenArea" extends="emptyPanel" with="anchorTopLeft">
+            <position value="20px -20px"/>
+            <size value="420px 880px"/>
+        </Profile>
+        <Profile name="ia_phone_screenAreaLegacy" extends="emptyPanel" with="anchorTopLeft">
+            <position value="36px -88px"/>
+            <size value="348px 568px"/>
+        </Profile>
+
+        <!-- Content safe area: 392 x 797 at screen (14, 54) = bezel (34, 74) .. (426, 871). -->
+        <Profile name="ia_phone_safeArea" extends="emptyPanel" with="anchorTopLeft">
+            <position value="14px -54px"/>
+            <size value="392px 797px"/>
+        </Profile>
+        <Profile name="ia_phone_safeAreaLegacy" extends="emptyPanel" with="anchorTopLeft">
+            <position value="14px -14px"/>
+            <size value="320px 540px"/>
+        </Profile>
+
+        <!-- ===================== wallpaper + scrim ===================== -->
+        <!-- Flat dark fill under the wallpaper: this is what the player sees when neither the
+             modSettings override nor gui/phone_wallpaper.dds exists (never a white screen). -->
+        <Profile name="ia_phone_wallpaperFallback" extends="emptyPanel" with="anchorTopLeft">
+            <position value="0px 0px"/>
+            <size value="420px 880px"/>
+            <cornerSize value="0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.003 0.003 0.0052 1"/>
+        </Profile>
+        <!-- The wallpaper image itself: the overlay is created in
+             IAPhoneDialogGUI:applyWallpaper (modSettings override -> mod default -> none).
+             R19 fix: full 420 x 880 SCREEN rect (the screen area sits at bezel (20,20)). With
+             gui/phone_screen_mask.dds (default) the bezel-sized mask repaints the frame over the
+             picture and crops it on the inner arc; without a mask the element switches to
+             `ia_phone_wallpaperInset` (16 dp in, 388 x 848).
+             imageColor stays white so the picture is not tinted. -->
+        <Profile name="ia_phone_wallpaper" extends="emptyPanel" with="anchorTopLeft">
+            <position value="0px 0px"/>
+            <size value="420px 880px"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <!-- Inset fallback: 16 dp on every side, i.e. (36,36) 388 x 848 in bezel coordinates. The corner
+             of a square inset by d lies outside a corner radius r as long as d >= r(1 - 1/sqrt(2));
+             with r = 46.7 dp that is 13.7 dp, so 16 dp keeps every corner inside the bezel arc. -->
+        <Profile name="ia_phone_wallpaperInset" extends="ia_phone_wallpaper">
+            <position value="16px -16px"/>
+            <size value="388px 848px"/>
+        </Profile>
+        <!-- Screen mask: bezel-sized (0,0) 460 x 920, drawn after the whole screen area. It IS the
+             bezel art with a transparent hole at the bezel's own opening (alpha 0 inside the baked
+             screen, alpha 255 outside, RGB copied from the bezel), so it repaints the frame - rim
+             included - over the screen content. Hidden unless gui/phone_screen_mask.dds loaded. -->
+        <Profile name="ia_phone_screenMask" extends="emptyPanel" with="anchorTopLeft">
+            <position value="0px 0px"/>
+            <size value="460px 920px"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <!-- Scrim: 55 % black over the picture (readability of white text on a bright wallpaper).
+             Same geometry switch as the picture: full screen rect with a mask, 16 dp inset without. -->
+        <Profile name="ia_phone_wallpaperScrim" extends="emptyPanel" with="anchorTopLeft">
+            <position value="0px 0px"/>
+            <size value="420px 880px"/>
+            <cornerSize value="0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0 0 0 0.55"/>
+        </Profile>
+        <Profile name="ia_phone_wallpaperScrimInset" extends="ia_phone_wallpaperScrim">
+            <position value="16px -16px"/>
+            <size value="388px 848px"/>
+        </Profile>
+
+        <!-- ========================= status band ========================= -->
+        <!-- Screen y 18 .. 44 = bezel y 38 .. 64: same band as the baked dynamic island (35 .. 68). -->
+        <Profile name="ia_phone_statusBar" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 26px"/>
+            <position value="0px -18px"/>
+        </Profile>
+        <!-- R19 / M2 polish: subtle dark material strip behind the status content. The band starts at
+             bezel y 38 (probe "phone/layout"), and +18 raises the 52 px strip to bezel y 20 .. 72: it
+             starts at the top edge of the screen, covers clock, signal and battery, merges with the
+             baked dynamic island (bezel 35 .. 68) and stops short of the header panel (bezel y 74).
+             Measured on the bright test wallpaper (gui/phone_wallpaper_light.dds): the bare 55 %
+             scrim leaves the status area at 0.637 sRGB = 2.5:1 contrast for white, the strip brings
+             it to ~0.43 sRGB = ~5:1. Drawn first, so the content stays on top. Anchor rule: with top
+             anchors a positive y moves the child up (negative moves it down). -->
+        <Profile name="ia_phone_statusBand" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 52px"/>
+            <position value="0px 18px"/>
+            <cornerSize value="0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.62"/>
+        </Profile>
+        <Profile name="ia_phone_statusClock" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="120px 24px"/>
+            <position value="22px 0px"/>
+            <textSize value="16px"/>
+            <textBold value="true"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.9131 0.9301 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_statusSignal" extends="emptyPanel" with="anchorMiddleRight">
+            <size value="16px 14px"/>
+            <position value="-74px 0px"/>
+        </Profile>
+        <Profile name="ia_phone_statusSignalBar1" extends="emptyPanel" with="anchorBottomLeft">
+            <size value="3px 5px"/>
+            <position value="0px 0px"/>
+            <cornerSize value="0.1"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.8308 0.8469 0.9131 0.75"/>
+        </Profile>
+        <Profile name="ia_phone_statusSignalBar2" extends="emptyPanel" with="anchorBottomLeft">
+            <size value="3px 9px"/>
+            <position value="6px 0px"/>
+            <cornerSize value="0.1"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.8308 0.8469 0.9131 0.75"/>
+        </Profile>
+        <Profile name="ia_phone_statusSignalBar3" extends="emptyPanel" with="anchorBottomLeft">
+            <size value="3px 13px"/>
+            <position value="12px 0px"/>
+            <cornerSize value="0.1"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.8308 0.8469 0.9131 0.75"/>
+        </Profile>
+        <Profile name="ia_phone_statusBattery" extends="emptyPanel" with="anchorMiddleRight">
+            <size value="24px 12px"/>
+            <position value="-24px 0px"/>
+            <cornerSize value="0.25"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.8308 0.8469 0.9131 0.35"/>
+        </Profile>
+        <Profile name="ia_phone_statusBatteryFill" extends="emptyPanel" with="anchorMiddleCenter">
+            <size value="16px 6px"/>
+            <position value="-2px 0px"/>
+            <cornerSize value="0.15"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.8308 0.8469 0.9131 0.95"/>
+        </Profile>
+
+        <!-- ====================== header / message ====================== -->
+        <!-- Header panel behind title + caller lines: #1C1C1E at 86 % alpha, rounded, safe-area
+             y 0 .. 128 (title, role line, status/quest hint). R19 / M6 raised the material panels from
+             72-76 % to 85-88 % so white type stays saturated on a white wallpaper (iOS dark look). -->
+        <Profile name="ia_phone_headerPanel" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 128px"/>
+            <position value="0px 0px"/>
+            <cornerSize value="0.28"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.86"/>
+        </Profile>
+        <!-- Safe-area y 0 .. 40 = bezel y 74 .. 114: big iOS-style "Phone" title (28 dp). -->
+        <Profile name="ia_phone_title" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 42px"/>
+            <position value="0px 0px"/>
+            <textSize value="28px"/>
+            <textBold value="true"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="384px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_subtitle" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 24px"/>
+            <position value="0px -42px"/>
+            <textSize value="17px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="340px"/>
+            <textColor value="0.5300 0.5647 0.6471 1"/>
+        </Profile>
+        <Profile name="ia_phone_message" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 56px"/>
+            <position value="0px -68px"/>
+            <textSize value="16px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="top"/>
+            <textAutoHeight value="true"/>
+            <textMaxWidth value="340px"/>
+            <textMaxNumLines value="3"/>
+            <textLineHeightScale value="1.25"/>
+            <textColor value="0.7800 0.8000 0.8900 1"/>
+        </Profile>
+        <!-- Incoming call: the "Incoming call" status line under the caller name is a secondary label
+             (same grey as the role line), not as bright as the name. Applied from
+             IAPhoneDialogGUI:setCallState, so the idle status text keeps the brighter tone. -->
+        <Profile name="ia_phone_callStatus" extends="ia_phone_message">
+            <size value="100% 56px"/>
+            <textSize value="17px"/>
+            <textColor value="0.5300 0.5647 0.6471 1"/>
+        </Profile>
+
+        <!-- R17: quest survey call contact row (button label set from Lua: "Call <name>").
+             Accent pill, no input-action hint (see the header comment about button profiles). -->
+        <Profile name="ia_phone_questCallRow" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 46px"/>
+            <position value="0px -126px"/>
+            <flowDirection value="horizontal"/>
+            <elementSpacing value="8px"/>
+            <alignmentX value="center"/>
+            <alignmentY value="center"/>
+        </Profile>
+        <Profile name="ia_phone_questCallButton" extends="emptyPanel" with="anchorMiddleCenter">
+            <size value="260px 40px"/>
+            <position value="0px 0px"/>
+            <imageSliceId value="gui.colorPreset"/>
+            <cornerSize value="0.8"/>
+            <imageColor value="0.0030 0.2307 1.0000 1"/>
+            <imageHighlightedColor value="0.0704 0.3663 1.0000 1"/>
+            <imageFocusedColor value="0.0704 0.3663 1.0000 1"/>
+            <imageSelectedColor value="0.0704 0.3663 1.0000 1"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+            <textSize value="18px"/>
+            <textUpperCase value="false"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+
+        <!-- ========================= contacts ========================= -->
+        <!-- iOS grouped list on a translucent dark panel ("materials"): #1C1C1E at 87 % alpha gives
+             white text a readable background on any wallpaper. R19 iteration 7: panel at safe-area
+             y 128 .. 705 (bezel y 202 .. 779) = the full content height down to ~32 px above the idle
+             footer panel (y 737), 20 px header + 6 rows of 86 px + 30 px paging row.
+             While the R17 quest contact row is shown (safe-area y 126 .. 172) the whole block moves
+             down by 102 px and shrinks by the same amount so both stay readable and the paging row
+             never leaves the safe area (the six rows then use the 69 px ia_phone_contactRowQuest*
+             profiles, applied from IAPhoneDialogGUI:refreshQuestCallButton). -->
+        <Profile name="ia_phone_contactsBlock" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 577px"/>
+            <position value="0px -128px"/>
+            <cornerSize value="0.095"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.87"/>
+        </Profile>
+        <Profile name="ia_phone_contactsBlockWithQuest" extends="ia_phone_contactsBlock">
+            <size value="100% 475px"/>
+            <position value="0px -230px"/>
+        </Profile>
+        <!-- Group header, left-aligned on the avatar column (x 16, same inset as the avatars) like the
+             iOS section header of a grouped list. R19 iteration 5: full contrast (near-white) - the
+             previous grey was too dim to read as a heading on a bright wallpaper. -->
+        <Profile name="ia_phone_contactsHeader" extends="emptyPanel" with="anchorTopLeft">
+            <size value="360px 20px"/>
+            <position value="16px -4px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="340px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+
+        <!-- iOS dark list row (Button: click = call this contact). A Button renders its background from
+             the profile image overlay, so the tintable base slice gui.colorPreset is used and the
+             state colours live in imageColor*/imageHighlighted* (NOT <color>, which only RoundCorner
+             paints). Transparent at rest inside the panel, lightened on hover/focus. Rows sit under
+             the 20 px header and are 86 px high (6 rows; the shorter quest-row variant uses the 69 px
+             ia_phone_contactRowQuest* profiles - both geometries live in the profiles, never in Lua). -->
+        <Profile name="ia_phone_contactRow1" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 86px"/>
+            <position value="0px -28px"/>
+            <imageSliceId value="gui.colorPreset"/>
+            <imageColor value="0 0 0 0"/>
+            <imageHighlightedColor value="0.0252 0.0252 0.0273 0.55"/>
+            <imageFocusedColor value="0.0252 0.0252 0.0273 0.55"/>
+            <imageSelectedColor value="0.0331 0.0331 0.0369 0.65"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_contactRow2" extends="ia_phone_contactRow1">
+            <position value="0px -114px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRow3" extends="ia_phone_contactRow1">
+            <position value="0px -200px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRow4" extends="ia_phone_contactRow1">
+            <position value="0px -286px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRow5" extends="ia_phone_contactRow1">
+            <position value="0px -372px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRow6" extends="ia_phone_contactRow1">
+            <position value="0px -458px"/>
+        </Profile>
+        <!-- Row variant for the shorter panel while the R17 quest call row is shown
+             (ia_phone_contactsBlockWithQuest, 475 px instead of 577 px): same look, 69 px per row
+             (28 + 6 x 69 + 30 paging = 472 of 475). Applied from IAPhoneDialogGUI:refreshQuestCallButton
+             with applyProfile - the geometry stays in the profiles, nothing is moved from Lua. -->
+        <Profile name="ia_phone_contactRowQuest1" extends="ia_phone_contactRow1">
+            <size value="100% 69px"/>
+            <position value="0px -28px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRowQuest2" extends="ia_phone_contactRowQuest1">
+            <position value="0px -97px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRowQuest3" extends="ia_phone_contactRowQuest1">
+            <position value="0px -166px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRowQuest4" extends="ia_phone_contactRowQuest1">
+            <position value="0px -235px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRowQuest5" extends="ia_phone_contactRowQuest1">
+            <position value="0px -304px"/>
+        </Profile>
+        <Profile name="ia_phone_contactRowQuest6" extends="ia_phone_contactRowQuest1">
+            <position value="0px -373px"/>
+        </Profile>
+        <!-- Avatar: 44 px circle at x 16, glyph centred on it (glyph only in the v2 icon atlas).
+             RoundCorner draws a circle of radius cornerSize x min(side) / 2 and keeps growing it
+             past half the side once cornerSize > 1.0 (measured: 1.8 was drawn ~65 px wide and
+             overlapped the neighbouring rows). The radius is therefore half the side minus 1 px
+             (21 of 22), which is round and cannot spill out of the row. -->
+        <Profile name="ia_phone_contactAvatar" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="44px 44px"/>
+            <position value="16px 0px"/>
+            <cornerSize value="0.955"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0423 0.0423 0.0452 1"/>
+        </Profile>
+        <Profile name="ia_phone_contactIcon" extends="fs25_helpLineImage" with="anchorMiddleLeft">
+            <size value="22px 22px"/>
+            <position value="27px 0px"/>
+            <imageSliceId value="iaPhoneIcons.contact"/>
+            <imageColor value="0.6000 0.6235 0.6900 1"/>
+        </Profile>
+        <Profile name="ia_phone_contactName" extends="emptyPanel" with="anchorTopLeft">
+            <size value="280px 28px"/>
+            <position value="68px -16px"/>
+            <textSize value="21px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.9200 0.9200 0.9600 1"/>
+        </Profile>
+        <Profile name="ia_phone_contactMeta" extends="emptyPanel" with="anchorTopLeft">
+            <size value="280px 22px"/>
+            <position value="68px -46px"/>
+            <textSize value="16px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.6000 0.6235 0.6900 1"/>
+        </Profile>
+        <!-- Missed call (R19): replaces the meta line while the neighbour has an unanswered call.
+             iOS system red #FF3B30 in its linear form. -->
+        <Profile name="ia_phone_contactMissed" extends="ia_phone_contactMeta">
+            <textColor value="1.0 0.0423 0.0289 1"/>
+        </Profile>
+        <!-- Chevron: the atlas "back" chevron turned 180 degrees so that it points right. -->
+        <Profile name="ia_phone_contactChevron" extends="fs25_helpLineImage" with="anchorMiddleRight">
+            <size value="14px 14px"/>
+            <position value="-18px 0px"/>
+            <imageSliceId value="iaPhoneIcons.back"/>
+            <imageRotation value="180"/>
+            <imageColor value="0.2200 0.2200 0.2400 1"/>
+        </Profile>
+        <!-- 1 px separator, 312 px wide, right inset 16 px => left edge x 68 (text column) of a 392 px
+             panel. Each one sits on the boundary between two rows. -->
+        <Profile name="ia_phone_contactSeparator1" extends="emptyPanel" with="anchorTopRight">
+            <size value="312px 1px"/>
+            <position value="-16px -114px"/>
+            <cornerSize value="0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.1500 0.1500 0.1600 0.75"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparator2" extends="ia_phone_contactSeparator1">
+            <position value="-16px -200px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparator3" extends="ia_phone_contactSeparator1">
+            <position value="-16px -286px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparator4" extends="ia_phone_contactSeparator1">
+            <position value="-16px -372px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparator5" extends="ia_phone_contactSeparator1">
+            <position value="-16px -458px"/>
+        </Profile>
+        <!-- Separator variant of the shorter quest-row panel (row boundaries at 97 .. 373). -->
+        <Profile name="ia_phone_contactSeparatorQuest1" extends="ia_phone_contactSeparator1">
+            <position value="-16px -97px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparatorQuest2" extends="ia_phone_contactSeparatorQuest1">
+            <position value="-16px -166px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparatorQuest3" extends="ia_phone_contactSeparatorQuest1">
+            <position value="-16px -235px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparatorQuest4" extends="ia_phone_contactSeparatorQuest1">
+            <position value="-16px -304px"/>
+        </Profile>
+        <Profile name="ia_phone_contactSeparatorQuest5" extends="ia_phone_contactSeparatorQuest1">
+            <position value="-16px -373px"/>
+        </Profile>
+        <Profile name="ia_phone_contactsEmpty" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 60px"/>
+            <position value="0px -40px"/>
+            <textSize value="16px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="top"/>
+            <textAutoHeight value="true"/>
+            <textMaxWidth value="300px"/>
+            <textColor value="0.5300 0.5647 0.6471 1"/>
+        </Profile>
+        <!-- Paging: plain accent text buttons (no key glyph), 30 px high at the panel bottom,
+             15 dp labels. -->
+        <Profile name="ia_phone_contactsPaging" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 30px"/>
+            <position value="0px 0px"/>
+        </Profile>
+        <Profile name="ia_phone_contactsPageLabel" extends="emptyPanel" with="anchorMiddleCenter">
+            <size value="110px 26px"/>
+            <position value="0px 0px"/>
+            <textSize value="16px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.6300 0.6600 0.7400 1"/>
+        </Profile>
+        <Profile name="ia_phone_pagingButtonLeft" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="104px 30px"/>
+            <position value="12px 0px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+            <textSize value="17px"/>
+            <textUpperCase value="false"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.1900 0.4800 1.0000 1"/>
+            <textHighlightedColor value="0.4000 0.6500 1.0000 1"/>
+        </Profile>
+        <Profile name="ia_phone_pagingButtonRight" extends="ia_phone_pagingButtonLeft" with="anchorMiddleRight">
+            <position value="-12px 0px"/>
+        </Profile>
+
+        <!-- ====================== call actions ====================== -->
+        <!-- FS has no native round button. The ButtonElement stays the click target and is completely
+             transparent (emptyPanel, no input action), the round look comes from a RoundCorner circle
+             plus the icon of gui/phone_icons_v2.dds on top of it. In the v2 shell the atlas icon (its
+             own green/red 55 px circle) is shown and the RoundCorner circle is hidden; without the atlas
+             (legacy art) the RoundCorner circle is shown instead - round and clickable in both variants.
+             Row: safe-area y 625 .. 729 = bezel y 699 .. 803 (iteration 2 had it at safe-area y
+             685 .. 789 = bezel 759 .. 863, glued to the bottom edge). Captions end 68 px above the
+             safe-area bottom, i.e. well above the home zone (871). -->
+        <Profile name="ia_phone_callButtonRow" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 104px"/>
+            <position value="0px 68px"/>
+        </Profile>
+        <!-- Dark translucent dock behind the call buttons and their captions (#1C1C1E at 87 %),
+             visible in the incoming/outgoing layouts only (setCallState). -->
+        <Profile name="ia_phone_callDock" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 140px"/>
+            <position value="0px 50px"/>
+            <cornerSize value="0.314"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.87"/>
+        </Profile>
+        <Profile name="ia_phone_callButtonDecline" extends="emptyPanel" with="anchorBottomLeft">
+            <size value="104px 104px"/>
+            <position value="18px 0px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_callButtonAccept" extends="emptyPanel" with="anchorBottomRight">
+            <size value="104px 104px"/>
+            <position value="-18px 0px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_callButtonHangup" extends="emptyPanel" with="anchorBottomCenter">
+            <size value="104px 104px"/>
+            <position value="0px 0px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <!-- iOS green #34C759 / red #FF3B30. Only used by the legacy art (in the v2 shell the atlas
+             icon carries its own circle). cornerSize 2.0 stays below the "grows past half the side"
+             limit of RoundCorner described at ia_phone_contactAvatar. -->
+        <Profile name="ia_phone_callCircleAccept" extends="emptyPanel" with="anchorTopCenter">
+            <size value="68px 68px"/>
+            <position value="0px 0px"/>
+            <cornerSize value="2.0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0343 0.5711 0.1003 1"/>
+        </Profile>        <Profile name="ia_phone_callCircleDecline" extends="emptyPanel" with="anchorTopCenter">
+            <size value="68px 68px"/>
+            <position value="0px 0px"/>
+            <cornerSize value="2.0"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="1.0 0.0423 0.0289 1"/>
+        </Profile>
+        <Profile name="ia_phone_callIconAccept" extends="fs25_helpLineImage" with="anchorTopCenter">
+            <size value="68px 68px"/>
+            <position value="0px 0px"/>
+            <imageSliceId value="iaPhoneIcons.accept_call"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_callIconDecline" extends="fs25_helpLineImage" with="anchorTopCenter">
+            <size value="68px 68px"/>
+            <position value="0px 0px"/>
+            <imageSliceId value="iaPhoneIcons.decline_call"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_callCaption" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 22px"/>
+            <position value="0px 0px"/>
+            <textSize value="17px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.9000 0.9100 0.9400 1"/>
+        </Profile>
+        <!-- Outgoing call run time: below the enlarged status-message area in the upper block. -->
+        <Profile name="ia_phone_callRuntime" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 24px"/>
+            <position value="0px -100px"/>
+            <textSize value="18px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.7000 0.7300 0.8000 1"/>
+        </Profile>
+        <!-- Idle footer: dark translucent panel behind the Close caption (readability over the
+             wallpaper). Same box as the close button (safe-area y 737 .. 797). -->
+        <Profile name="ia_phone_footerPanel" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 60px"/>
+            <position value="0px 0px"/>
+            <cornerSize value="0.5"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.86"/>
+        </Profile>
+        <!-- Close: plain accent text button, 40 px high, 16 dp caption, above the home indicator. -->
+        <Profile name="ia_phone_closeButton" extends="emptyPanel" with="anchorBottomStretchingX">
+            <size value="100% 40px"/>
+            <position value="0px 10px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+            <textSize value="16px"/>
+            <textUpperCase value="false"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.1900 0.4800 1.0000 1"/>
+            <textHighlightedColor value="0.4000 0.6500 1.0000 1"/>
+        </Profile>
+        <!-- ================= R19 / M6: app screens ================= -->
+        <!-- Container for one app screen. The screens fill the safe area and are toggled by
+             IAPhoneDialogGUI:refreshAppScreens (Home / Phone / Social / Social detail / Settings). -->
+        <Profile name="ia_phone_appScreen" extends="emptyPanel" with="anchorStretchingYStretchingX">
+            <size value="100% 100%"/>
+            <position value="0px 0px"/>
+        </Profile>
+
+        <!-- Back chevron (top-left of every app screen except Home): atlas "back" slice + label,
+             no key glyph, transparent button surface. -->
+        <Profile name="ia_phone_appBackButton" extends="emptyPanel" with="anchorTopLeft">
+            <position value="4px 0px"/>
+            <size value="100px 32px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_appBackChevron" extends="fs25_helpLineImage" with="anchorMiddleLeft">
+            <size value="14px 14px"/>
+            <position value="6px 0px"/>
+            <imageSliceId value="iaPhoneIcons.back"/>
+            <imageColor value="0.7000 0.7300 0.8000 1"/>
+        </Profile>
+        <Profile name="ia_phone_appBackLabel" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="78px 20px"/>
+            <position value="24px 0px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.7000 0.7300 0.8000 1"/>
+        </Profile>
+
+        <!-- Home grid (R19 iteration 6): 4 columns of 98 px across the 392 px safe area, the three app
+             tiles fill the first three columns (x 0 / 98 / 196) so the 60 px icons are centred on the
+             column centres 49 / 147 / 245 - iOS home screen geometry. Row pitch 24 px (a second row
+             would start at y 124). The tiles sit directly on the wallpaper. -->
+        <Profile name="ia_phone_homeTile1" extends="emptyPanel" with="anchorTopLeft">
+            <position value="0px -8px"/>
+            <size value="98px 100px"/>
+            <imageSliceId value="gui.colorPreset"/>
+            <imageColor value="0 0 0 0"/>
+            <imageHighlightedColor value="1 1 1 0.08"/>
+            <imageFocusedColor value="1 1 1 0.08"/>
+            <imageSelectedColor value="1 1 1 0.12"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_homeTile2" extends="ia_phone_homeTile1">
+            <position value="98px -8px"/>
+        </Profile>
+        <Profile name="ia_phone_homeTile3" extends="ia_phone_homeTile1">
+            <position value="196px -8px"/>
+        </Profile>
+        <Profile name="ia_phone_homeTile4" extends="ia_phone_homeTile1">
+            <position value="294px -8px"/>
+        </Profile>
+        <!-- 60 x 60 icon tile, cornerSize 0.4667 = a 14 px corner radius (radius = cornerSize * 30). -->
+        <Profile name="ia_phone_homeTileIcon" extends="emptyPanel" with="anchorTopCenter">
+            <position value="0px 0px"/>
+            <size value="60px 60px"/>
+            <cornerSize value="0.4667"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0331 0.0331 0.0369 0.95"/>
+        </Profile>
+        <!-- App glyphs from the iaPhoneIcons atlas (no new asset), 40 px box centred in the 60 px tile
+             (10 px on every side). Settings uses the atlas cell (3,1) = slice "reserved", which holds
+             the gear since R19 iteration 6. -->
+        <Profile name="ia_phone_homeTileGlyphPhone" extends="fs25_helpLineImage" with="anchorTopCenter">
+            <position value="0px -10px"/>
+            <size value="40px 40px"/>
+            <imageSliceId value="iaPhoneIcons.keypad"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_homeTileGlyphSocial" extends="ia_phone_homeTileGlyphPhone">
+            <imageSliceId value="iaPhoneIcons.chat"/>
+        </Profile>
+        <Profile name="ia_phone_homeTileGlyphSettings" extends="ia_phone_homeTileGlyphPhone">
+            <imageSliceId value="iaPhoneIcons.reserved"/>
+        </Profile>
+        <!-- Setup app glyph: same logo the Map app used (the atlas has no map slice and R19 adds no new
+             asset, so the "contact" slice - a dot above a rounded body - is the closest location-marker
+             shape). R19 iteration 8: the profile name follows the tile, the slice is unchanged. -->
+        <Profile name="ia_phone_homeTileGlyphSetup" extends="ia_phone_homeTileGlyphPhone">
+            <imageSliceId value="iaPhoneIcons.contact"/>
+        </Profile>
+        <!-- App name: larger 15 px type, 6 px below the icon, up to 2 lines inside the 98 px column. -->
+        <Profile name="ia_phone_homeTileLabel" extends="emptyPanel" with="anchorTopCenter">
+            <position value="0px -66px"/>
+            <size value="98px 36px"/>
+            <textSize value="15px"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="top"/>
+            <textAutoHeight value="true"/>
+            <textMaxWidth value="92px"/>
+            <textMaxNumLines value="2"/>
+            <textLineHeightScale value="1.15"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+
+        <!-- Grouped-list panel of Social / Settings / Karte (same box and material as the contact panel).
+             R19 iteration 7: safe-area y 128 .. 705 - the full content height down to ~32 px above the
+             idle footer panel (y 737), instead of the former fixed 380 px card. -->
+        <Profile name="ia_phone_listPanel" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 577px"/>
+            <position value="0px -128px"/>
+            <cornerSize value="0.095"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.87"/>
+        </Profile>
+        <Profile name="ia_phone_listHeader" extends="emptyPanel" with="anchorTopLeft">
+            <size value="360px 24px"/>
+            <position value="16px -4px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="340px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+
+        <!-- Social rows: same geometry as the contact rows (6 rows of 86 px, portrait on the left). -->
+        <Profile name="ia_phone_socialRow1" extends="ia_phone_contactRow1"/>
+        <Profile name="ia_phone_socialRow2" extends="ia_phone_contactRow1">
+            <position value="0px -114px"/>
+        </Profile>
+        <Profile name="ia_phone_socialRow3" extends="ia_phone_contactRow1">
+            <position value="0px -200px"/>
+        </Profile>
+        <Profile name="ia_phone_socialRow4" extends="ia_phone_contactRow1">
+            <position value="0px -286px"/>
+        </Profile>
+        <Profile name="ia_phone_socialRow5" extends="ia_phone_contactRow1">
+            <position value="0px -372px"/>
+        </Profile>
+        <Profile name="ia_phone_socialRow6" extends="ia_phone_contactRow1">
+            <position value="0px -458px"/>
+        </Profile>
+        <Profile name="ia_phone_socialPortraitBg" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="44px 44px"/>
+            <position value="14px 0px"/>
+            <cornerSize value="0.955"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0423 0.0423 0.0452 1"/>
+        </Profile>
+        <!-- Character portrait: the overlay atlas registered per character (images/<id>.dds) or the
+             direct DDS path as fallback - set from Lua by IAPhoneDialogGUI.applyCharacterPortrait. -->
+        <Profile name="ia_phone_socialPortrait" extends="emptyPanel" with="anchorMiddleLeft">
+            <size value="40px 40px"/>
+            <position value="16px 0px"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_socialName" extends="emptyPanel" with="anchorTopLeft">
+            <size value="280px 28px"/>
+            <position value="68px -16px"/>
+            <textSize value="20px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.9200 0.9200 0.9600 1"/>
+        </Profile>
+        <Profile name="ia_phone_socialMeta" extends="emptyPanel" with="anchorTopLeft">
+            <size value="280px 22px"/>
+            <position value="68px -46px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.6000 0.6235 0.6900 1"/>
+        </Profile>
+
+        <!-- Social detail panel: starts at safe-area y 128 (right below the header panel). R19
+             iteration 6: the profile height is only a start value - IAPhoneDialogGUI:layoutSocialDetail
+             positions every block from the content above it and then calls setSize with the resulting
+             content height, so a short page is a short card instead of a fixed 600 px one. -->
+        <Profile name="ia_phone_detailPanel" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 320px"/>
+            <position value="0px -128px"/>
+            <cornerSize value="0.06"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0116 0.0116 0.0130 0.87"/>
+        </Profile>
+        <Profile name="ia_phone_detailPortraitBg" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -14px"/>
+            <size value="96px 96px"/>
+            <cornerSize value="0.5"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0423 0.0423 0.0452 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailPortrait" extends="emptyPanel" with="anchorTopLeft">
+            <position value="18px -16px"/>
+            <size value="92px 92px"/>
+            <imageColor value="1 1 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailName" extends="emptyPanel" with="anchorTopLeft">
+            <position value="124px -14px"/>
+            <size value="250px 34px"/>
+            <textSize value="24px"/>
+            <textBold value="true"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="250px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+        <!-- Job + role under the name: 15 px and up to 2 wrapped lines (the old 13 px single line was
+             cut with an ellipsis, e.g. "Agricultural Machinery Dealer - Business P..."). -->
+        <Profile name="ia_phone_detailRole" extends="emptyPanel" with="anchorTopLeft">
+            <position value="124px -46px"/>
+            <size value="250px 36px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="top"/>
+            <textMaxWidth value="250px"/>
+            <textMaxNumLines value="2"/>
+            <textAutoHeight value="true"/>
+            <textLineHeightScale value="1.15"/>
+            <textColor value="0.7800 0.8000 0.8900 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailLine" extends="emptyPanel" with="anchorTopLeft">
+            <position value="124px -76px"/>
+            <size value="250px 20px"/>
+            <textSize value="15px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="250px"/>
+            <textColor value="0.6000 0.6235 0.6900 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailLine2" extends="ia_phone_detailLine">
+            <position value="124px -92px"/>
+        </Profile>
+        <!-- Points progress bar: the fill width is set from Lua (score / threshold). R19 fix: the bar
+             sits 26 px under the portrait block (was 10 px) - IAPhoneDialogGUI:layoutSocialDetail keeps
+             this in sync; the <position> here is only the default before the first layout pass. -->
+        <Profile name="ia_phone_detailProgressBg" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -136px"/>
+            <size value="360px 8px"/>
+            <cornerSize value="0.5"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0600 0.0600 0.0660 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailProgressFill" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -136px"/>
+            <size value="0px 8px"/>
+            <cornerSize value="0.5"/>
+            <imageColor value="1 1 1 1"/>
+            <color value="0.0343 0.5711 0.1003 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailProgressText" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -148px"/>
+            <size value="360px 22px"/>
+            <textSize value="15px"/>
+            <textAlignment value="right"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.7000 0.7300 0.8000 1"/>
+        </Profile>
+        <!-- Blocks of the detail page below the points bar. The <position> values here are the default
+             for the reported content; layoutSocialDetail() re-places all of them, so a long section
+             pushes the next one down instead of overlapping it. -->
+        <Profile name="ia_phone_detailSectionLabel" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -156px"/>
+            <size value="360px 20px"/>
+            <textSize value="15px"/>
+            <textBold value="true"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.6300 0.6600 0.7400 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailSectionLabel2" extends="ia_phone_detailSectionLabel">
+            <position value="16px -262px"/>
+        </Profile>
+        <Profile name="ia_phone_detailSectionLabel3" extends="ia_phone_detailSectionLabel">
+            <position value="16px -352px"/>
+        </Profile>
+        <Profile name="ia_phone_detailBody" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -178px"/>
+            <size value="360px 76px"/>
+            <textSize value="14px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="top"/>
+            <textAutoHeight value="true"/>
+            <textMaxWidth value="360px"/>
+            <textMaxNumLines value="4"/>
+            <textLineHeightScale value="1.2"/>
+            <textColor value="0.8600 0.8800 0.9400 1"/>
+        </Profile>
+        <Profile name="ia_phone_detailBody2" extends="ia_phone_detailBody">
+            <position value="16px -280px"/>
+            <size value="360px 64px"/>
+            <textMaxNumLines value="3"/>
+        </Profile>
+        <Profile name="ia_phone_detailBody3" extends="ia_phone_detailBody">
+            <position value="16px -370px"/>
+            <size value="360px 210px"/>
+            <textMaxNumLines value="11"/>
+        </Profile>
+
+        <!-- Compact Settings rows leave room for direct maintenance actions and the legacy fallback. -->
+        <Profile name="ia_phone_settingsRow1" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 56px"/>
+            <position value="0px -24px"/>
+            <imageSliceId value="gui.colorPreset"/>
+            <imageColor value="0 0 0 0"/>
+            <imageHighlightedColor value="1 1 1 0.06"/>
+            <imageFocusedColor value="1 1 1 0.06"/>
+            <imageSelectedColor value="1 1 1 0.10"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow2" extends="ia_phone_settingsRow1">
+            <position value="0px -80px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow3" extends="ia_phone_settingsRow1">
+            <position value="0px -136px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow4" extends="ia_phone_settingsRow1">
+            <position value="0px -192px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow5" extends="ia_phone_settingsRow1">
+            <position value="0px -248px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow6" extends="ia_phone_settingsRow1">
+            <position value="0px -304px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsRow7" extends="ia_phone_settingsRow1">
+            <position value="0px -360px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsLabel" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -6px"/>
+            <size value="250px 27px"/>
+            <textSize value="12px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="top"/>
+            <textAutoHeight value="true"/>
+            <textMaxWidth value="250px"/>
+            <textMaxNumLines value="2"/>
+            <textColor value="0.6300 0.6600 0.7400 1"/>
+        </Profile>
+        <Profile name="ia_phone_settingsValue" extends="emptyPanel" with="anchorTopLeft">
+            <position value="16px -33px"/>
+            <size value="250px 19px"/>
+            <textSize value="14px"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textMaxWidth value="260px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft1" extends="emptyPanel" with="anchorTopRight">
+            <position value="-92px -34px"/>
+            <size value="36px 36px"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+            <textSize value="22px"/>
+            <textUpperCase value="false"/>
+            <textAlignment value="center"/>
+            <textVerticalAlignment value="middle"/>
+            <textColor value="0.1900 0.4800 1.0000 1"/>
+            <textHighlightedColor value="0.4000 0.6500 1.0000 1"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight1" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -34px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft2" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -90px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight2" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -90px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft3" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -146px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight3" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -146px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft4" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -202px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight4" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -202px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft5" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -258px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight5" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -258px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft6" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -314px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight6" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -314px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowLeft7" extends="ia_phone_settingsArrowLeft1">
+            <position value="-92px -370px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsArrowRight7" extends="ia_phone_settingsArrowLeft1">
+            <position value="-44px -370px"/>
+        </Profile>
+        <!-- Fallback entry to the old maintenance menu. -->
+        <Profile name="ia_phone_settingsAdvanced" extends="emptyPanel" with="anchorTopStretchingX">
+            <size value="100% 44px"/>
+            <position value="0px -530px"/>
+            <imageSliceId value="gui.colorPreset"/>
+            <imageColor value="0 0 0 0"/>
+            <imageHighlightedColor value="1 1 1 0.06"/>
+            <imageFocusedColor value="1 1 1 0.06"/>
+            <imageSelectedColor value="1 1 1 0.10"/>
+            <handleFocus value="false"/>
+            <fitToContent value="false"/>
+            <textAutoWidth value="false"/>
+            <textSize value="16px"/>
+            <textUpperCase value="false"/>
+            <textAlignment value="left"/>
+            <textVerticalAlignment value="middle"/>
+            <textOffset value="16px 0px"/>
+            <textColor value="0.9301 0.9560 1 1"/>
+        </Profile>
+        <Profile name="ia_phone_settingsActionGate" extends="ia_phone_settingsAdvanced">
+            <size value="100% 38px"/>
+            <position value="0px -420px"/>
+            <textSize value="14px"/>
+            <imageColor value="0.7800 0.8300 0.9200 0.92"/>
+            <imageHighlightedColor value="0.9000 0.9400 1.0000 0.98"/>
+            <imageFocusedColor value="0.9000 0.9400 1.0000 0.98"/>
+            <imageSelectedColor value="0.7000 0.7800 0.9400 1"/>
+            <textColor value="0.0700 0.0900 0.1400 1"/>
+        </Profile>
+        <Profile name="ia_phone_settingsActionRemoveMod" extends="ia_phone_settingsActionGate">
+            <position value="0px -460px"/>
+        </Profile>
+        <Profile name="ia_phone_settingsDisclaimer" extends="emptyPanel" with="anchorTopStretchingX">
+            <position value="12px -499px"/>
+            <size value="92% 28px"/>
+            <textSize value="11px"/>
+            <textMaxNumLines value="2"/>
+            <textColor value="0.9500 0.6500 0.3300 1"/>
+            <textVerticalAlignment value="middle"/>
+        </Profile>
+    </GUIProfiles>
+</GUI>

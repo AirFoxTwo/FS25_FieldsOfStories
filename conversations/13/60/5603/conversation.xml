@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I just went through the old oaks here. This one has reached a good size." text_de="Hey Joe, ich bin gerade die alten Eichen hier durchgegangen. Die hier hat ein ordentliches Maß erreicht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What makes an oak a candidate for harvesting?" text_de="Was macht eine Eiche zu einem Kandidaten für die Ernte?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I check if it has reached the target strength and compare the growth from last year. The last three years after thinning have done it good." text_de="Ich schaue, ob sie die Zielstärke erreicht hat, und vergleiche den Zuwachs vom letzten Jahr. Die letzten drei Jahre nach der Durchforstung haben ihr gutgetan."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds like this one will be up soon." text_de="Klingt, als ob die hier bald dran ist."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Not quite yet, it still needs a good summer. But it's on the right track." text_de="Noch nicht ganz, sie braucht noch einen guten Sommer. Aber sie ist auf einem guten Weg."/>
+  <entry id="6" previousId="5" speaker="player" text_en="What happens if it stops growing?" text_de="Was passiert, wenn sie nicht mehr weiterwächst?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Then I would probably still remove it so that the younger ones have more space." text_de="Dann würde ich sie wahrscheinlich trotzdem entnehmen, damit die jüngeren mehr Platz bekommen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Such an old tree must have experienced a lot." text_de="So ein alter Baum hat doch bestimmt schon einiges erlebt."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="You can often read that from the trunk, the scars tell stories." text_de="Das kann man am Stamm oft ablesen, die Narben erzählen Geschichten." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I could never remember which trees grow how fast." text_de="Ich könnte mir nie merken, welche Bäume wie schnell wachsen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="That's what the records are for, otherwise I would get confused too." text_de="Dafür gibt es ja die Aufzeichnungen, sonst würde ich auch durcheinanderkommen." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="How long does it take for an oak to regrow?" text_de="Wie lange dauert es, bis so eine Eiche nachwächst?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That takes decades, oaks are very patient. You're harvesting for the next generation." text_de="Das dauert Jahrzehnte, Eichen sind da sehr geduldig. Man erntet für die nächste Generation." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="So you thinned out properly three years ago?" text_de="Ihr habt vor drei Jahren also ordentlich ausgelichtet?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, we removed weaker trees so that the strong ones get more light." text_de="Ja, wir haben schwächere Bäume rausgenommen, damit die starken mehr Licht bekommen." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You seem satisfied, is everything going well in the stand?" text_de="Du wirkst zufrieden, läuft es gut im Bestand?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, the thinning three years ago really gave the crowns a lot of light. You can see it in the growth." text_de="Ja, die Durchforstung vor drei Jahren hat den Kronen ordentlich Licht gegeben. Man sieht es am Zuwachs."/>
+  <entry id="18" previousId="17" speaker="player" text_en="So light made the difference." text_de="Das Licht hat also den Unterschied gemacht."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Light is the most important factor, it doesn't work without it." text_de="Licht ist der wichtigste Faktor, ohne geht es nicht." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Are there trees that aren't doing so well?" text_de="Gibt es auch Bäume, denen es nicht so gut geht?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="There are always a few struggling trees, but the overall stand is stable." text_de="Ein paar schwächelnde Bäume gibt es immer, aber der Bestand insgesamt ist stabil." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Then all the measuring is worth it." text_de="Dann lohnt sich die ganze Messerei ja."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Without measurement, I wouldn't know if I'm taking out too much. But you're right, it's worth it." text_de="Ohne Messung wüsste ich nicht, ob ich zu viel rausnehme. Aber du hast recht, es lohnt sich." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="I wouldn't have thought that you have to measure so precisely for that." text_de="Ich hätte nicht gedacht, dass du dafür so genau messen musst."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Without measurement, you can quickly take out too much. I want to be sure that the stand remains stable in the long term." text_de="Ohne Messung kann man schnell zu viel rausnehmen. Ich will sicher sein, dass der Bestand langfristig stabil bleibt."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Sustainable means you only take out as much as can regrow?" text_de="Nachhaltig heißt, du nimmst nur so viel raus, wie nachwächst?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Exactly, that way the forest is preserved for the future." text_de="Genau, so bleibt der Wald für die Zukunft erhalten." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="I would have thought you could just see that." text_de="Ich hätte gedacht, man sieht das einfach so."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Experience helps, but without measurement, you quickly overestimate the growth." text_de="Erfahrung hilft, aber ohne Messung überschätzt man schnell mal den Zuwachs."/>
+  <entry id="30" previousId="29" speaker="player" text_en="So better to measure than to guess." text_de="Also doch lieber nachmessen als schätzen."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Exactly, better safe than sorry." text_de="Genau, auf Nummer sicher gehen." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="How often do you actually measure a tree?" text_de="Wie oft misst du eigentlich einen Baum?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Not every year, but at regular intervals to see the growth." text_de="Nicht jedes Jahr, aber in regelmäßigen Abständen, um den Zuwachs zu sehen." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="That sounds like a lot of work for a single tree." text_de="Das klingt nach einer Menge Arbeit für einen einzigen Baum."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="It takes a few minutes, but the data is worth its weight in gold." text_de="Es dauert ein paar Minuten, aber die Daten sind Gold wert." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="That sounds like a lot of responsibility." text_de="Das klingt nach viel Verantwortung."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="That's part of the job, you get used to it." text_de="Das gehört zum Beruf, man gewöhnt sich dran." relationship="plus"/>
+</conversation>

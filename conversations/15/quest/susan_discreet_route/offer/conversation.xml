@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need someone who doesn't talk." text_de="Ich brauche jemanden, der nicht redet." />
+  <entry id="2" previousId="1" speaker="npc" text_en="A delivery, two parcels. You collect them at the yard and bring them to the selling point. No detours, no witnesses." text_de="Eine Lieferung, zwei Pakete. Sie holen sie am Hof ab und bringen sie zur Verkaufsstelle. Ohne Umwege, ohne Zeugen." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why so careful?" text_de="Warum so vorsichtig?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because it's nobody's business as long as the goods get there. I still pay properly." text_de="Weil es niemanden etwas angeht, solange die Ware dort ist. Zahlen tue ich trotzdem anständig." />
+  <entry id="5" previousId="4" speaker="player" text_en="Alright, I'll do it." text_de="In Ordnung, ich mache das." startQuest="susan_discreet_route" />
+  <entry id="6" previousId="4" speaker="player" text_en="No, I'm out on something like that." text_de="Nein, bei so einer Sache bin ich raus." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. Then we'll meet and I'll hand everything over." text_de="Danke. Dann treffen wir uns, und ich gebe Ihnen alles mit." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then I won't ask further." text_de="Verstanden. Dann frage ich nicht weiter." />
+</conversation>

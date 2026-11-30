@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The grain dealer has bought part of my canola harvest. There are about 15,000 litres in my farm silo; would you take the loan truck and semi-trailer, load them there and unload the full amount at the official unloading station?" text_de="Der Getreidehändler hat einen Teil meiner Rapsernte gekauft. Rund 15.000 Liter liegen in meinem Hofsilo; würdest du den Leih-LKW samt Sattelauflieger nehmen, dort aufladen und die volle Menge an der offiziellen Annahmestelle abladen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="You make sure the business stays fair for everyone." text_de="Dir ist wichtig, dass es bei Geschäften fair zugeht." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly. The sale goes through my account, and I'll pay you for your time." text_de="Genau. Der Verkauf läuft über meine Abrechnung, und ich bezahle dich für deine Zeit." />
+  <entry id="4" previousId="3" speaker="player" text_en="Yes, I'm happy to." text_de="Ja, gern." startQuest="interval_silo_canola_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="That doesn't work today, unfortunately." text_de="Das passt heute leider nicht." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thanks! Fairness should go both ways, after all." text_de="Danke dir! Fairness sollte schließlich in beide Richtungen gehen." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="That's quite all right. No hard feelings." text_de="Das ist völlig in Ordnung. Kein böses Blut." />
+</conversation>

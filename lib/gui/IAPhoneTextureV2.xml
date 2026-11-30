@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<!--
+  R19 / M5: iOS-like phone bezel (Story milestone). Generated asset, see gui/phone_bezel_v2_spec.md.
+  Texture 1024 x 2048 (portrait 1:2, DXT5 + mips); the whole sheet is one slice so the element can be
+  stretched 1:1 to 460 x 920 px without distortion.
+  Registered with g_overlayManager as prefix "iaPhoneV2" (IANeighbours.ensurePhoneArtV2Registered).
+-->
+<texture>
+    <meta>
+        <filename>phone_bezel_v2.dds</filename>
+        <size width="1024" height="2048"/>
+    </meta>
+    <slices>
+        <slice id="bezel" uvs="0px 0px 1024px 2048px"/>
+    </slices>
+</texture>

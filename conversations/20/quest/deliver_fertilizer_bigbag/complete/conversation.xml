@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The big bag is delivered and standing properly." text_de="Der Bigbag ist abgeliefert und steht ordentlich." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And nothing tore on the way?" text_de="Und ist unterwegs nichts gerissen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Nothing tore, all sealed." text_de="Nichts gerissen, alles dicht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was my worry exactly." text_de="Genau davor hatte ich Sorge." />
+  <entry id="5" previousId="4" speaker="player" text_en="It all went fine." text_de="Alles gut gegangen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, now I can go on planning in peace." text_de="Danke, jetzt kann ich beruhigt weiterplanen." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I need numbers, reliable ones." text_de="Ich brauche Zahlen, und zwar verlässliche." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Drive to two selling points and note the prices. Then call me." text_de="Fahren Sie zwei Verkaufsstellen ab und notieren Sie die Preise. Danach rufen Sie mich an." />
+  <entry id="3" previousId="2" speaker="player" text_en="And what are you doing with the numbers?" text_de="Und was machen Sie mit den Zahlen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Comparing. If you don't compare, you pay extra. I know the spots, and so do you." text_de="Vergleichen. Wer nicht vergleicht, zahlt drauf. Die Stellen kenne ich, Sie auch." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll visit both and get back to you." text_de="Ich fahre beide an und melde mich." startQuest="susan_market_prices" />
+  <entry id="6" previousId="4" speaker="player" text_en="I've got no head for that today." text_de="Dafür habe ich heute keinen Kopf." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll expect your call." text_de="Danke. Ich erwarte Ihren Anruf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Pity. I need the numbers soon." text_de="Schade. Die Zahlen brauche ich zeitnah." />
+</conversation>

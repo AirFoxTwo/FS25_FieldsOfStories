@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How are the knees these days?" text_de="Wie geht es den Knien so?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They've got opinions. I've decided not to listen." text_de="Die haben Meinungen. Ich habe beschlossen, nicht zuzuhören."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's not how knees work." text_de="So funktionieren Knie nicht."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should get that looked at." text_de="Das solltest du dir mal ansehen lassen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I know. I'll get it looked at when it stops me lifting, not before." text_de="Ich weiß. Ich lasse es ansehen, wenn es mich am Heben hindert, nicht vorher." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't mother me, buddy. I've got a physio and a bad attitude, that's enough." text_de="Bevormunde mich nicht, Kumpel. Ich habe einen Physiotherapeuten und eine schlechte Einstellung, das reicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fine. But I'm watching you on the stairs." text_de="Gut. Aber ich behalte dich auf der Treppe im Auge."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Watch all you like. I'll still beat you up them." text_de="Schau so viel du willst. Ich bin trotzdem vor dir oben." relationship="plus"/>
+</conversation>

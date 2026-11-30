@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Sun's out. Makes a change." text_de="Die Sonne ist da. Eine willkommene Abwechslung."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It does. At least the old machines don't complain about the dry." text_de="In der Tat. Wenigstens meckern die alten Maschinen nicht über die Trockenheit."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You keep them running better than most keep their new ones." text_de="Du hältst sie besser am Laufen als so mancher seine neuen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="But there's always another repair waiting, isn't there?" text_de="Aber es wartet immer die nächste Reparatur, nicht wahr?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="There is. But I know every bolt on them, and that counts for something." text_de="Das stimmt. Aber ich kenne jede Schraube daran, und das ist auch etwas wert." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't need reminding. I know how it looks." text_de="Das musst du mir nicht sagen. Ich weiß, wie es aussieht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I wasn't criticising. You do good work." text_de="Das war keine Kritik. Du machst gute Arbeit."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Hmph. Well. Thanks, I suppose." text_de="Hmpf. Nun ja. Danke, nehme ich an." relationship="plus"/>
+</conversation>

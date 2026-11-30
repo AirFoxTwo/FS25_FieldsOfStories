@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In spring people suddenly get impatient again." text_de="Im Frühling werden die Leute plötzlich wieder ungeduldig."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Applications. Always in spring. Everyone wants to start, and that's when they notice they need a permit." text_de="Anträge. Immer im Frühling. Alle wollen anfangen, und alle merken erst dann, dass sie eine Genehmigung brauchen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you have to tell them they have to wait." text_de="Und du musst ihnen dann sagen, dass sie warten müssen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="At least there's some movement in the village, then." text_de="Wenigstens ist dann Bewegung im Dorf."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I tell them which order is quickest for them. That's half the argument gone." text_de="Ich sage ihnen, welche Reihenfolge für sie am schnellsten ist. Damit ist der halbe Streit weg." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Nobody would have to wait if people asked a bit earlier. That's not the office's problem." text_de="Warten müsste keiner, wenn alle etwas früher fragen würden. Das ist kein Amtsproblem." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll pass that on to the next one who complains." text_de="Dann sage ich das dem nächsten, der sich beschwert."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Kindly, please. Kindness gets you through any office." text_de="Bitte freundlich. Freundlich kommt man durch jede Amtsstube." relationship="plus"/>
+</conversation>

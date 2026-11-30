@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The stand is repaired, it's standing again." text_de="Der Hochsitz ist repariert, er steht wieder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Then I can go up on it tomorrow morning without a second thought." text_de="Jetzt schon? Dann kann ich morgen früh rauf, ohne mir Gedanken zu machen." />
+  <entry id="3" previousId="2" speaker="player" text_en="It's sitting straight in the ground again too." text_de="Sitzt auch wieder gerade im Boden." />
+  <entry id="4" previousId="3" speaker="npc" text_en="I'll have a look at it myself when I'm out there. But if you say it sits, it sits." text_de="Ich schau's mir selbst an, wenn ich draußen bin. Aber wenn du sagst, es sitzt, dann sitzt es." />
+  <entry id="5" previousId="4" speaker="player" text_en="Glad to hear it." text_de="Freut mich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. Without you it would have stood there for weeks." text_de="Danke dir. Ohne dich hätte das noch Wochen gestanden." relationship="plus" />
+</conversation>

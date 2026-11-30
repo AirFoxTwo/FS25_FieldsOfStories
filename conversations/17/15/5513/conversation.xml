@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="So, Joe, are you in a hurry to get something?" text_de="Na, Joe, auch noch schnell was besorgen?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="You look like your head is somewhere else. Is everything okay?" text_de="Siehst aus, als hättest du den Kopf woanders. Alles klar bei dir?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, the next big job is on my mind. I have to decide whether to take the new harrow." text_de="Ach, der nächste große Auftrag lässt mich nicht los. Muss mich entscheiden, ob ich die neue Egge nehme."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds like a tricky decision. Do you trust your neighbor's experiences?" text_de="Klingt nach einer kniffligen Entscheidung. Vertraust du den Erfahrungen vom Nachbarn?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Partly. They have good results, but my soil is different. I want to see for myself first." text_de="Teils, teils. Die haben gute Ergebnisse, aber mein Boden ist anders geschnitten. Ich will erst selbst schauen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="What exactly are you hoping for from the larger disc harrow?" text_de="Was genau erhoffst du dir von der größeren Scheibenegge?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="More passage, less overlap. If the soil cooperates, I can save a whole pass." text_de="Mehr Durchgang, weniger Überlappung. Wenn der Boden mitspielt, spare ich einen ganzen Umlauf." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="That sounds like you've been thinking about this for a while." text_de="Das klingt, als ob du dich da schon länger mit beschäftigst."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I've been pondering it for a few nights. But now it's time to make some decisions." text_de="Schon ein paar Nächte drüber geschlafen. Aber jetzt wird's Zeit, Nägel mit Köpfen zu machen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I could imagine that the new harrow might wear out faster on the hill." text_de="Ich könnte mir vorstellen, dass die neue Egge auf dem Hügel schneller verschleißt."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="That might be true, but the time saved is worth the risk. Better than standing still, anyway." text_de="Kann sein, aber der Zeitgewinn ist das Risiko wert. Jedenfalls besser als Stillstand." relationship="minus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe the old harrow is still good enough for the slope." text_de="Vielleicht ist die alte Egge ja noch gut genug für den Hang."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That may be, but time per pass matters. I can't discuss it forever." text_de="Mag sein, aber die Zeit pro Schlag zählt. Ich kann nicht ewig diskutieren." relationship="minus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I could accompany you when you check out the field." text_de="Ich könnte dich ja begleiten, wenn du dir das Feld ansiehst."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's nice of you, but I need to concentrate. Let's talk later." text_de="Nett gemeint, aber ich muss mich konzentrieren. Reden wir später." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You seem to be in a hurry, Paul. Big day tomorrow?" text_de="Du hast es ja eilig, Paul. Großer Tag morgen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Hurry is an understatement. The stubble processing on the hill is waiting, and I still don't know what the soil looks like." text_de="Eilig ist untertrieben. Die Stoppelbearbeitung auf dem Hügel wartet, und ich weiß noch nicht, wie der Boden aussieht."/>
+  <entry id="18" previousId="17" speaker="player" text_en="The soil will be fine; you've been doing this for ages." text_de="Der Boden wird schon passen, du machst das doch schon ewig."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Experience or not, every field has its quirks. And the hill is no exception." text_de="Erfahrung hin oder her, jeder Acker hat seine Tücken. Und der Hügel ist nicht ohne."/>
+  <entry id="20" previousId="19" speaker="player" text_en="What makes the hill so special?" text_de="Was macht den Hügel denn so besonders?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="The slope and the uneven soil. The settings have to be right, or the harrow will stall." text_de="Die Neigung und der ungleiche Boden. Da muss die Einstellung stimmen, sonst schmiert dir die Egge ab." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe you should process the area first with the old equipment." text_de="Vielleicht solltest du die Fläche erst mal mit dem alten Gerät bearbeiten."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I could, but then I'd be stuck in the same furrow twice. No, the new one is better." text_de="Könnte ich, aber dann häng ich zweimal in der gleichen Furche. Nein, die neue ist besser." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I'll keep my fingers crossed that the weather holds." text_de="Ich drück dir die Daumen, dass das Wetter hält."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Weather is one thing, the ground is another. But thanks." text_de="Wetter ist das eine, der Untergrund das andere. Aber danke." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Do you really have to take on another big job?" text_de="Musst du wirklich schon wieder so einen großen Auftrag annehmen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Without jobs, the business doesn't run. Complain to the weather, not to me." text_de="Ohne Aufträge läuft der Laden nicht. Beschwer dich beim Wetter, nicht bei mir." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="Do you need someone to help you? I have time." text_de="Brauchst du noch jemanden, der dir zur Hand geht? Ich hätte Zeit."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Thanks, but I have regulars. Training someone short-term takes more time than it's worth." text_de="Danke, aber ich hab feste Leute. Kurzfristig einarbeiten kostet mehr Zeit, als es bringt." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="What are you buying for the evening?" text_de="Was kaufst du denn Schönes für den Abend?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Nothing special, just the usual for dinner. But thanks for asking." text_de="Nichts Besonderes, nur das Übliche zum Abend. Aber danke der Nachfrage."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I heard you want to test the new disc harrow. Is that true?" text_de="Ich habe gehört, du willst die neue Scheibenegge testen. Stimmt das?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Possible. Why do you ask?" text_de="Schon möglich. Warum fragst du?"/>
+  <entry id="34" previousId="33" speaker="player" text_en="Because I saw you driving around with it at the farm the other day." text_de="Weil ich gesehen habe, dass du neulich am Hof damit unterwegs warst."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yeah, I hitched it up for a trial. Let's see if it delivers what it promises." text_de="Ja, hab sie probehalber mal angehängt. Mal sehen, ob sie hält, was sie verspricht." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Sounds like a long day if you're still shopping now." text_de="Hört sich nach einem langen Tag an, wenn du jetzt noch einkaufst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Just everyday life. Someone has to do it." text_de="Alltag. Irgendwer muss es ja machen." relationship="plus"/>
+  <entry id="38" previousId="31" speaker="player" text_en="I hope you treat yourself to something decent to eat as well." text_de="Ich hoffe, du gönnst dir auch mal was Ordentliches zu essen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Food is a secondary concern right now. But yeah, we'll manage." text_de="Essen ist gerade zweitrangig. Aber ja, wird schon." relationship="plus"/>
+</conversation>

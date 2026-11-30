@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The check is done, everything looked at." text_de="Die Prüfung ist durch, alles kontrolliert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Then I can sign it off. I don't sign anything without a check on site." text_de="Dann kann ich es abhaken. Ohne eine Kontrolle vor Ort unterschreibe ich nichts." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Then the drive wasn't for nothing." text_de="Dann war der Weg ja nicht umsonst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It wasn't. I've noted everything down." text_de="Er war nicht umsonst. Ich habe alles notiert." />
+  <entry id="5" previousId="4" speaker="player" text_en="That's consistent of you." text_de="Das ist konsequent." />
+  <entry id="6" previousId="5" speaker="npc" text_en="That's my job. Thank you." text_de="Das ist mein Job. Danke." relationship="plus" />
+</conversation>

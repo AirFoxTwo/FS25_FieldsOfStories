@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The barley is in your yard and the loaned machine is back at the dealer." text_de="Die Gerste liegt in deinem Hof und die Leihmaschine steht wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Field, grain and the return?" text_de="Feld, Korn und Rückgabe?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Field, grain, return, all done." text_de="Feld, Korn, Rückgabe, alles erledigt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's the whole chain in one go." text_de="Das ist die ganze Kette auf einmal." />
+  <entry id="5" previousId="4" speaker="player" text_en="It all fitted." text_de="Hat alles gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, I wouldn't have managed that this week." text_de="Danke, das hätte ich diese Woche nicht geschafft." relationship="plus" />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The garden well is delivered and still in one piece." text_de="Der Gartenbrunnen ist abgeliefert und noch ganz heil." />
+  <entry id="2" previousId="1" speaker="npc" text_en="In one piece? I was worried it would fall apart on the way." text_de="Heil? Ich hatte Sorge, dass er unterwegs auseinanderfällt." />
+  <entry id="3" previousId="2" speaker="player" text_en="It stands there like a rock." text_de="Steht da wie eine Eins." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Hard to believe." text_de="Kaum zu glauben." />
+  <entry id="5" previousId="4" speaker="player" text_en="I set it down carefully." text_de="Ich hab ihn vorsichtig abgesetzt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, really!" text_de="Danke dir, wirklich!" relationship="plus" />
+</conversation>

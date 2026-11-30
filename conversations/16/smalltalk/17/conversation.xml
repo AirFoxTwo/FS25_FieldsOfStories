@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="So it calms down for you again in autumn." text_de="Im Herbst wird es bei dir also wieder ruhiger."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It never calms down. It just gets colder, and the work moves indoors." text_de="Ruhig wird es nie. Es wird nur kälter, und die Arbeit zieht nach drinnen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what do you do indoors?" text_de="Und was machst du drinnen?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Then you're preparing the machines for winter." text_de="Dann bereitest du die Maschinen für den Winter vor."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Check them all before they're parked. Whoever waits now waits in spring." text_de="Alle durchsehen, bevor sie stehen bleiben. Wer jetzt wartet, wartet im Frühling." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Preparing is too much to say. I look at what has to hold until spring." text_de="Vorbereiten ist zu viel gesagt. Ich schaue, was bis zum Frühling halten muss." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring mine by too." text_de="Dann bringe ich meine auch vorbei."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Bring it along, and a cup of coffee for me." text_de="Bring sie mit, und eine Tasse Kaffee für mich." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've got a customer meeting and I'd like to take you along." text_de="Ich hab ein Kundengespräch und würde dich gern mitnehmen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two pairs of eyes are never wrong." text_de="Zwei Augen mehr sind nie verkehrt." />
+  <entry id="3" previousId="2" speaker="player" text_en="What am I supposed to do there?" text_de="Was soll ich dabei tun?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Listen, watch, and walk the yard with me. When a customer wants something, you often notice it before I do." text_de="Zuhören, hinschauen, den Hof mit mir ablaufen. Wenn der Kunde was will, merkst du das oft früher als ich." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come along." text_de="Ich komm mit." startQuest="andy_customer_visit" />
+  <entry id="6" previousId="4" speaker="player" text_en="I'm not the right one for customer meetings." text_de="Für Kundentermine bin ich nicht der Richtige." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Great. I'll send you the meeting point." text_de="Stark. Ich schick dir den Treffpunkt." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. Then I'll go alone." text_de="Schon gut. Dann geh ich allein hin." />
+</conversation>

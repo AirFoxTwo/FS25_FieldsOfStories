@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The dealer is taking the machine off my hands." text_de="Der Händler nimmt mir die Maschine ab." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It has to be on his yard today and parked there properly." text_de="Sie muss noch heute auf seinen Hof und dort vernünftig abgestellt werden." />
+  <entry id="3" previousId="2" speaker="player" text_en="Are you two agreed on the price?" text_de="Seid ihr euch beim Preis einig?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Agreed enough that I don't want it sitting here any longer. Every day it stays, someone renegotiates." text_de="Einig genug, dass ich sie hier nicht länger stehen lassen will. Jeden Tag, den sie hier steht, wird neu verhandelt." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, Paul." text_de="Alles klar, Paul." startQuest="paul_special_transport" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, I've got my own work." text_de="Heute nicht, ich hab selbst zu tun." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Maybe the daily haggling will let up soon." text_de="Danke. Vielleicht hört das tägliche Feilschen ja bald auf." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then it goes out tomorrow." text_de="In Ordnung. Dann geht sie eben morgen raus." />
+</conversation>

@@ -2042,4 +2042,19 @@
       <item>Car</item>
     </vehicleTypes>
   </situation>
+  <!-- Drive situation: injected between two situations when they are at different places.
+       Source and target places are determined dynamically at runtime by IANeighbour._tryInjectDriveSituation().
+       This config defines the drive parameters (speed limit, stuck timeout, etc.) -->
+  <situation id="ia_drive">
+    <type>ia_drive</type>
+    <intent>Drive between locations</intent>
+    <occurrence>schedule</occurrence>
+    <trigger>schedule</trigger>
+    <vehicles>Force</vehicles>
+    <ignorePlayerDistance>true</ignorePlayerDistance>
+    <maxDuration>0</maxDuration>
+    <characterVisibility>no</characterVisibility>
+    <createdAt>2026-06-21 00:00:00</createdAt>
+    <updatedAt>2026-06-21 00:00:00</updatedAt>
+  </situation>
 </situations>

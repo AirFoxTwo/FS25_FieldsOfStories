@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you keep track of everything you have to do?" text_de="Wie behältst du den Überblick über alles, was zu tun ist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Lists. On the back of seed packets. The garden has a very organised bin." text_de="Listen. Auf der Rückseite von Saatgutüten. Der Garten hat eine sehr ordentliche Tonne."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least you write things down." text_de="Immerhin schreibst du es auf."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a mess." text_de="Das klingt nach Durcheinander."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A mess I can read. That's more than most offices manage." text_de="Ein Durcheinander, das ich lesen kann. Das schaffen die meisten Büros nicht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not a mess. Every packet is a different job. Very efficient." text_de="Es ist kein Durcheinander. Jede Tüte ist eine andere Aufgabe. Sehr effizient." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you ever lose one?" text_de="Verlierst du mal eine?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Constantly. Then I sow something twice and pretend it was the plan." text_de="Ständig. Dann säe ich etwas doppelt und tue so, als wäre es der Plan gewesen." relationship="plus"/>
+</conversation>

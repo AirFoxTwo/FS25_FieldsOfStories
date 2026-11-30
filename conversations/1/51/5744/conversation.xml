@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I pulled over briefly to the right, the call came in the middle of the curve." text_de="Ich bin kurz rechts rangefahren, der Anruf kam mitten in der Kurve."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Everything okay? I've been looking for you." text_de="Alles gut? Ich hab dich schon gesucht."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, everything's fine. It was just a quick call, nothing important." text_de="Ja, alles gut. War nur kurz das Telefon, nichts Wichtiges."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then we can continue. Or did you want to take a short break?" text_de="Dann können wir ja weiter. Oder wolltest du noch kurz Pause machen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, I'll keep driving right away. I just didn't want to cruise around with the thing stuck to my ear." text_de="Ne, ich fahr gleich weiter. Wollte nur nicht mit dem Ding am Ohr durch die Gegend kurven."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Yeah, I see that. Some people do that all the time." text_de="Ja, das sehe ich. Manche Leute machen das ja ständig."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Exactly. And if something happens, there's a big fuss. I prefer to stay cautious." text_de="Eben. Und wenn was passiert, ist das Geschrei groß. Ich bleib lieber vorsichtig." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Who was on the line, if I may ask?" text_de="Wer war denn dran, wenn ich fragen darf?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Oh, just the workshop about the inspection appointment. They wanted to confirm it again." text_de="Ach, nur die Werkstatt wegen dem Inspektionstermin. Die wollten den nochmal bestätigen."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Oh right, the appointment. When is it again?" text_de="Ach so, der Termin. Wann ist der nochmal?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Sometime next week. I wrote it down, no worries." text_de="Irgendwann nächste Woche. Ich hab's mir aufgeschrieben, keine Sorge." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Good that you stopped. I've told you that a few times." text_de="Gut, dass du anhältst. Das hab ich dir schon öfter gesagt."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I know, I know. But today I thought about it." text_de="Ich weiß, ich weiß. Aber heute hab ich dran gedacht."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Well, there you go." text_de="Na also, geht doch."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sometimes I just need a little push. And you are usually around." text_de="Manchmal brauch ich halt einen kleinen Schubs. Und du bist ja meistens da." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Did you have to stop because of the car or because of the call?" text_de="Musstest du wegen dem Wagen anhalten oder wegen dem Anruf?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Because of the call. I didn't want to talk on the phone while driving." text_de="Wegen dem Anruf. Wollte nicht im Fahren telefonieren."/>
+  <entry id="18" previousId="17" speaker="player" text_en="That's sensible. The car surely has hands-free function?" text_de="Vernünftig. Der Wagen hat doch bestimmt Freisprecheinrichtung?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It does, but I don't like it that much. It's hard to understand people." text_de="Hat er, aber ich mag das nicht so. Da versteht man die Leute so schlecht."/>
+  <entry id="20" previousId="19" speaker="player" text_en="That's true. Especially with the wind noise." text_de="Das stimmt. Vor allem bei dem Fahrtwind."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Exactly. And I don't want to have to keep asking for clarification." text_de="Eben. Und ich will ja nicht ständig nachfragen müssen." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="So, was it worth stopping for?" text_de="Und, hat sich das Anhalten gelohnt?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Well, it was about the battery. I wanted to know if the charging cable is still in the garage." text_de="Naja, es ging um den Akku. Ich wollte wissen, ob das Ladekabel noch in der Garage liegt."/>
+  <entry id="24" previousId="23" speaker="player" text_en="And is it still there?" text_de="Und, liegt es noch da?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, luckily. Otherwise, we would have had a problem." text_de="Ja, zum Glück. Sonst hätten wir ein Problem gehabt." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="I could have stopped right away if you needed something." text_de="Ich hätte auch gleich anhalten können, wenn du was brauchst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Oh, it wasn't an emergency. Just a little thing." text_de="Ach, das war kein Notfall. Nur eine Kleinigkeit."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Still, let me know if you need help." text_de="Trotzdem, sag ruhig Bescheid, wenn du Hilfe brauchst."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="I will. But you have enough on your plate yourself." text_de="Mach ich. Aber du hast ja selbst genug um die Ohren." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I almost figured you'd be standing here." text_de="Ich hab's mir fast gedacht, dass du hier stehst."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Well, you know me. Better safe than sorry." text_de="Na, du kennst mich. Sicher ist sicher."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Should I stay with you for a bit until you're done?" text_de="Soll ich kurz bei dir bleiben, bis du fertig bist?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="No need, I'll be done shortly. But it's nice that you're here." text_de="Nicht nötig, bin gleich durch. Aber schön, dass du da bist." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Who calls you on Sundays?" text_de="Wer ruft dich denn sonntags an?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="That was the neighbor, she asked if we have any eggs left." text_de="Das war die Nachbarin, die hat gefragt, ob wir noch Eier übrig haben." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="But your car is always in the way when you stop like that." text_de="Dein Auto steht aber auch immer im Weg, wenn du so anhältst."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="I specifically turned on the hazard lights. And there's hardly any traffic." text_de="Ich hab doch extra den Warnblinker an. Und es ist kaum Verkehr." relationship="plus"/>
+</conversation>

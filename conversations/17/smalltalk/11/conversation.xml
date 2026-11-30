@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the sentence that makes you roll your eyes inside?" text_de="Was ist der Satz, bei dem du innerlich die Augen verdrehst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It's only a small field." text_de="Ist doch nur ein kleines Feld."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And how small is small?" text_de="Und wie klein ist klein?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Maybe they mean it." text_de="Vielleicht meinen sie es ernst."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Small is anything up to the point where I've seen it myself. After that it's always bigger." text_de="Klein ist alles bis zu dem Punkt, an dem ich es selbst gesehen habe. Danach ist es immer größer." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="They mean it. They just don't think. That's the difference." text_de="Ernst meinen sie es. Sie denken nur nicht nach. Das ist der Unterschied." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll look at the field first." text_de="Dann schaue ich mir das Feld vorher an."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly that. Whoever looks first doesn't negotiate afterwards." text_de="Genau das. Wer nachschaut, verhandelt hinterher nicht mehr." relationship="plus"/>
+</conversation>

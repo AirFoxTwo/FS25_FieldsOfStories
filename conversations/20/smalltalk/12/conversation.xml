@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="You seem to know everyone in the village." text_de="Du scheinst jeden im Dorf zu kennen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I know their names and what they grow. The rest I try not to repeat." text_de="Ich kenne ihre Namen und was sie anbauen. Den Rest erzähle ich möglichst nicht weiter."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's rarer than you'd think." text_de="Das ist seltener, als man denkt."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must hear plenty of gossip, though." text_de="Du hörst aber sicher viel Klatsch."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I hear plenty. I keep the useful half and forget the rest." text_de="Ich höre viel. Ich behalte die nützliche Hälfte und vergesse den Rest." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Gossip is just news that's been left out too long." text_de="Klatsch ist Neuigkeiten, die zu lange rumlagen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So if I tell you something, it stays between us." text_de="Wenn ich dir also was erzähle, bleibt es unter uns?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="It stays with me. Unless it's about the bench. Then everyone knows." text_de="Es bleibt bei mir. Außer es geht um die Bank. Dann weiß es jeder." relationship="plus"/>
+</conversation>

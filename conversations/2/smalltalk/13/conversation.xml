@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Do the animals have water at this temperature?" text_de="Haben die Tiere bei dieser Kälte Wasser?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They do, but it's work. The pipes freeze and then you're carrying buckets." text_de="Haben sie, aber es ist Arbeit. Die Leitungen frieren ein, und dann schleppt man Eimer."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Every day?" text_de="Jeden Tag?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a lot of carrying." text_de="Das ist eine Menge Schlepperei."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Twice a day, and yes. Thirsty animals are a bigger problem than a cold back." text_de="Zweimal am Tag, und ja. Durstige Tiere sind ein größeres Problem als ein kalter Rücken." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not heroic, it's just the job. Don't make it into a story." text_de="Es ist nicht heldenhaft, es gehört einfach dazu. Mach keine Geschichte daraus." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll help with the buckets if you show me where." text_de="Ich helfe mit den Eimern, wenn du mir zeigst, wo."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Deal. And I'll bring the good gloves, the ones that stay dry." text_de="Abgemacht. Und ich bringe die guten Handschuhe mit, die, die trocken bleiben." relationship="plus"/>
+</conversation>

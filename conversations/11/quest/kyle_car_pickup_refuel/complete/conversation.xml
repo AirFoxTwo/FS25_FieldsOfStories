@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Tank's full and the car is standing in its spot again." text_de="Tank ist voll, und der Wagen steht wieder an seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You were faster than my whole training plan today." text_de="Du warst schneller als mein ganzer Trainingsplan heute." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Full to the top. And it drank more than I thought." text_de="Voll bis oben. Und er hat mehr getrunken, als ich gedacht habe." />
+  <entry id="4" previousId="3" speaker="npc" text_en="He drinks like I do after a match. Just more expensive." text_de="Er säuft wie ich nach einem Turnier. Nur teurer." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then drive him out properly before he dries up again." text_de="Dann fahr ihn mal aus, bevor er wieder eintrocknet." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Tonight, promised. And you tell me what the fuel cost me, right?" text_de="Heute Abend, versprochen. Und was das Tanken gekostet hat, sagst du mir, ja?" relationship="plus" />
+</conversation>

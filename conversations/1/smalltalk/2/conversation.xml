@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="It's pouring down today." text_de="Heute schüttet es ja richtig."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I know. At least everything gets a proper watering." text_de="Ich weiß. Immerhin wird alles einmal ordentlich gewässert."/>
+  <entry id="3" previousId="2" speaker="player" text_en="True. And we can finally get the barn sorted out." text_de="Stimmt. Und wir können endlich den Stall in Ordnung bringen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="This rain is just annoying. Nothing gets done in it." text_de="Der Regen nervt einfach nur. Bei dem Wetter geht nichts voran."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="There's always work inside, and the fields will thank us later." text_de="Drinnen gibt es immer etwas zu tun, und die Felder danken es uns später." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="If you see it that way, I'll leave it be." text_de="Wenn du das so siehst, lasse ich es bleiben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Let's see what we can get done indoors together." text_de="Schauen wir, was wir drinnen gemeinsam schaffen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Sounds good. It's cosier in the barn than out there anyway." text_de="Klingt gut. Im Stall ist es sowieso gemütlicher als draußen." relationship="plus"/>
+</conversation>

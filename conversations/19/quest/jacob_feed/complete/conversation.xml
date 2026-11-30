@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The feed is delivered. It's sitting in the barn." text_de="Das Futter ist abgeliefert. Es liegt im Stall." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All of it arrived?" text_de="Alles angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All of it, nothing missing." text_de="Alles angekommen, nichts fehlt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can relax a little." text_de="Dann kann ich etwas ruhiger werden." />
+  <entry id="5" previousId="4" speaker="player" text_en="It was still enough, wasn't it?" text_de="Es hat ja noch gereicht, oder?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="It was, but I sleep better when there's a bit in reserve. Thank you for that." text_de="Hat es, aber ich schlafe besser, wenn etwas in Reserve ist. Danke dafür." relationship="plus" />
+</conversation>

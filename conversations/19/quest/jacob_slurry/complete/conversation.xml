@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The slurry is out on the field. Evenly spread, nothing left over." text_de="Die Gülle ist auf der Fläche. Gleichmäßig verteilt, nichts übrig." />
+  <entry id="2" previousId="1" speaker="npc" text_en="And the tank?" text_de="Und der Behälter?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Empty again, all of it out." text_de="Wieder leer, alles raus." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's a weight off my mind." text_de="Das ist eine Last weniger." />
+  <entry id="5" previousId="4" speaker="player" text_en="It went well." text_de="Ist gut gelaufen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you, I really couldn't have done it." text_de="Danke, ich hätte das wirklich nicht geschafft." relationship="plus" />
+</conversation>

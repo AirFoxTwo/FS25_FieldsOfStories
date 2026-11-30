@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tank is full and the slurry has to go onto the grass field." text_de="Der Behälter ist voll und die Gülle muss auf die Grasfläche." />
+  <entry id="2" previousId="1" speaker="npc" text_en="If it stays standing, it gets tight." text_de="Wenn das stehen bleibt, wird es eng." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why don't you do it yourself?" text_de="Warum machst du das nicht selbst?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="I can't get away from the barn, and the field shouldn't be left too long either." text_de="Ich komm nicht vom Stall weg, und die Fläche sollte auch nicht zu lange liegen bleiben." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll bring the slurry out." text_de="Alles klar, ich bring die Gülle aus." startQuest="jacob_slurry" />
+  <entry id="6" previousId="4" speaker="player" text_en="Today I can't manage it." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. And not too thick, I don't want to overfeed the field." text_de="Danke dir. Und nicht zu dick auftragen, ich will die Fläche nicht überfüttern." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then it has to wait." text_de="Verstehe. Dann muss es warten." />
+</conversation>

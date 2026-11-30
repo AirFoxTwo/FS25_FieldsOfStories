@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The fence is back up. Taken apart and set in again, all of it." text_de="Der Zaun steht wieder. Alles abgebaut und neu eingesetzt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'm looking down the meadow right now, it's standing straight again. Thank you for calling." text_de="Ich schau gerade die Wiese runter, er steht wieder gerade. Danke, dass du anrufst." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It was a bit of fiddling, but it sits properly now." text_de="War ein bisschen Fummelei, aber es sitzt jetzt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And done properly, not just pushed back in. You can see that." text_de="Und ordentlich gemacht, nicht einfach nur reingedrückt. Das sieht man." />
+  <entry id="5" previousId="4" speaker="player" text_en="Main thing is it holds now." text_de="Hauptsache, es hält jetzt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I thank you all the more. Without you it would have hung there for weeks." text_de="Dann danke ich dir umso mehr. Ohne dich hätte das noch wochenlang so gehangen." relationship="plus" />
+</conversation>

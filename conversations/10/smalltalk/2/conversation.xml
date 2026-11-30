@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="rain"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What a miserable day." text_de="Was für ein trister Tag."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't mind it. Rain keeps things quiet for once." text_de="Mir macht das nichts aus. Regen sorgt wenigstens einmal für Ruhe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="A quiet day is worth a lot." text_de="Ein ruhiger Tag ist viel wert."/>
+  <entry id="4" previousId="2" speaker="player" text_en="The paperwork piles up while everyone is stuck indoors." text_de="Die Arbeit stapelt sich, während alle drinnen festsitzen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then let it pile up for one day. You're allowed a break." text_de="Dann lass sie einen Tag liegen. Eine Pause steht dir zu." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'd prefer not to think about the office right now." text_de="An das Büro möchte ich gerade lieber nicht denken." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair enough. Tea and a good book, then?" text_de="Schon gut. Also Tee und ein gutes Buch?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That sounds like a sensible plan." text_de="Das klingt nach einem vernünftigen Plan." relationship="plus"/>
+</conversation>

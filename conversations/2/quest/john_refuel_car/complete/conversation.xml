@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your car's back on its spot, tank's full." text_de="Dein Wagen steht wieder da, der Tank ist voll." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I looked out of the window earlier and saw the needle up top. That's a strange feeling." text_de="Ich hab vorhin aus dem Fenster geschaut und die Nadel oben gesehen. Das ist ein komisches Gefühl." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="You don't have to look at it every day." text_de="Du musst sie ja nicht jeden Tag ansehen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Tell that to my head." text_de="Sag das mal meinem Kopf." />
+  <entry id="5" previousId="4" speaker="player" text_en="Your head doesn't listen to me." text_de="Dein Kopf hört nicht auf mich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="No. But you tried. Thanks." text_de="Nein. Aber du hast es versucht. Danke." relationship="plus" />
+</conversation>

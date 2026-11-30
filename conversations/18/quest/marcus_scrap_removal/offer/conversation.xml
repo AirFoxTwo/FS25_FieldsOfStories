@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's scrap standing in my yard and I trip over it every single day." text_de="Bei mir am Hof steht Schrott, und ich stolpere jeden Tag drüber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two old carts have to go to the selling point. I've pushed them to the side, but they're still in my way." text_de="Zwei alte Karren müssen zur Verkaufsstelle. Ich hab sie an die Seite geschoben, aber sie stehen mir trotzdem im Weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="Are they still any use?" text_de="Sind die noch zu gebrauchen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Not for me. Maybe for the scrap price, but I'm not counting on much." text_de="Für mich nicht mehr. Vielleicht für den Schrottpreis, aber ich rechne mit wenig." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get them and bring them to the selling point." text_de="Ich hol sie und bring sie zur Verkaufsstelle." startQuest="marcus_scrap_removal" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't do that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. When they're gone I'll finally have room to work again." text_de="Danke. Wenn die weg sind, hab ich endlich wieder Platz zum Arbeiten." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then I'll keep tripping over them." text_de="Schon gut. Dann stolpere ich weiter drüber." />
+</conversation>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Do you know what really surprised me this week? One of my clients finally achieved his deadlift goal." text_de="Weißt du, was mich diese Woche echt überrascht hat? Einer von meinen Klienten hat sein Kreuzhebe-Ziel endlich geschafft."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Really? What changed? Did he start sleeping better?" text_de="Echt? Was hat er geändert? Schläft er jetzt besser?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, he had been stuck at that weight for ages. Then he consistently slept eight hours for two weeks." text_de="Ja, der hat vorher ewig bei dem Gewicht festgehangen. Dann hat er zwei Wochen konsequent acht Stunden geschlafen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds almost too easy." text_de="Klingt fast zu einfach."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="But it's not, if you really stick to it. Recovery makes a huge difference." text_de="Ist es aber nicht, wenn man's wirklich durchzieht. Die Regeneration macht einen riesigen Unterschied."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Maybe I'll give it a try." text_de="Vielleicht probier ich das mal aus."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="You can try sleeping consistently for two weeks and see if you feel better. If it doesn't help, at least you'll have more energy." text_de="Kannst ja mal zwei Wochen konsequent schlafen und schauen, ob du dich besser fühlst. Wenn's nichts bringt, hast du wenigstens mehr Energie." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Two weeks isn't that long, though." text_de="Zwei Wochen ist aber auch nicht so lang."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly, that's the crazy part. Sometimes a short phase is all it takes to make a leap." text_de="Eben, das ist ja das Verrückte. Manchmal reicht schon eine kurze Phase, um einen Sprung zu machen." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="And what if someone just doesn't need that much sleep?" text_de="Und was, wenn man einfach nicht so viel Schlaf braucht?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="That does exist, but most underestimate how much they need. Eight hours is a good benchmark." text_de="Gibt's schon, aber die meisten unterschätzen, wie viel sie brauchen. Acht Stunden sind ein guter Richtwert." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe I should also try to sleep more." text_de="Vielleicht sollte ich auch mal mehr schlafen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It certainly wouldn't hurt you. Especially if you're physically active, sleep is half the deal." text_de="Würde dir sicher nicht schaden. Gerade wenn du körperlich aktiv bist, ist Schlaf die halbe Miete." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Did he change anything else?" text_de="Hat er sonst noch was geändert?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No, mainly just that. He kept his diet and the training was the same." text_de="Nee, hauptsächlich nur das. Er hat seine Ernährung beibehalten und das Training war gleich." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Nice for him. I always say sleep is totally underrated." text_de="Schön für ihn. Ich sag ja immer, Schlaf ist völlig unterschätzt."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Absolutely. Many underestimate how much it affects strength." text_de="Absolut. Viele unterschätzen, wie sehr sich das auf die Kraft auswirkt."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I don't think I've ever paid this much attention to my sleep." text_de="Ich glaub, ich hab noch nie so auf meinen Schlaf geachtet."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Many don't do that. And then they wonder why their strength stagnates." text_de="Viele machen das nicht. Und dann wundern sie sich, warum die Kraft stagniert."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I actually sleep pretty well." text_de="Ich schlaf eigentlich ganz gut."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Then that's good. But a little more can't hurt anyway." text_de="Dann ist ja gut. Aber so ein bisschen mehr kann trotzdem nicht schaden." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe it's about sleep for me too." text_de="Vielleicht liegt's bei mir auch am Schlaf."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Could be. If you ever stagnate, that would be the first thing I'd look at." text_de="Könnte sein. Wenn du mal stagnierst, wäre das der erste Punkt, den ich anschauen würde." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Recovery is more than just sleep." text_de="Regeneration ist ja mehr als nur Schlaf."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Of course, nutrition and breaks count too. But sleep is the foundation." text_de="Klar, Ernährung und Pausen zählen auch. Aber Schlaf ist die Grundlage." relationship="plus"/>
+  <entry id="26" previousId="17" speaker="player" text_en="Do you think that would help me too?" text_de="Meinst du, das bringt bei mir auch was?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It could well be. You train regularly, so recovery is at least equally important." text_de="Kann gut sein. Du trainierst ja regelmäßig, da ist Regeneration mindestens genauso wichtig." relationship="plus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="That shows that it's not just about training." text_de="Da sieht man mal, dass nicht nur Training zählt."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Exactly. The body needs time to adapt, and that happens during sleep." text_de="Genau. Der Körper braucht Zeit, um sich anzupassen, und die passiert im Schlaf." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="He finally got it together, didn't he?" text_de="Da hat er sich endlich mal zusammengerissen, was?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="That's one way to look at it. But believe me, the discipline in sleeping is harder than the training itself." text_de="So kann man's auch sehen. Aber glaub mir, die Disziplin beim Schlafen ist härter als das Training selbst."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Training is also discipline." text_de="Training ist doch auch Disziplin."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That's true, but during training, you are actively involved. In sleep, you have to hold back more." text_de="Stimmt, aber beim Training bist du aktiv dabei. Beim Schlaf musst du dich eher zurücknehmen."/>
+  <entry id="34" previousId="33" speaker="player" text_en="You're talking like a real trainer." text_de="Du redest wie ein echter Trainer."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I can't deny that. But I'm not saying you have to do it." text_de="Kann ich nicht abstreiten. Aber ich sag ja nicht, dass du es machen musst." relationship="plus"/>
+  <entry id="36" previousId="33" speaker="player" text_en="I could never go to bed at ten." text_de="Ich könnte nie um zehn ins Bett."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="You don't have to. But then you can't be surprised if training doesn't progress." text_de="Musst du ja auch nicht. Aber dann darfst du dich nicht wundern, wenn's im Training nicht vorwärts geht." relationship="plus"/>
+  <entry id="38" previousId="33" speaker="player" text_en="Maybe I should be that consistent too." text_de="Vielleicht sollte ich auch mal so konsequent sein."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Just give it a try. You have nothing to lose, except a little sleep deprivation." text_de="Versuch's doch einfach mal. Du hast nichts zu verlieren, außer ein bisschen Schlafmangel." relationship="plus"/>
+  <entry id="40" previousId="31" speaker="player" text_en="Sleep is also one of those things where it's easy to slack off." text_de="Schlaf ist aber auch so ne Sache, wo man leicht nachlässt."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yes, you stay up later in the evenings, watch something. And in the end, performance suffers." text_de="Ja, man bleibt abends länger wach, guckt noch was. Und am Ende leidet die Leistung." relationship="plus"/>
+  <entry id="42" previousId="31" speaker="player" text_en="And how long did it take him?" text_de="Und wie lange hat er gebraucht?"/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Two weeks consistently, then suddenly it worked. He managed to lift the weight cleanly." text_de="Zwei Wochen konsequent, dann ging's auf einmal. Da hat er das Gewicht sauber hochbekommen." relationship="plus"/>
+</conversation>

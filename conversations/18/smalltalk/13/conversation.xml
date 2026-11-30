@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Your workshop must be full in winter." text_de="Deine Werkstatt ist im Winter sicher voll."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Full and then some. Everyone brings their machines when they can't use them." text_de="Voll und dann noch was. Alle bringen ihre Maschinen, wenn sie sie nicht brauchen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="At least you've got work while the rest is quiet." text_de="Immerhin hast du zu tun, wenn sonst Ruhe ist."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Must be nice to have the work lined up." text_de="Praktisch, wenn die Arbeit schon wartet."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's the only season where I know what I'm doing next week. Cold hands, full shed." text_de="Es ist die einzige Jahreszeit, in der ich weiß, was nächste Woche ansteht. Kalte Hände, volle Halle." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Nice isn't the word. It's cold in there and the parts come slowly." text_de="Praktisch ist das falsche Wort. In der Halle ist es kalt und die Teile kommen langsam." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll get my machine in early then." text_de="Dann bringe ich meine Maschine früh vorbei."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Early, and bring coffee. That's the whole trick." text_de="Früh, und bring Kaffee mit. Das ist der ganze Trick." relationship="plus"/>
+</conversation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I finished a data stick earlier, but I'm not sure whether everything really made it onto it." text_de="Ich hab vorhin einen Datenstick fertig gemacht, aber ich bin nicht sicher, ob wirklich alles drauf ist." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I had to leave in the middle of it." text_de="Ich musste zwischendurch weg." />
+  <entry id="3" previousId="2" speaker="player" text_en="And what should I do with it?" text_de="Und was soll ich damit machen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="The stick is at my front door. Pick it up and take it to your place. You can check the data there in peace." text_de="Der Stick liegt bei mir an der Haustür. Hol ihn ab und fahr damit zu dir nach Hause. Da kannst du die Daten in Ruhe prüfen." />
+  <entry id="5" previousId="4" speaker="player" text_en="And then?" text_de="Und dann?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then bring the stick back to me. I won't get away from here today." text_de="Dann bring mir den Stick zurück. Ich komm hier heute nicht weg." />
+  <entry id="7" previousId="6" speaker="player" text_en="Okay, I'll pick up the stick at your front door, check the data at home and bring it back." text_de="Okay, ich hol den Stick an deiner Haustür, prüfe die Daten zu Hause und bring ihn wieder mit." startQuest="brian_data_stick" />
+  <entry id="8" previousId="6" speaker="player" text_en="I don't have time for that today, sorry." text_de="Dafür hab ich heute keine Zeit, sorry." />
+  <entry id="9" previousId="7" speaker="npc" text_en="Thanks. The stick is right by the door, you'll see it." text_de="Danke dir. Der Stick liegt direkt an der Tür, du siehst ihn." relationship="plus" />
+  <entry id="10" previousId="8" speaker="npc" text_en="All right. Then I'll have to do it myself tonight." text_de="Alles klar. Dann muss ich es heute Abend selbst machen." />
+</conversation>

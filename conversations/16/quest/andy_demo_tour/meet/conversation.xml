@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There's the demo machine. Andy said you'd be coming." text_de="Da ist ja die Vorführmaschine. Andy hat schon gesagt, dass du kommst." />
+  <entry id="2" previousId="1" speaker="player" text_en="Then you've got the machine for today. You can try it out in peace." text_de="Dann hast du die Maschine für heute. Du kannst sie in Ruhe ausprobieren." />
+  <entry id="3" previousId="2" speaker="npc" text_en="All day?" text_de="Den ganzen Tag?" />
+  <entry id="4" previousId="3" speaker="player" text_en="All day. Tomorrow morning I'll collect it again and hear what you think." text_de="Den ganzen Tag. Morgen früh hol ich sie wieder ab und will hören, was du meinst." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Good, I'll take you up on that." text_de="Gut, darauf lass ich mich ein." />
+  <entry id="6" previousId="5" speaker="player" text_en="Then have fun with it." text_de="Dann viel Spaß damit." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Thanks. See you tomorrow." text_de="Danke. Bis morgen." relationship="plus" />
+</conversation>

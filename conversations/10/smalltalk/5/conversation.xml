@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you keep track of who belongs to whom in this village?" text_de="Wie behältst du den Überblick, wer im Dorf zu wem gehört?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It's in the files. And in the way people say a surname at the counter." text_de="Das steht in den Akten. Und darin, wie die Leute am Schalter einen Nachnamen aussprechen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the files only confirm it." text_de="Die Akten bestätigen es also nur."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds a little like gossip." text_de="Das klingt ein bisschen nach Tratsch."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's not gossip, it's context. Two thirds of my work is knowing who is annoyed with whom." text_de="Es ist kein Tratsch, es ist Zusammenhang. Zwei Drittel meiner Arbeit ist zu wissen, wer auf wen sauer ist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Gossip is what people do at the bakery. I do records." text_de="Tratsch ist das, was die Leute in der Bäckerei machen. Ich mache Aufzeichnungen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Records with a memory." text_de="Aufzeichnungen mit Gedächtnis."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Records with a memory. That's the most accurate description of my job I've heard." text_de="Aufzeichnungen mit Gedächtnis. Das ist die treffendste Beschreibung meiner Arbeit, die ich gehört habe." relationship="plus"/>
+</conversation>

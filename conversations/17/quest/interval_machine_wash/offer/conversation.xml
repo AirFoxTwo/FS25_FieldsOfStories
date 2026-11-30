@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The washing is due again." text_de="Das mit dem Waschen steht schon wieder an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The machine is dirty enough that I don't like taking it out anymore. Clean and parked at my yard is the goal." text_de="Die Maschine ist dreckig genug, dass ich sie nicht mehr gern rausfahre. Sauber und auf meinem Hof abgestellt ist das Ziel." />
+  <entry id="3" previousId="2" speaker="player" text_en="Sure, Paul." text_de="Klar, Paul." startQuest="interval_machine_wash" />
+  <entry id="4" previousId="2" speaker="player" text_en="Not today, Paul." text_de="Heute nicht, Paul." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. And park it properly by the shed, not across the entrance." text_de="Gut. Und stell sie ordentlich am Schuppen ab, nicht quer über die Einfahrt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then next time." text_de="Kein Ding, dann beim nächsten Mal." />
+</conversation>

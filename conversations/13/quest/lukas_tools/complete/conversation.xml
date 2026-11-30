@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The pallet with the tools has been handed in at the workshop." text_de="Die Palette mit dem Werkzeug ist in der Werkstatt abgegeben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Then the pallet's off my yard." text_de="Jetzt schon? Dann ist die Palette vom Hof." />
+  <entry id="3" previousId="2" speaker="player" text_en="All in one piece, nothing slid off." text_de="Alles heil, nichts verrutscht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="The tools were the important part. Thanks for running them over right away." text_de="Das Werkzeug war das Wichtige. Danke, dass du's gleich weggebracht hast." />
+  <entry id="5" previousId="4" speaker="player" text_en="Any time. Say something if another load comes up." text_de="Gern. Sag Bescheid, wenn wieder was ansteht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. A person can count on you." text_de="Mach ich. Auf dich ist Verlass." relationship="plus" />
+</conversation>

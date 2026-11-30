@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Does it matter how firewood is stacked?" text_de="Ist es wichtig, wie das Brennholz gestapelt ist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A woodpile tells you everything about a person. Straight, dry, and covered means they finish what they start." text_de="Ein Holzstapel erzählt alles über einen Menschen. Gerade, trocken und abgedeckt heißt: der macht zu Ende, was er anfängt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And a messy pile?" text_de="Und ein unordentlicher Stapel?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That's a lot of judgement for a pile of wood." text_de="Das ist viel Urteil für einen Haufen Holz."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="A messy pile means they're busy with something else. That's usually a farmer." text_de="Ein unordentlicher Stapel heißt, derjenige hat anderes zu tun. Meistens ist das ein Landwirt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Judgement? It's an observation. I don't hold it against anyone." text_de="Urteil? Es ist eine Beobachtung. Ich nehme es keinem übel." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll stack mine straighter." text_de="Ich staple meinen gerader."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Stack it dry. Straight is for visitors." text_de="Stapel es trocken. Gerade ist für Besuch." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you trust the numbers more than your gut?" text_de="Vertraust du den Zahlen mehr als deinem Bauchgefühl?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The numbers, mostly. My gut has been wrong in ways I couldn't print out." text_de="Meistens den Zahlen. Mein Bauchgefühl lag schon daneben, ohne dass ich es ausdrucken konnte."/>
+  <entry id="3" previousId="2" speaker="player" text_en="But gut feeling comes from experience." text_de="Aber Bauchgefühl kommt aus Erfahrung."/>
+  <entry id="4" previousId="2" speaker="player" text_en="All that measuring sounds like a hobby." text_de="Das ganze Messen klingt nach einem Hobby."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Experience is data too. Just badly recorded." text_de="Erfahrung sind auch Daten. Nur schlecht aufgeschrieben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not a hobby. It's how I know where the money went." text_de="Es ist kein Hobby. So weiß ich, wo das Geld hingegangen ist." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So you'd still walk a field yourself." text_de="Du läufst also trotzdem selbst über das Feld."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Always. The numbers tell me where to look, not what I'll see." text_de="Immer. Die Zahlen sagen mir, wo ich hinschauen soll, nicht was ich sehe." relationship="plus"/>
+</conversation>

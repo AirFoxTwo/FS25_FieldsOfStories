@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="27 percent... that's going to be tight for this afternoon." text_de="27 Prozent... das wird knapp für heute Nachmittag."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What will be tight?" text_de="Was wird knapp?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="The soil moisture. If I go in with the plow at 27 percent, the furrow will clog." text_de="Die Bodenfeuchte. Wenn ich mit dem Pflug bei 27 Prozent reinfahre, schmiert die Furche zu."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Can't you go anyway?" text_de="Kannst du nicht trotzdem fahren?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, then you'll have an uneven surface afterward and the soil structure will be ruined. It's pointless." text_de="Nein, dann hast du hinterher eine unebene Fläche und die Bodenstruktur ist im Eimer. Das bringt nichts." relationship="minus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="What would the alternative be?" text_de="Was wäre die Alternative?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I could try using the grubber, but it's not ideal for the field. I really should wait until it dries out." text_de="Ich könnte es mit dem Grubber versuchen, aber der ist für den Schlag nicht ideal. Eigentlich müsste ich warten, bis es abtrocknet."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Then just wait until tomorrow." text_de="Dann warte doch einfach bis morgen."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Tomorrow might not look any better, I need to keep an eye on the values." text_de="Morgen könnte es nicht besser aussehen, ich muss die Werte im Auge behalten." relationship="plus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Grubbing would be faster, right?" text_de="Grubbern wäre schneller, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Faster, yes, but not clean enough. The customer wants a proper plow furrow." text_de="Schneller schon, aber nicht sauber genug. Der Kunde will eine ordentliche Pflugfurche." relationship="minus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="Have you ever plowed at such high moisture?" text_de="Hast du schon mal bei so hoher Feuchte gepflügt?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Once, years ago. It took me half the night to get the area level again. I won't put myself through that again." text_de="Einmal, vor Jahren. Da hab ich die halbe Nacht gebraucht, um die Fläche wieder gerade zu ziehen. Das tu ich mir nicht nochmal an." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Sounds like a bad time." text_de="Klingt nach einem blöden Zeitpunkt."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, the whole plan depends on the weather. You can only react." text_de="Ja, der ganze Plan hängt am Wetter. Man kann nur reagieren." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Do you still have to plow today?" text_de="Musst du heute noch pflügen?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Actually, yes, the field urgently needs to be finished. But at this moisture, I'm doing more damage than good." text_de="Eigentlich schon, der Schlag muss dringend fertig werden. Aber bei der Feuchte mach ich mehr kaputt als gut."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What happens if you do it anyway?" text_de="Was passiert, wenn du es trotzdem machst?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Then you compact the soil and the furrow won't close. Next year, the farmer will be angry." text_de="Dann verdichtest du den Boden und die Furche schließt nicht. Nächstes Jahr ärgert sich der Landwirt." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Can't you postpone the appointment?" text_de="Kannst du den Termin nicht schieben?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Postponing is difficult, the next job is already waiting. I have hardly any buffer in my schedule." text_de="Schieben ist schwierig, der nächste Auftrag wartet schon. Ich hab kaum Puffer im Kalender."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Sounds stressful." text_de="Klingt stressig."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Stressful is an understatement. But if I don't plow today, I'll be under double pressure tomorrow." text_de="Stressig ist untertrieben. Aber wenn ich heute nicht pflüge, stehe ich morgen doppelt unter Druck." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="What about the job afterward?" text_de="Was ist mit dem Auftrag danach?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's also weather-dependent. I have to see how I can manage this." text_de="Der ist auch wetterabhängig. Ich muss sehen, wie ich das unter einen Hut bekomme." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="You should plan more buffer time." text_de="Du solltest dir öfter Puffer einplanen."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Easier said than done when the season is so short. Every day counts." text_de="Leichter gesagt als getan, wenn die Saison so kurz ist. Da zählt jeder Tag." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="The weather really messes up the plans." text_de="Das Wetter macht einem echt einen Strich durch die Rechnung."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, but that's the business. You have to stay flexible." text_de="Ja, aber so ist das Geschäft. Man muss flexibel bleiben." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Planning again?" text_de="Schon wieder am Planen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, the whole day depends on these sensors. Without proper values, you can forget about plowing." text_de="Ja, der ganze Tag hängt an diesen Sensoren. Ohne vernünftige Werte kannst du das Pflügen vergessen."/>
+  <entry id="32" previousId="31" speaker="player" text_en="However, these sensors are not always reliable." text_de="Diese Sensoren sind aber auch nicht immer zuverlässig."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="That may be true, but it's better than guessing. I prefer to rely on technology than on my gut feeling." text_de="Mag sein, aber besser als raten. Ich verlass mich lieber auf die Technik als auf mein Bauchgefühl." relationship="minus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I thought you had experience values." text_de="Ich dachte, ihr habt Erfahrungswerte."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Experience helps, but the soil sensors give you clear numbers. That's often more reliable." text_de="Erfahrung hilft, aber die Bodensensoren geben dir klare Zahlen. Das ist oft zuverlässiger." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="You can't really know." text_de="Da steckt man nicht drin."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Exactly. Everyone thinks fieldwork is easy, but the details make the difference." text_de="Eben. Jeder denkt, Feldarbeit ist einfach, aber die Details machen den Unterschied." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm organising something for the village." text_de="Ich organisiere gerade was fürs Dorf." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six pallets of material are standing at my farm. I'd bring them myself, but I'm up to my neck in preparations." text_de="Sechs Paletten Material stehen bei mir am Hof. Ich würde sie selbst bringen, aber ich stecke bis zum Hals in den Vorbereitungen." />
+  <entry id="3" previousId="2" speaker="player" text_en="What's it going to be?" text_de="Was wird das denn?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Something for everyone here. I'll send you the meeting point, then I'll explain it to you." text_de="Etwas, das allen hier zugutekommt. Ich schick dir den Treffpunkt, dann erklär ich es dir." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll come to the meeting point and then bring the materials to the selling point." text_de="Ich komm zum Treffpunkt und bring die Materialien dann zur Verkaufsstelle." startQuest="emma_community_project" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't take that on right now." text_de="Das kann ich gerade nicht übernehmen." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! And bring a little time with you, I like to talk." text_de="Danke dir! Und bring ein bisschen Zeit mit, ich rede gern." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's a shame, but I understand. Then I'll keep looking." text_de="Schade, aber ich verstehe das. Dann such ich weiter." />
+</conversation>

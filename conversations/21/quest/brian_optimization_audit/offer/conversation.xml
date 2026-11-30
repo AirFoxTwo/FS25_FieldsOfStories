@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm doing an audit of my fields and I can't be everywhere." text_de="Ich mach ein Audit über meine Felder und kann nicht überall gleichzeitig sein." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Two fields need documenting on site first, then the data goes to the office from my farm." text_de="Zwei Felder müssen erst vor Ort dokumentiert werden, danach gehen die Daten von meinem Hof zum Amt." />
+  <entry id="3" previousId="2" speaker="player" text_en="What am I looking at in the field?" text_de="Worauf soll ich auf dem Feld schauen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Just drive them off and note the condition. The numbers do the rest." text_de="Fahr sie einfach ab und nimm den Zustand auf. Den Rest machen die Zahlen." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right, I'll do the rounds and bring the data in." text_de="In Ordnung, ich fahre die Runde und bring die Daten rein." startQuest="brian_optimization_audit" />
+  <entry id="6" previousId="4" speaker="player" text_en="I don't have time for an audit." text_de="Für ein Audit hab ich keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. Both fields, otherwise the comparison makes no sense." text_de="Danke. Beide Felder, sonst ergibt der Vergleich keinen Sinn." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Okay, then the audit waits." text_de="Okay, dann wartet das Audit." />
+</conversation>

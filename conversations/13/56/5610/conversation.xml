@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I'm currently counting the woodpecker holes in the trees." text_de="Hey Joe. Ich zähl hier gerade die Spechthöhlen an den Bäumen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Are there more than last year?" text_de="Sind das mehr geworden als letztes Jahr?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Partly, partly. A few trees have new holes, but others have disappeared." text_de="Teils, teils. Ein paar Bäume haben neue Höhlen, aber andere sind verschwunden."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Disappeared? What do you mean by that?" text_de="Verschwunden? Was meinst du damit?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Some trees die off or get cut down. Then the holes disappear." text_de="Manche Bäume sterben ab oder werden gefällt. Dann fallen die Höhlen weg."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Sounds like you really have to keep an eye on that." text_de="Klingt, als müsstet ihr da echt hinterher sein."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, you have to keep track of it. Otherwise, you lose valuable structures without noticing." text_de="Ja, man muss das im Blick behalten. Sonst verliert man unbemerkt wertvolle Strukturen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And what happens to the birds when a hole tree is gone?" text_de="Und was passiert mit den Vögeln, wenn ein Höhlenbaum weg ist?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Usually, they move to other trees. But if there are too few, it gets tough for the offspring." text_de="Meist weichen sie auf andere Bäume aus. Aber wenn es zu wenige werden, wird es eng für den Nachwuchs." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Are there many old trees around here?" text_de="Gibt es hier in der Gegend viele alte Bäume?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="A few, but there could be more. That's why I'm counting." text_de="Ein paar, aber es könnten mehr sein. Deshalb zähle ich ja." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Which birds use the holes?" text_de="Welche Vögel nutzen die Höhlen denn so?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Mainly woodpeckers, but also titmice, nuthatches, and sometimes bats." text_de="Vor allem Spechte, aber auch Meisen, Kleiber und manchmal Fledermäuse." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="You really have to be careful that too many don't get cut down." text_de="Da muss man echt aufpassen, dass nicht zu viel gefällt wird."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Exactly. That's why I'm looking into it, so we don't end up with too few." text_de="Genau. Deshalb schaue ich mir das an, damit wir nicht irgendwann zu wenig haben."/>
+  <entry id="16" previousId="15" speaker="player" text_en="Do you think the problem will get bigger?" text_de="Meinst du, das Problem wird größer?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Hard to say. But the older the forest gets, the more holes will appear - if you let it be." text_de="Schwer zu sagen. Aber je älter der Wald wird, desto mehr Höhlen entstehen - wenn man ihn lässt." relationship="plus"/>
+  <entry id="18" previousId="15" speaker="player" text_en="I think it's great that you take it so seriously." text_de="Ich find's gut, dass du das so ernst nimmst."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I'm trying to maintain the balance. In the end, everyone benefits from it." text_de="Ich versuch, die Balance zu halten. Am Ende profitieren alle davon." relationship="plus"/>
+  <entry id="20" previousId="1" speaker="player" text_en="Always outside, huh?" text_de="Immer draußen unterwegs, was?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Of course, the forest is calling. It's my job to be outside." text_de="Klar, der Wald ruft. Ist mein Job, draußen zu sein."/>
+  <entry id="22" previousId="21" speaker="player" text_en="And you don't mind being outside in all kinds of weather?" text_de="Und das macht dir nichts aus, bei jedem Wetter draußen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Oh, you get used to it. Good clothing helps." text_de="Ach, man gewöhnt sich dran. Gute Kleidung hilft." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="You're hardly seen in the village, are you?" text_de="Man sieht dich kaum noch im Dorf, oder?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's true, the work often keeps me in the forest. But I do come by sometimes." text_de="Stimmt, die Arbeit hält mich oft im Wald. Aber ich komm schon mal vorbei." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Can I accompany you sometime? I'd be interested." text_de="Kann ich dich mal begleiten? Würde mich interessieren."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Sure, if you want. But today I'm more into counting." text_de="Klar, wenn du willst. Aber heute bin ich eher am Zählen."/>
+  <entry id="28" previousId="27" speaker="player" text_en="No problem, I don't want to hold you up." text_de="Kein Ding, ich will dich nicht aufhalten."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="It's fine. I'll be done with this section soon." text_de="Passt schon. Ich bin gleich durch mit dem Abschnitt." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="Maybe another time when you're not working." text_de="Vielleicht ein andermal, wenn du nicht gerade arbeitest."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Yes, we can do that sometime. Then I'll show you what I pay attention to." text_de="Ja, können wir mal machen. Dann zeig ich dir, worauf ich achte." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="Counting must be boring, right?" text_de="Zählen ist bestimmt langweilig, oder?"/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Sometimes it is. But it's important to keep an overview." text_de="Manchmal schon. Aber es ist wichtig, den Überblick zu behalten." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="Do you need the numbers for something specific?" text_de="Brauchst du die Zahlen für irgendwas Bestimmtes?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I'm comparing the stock so that we know if we have enough old trees left for cavity-nesters." text_de="Ich vergleiche den Bestand, damit wir wissen, ob wir genug alte Bäume für Höhlenbrüter behalten."/>
+  <entry id="36" previousId="35" speaker="player" text_en="What makes old trees so important for cavity-nesters?" text_de="Was macht alte Bäume so wichtig für die Höhlenbrüter?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Old trees have soft wood, making it easier for woodpeckers to create cavities. And they provide space for larger broods." text_de="Alte Bäume haben weiches Holz, da können Spechte leichter Höhlen bauen. Und sie bieten Platz für größere Bruten." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="Do you have guidelines from the forestry office?" text_de="Habt ihr da Vorgaben vom Forstamt?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="There are guidelines on how many old trees should remain. But here by the road, I count extra." text_de="Es gibt Vorgaben, wie viele alte Bäume stehen bleiben sollen. Aber hier an der Straße zähle ich extra." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="I recently heard a woodpecker, but didn't see it." text_de="Ich hab letztens auch einen Specht gehört, aber nicht gesehen."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Yes, woodpeckers are often gone faster than you can look. The cavities give them away." text_de="Ja, Spechte sind oft schneller weg, als man gucken kann. Die Höhlen verraten sie." relationship="plus"/>
+</conversation>

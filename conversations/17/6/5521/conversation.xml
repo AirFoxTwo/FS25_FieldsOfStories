@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, are you out here too? I'm just stopped because of a weird noise from the pickup." text_de="Na Joe, auch hier unterwegs? Ich bin gerade wegen 'nem komischen Geräusch vom Pickup angehalten."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What did you hear? Does it sound expensive?" text_de="Was hast du denn gehört? Klingt das teuer?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Something is rattling on the front left, but I can't see anything yet. I'll have to jack it up when I have the time." text_de="Irgendwas klappert vorne links, aber ich seh noch nichts. Ich muss das mal aufbocken, wenn ich Zeit hab."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Maybe it's just a stone in the tread." text_de="Vielleicht ist's nur ein Stein im Profil."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Could be, I'll check the tires soon. If it's serious, I need to go to the workshop." text_de="Kann sein, ich schau gleich mal die Reifen durch. Wenn's was Ernstes ist, muss ich in die Werkstatt." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Sounds to me like something with the suspension." text_de="Hört sich für mich nach was Fahrwerksmäßigem an."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Suspension? No way. Then I'll have to forget about the car for days." text_de="Fahrwerk? Bloß nicht. Dann kann ich den Wagen für Tage vergessen."/>
+  <entry id="8" previousId="7" speaker="player" text_en="Maybe it's just the shock absorber bushing." text_de="Vielleicht ist's ja nur die Stoßdämpferbuchse."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Could be, those things often wear out on that model. I'll have to see." text_de="Kann sein, die Dinger sind bei dem Modell öfter mal ausgeschlagen. Muss ich sehen." relationship="minus"/>
+  <entry id="10" previousId="7" speaker="player" text_en="Then just take the tractor for the appointments tomorrow." text_de="Dann nimm doch morgen den Schlepper für die Termine."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="The tractor isn't available either, and I need the pickup to check the slurry tanks." text_de="Der Schlepper ist auch nicht frei, und für die Güllefässer brauch ich den Pickup zum Kontrollieren." relationship="minus"/>
+  <entry id="12" previousId="7" speaker="player" text_en="It can't be that bad." text_de="Das wird schon halb so wild sein."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Hopefully. I really can't handle an expensive repair right now." text_de="Hoffentlich. Ich hab wirklich keinen Nerv für 'ne teure Reparatur." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="Have you been hearing the noise for a long time?" text_de="Hast du das Geräusch schon länger?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Since yesterday morning. It's not getting any better. That's why I stopped." text_de="Seit gestern Morgen. Es wird aber nicht besser. Deswegen bin ich ja angehalten." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="I was just about to come to you about the corn sowing - do you have a moment?" text_de="Ich wollte gerade zu dir wegen der Maisaussaat - hast du kurz Zeit?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Now talking about corn? I've got my head full with this car here. That has to wait." text_de="Jetzt über Mais reden? Ich hab den Kopf voll mit der Karre hier. Das muss warten."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I thought we were going to start sowing this week." text_de="Ich dachte, wir wollten die Aussaat diese Woche starten."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, if the weather holds up and the machinery doesn't jam. I need to get this car sorted first." text_de="Ja, wenn das Wetter mitmacht und die Technik nicht klemmt. Ich muss erst die Karre klarkriegen." relationship="minus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="The GPS steering could save you time during sowing." text_de="Die GPS-Lenkung könnte dir bei der Aussaat Zeit sparen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I've already dreamed about that. But at the moment I have other projects." text_de="Davon hab ich auch schon geträumt. Aber im Moment hab ich andere Baustellen."/>
+  <entry id="22" previousId="21" speaker="player" text_en="The retrofitting has paid off for other farms." text_de="Die Nachrüstung hat sich bei anderen Betrieben gelohnt."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="They all say that, but the price is also quite high. I've been calculating it back and forth." text_de="Das sagen sie alle, aber der Preis ist auch 'ne Hausnummer. Ich rechne schon die ganze Zeit hin und her." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="Less overlap saves time and fuel." text_de="Weniger Überlappung spart Zeit und Sprit."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="That's true, but our terrain is so winding in places that GPS won't help everywhere." text_de="Das stimmt, aber bei uns ist das Gelände teils so verwinkelt, da hilft dir die GPS auch nicht überall." relationship="minus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Maybe there's a subsidy from the association." text_de="Vielleicht gibt's 'ne Förderung vom Verband."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Subsidy applications are also just more paperwork, which I can't deal with right now." text_de="Förderanträge sind auch wieder Papierkram, das kann ich grad nicht gebrauchen." relationship="minus"/>
+  <entry id="28" previousId="17" speaker="player" text_en="I don't mean to rush you, but my plot should be first according to the plan." text_de="Ich will ja nicht nerven, aber mein Schlag sollte laut Plan zuerst dran sein."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Your plot will be next when I'm ready. I'm not just hanging around here on purpose." text_de="Dein Schlag kommt dran, wenn ich soweit bin. Ich häng nicht absichtlich hier rum." relationship="minus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Should I take a look at it? Maybe I can find something." text_de="Soll ich mal mit draufschauen? Vielleicht finde ich was."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Thanks, but I can manage. Two people are just in the way here." text_de="Danke, aber ich komm schon klar. Zwei Leute stehen hier nur im Weg."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I could help you go through it tomorrow morning." text_de="Ich könnte dir morgen früh beim Durchschauen helfen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Tomorrow morning? I want to be in the field long before that. But thanks." text_de="Morgen früh? Da will ich schon längst auf dem Acker sein. Aber danke." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="You look stressed. Maybe it helps to take a short break." text_de="Du siehst gestresst aus. Vielleicht hilft es, wenn du kurz abschaltest."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Take a break? I still have three orders in my head and a broken car. No time to relax." text_de="Abschalten? Ich hab noch drei Aufträge im Kopf und 'ne defekte Karre. Da ist nichts mit Abschalten." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Should I get you a coffee or something?" text_de="Soll ich dir 'nen Kaffee holen oder so?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Coffee is good, but I can get that myself. I just want to know what the clattering is." text_de="Kaffee ist gut, aber den kann ich mir auch selbst holen. Ich will nur wissen, was das Klappern ist." relationship="plus"/>
+</conversation>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Part of my maize harvest has been sold to the grain dealer, and about 15,000 litres are still in my farm silo. Would you use the loan truck and semi-trailer to load them there and unload the full amount at the official unloading station?" text_de="Ein Teil meiner Maisernte ist an den Getreidehändler verkauft, und rund 15.000 Liter liegen noch in meinem Hofsilo. Würdest du den Leih-LKW samt Sattelauflieger nehmen, dort aufladen und die volle Menge an der offiziellen Annahmestelle abladen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="I like that you don't make a fuss over asking for help." text_de="Ich mag, dass du aus einer Bitte um Hilfe kein großes Ding machst." />
+  <entry id="3" previousId="2" speaker="npc" text_en="We all get further by helping each other out. The sale goes through my account, and I'll pay you for the time." text_de="Mit gegenseitiger Hilfe kommt man weiter. Der Verkauf läuft über meine Abrechnung, und für deine Zeit bezahle ich dich." />
+  <entry id="4" previousId="3" speaker="player" text_en="Absolutely, count me in." text_de="Auf jeden Fall, ich bin dabei." startQuest="interval_silo_maize_emma" />
+  <entry id="5" previousId="3" speaker="player" text_en="It doesn't fit today, unfortunately." text_de="Heute passt es nicht, leider." />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's the kind of straightforward help I appreciate. Thank you!" text_de="Genau diese unkomplizierte Hilfe schätze ich. Danke dir!" relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="I understand; not everything has to happen today." text_de="Verstehe ich; nicht alles muss heute sein." />
+</conversation>

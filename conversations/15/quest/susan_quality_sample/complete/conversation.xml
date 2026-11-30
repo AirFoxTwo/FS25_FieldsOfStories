@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The field is harvested and the grain is delivered. The machine is back at the dealer." text_de="Das Feld ist abgeerntet und das Korn abgeliefert. Die Maschine steht wieder beim Händler." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you. You're just coming in — and the field really is off completely?" text_de="Danke. Du kommst gerade rein — und das Feld ist wirklich komplett runter?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Completely, right up to the edge." text_de="Komplett, bis an den Rand." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then I'll send the sample off today." text_de="Gut. Dann schicke ich die Probe heute noch weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="Good, then everything is together." text_de="Gut, dann ist alles beisammen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. With you I don't have to double-check." text_de="Danke. Bei dir muss ich nicht nachkontrollieren." relationship="plus" />
+</conversation>

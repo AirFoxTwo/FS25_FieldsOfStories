@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do people ask you about your sensors?" text_de="Fragen dich die Leute nach deinen Sensoren?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Constantly. Half the village treats my yard like a public service." text_de="Ständig. Das halbe Dorf behandelt meinen Hof wie eine öffentliche Einrichtung."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You could charge for it." text_de="Du könntest Geld dafür nehmen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You must get tired of the questions." text_de="Die Fragen müssen dich nerven."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I'd rather answer a question than fix the mistake it would have caused." text_de="Ich beantworte lieber eine Frage, als den Fehler zu reparieren, den sie verursacht hätte." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I do get tired of them. I answer anyway." text_de="Sie nerven mich. Ich antworte trotzdem." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="So what do the numbers say?" text_de="Was sagen die Zahlen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That people should ask more often and guess less." text_de="Dass die Leute öfter fragen und weniger raten sollten." relationship="plus"/>
+</conversation>

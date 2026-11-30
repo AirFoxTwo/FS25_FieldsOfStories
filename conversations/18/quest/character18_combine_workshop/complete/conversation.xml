@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The combine is at the workshop. With the header." text_de="Der Drescher steht in der Werkstatt. Samt Mähwerk." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Good. Thanks." text_de="Schon? Gut. Danke." />
+  <entry id="3" previousId="2" speaker="player" text_en="Wasn't so bad." text_de="War nicht so wild." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You say that. I'd have needed half the day for it." text_de="Du sagst das. Ich hätte einen halben Tag dafür gebraucht." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's off your list now." text_de="Dann ist es jetzt von deiner Liste." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Right. Thank you, really." text_de="Stimmt. Danke, ehrlich." relationship="plus" />
+</conversation>

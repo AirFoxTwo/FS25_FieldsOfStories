@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two pallets are waiting for me at the shop, one with cement bricks, one with planks." text_de="Zwei Paletten stehen im Laden für mich bereit, eine mit Zementsteinen, eine mit Brettern." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They need to get to my farm." text_de="Die müssten zu mir auf den Hof." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Would you pick them up and run them over, one after the other?" text_de="Würdest du sie holen und rüberfahren, eine nach der anderen?" />
+  <entry id="4" previousId="3" speaker="player" text_en="I'll pick up both pallets and run them over." text_de="Ich hol beide Paletten und fahr sie rüber." startQuest="emma_construction_delivery" />
+  <entry id="5" previousId="3" speaker="player" text_en="I can't manage that right now, sorry." text_de="Das schaffe ich gerade nicht, sorry." />
+  <entry id="6" previousId="4" speaker="npc" text_en="Thank you! That takes a whole mountain of work off me today." text_de="Danke! Das nimmt mir heute einen ganzen Berg Arbeit ab." relationship="plus" />
+  <entry id="7" previousId="5" speaker="npc" text_en="I understand. Then the building site will just have to wait." text_de="Verstehe. Dann muss die Baustelle eben noch warten." />
+</conversation>

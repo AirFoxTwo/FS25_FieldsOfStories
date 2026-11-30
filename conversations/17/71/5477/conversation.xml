@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey, Joe. Watch out, I'm just adjusting the slurry tanker, I have little time." text_de="Na, Joe. Pass auf, ich bin grad am Einstellen vom Güllefass, hab wenig Zeit."/>
+  <entry id="2" previousId="1" speaker="player" text_en="No stress, I just wanted to see what you're up to." text_de="Kein Stress, ich wollt nur mal schauen, was du so machst."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, the linkage, so that the slurry is distributed better. I'm thinking about whether I should adjust it finer." text_de="Ja, das Gestänge, damit die Gülle besser verteilt wird. Bin am Überlegen, ob ich feiner einstellen soll."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Finer? Why is that?" text_de="Feiner? Warum das denn?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Because last year there was less ammonia loss in the grassland. But I don't know if it's the same for other crops." text_de="Weil's letztes Jahr auf dem Grünland weniger Ammoniakverlust hatte. Aber ob's bei anderen Kulturen auch so ist, weiß ich nicht." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="I've heard that finer adjustments keep the slurry closer to the ground." text_de="Ich hab gehört, dass feineres Einstellen die Gülle näher am Boden hält."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yeah, exactly. The pressure is lower, so it doesn't spread as far. But it takes time." text_de="Ja, genau. Der Druck ist niedriger, dann verteilt sich's nicht so weit. Kostet aber Zeit." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="That sounds like more time, right?" text_de="Das klingt nach mehr Zeit, oder?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="True, and I actually don't have much time. But if it benefits the customer... Well, I'll give it a try now." text_de="Stimmt, und Zeit hab ich eigentlich nicht. Aber wenn's dem Kunden was bringt... Naja, ich probier's jetzt." relationship="minus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="What are you adjusting? Do you need help?" text_de="Was stellst du denn ein? Brauchst du Hilfe?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Not help, but I'm trying a different setting on the linkage. I'm not sure if it's effective." text_de="Hilfe nicht, aber ich probier grad eine andere Einstellung am Gestänge. Bin mir nicht sicher, ob's was bringt."/>
+  <entry id="12" previousId="11" speaker="player" text_en="What are you planning? Tell me more." text_de="Was hast du denn vor? Erzähl mal."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="I want to make the droplets finer. Last year it worked better on grassland, but I don't know if it's good for other crops." text_de="Ich will die Tropfen feiner machen. Letztes Jahr hat's auf Grünland besser funktioniert, aber ich weiß nicht, ob's was für andere Kulturen ist." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Sounds experimental. Did it make a difference last year?" text_de="Klingt experimentell. Hat das letztes Jahr was gebracht?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, less ammonia loss, the yield was good. But it takes longer, that's the problem." text_de="Ja, weniger Ammoniakverlust, der Ertrag war gut. Aber es dauert halt länger, das ist das Problem." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="If you're not sure, why are you doing it?" text_de="Wenn du dir nicht sicher bist, warum machst du's dann?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Because the customer would like it if it's more efficient. But I barely have any leeway anyway." text_de="Weil's der Kunde gerne hätte, wenn's effizienter ist. Aber ich hab eh kaum Spielraum." relationship="minus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You look like it's burning again." text_de="Du siehst ja wieder aus, als ob's brennt."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="It is burning, the season is pressing. I have to finish the tanker." text_de="Brennt auch, die Saison drückt. Ich muss das Fass fertig machen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I understand, but maybe the fine-tuning will help." text_de="Versteh ich, aber vielleicht bringt die Feinarbeit ja was."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Maybe. But I have a deadline, and I don't want to experiment too much." text_de="Kann sein. Aber ich hab Termindruck, da will ich nicht viel rumprobieren." relationship="minus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Do you need anything else? I could help for a moment." text_de="Brauchst du noch was? Ich könnte kurz helfen."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No, it's fine. I'll do it myself, otherwise it will take even longer." text_de="Nee, passt schon. Ich mach das selbst, sonst dauert's noch länger." relationship="minus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Then don't let yourself be held up." text_de="Dann lass dich nicht aufhalten."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yeah, I will. I still have to top off oil and grease it." text_de="Ja, mach ich. Ich muss eh noch Öl nachfüllen und abschmieren." relationship="plus"/>
+</conversation>

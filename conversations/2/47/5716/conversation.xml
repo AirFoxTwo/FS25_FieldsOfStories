@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, Joe. I'm doing some squats here - my thighs feel really looser today." text_de="Na, Joe. Ich mach hier gerade ein paar Kniebeugen - die Oberschenkel fühlen sich heute echt lockerer an."/>
+  <entry id="2" previousId="1" speaker="player" text_en="That sounds good. Does that help you with mucking out?" text_de="Das klingt gut. Hilft dir das beim Ausmisten?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes, I hope I can stay in a squat longer without my legs giving out. That would be a real relief." text_de="Ja, ich hoffe, ich kann dann länger in der Hocke bleiben, ohne dass mir die Beine wegsacken. Das wäre eine echte Erleichterung."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you already notice a difference when working?" text_de="Merkst du denn schon einen Unterschied beim Arbeiten?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="A little. A few weeks ago, I could hardly get up after decluttering. Now it's a bit easier." text_de="Ein bisschen. Vor ein paar Wochen bin ich nach dem Ausmisten kaum noch hochgekommen. Jetzt geht es etwas leichter." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="You could try shaking your legs out in between." text_de="Du könntest ja mal versuchen, zwischendurch die Beine auszuschütteln."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I already do that. But the exercise still helps to build up the muscles." text_de="Ja, das mache ich schon. Aber die Übung hilft trotzdem, die Muskulatur aufzubauen." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I could help you in the stable next week if you want." text_de="Ich könnte dir nächste Woche im Stall helfen, wenn du magst."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="That would be nice, but I don't want to burden you with my work." text_de="Das wäre nett, aber ich will dich nicht mit meiner Arbeit belasten."/>
+  <entry id="10" previousId="9" speaker="player" text_en="Oh come on, we're family. You help each other." text_de="Ach was, wir sind doch Familie. Da hilft man sich."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="I know, but I still find it difficult to accept help. I used to manage everything on my own." text_de="Ich weiß, aber es fällt mir trotzdem schwer, Hilfe anzunehmen. Früher hab ich das alles alleine geschafft." relationship="minus"/>
+  <entry id="12" previousId="9" speaker="player" text_en="You're not burdening anyone. I'll just drop by." text_de="Du belastest niemanden. Ich schau einfach mal vorbei."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Thanks, Joe. Maybe I really will take you up on that." text_de="Danke, Joe. Vielleicht komme ich wirklich mal drauf zurück." relationship="plus"/>
+  <entry id="14" previousId="9" speaker="player" text_en="If you think so. But let me know if you need help." text_de="Wenn du meinst. Aber sag Bescheid, wenn du Hilfe brauchst."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, I will. Thank you." text_de="Ja, mache ich. Danke." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="You still seem a bit tense. Is something not going well?" text_de="Du wirkst trotzdem etwas angespannt. Läuft was nicht rund?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Oh, it's nothing specific. I just sometimes get frustrated that I can't do as much as I used to." text_de="Ach, es ist nichts Konkretes. Ich ärgere mich nur manchmal, dass ich nicht mehr so viel schaffe wie früher."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I understand that. But you're doing what you can." text_de="Das verstehe ich. Aber du machst doch, was geht."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I'm trying, but it's not always easy. Still, I notice that the squats help." text_de="Ich versuche es, aber es ist nicht immer leicht. Trotzdem merke ich, dass die Kniebeugen helfen." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Maybe you shouldn't put so much pressure on yourself." text_de="Vielleicht solltest du dich nicht so unter Druck setzen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Easier said than done. But you're right, I should be more patient with myself." text_de="Leichter gesagt als getan. Aber du hast recht, ich sollte geduldiger mit mir sein." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Have you talked to the doctor about the exercises?" text_de="Hast du mal mit dem Arzt über die Übungen gesprochen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yes, he said I should do such exercises regularly. That's why I'm sticking with it now." text_de="Ja, der meinte, ich soll solche Übungen regelmäßig machen. Deswegen ziehe ich es jetzt durch."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then it's good that you're taking it seriously." text_de="Dann ist ja gut, dass du es ernst nimmst."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, I don't want to have another setback like last year." text_de="Ja, ich will nicht wieder so einen Rückschlag wie letztes Jahr." relationship="minus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="What else did he say?" text_de="Was hat er denn noch gesagt?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Not much new. The main thing is to keep moving, but not to overdo it." text_de="Nicht viel Neues. Hauptsache Bewegung, aber nicht übertreiben." relationship="plus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Hopefully it will get better soon." text_de="Hoffentlich geht es bald wieder besser."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Thanks. I hope so too, but I'm being realistic." text_de="Danke. Ich hoffe es auch, aber ich bin realistisch." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="Squats? I thought you'd be assigned to lighter work." text_de="Kniebeugen? Ich dachte, du wärst eher für leichte Arbeiten eingeteilt."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Very funny. Just because I can't lift heavy stuff anymore, doesn't mean I don't want to do anything." text_de="Sehr witzig. Nur weil ich nicht mehr den schweren Kram stemmen kann, heißt das nicht, dass ich nichts tun will."/>
+  <entry id="32" previousId="31" speaker="player" text_en="I didn't mean it badly. I think it's good that you stick with it." text_de="War nicht böse gemeint. Ich finds gut, dass du dranbleibst."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="It's all right. I just don't want to sit around and watch." text_de="Schon okay. Ich will einfach nicht nur rumsitzen und zusehen." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="You could also train with me, then it will work out." text_de="Du könntest ja auch mal mit mir trainieren, dann wird das was."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Train with you? Then I'll end up flat on my back. But maybe someday." text_de="Mit dir trainieren? Dann lieg ich am Ende flach. Aber vielleicht irgendwann." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Sorry, that was stupid. How often do you do the exercises?" text_de="Sorry, das war blöd. Wie oft machst du die Übungen denn?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="A few repetitions daily. At first it was hard, now it's getting better." text_de="Täglich ein paar Wiederholungen. Am Anfang war es hart, jetzt geht es besser." relationship="plus"/>
+</conversation>

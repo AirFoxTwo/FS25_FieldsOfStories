@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The sprayer is standing at Jacob's farm." text_de="Die Spritze steht bei Jakob am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Everything on it and in one piece?" text_de="Alles dran und heil?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Everything on it, parked neatly." text_de="Alles dran, ordentlich abgestellt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then Jacob can test it. Thank you." text_de="Dann kann Jakob sie testen. Danke dir." />
+  <entry id="5" previousId="4" speaker="player" text_en="Gladly." text_de="Gern." />
+  <entry id="6" previousId="5" speaker="npc" text_en="See you next time." text_de="Bis zum nächsten Mal." relationship="plus" />
+</conversation>

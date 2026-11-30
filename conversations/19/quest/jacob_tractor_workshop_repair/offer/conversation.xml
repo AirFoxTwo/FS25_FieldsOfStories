@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tractor needs a repair. I would rather handle it carefully." text_de="Am Traktor ist eine Reparatur nötig. Ich möchte die Sache vorsichtig angehen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to my tractor, collect it and take it to the workshop. Have it repaired, then park it at my yard." text_de="Fahr zu meinem Traktor, nimm ihn mit und bring ihn zur Werkstatt. Lass ihn dort reparieren, dann stellst du ihn bei mir auf dem Hof ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="If it helps, I can take on the tractor." text_de="Wenn es dir hilft, übernehme ich den Traktor." startQuest="jacob_tractor_workshop_repair" />
+  <entry id="4" previousId="2" speaker="player" text_en="Sorry, I cannot accept the tractor this time." text_de="Es tut mir leid, aber ich kann den Traktor diesmal nicht annehmen." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you. I am relieved the tractor will not be left waiting." text_de="Danke. Es beruhigt mich, dass der Traktor nicht liegen bleibt." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="I understand. I will work out another way with the tractor." text_de="Verstanden. Ich überlege in Ruhe, wie ich den Traktor anders löse." />
+</conversation>

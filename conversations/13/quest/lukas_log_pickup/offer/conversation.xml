@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two logs are still lying at the forest edge." text_de="Zwei Stämme liegen noch am Waldrand." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Six metres, from the last cut. They have to go before someone drives into them — that bend is narrow." text_de="Sechs Meter, vom letzten Schnitt. Die müssen weg, bevor mir da jemand reinfährt — die Kurve ist eng." />
+  <entry id="3" previousId="2" speaker="player" text_en="Where do they go?" text_de="Und wohin damit?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="To the selling point, like the rest of the wood. My trailer is standing at the yard, you only have to load them." text_de="Zur Verkaufsstelle, wie das andere Holz auch. Mein Hänger steht am Hof, du musst sie nur aufladen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get them and take them over." text_de="Ich hol sie und bring sie weg." startQuest="lukas_log_pickup" />
+  <entry id="6" previousId="4" speaker="player" text_en="No time right now, sorry." text_de="Gerade keine Zeit, sorry." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's alright. Then they'll just lie there a bit longer." text_de="Schon gut. Dann liegen sie halt noch da." />
+</conversation>

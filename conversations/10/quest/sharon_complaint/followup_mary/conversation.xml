@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Sharon asked what you remember about seeing a trailer behind your hedge. What did you see?" text_de="Sharon hat gefragt, woran du dich erinnerst, als du einen Hänger hinter deiner Hecke gesehen hast. Was war da?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Twice there was a tarpaulin-covered trailer behind my hedge. I thought someone was moving a load in the evening." text_de="Zweimal stand nachts ein Hänger mit Plane hinter meiner Hecke. Ich dachte, da lädt jemand abends noch um." />
+  <entry id="3" previousId="2" speaker="player" text_en="Could you tell whether it was connected to the dumping at Sharon's field?" text_de="Konntest du erkennen, ob er mit den Ablagerungen an Sharons Feld zu tun hatte?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="No, I can't say that. I saw it in the dark and couldn't make out a number plate." text_de="Nein, das kann ich nicht sagen. Ich habe ihn im Dunkeln gesehen und konnte kein Kennzeichen erkennen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll tell Sharon exactly what you remember, without claiming it was the same trailer." text_de="Ich sage Sharon genau, woran du dich erinnerst, ohne zu behaupten, es sei derselbe Hänger gewesen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Good. If she needs to hear it from me, I'll tell her the same thing." text_de="Gut. Wenn sie es von mir selbst hören möchte, sage ich ihr dasselbe." relationship="plus" />
+</conversation>

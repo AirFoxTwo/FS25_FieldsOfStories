@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The barley is unloaded at the official station, and your tractor and trailer are back at your yard." text_de="Die Gerste ist an der offiziellen Annahmestelle abgeladen, und Traktor und Anhänger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That gets the brewery's order there inside the agreed window." text_de="Damit ist die Bestellung der Brauerei im vereinbarten Zeitfenster angekommen." />
+  <entry id="3" previousId="2" speaker="player" text_en="The trailer's unhitched and the tractor is back where I picked it up." text_de="Der Anhänger ist abgehängt, und der Traktor steht wieder da, wo ich ihn übernommen habe." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. I'll take it from here and sort out the sale. Thanks for getting it done." text_de="Gut. Um den Verkauf kümmere ich mich. Danke, dass du das erledigt hast." relationship="plus" />
+</conversation>

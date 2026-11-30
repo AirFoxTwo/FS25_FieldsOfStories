@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My combine has to go to the workshop. With the header." text_de="Mein Drescher muss in die Werkstatt. Samt Mähwerk." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I won't get to it today." text_de="Ich komm heute nicht dazu." />
+  <entry id="3" previousId="2" speaker="player" text_en="Where is it standing?" text_de="Wo steht er?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="At my farm. You know how it works with the header trailer." text_de="Bei mir am Hof. Du weißt ja, wie das mit dem Schneidwerkswagen läuft." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll bring it over." text_de="Ich bring ihn rüber." startQuest="character18_combine_workshop" />
+  <entry id="6" previousId="4" speaker="player" text_en="Not today, sorry." text_de="Heute nicht, sorry." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That helps me a lot." text_de="Danke. Das hilft mir sehr." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Alright. Then it stays here for now." text_de="Gut. Dann bleibt er erst mal stehen." />
+</conversation>

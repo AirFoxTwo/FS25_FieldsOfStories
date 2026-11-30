@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you write everything down before you start?" text_de="Schreibst du dir alles auf, bevor du anfängst?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Twice. Once what I need, and once what I forgot." text_de="Zweimal. Einmal das, was ich brauche, und einmal das, was ich vergessen habe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the second list is longer." text_de="Und die zweite Liste ist länger."/>
+  <entry id="4" previousId="2" speaker="player" text_en="At some point you must know it by heart." text_de="Irgendwann kannst du das doch auswendig."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Almost always longer. That's why I write it at all." text_de="Fast immer länger. Deshalb schreibe ich sie überhaupt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I know plenty by heart. Just not when I'm tired. And I'm often tired." text_de="Auswendig kann ich viel. Aber nicht, wenn ich müde bin. Und müde bin ich oft." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll write my list twice too." text_de="Dann schreibe ich meine Liste auch zweimal."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good decision. The second list is the honest one." text_de="Gute Entscheidung. Die zweite Liste ist die ehrliche." relationship="plus"/>
+</conversation>

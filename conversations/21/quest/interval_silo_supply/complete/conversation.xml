@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wheat is in your silo, and your tractor and trailer are back at your yard." text_de="Der Weizen ist in deinem Silo, und Traktor und Anhänger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. That keeps the feed plan for the chickens on track." text_de="Gut. Damit bleibt der Futterplan für die Hühner im Takt." />
+  <entry id="3" previousId="2" speaker="player" text_en="The trailer's unhitched and the tractor is back at your yard." text_de="Der Anhänger ist abgehängt, und der Traktor steht wieder bei dir am Hof." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can leave the schedule as it is. Thanks for taking care of the run." text_de="Dann kann ich den Ablauf so lassen. Danke, dass du die Fuhre übernommen hast." relationship="plus" />
+</conversation>

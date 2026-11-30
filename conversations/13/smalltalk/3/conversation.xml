@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the hardest thing about working in the forest?" text_de="Was ist das Schwierigste an der Arbeit im Wald?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The waiting. A tree takes decades and I take an hour. You have to think in the wrong scale." text_de="Das Warten. Ein Baum braucht Jahrzehnte, und ich brauche eine Stunde. Man muss in der falschen Größenordnung denken."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you get used to it?" text_de="Und daran gewöhnt man sich?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds frustrating." text_de="Das klingt frustrierend."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="You get patient. Then the forest starts to make sense." text_de="Man wird geduldig. Dann fängt der Wald an, Sinn zu ergeben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Frustrating is for people in a hurry. I'm not in one." text_de="Frustrierend ist für Leute, die es eilig haben. Ich habe es nicht eilig." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll try to be slower." text_de="Dann versuche ich, langsamer zu werden."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the first sensible thing anyone's said to me all week." text_de="Das ist das erste Vernünftige, das mir diese Woche jemand gesagt hat." relationship="plus"/>
+</conversation>

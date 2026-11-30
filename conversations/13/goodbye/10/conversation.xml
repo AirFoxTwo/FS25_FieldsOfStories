@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation characterId="13">
+  <entry id="1" previousId="0" speaker="player" text_en="Right, enough chatting, back to it." text_de="So, genug gequatscht, ich mach weiter."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Fair enough. Have a good one!" text_de="Verständlich. Schönen Tag noch!"/>
+</conversation>

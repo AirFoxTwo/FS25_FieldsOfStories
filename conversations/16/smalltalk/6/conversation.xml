@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do you remember the first machine you ever sold?" text_de="Weißt du noch, welche Maschine du als Erstes verkauft hast?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A small tractor to a man who couldn't really afford it. I slept badly for a week afterwards." text_de="Einen kleinen Traktor an einen Mann, der sich ihn eigentlich nicht leisten konnte. Ich habe danach eine Woche schlecht geschlafen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And, did it work?" text_de="Und, hat er funktioniert?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That was a good deal for him." text_de="Das war ein gutes Geschäft für ihn."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Twenty years. He passed it on to his son. You don't sell something like that, you hand it down." text_de="Zwanzig Jahre. Er hat ihn seinem Sohn weitergegeben. So etwas verkauft man nicht, das vererbt man." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It worked. The deal was still tight for him, and I knew that." text_de="Er hat funktioniert. Das Geschäft war trotzdem eng für ihn, und das habe ich gewusst." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then it was a good deal for both of you." text_de="Dann war es ein gutes Geschäft für euch beide."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's how I see it. A deal one side regrets isn't a deal." text_de="So sehe ich das auch. Ein Geschäft, das einer bereut, ist keins." relationship="plus"/>
+</conversation>

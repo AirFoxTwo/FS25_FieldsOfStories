@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The demo combine is parked at Emma's yard." text_de="Der Vorführmähdrescher steht bei Emma auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You were quick with that big thing. Everything in one piece?" text_de="Mit dem großen Ding warst du flott. Alles heil angekommen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Everything on it. It's parked neatly in the yard, the key is in it." text_de="Alles dran. Er steht sauber auf dem Hof, der Schlüssel steckt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Nice. Then please pass the details on to Emma: demo combine, standing in her yard, key in it." text_de="Stark. Dann gib Emma bitte die Infos durch: Vorführmähdrescher, steht auf ihrem Hof, Schlüssel steckt." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll do that right away. She wants to try it out today anyway, right?" text_de="Mach ich gleich. Sie will ihn ja heute noch ausprobieren, oder?" />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly, she was already pretty impatient on the phone. Thanks!" text_de="Genau, sie war am Telefon schon ganz ungeduldig. Danke dir!" relationship="plus" />
+</conversation>

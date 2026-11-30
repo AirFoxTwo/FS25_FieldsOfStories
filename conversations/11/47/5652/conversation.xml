@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, what's up? I'm doing some lunges here, the ground is pretty uneven." text_de="Hey Joe, na? Ich mach hier gerade ein paar Ausfallschritte, der Boden ist ganz schön uneben."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Do you train outside more often than in the studio?" text_de="Trainierst du öfter draußen statt im Studio?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Sometimes, when I want some variety. But the ground here is really different from the smooth gym floor." text_de="Manchmal, wenn ich Abwechslung will. Der Boden hier ist aber echt was anderes als der glatte Hallenboden."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Aren't you worried about rolling an ankle?" text_de="Hast du nicht Sorge, dass du dabei umknickst?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="You have to be a bit careful. But if you take it slow and feel the ground, it's fine." text_de="Ein bisschen aufpassen muss man schon. Aber wenn man langsam macht und den Boden spürt, geht das klar." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="That would be something for your clients too." text_de="Für deine Kunden wär das doch auch mal was."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I'm actually considering incorporating that into small outdoor sessions. Without much fuss, just using the ground." text_de="Ich überlege tatsächlich, das in kleine Outdoor-Einheiten einzubauen. Ohne viel Schnickschnack, einfach den Untergrund nutzen." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="In the studio, it's always the same, there's a lack of variety." text_de="Im Studio ist es halt immer gleich, da fehlt die Abwechslung."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Exactly, outside you get different stimuli. It brings more to daily life than just machines." text_de="Genau, hier draußen kriegt man andere Reize. Das bringt mehr für den Alltag als nur Maschinen." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Looks tiring, your legs must be really working hard." text_de="Sieht anstrengend aus, deine Beine machen da bestimmt gut mit."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, the uneven surface challenges the core and the ankles more. But that's exactly the appeal." text_de="Ja, die unebene Oberfläche fordert den Rumpf und die Knöchel mehr. Aber genau das ist der Reiz."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Sounds like a good supplementary training." text_de="Klingt, als wär das ein gutes Zusatztraining."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Yes, I want to try that with a few clients. Let's see how it goes over." text_de="Ja, ich will das für ein paar Kunden mal ausprobieren. Mal sehen, wie es ankommt." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="But isn't it risky if you overdo it?" text_de="Aber ist das nicht riskant, wenn man es übertreibt?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Of course, you have to take it easy. But the body gets used to the instability quickly." text_de="Klar, man muss es langsam angehen. Aber der Körper gewöhnt sich schnell an die Instabilität." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="My balance would probably give out quickly there." text_de="Mein Gleichgewicht wäre da wohl schnell am Ende."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="That's the case for everyone at first. A few weeks of regular training makes a huge difference." text_de="Das ist anfangs bei jedem so. Ein paar Wochen regelmäßig machen da einen riesen Unterschied." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You and your sports, as soon as you're outside, you're doing exercises again." text_de="Du und dein Sport, kaum bist du draußen, machst du wieder Übungen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I can't turn that off. Training outside has its charm, especially on this kind of ground." text_de="Kann ich nicht abstellen. Draußen trainieren hat halt was, vor allem auf so einem Untergrund."/>
+  <entry id="20" previousId="19" speaker="player" text_en="At least you have fresh air while exercising here." text_de="Wenigstens hast du hier frische Luft beim Sport."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="That's another point. The air in the gym is often pretty stale." text_de="Das ist auch ein Punkt. Im Studio ist die Luft oft ziemlich verbraucht." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe I should go outside more often too." text_de="Vielleicht sollte ich auch mal öfter raus."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="I can only recommend it. Even a little walk in between does some good." text_de="Kann ich nur empfehlen. Schon ein kleiner Spaziergang zwischendurch bringt was." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="You can never get enough, can you?" text_de="Du kriegst ja nie genug, oder?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Oh, movement just has to be a part of it. But I'll wrap up for today, don't worry." text_de="Ach, Bewegung muss einfach sein. Aber ich mach gleich Schluss für heute, keine Sorge." relationship="plus"/>
+</conversation>

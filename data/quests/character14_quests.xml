@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quests>
+  <quest id="martin_survey">
+    <name>
+      <de>Nachbarschaftsumfrage</de>
+      <en>Neighbourhood survey</en>
+    </name>
+    <description>
+      <de>Martin braucht für seine Dorfumfrage mehrere Stimmen. Ruf Emma an und frag sie, wo sie gerade ist, fahr zu ihr und stell ihr die Fragen. Dasselbe mit Jakob. Zum Schluss fährst du zu Martin nach Hause und gibst ihm die Antworten persönlich.</de>
+      <en>Martin needs several voices for his village survey. Call Emma and ask where she is right now, drive to her and ask her the questions. Do the same with Jacob. Finally drive to Martin's home and hand him the answers in person.</en>
+    </description>
+    <type>social</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <skipCompletionCall>true</skipCompletionCall>
+    <reward>
+      <money>700</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="call_emma" type="phone_call">
+        <name>
+          <de>Ruf Emma an und frag nach ihr</de>
+          <en>Call Emma and ask where she is</en>
+        </name>
+        <character>20</character>
+        <outgoing>true</outgoing>
+        <!-- R17: the player opens the phone and presses the "Call <name>" contact button; the call
+             never starts on its own and the step only completes after the conversation finished. -->
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/14/quest/martin_survey/call_emma/conversation.xml" />
+      </step>
+      <step id="goto_emma" type="goto">
+        <name>
+          <de>Fahre zu Emma</de>
+          <en>Go to Emma</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>20</character>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="meet_emma" type="meet_character">
+        <name>
+          <de>Stell Emma die Umfragefragen</de>
+          <en>Ask Emma the survey questions</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>20</character>
+        </position>
+        <character>20</character>
+        <conversation ref="conversations/14/quest/martin_survey/meet_emma/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_emma</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="call_jacob" type="phone_call">
+        <name>
+          <de>Ruf Jakob an und frag nach ihm</de>
+          <en>Call Jacob and ask where he is</en>
+        </name>
+        <character>19</character>
+        <outgoing>true</outgoing>
+        <!-- R17: same phone-contact button flow as call_emma. -->
+        <playerDial>true</playerDial>
+        <ringDelay>2</ringDelay>
+        <conversation ref="conversations/14/quest/martin_survey/call_jacob/conversation.xml" />
+      </step>
+      <step id="goto_jacob" type="goto">
+        <name>
+          <de>Fahre zu Jakob</de>
+          <en>Go to Jacob</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>19</character>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="meet_jacob" type="meet_character">
+        <name>
+          <de>Stell Jakob die Umfragefragen</de>
+          <en>Ask Jacob the survey questions</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>19</character>
+        </position>
+        <character>19</character>
+        <conversation ref="conversations/14/quest/martin_survey/meet_jacob/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_jacob</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="goto_martin" type="goto">
+        <name>
+          <de>Fahre zurück zu Martin</de>
+          <en>Drive back to Martin</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>14</character>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <!-- R18: the last report is IN PERSON at Martin's home, not a call. The meeting places Martin
+           at his homebase and completing the debrief conversation ends the quest
+           (<skipCompletionCall> keeps a follow-up phone call from firing afterwards). -->
+      <step id="report_survey" type="meet_character">
+        <name>
+          <de>Gib Martin die Antworten</de>
+          <en>Hand Martin the answers</en>
+        </name>
+        <position selector="characterFrontDoor">
+          <character>14</character>
+        </position>
+        <character>14</character>
+        <conversation ref="conversations/14/quest/martin_survey/debrief/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_martin</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_dismantle_object">
+    <name>
+      <de>Kaputtes Objekt abbauen</de>
+      <en>Dismantle a broken object</en>
+    </name>    <description>
+      <de>Martin bittet dich höflich um Hilfe: Alte, morsche Bänke stehen im Weg und sollen weg. Je nach Auftrag sind es eine bis vier. Baue sie ab und bring jedes Einzelteil zum Entsorgungscontainer, den die Gemeinde dafür aufstellt.</de>
+      <en>Martin politely asks for your help: old, rotten benches are in the way and have to go. Depending on the job it is one to four of them. Dismantle them and take every part to the trash container the council sets up for it.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_object (dismantle_world_object): world object 'bench' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>600</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_trash_container" type="spawn_placeable">
+        <name>
+          <de>Entsorgungscontainer</de>
+          <en>Trash container</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <placeableFilename>$data/placeables/brandless/decoration/garbageContainers/garbageContainer01.xml</placeableFilename>
+      </step>
+      <step id="dismantle_object" type="dismantle_world_object">
+        <name>
+          <de>Baue alle Bänke ab (1 bis 4)</de>
+          <en>Dismantle all benches (1 to 4)</en>
+        </name>
+        <worldObjectName>bench</worldObjectName>
+        <!-- R16: random 1-4 per run, resolved once on the run (IAWorldObjectTransport:getDismantleCount). -->
+        <amountMin>1</amountMin>
+        <amountMax>4</amountMax>
+      </step>
+      <step id="dispose_object" type="deliver_to_trash">
+        <name>
+          <de>Alle Teile in den Container</de>
+          <en>Take every part to the container</en>
+        </name>
+        <placeableStepRef>spawn_trash_container</placeableStepRef>
+        <itemStepRef>dismantle_object</itemStepRef>
+        <goalDistanceThreshold>4</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_infrastructure_chain">
+    <name>
+      <de>Infrastruktur-Kette</de>
+      <en>Infrastructure chain</en>
+    </name>
+    <description>
+      <de>Martin braucht Hilfe bei einem Infrastrukturprojekt: Baue ein Objekt ab und setze es an neuer Stelle wieder ein.</de>
+      <en>Martin needs help with an infrastructure project: dismantle an object and reinstall it at a new spot.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_object (dismantle_world_object): world object 'bench' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>48</timeLimitHours>
+    <reward>
+      <money>1200</money>
+      <relationship>350</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_object" type="dismantle_world_object">
+        <name>
+          <de>Baue das Objekt ab</de>
+          <en>Dismantle the object</en>
+        </name>
+        <worldObjectName>bench</worldObjectName>
+      </step>
+      <step id="install_object" type="install_world_object">
+        <name>
+          <de>Setze das Objekt neu ein</de>
+          <en>Reinstall the object</en>
+        </name>
+        <worldObjectName>bench</worldObjectName>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_fields_documentation">
+    <name>
+      <de>Felder dokumentieren</de>
+      <en>Document the fields</en>
+    </name>
+    <description>
+      <de>Martin bittet dich, die Felder zu dokumentieren. Fahre die markierten Stellen ab.</de>
+      <en>Martin asks you to document the fields. Visit the marked spots.</en>
+    </description>
+    <type>transport</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>350</money>
+      <relationship>130</relationship>
+    </reward>
+    <steps>
+      <step id="goto_field_1" type="goto">
+        <name>
+          <de>Fahre zum ersten Feld</de>
+          <en>Drive to the first field</en>
+        </name>
+        <position selector="field">
+          <fieldType>WHEAT</fieldType>
+        </position>
+      </step>
+      <step id="goto_field_2" type="goto">
+        <name>
+          <de>Fahre zum zweiten Feld</de>
+          <en>Drive to the second field</en>
+        </name>
+        <position selector="field">
+          <fieldType>GRASS</fieldType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_farm_forms">
+    <name>
+      <de>Formulare für den Hof</de>
+      <en>Forms for the farm</en>
+    </name>
+    <description>
+      <de>Martin bittet dich, Formulare abzuholen und zum Amt zu bringen.</de>
+      <en>Martin asks you to collect forms and bring them to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_forms: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <reward>
+      <money>300</money>
+      <relationship>120</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_forms" type="spawn_item">
+        <name>
+          <de>Hol die Formulare</de>
+          <en>Collect the forms</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_forms" type="pickup_item">
+        <name>
+          <de>Nimm die Formulare auf</de>
+          <en>Pick up the forms</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_forms" type="deliver_item">
+        <name>
+          <de>Bringe die Formulare ins Amt</de>
+          <en>Bring the forms to the office</en>
+        </name>
+        <itemStepRef>spawn_forms</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_snow_clearing">
+    <name>
+      <de>Schnee schieben</de>
+      <en>Clear snow</en>
+    </name>
+    <description>
+      <de>Martin bittet dich, im Winter den markierten öffentlichen Bereich vom Schnee zu räumen.</de>
+      <en>Martin asks you to clear the designated public area of snow in winter.</en>
+    </description>
+    <type>maintenance</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>12</item>
+          <item>1</item>
+          <item>2</item>
+        </months>
+      </condition>
+      <condition type="weather">
+        <weather>snow</weather>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_square" type="goto">
+        <name>
+          <de>Fahre zum öffentlichen Bereich</de>
+          <en>Drive to the designated public area</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+      <step id="clear_square" type="clear_snow">
+        <name>
+          <de>Räume den öffentlichen Bereich vom Schnee</de>
+          <en>Clear the public area of snow</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_bank_sign_install">
+    <name>
+      <de>Bank/Schild neu anbringen</de>
+      <en>Install a bench/sign</en>
+    </name>
+    <description>
+      <de>Martin bittet dich höflich, eine Bank abzubauen und an der markierten Stelle im öffentlichen Bereich wieder anzubringen.</de>
+      <en>Martin politely asks you to dismantle a bench and reinstall it at the marked spot in the public area.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_bench (dismantle_world_object): world object 'bench' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>650</money>
+      <relationship>230</relationship>
+    </reward>
+    <steps>
+      <step id="dismantle_bench" type="dismantle_world_object">
+        <name>
+          <de>Baue die Bank ab</de>
+          <en>Dismantle the bench</en>
+        </name>
+        <worldObjectName>bench</worldObjectName>
+      </step>
+      <step id="goto_reinstall" type="goto">
+        <name>
+          <de>Fahre zur markierten Stelle</de>
+          <en>Drive to the marked spot</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+          <minPlaceSize>character</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="install_bench" type="install_world_object">
+        <name>
+          <de>Setze die Bank wieder ein</de>
+          <en>Reinstall the bench</en>
+        </name>
+        <worldObjectName>bench</worldObjectName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+          <minPlaceSize>character</minPlaceSize>
+        </position>
+        <goalDistanceThreshold>8</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_shady_deal">
+    <name>
+      <de>Zwielichtige Sache</de>
+      <en>Shady deal</en>
+    </name>
+    <description>
+      <de>Martin bittet dich um eine diskrete Übergabe: Triff ihn nachts und bring die Lieferung zur Verkaufsstelle.</de>
+      <en>Martin asks for a discreet handover: meet him at night and bring the delivery to the selling point.</en>
+    </description>
+    <type>delivery</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>spawn_delivery: data/parcel_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>12</timeLimitHours>
+    <conditions>
+      <condition type="time">
+        <daytime>night</daytime>
+      </condition>
+    </conditions>
+    <reward>
+      <money>1500</money>
+      <relationship>400</relationship>
+    </reward>
+    <steps>
+      <step id="goto_meet" type="goto">
+        <name>
+          <de>Fahre zum Treffpunkt</de>
+          <en>Drive to the meeting point</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+      <step id="meet_martin" type="meet_character">
+        <name>
+          <de>Triff Martin</de>
+          <en>Meet Martin</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>public_infrastructure</placeType>
+        </position>
+        <conversation ref="conversations/14/quest/martin_shady_deal/meet/conversation.xml" />
+        <navigateBeforehand>true</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>goto_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+      <step id="spawn_delivery" type="spawn_item">
+        <name>
+          <de>Hol die Lieferung</de>
+          <en>Get the delivery</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/parcel_pickup.i3d</palletFilename>
+        <itemName>parcel</itemName>
+        <amount>2</amount>
+        <mass>10</mass>
+      </step>
+      <step id="pickup_delivery" type="pickup_item">
+        <name>
+          <de>Nimm die Lieferung auf</de>
+          <en>Pick up the delivery</en>
+        </name>
+        <itemStepRef>spawn_delivery</itemStepRef>
+        <itemName>parcel</itemName>
+      </step>
+      <step id="deliver_delivery" type="deliver_item">
+        <name>
+          <de>Lieferung zur Verkaufsstelle</de>
+          <en>Delivery to the selling point</en>
+        </name>
+        <itemStepRef>spawn_delivery</itemStepRef>
+        <itemName>parcel</itemName>
+        <position selector="placeType">
+          <placeType>sell_point</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_campaign_support">
+    <name>
+      <de>Wahlkampf-Unterstützung</de>
+      <en>Campaign support</en>
+    </name>
+    <description>
+      <de>Martin braucht Unterstützung im Wahlkampf: Bringe die Materialien zu mehreren Stellen.</de>
+      <en>Martin needs campaign support: bring the materials to several locations.</en>
+    </description>
+    <type>delivery</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>3</minRelationshipLevel>
+    <timeLimitHours>72</timeLimitHours>
+    <reward>
+      <money>1000</money>
+      <relationship>320</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_materials" type="spawn_item">
+        <name>
+          <de>Lade die Wahlkampf-Materialien</de>
+          <en>Load the campaign materials</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>pallet</itemType>
+        <palletFilename>$data/objects/pallets/cementBricksPallet/cementBricksPallet.xml</palletFilename>
+        <fillType>cementBricks</fillType>
+        <itemName>cementBricksPallet</itemName>
+        <amount>6</amount>
+        <itemColumns>3</itemColumns>
+      </step>
+      <step id="pickup_materials" type="pickup_item">
+        <name>
+          <de>Nimm die Materialien auf</de>
+          <en>Pick up the materials</en>
+        </name>
+        <itemStepRef>spawn_materials</itemStepRef>
+        <itemName>cementBricksPallet</itemName>
+      </step>
+      <step id="deliver_materials" type="deliver_item">
+        <name>
+          <de>Bringe die Materialien ins Amt</de>
+          <en>Take the materials inside</en>
+        </name>
+        <itemStepRef>spawn_materials</itemStepRef>
+        <itemName>cementBricksPallet</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_dismantle_fence">
+    <name>
+      <de>Defekten Zaun entsorgen</de>
+      <en>Dispose of a broken fence</en>
+    </name>
+    <description>
+      <de>Martin bittet dich höflich, ein baufälliges Zaunsegment abzubauen und zum temporären Entsorgungscontainer zu bringen.</de>
+      <en>Martin politely asks you to dismantle a derelict fence section and take it to the temporary trash container.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_fence (dismantle_world_object): world object 'fence' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>600</money>
+      <relationship>220</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_trash_container" type="spawn_placeable">
+        <name>
+          <de>Entsorgungscontainer</de>
+          <en>Trash container</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <placeableFilename>$data/placeables/brandless/decoration/garbageContainers/garbageContainer01.xml</placeableFilename>
+      </step>
+      <step id="dismantle_fence" type="dismantle_world_object">
+        <name>
+          <de>Baue das Zaunsegment ab</de>
+          <en>Dismantle the fence section</en>
+        </name>
+        <worldObjectName>fence</worldObjectName>
+      </step>
+      <step id="dispose_fence" type="deliver_to_trash">
+        <name>
+          <de>Zaunsegment in den Container</de>
+          <en>Fence section to the container</en>
+        </name>
+        <placeableStepRef>spawn_trash_container</placeableStepRef>
+        <itemStepRef>dismantle_fence</itemStepRef>
+        <goalDistanceThreshold>4</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="martin_dismantle_lamp">
+    <name>
+      <de>Alte Laterne entsorgen</de>
+      <en>Dispose of an old street lamp</en>
+    </name>
+    <description>
+      <de>Die alte Laterne am Wegrand flackert nur noch. Martin bittet dich, sie abzubauen und das Gestänge zum temporären Entsorgungscontainer zu bringen, damit die Gemeinde eine neue setzen kann.</de>
+      <en>The old lamp at the roadside only flickers. Martin asks you to dismantle it and take the pole to the temporary trash container so the council can put up a new one.</en>
+    </description>
+    <type>infrastructure</type>
+    <character>14</character>
+    <repeatable>false</repeatable>
+    <disabled>true</disabled>
+    <disabledReason>dismantle_lamp (dismantle_world_object): world object 'streetlamp' needs the IAWorldObjectAction keybind (SHIFT+B), deactivated per user request (R21)</disabledReason>
+    <minRelationshipLevel>2</minRelationshipLevel>
+    <reward>
+      <money>650</money>
+      <relationship>240</relationship>
+    </reward>
+    <steps>
+      <step id="spawn_trash_container" type="spawn_placeable">
+        <name>
+          <de>Entsorgungscontainer</de>
+          <en>Trash container</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <placeableFilename>$data/placeables/brandless/decoration/garbageContainers/garbageContainer01.xml</placeableFilename>
+      </step>
+      <step id="dismantle_lamp" type="dismantle_world_object">
+        <name>
+          <de>Baue die alte Laterne ab</de>
+          <en>Dismantle the old lamp</en>
+        </name>
+        <worldObjectName>streetlamp</worldObjectName>
+      </step>
+      <step id="dispose_lamp" type="deliver_to_trash">
+        <name>
+          <de>Laterne in den Container</de>
+          <en>Lamp to the trash container</en>
+        </name>
+        <placeableStepRef>spawn_trash_container</placeableStepRef>
+        <itemStepRef>dismantle_lamp</itemStepRef>
+        <goalDistanceThreshold>4</goalDistanceThreshold>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_snow_clearing">
+    <name>
+      <de>Schnee schieben</de>
+      <en>Clear snow</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Winteraufgabe: Den öffentlichen Bereich vom Schnee räumen.</de>
+      <en>Recurring winter task: clear the public area of snow.</en>
+    </description>
+    <type>maintenance</type>
+    <character>14</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>30</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>disable for now (R24)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <conditions>
+      <condition type="season">
+        <months>
+          <item>12</item>
+          <item>1</item>
+          <item>2</item>
+        </months>
+      </condition>
+      <condition type="snow">
+        <minDepth>0.01</minDepth>
+      </condition>
+    </conditions>
+    <reward>
+      <money>700</money>
+      <relationship>250</relationship>
+    </reward>
+    <steps>
+      <step id="goto_square" type="goto">
+        <name>
+          <de>Fahre zum öffentlichen Bereich</de>
+          <en>Drive to the designated public area</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+      </step>
+      <step id="clear_square" type="clear_snow">
+        <name>
+          <de>Räume den öffentlichen Bereich vom Schnee</de>
+          <en>Clear the public area of snow</en>
+        </name>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_survey">
+    <name>
+      <de>Umfrage</de>
+      <en>Survey</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Umfrage: Triff Martin am öffentlichen Treffpunkt.</de>
+      <en>Recurring survey: meet Martin at the designated public meeting area.</en>
+    </description>
+    <type>social</type>
+    <character>14</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>60</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>Kein verifizierbarer Spielakt: nur Anfahrt/Halten (Cheap-Route R22)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>400</money>
+      <relationship>150</relationship>
+    </reward>
+    <steps>
+      <step id="wait_meet" type="wait">
+        <name>
+          <de>Gehe am Tag zum öffentlichen Treffpunkt</de>
+          <en>Go to the public meeting area during the day</en>
+        </name>
+        <position selector="placeType">
+          <placeType>public_place</placeType>
+        </position>
+        <fromTime>6</fromTime>
+        <goalDistanceThreshold>10</goalDistanceThreshold>
+      </step>
+      <step id="meet_martin" type="meet_character">
+        <name>
+          <de>Triff Martin</de>
+          <en>Meet Martin</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>public_place</placeType>
+        </position>
+        <conversation ref="conversations/14/quest/interval_survey/meet/conversation.xml" />
+        <navigateBeforehand>false</navigateBeforehand>
+        <conditions>
+          <condition type="questReachedStep">
+            <stepRef>wait_meet</stepRef>
+          </condition>
+        </conditions>
+      </step>
+    </steps>
+  </quest>
+  <quest id="interval_documents">
+    <name>
+      <de>Dokumente</de>
+      <en>Documents</en>
+    </name>
+    <description>
+      <de>Wiederkehrende Aufgabe: Martins Dokumente ins Amt bringen.</de>
+      <en>Recurring task: bring Martin's documents to the office.</en>
+    </description>
+    <type>delivery</type>
+    <character>14</character>
+    <repeatable>true</repeatable>
+    <repeatableCooldownDays>21</repeatableCooldownDays>
+    <disabled>true</disabled>
+    <disabledReason>spawn_documents: data/documents_pickup.i3d (mod-eigenes Hand-Pickable-Asset, R21)</disabledReason>
+    <minRelationshipLevel>1</minRelationshipLevel>
+    <reward>
+      <money>300</money>
+      <relationship>100</relationship>
+    </reward>
+    <steps>
+      <step id="goto_pickup" type="goto">
+        <name>
+          <de>Fahre zum Hof</de>
+          <en>Drive to the farm</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+      </step>
+      <step id="spawn_documents" type="spawn_item">
+        <name>
+          <de>Hol die Dokumente</de>
+          <en>Collect the documents</en>
+        </name>
+        <position selector="placeType">
+          <character>14</character>
+          <placeType>character_homebase</placeType>
+          <placeSizes>
+            <item>large_area</item>
+          </placeSizes>
+        </position>
+        <itemType>physicsObject</itemType>
+        <palletFilename>data/documents_pickup.i3d</palletFilename>
+        <itemName>documents</itemName>
+        <amount>1</amount>
+        <mass>2</mass>
+      </step>
+      <step id="pickup_documents" type="pickup_item">
+        <name>
+          <de>Nimm die Dokumente auf</de>
+          <en>Pick up the documents</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+      </step>
+      <step id="deliver_documents" type="deliver_item">
+        <name>
+          <de>Bringe die Dokumente ins Amt</de>
+          <en>Bring the documents to the office</en>
+        </name>
+        <itemStepRef>spawn_documents</itemStepRef>
+        <itemName>documents</itemName>
+        <position selector="placeType">
+          <placeType>public_infrastructure</placeType>
+        </position>
+      </step>
+    </steps>
+  </quest>
+</quests>

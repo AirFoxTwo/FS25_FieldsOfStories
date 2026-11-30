@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="12,1,2"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Winter must be dead quiet for you." text_de="Im Winter ist bei dir wohl tote Hose."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The opposite. In winter everyone brings in what they didn't want to fix in summer." text_de="Im Gegenteil. Im Winter kommen alle mit dem, was sie im Sommer nicht reparieren wollten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the machines are queuing up." text_de="Dann stehen die Maschinen also Schlange."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And you're spannering in the cold?" text_de="Und du schraubst bei der Kälte?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="To the roof. And I work inside with two heaters. My hands stay cold anyway." text_de="Bis zur Decke. Und ich schraube in der Halle, mit zwei Heizlüftern. Die Hände bleiben trotzdem kalt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't like spannering in the cold. But someone has to." text_de="Bei der Kälte schraube ich gar nicht gern. Aber es muss ja einer machen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll come and hold the lamp." text_de="Dann komme ich und halte die Lampe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="You're hired as of now. No pay, but coffee included." text_de="Damit bist du ab sofort eingestellt. Ohne Bezahlung, aber mit Kaffee." relationship="plus"/>
+</conversation>

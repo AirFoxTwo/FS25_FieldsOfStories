@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe! Look at the little ones. They run and jump as if they can never get enough." text_de="Hey Joe! Schau dir die Kleinen an. Die rennen und springen, als hätten sie nie genug."/>
+  <entry id="2" previousId="1" speaker="player" text_en="You mean they do that instinctively?" text_de="Du meinst, die machen das ganz automatisch?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Exactly. They constantly switch between sprinting and short breaks. It's basically natural interval training." text_de="Ganz genau. Die wechseln ständig zwischen Sprint und kurzer Pause. Das ist im Grunde ein natürliches Intervalltraining."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Do you think it could be used as a warm-up program?" text_de="Meinst du, man könnte das als Aufwärmprogramm nutzen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="It could. A playful warm-up with short sprints and movement pauses would be a good start for many." text_de="Könnte man. Ein spielerisches Aufwärmen mit kurzen Sprints und Bewegungspausen wäre für viele ein guter Start." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="You and your coach's perspective. Can't you just watch?" text_de="Du und dein Trainerblick. Kannst du nie einfach nur zuschauen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="I try, but the look comes automatically. Besides, it's nice to get ideas from the children's play." text_de="Ich versuche ja, aber der Blick kommt automatisch. Außerdem ist es doch schön, wenn man aus dem Spiel der Kinder Ideen mitnehmen kann." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="I wish I still had that kind of endurance." text_de="Ich wünschte, ich hätte noch so eine Ausdauer."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Many feel that way. But recovery is just as important as the effort." text_de="Das geht vielen so. Aber die Erholung ist genauso wichtig wie die Belastung." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Do you see a workout in every game now?" text_de="Siehst du jetzt in jedem Spiel ein Workout?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It might be. But look at them: they hardly take any breaks, that's impressive." text_de="Kann schon sein. Aber schau sie dir an: Die brauchen kaum Pause, das ist beeindruckend."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Maybe you should play with them more often instead of going to the gym." text_de="Vielleicht solltest du öfter mit ihnen spielen, statt ins Fitnessstudio zu gehen."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="That might be a good idea. Playing outside with the kids can replace a lot." text_de="Das wäre vielleicht eine gute Idee. Draußen mit den Kindern zu toben kann einiges ersetzen." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="They are still young. That will pass eventually." text_de="Die sind halt noch jung. Das vergeht irgendwann."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Sure, the young ones have an advantage. But even for us, short intervals can still yield results." text_de="Klar, die Jungen haben da Vorteile. Aber selbst bei uns kann man mit kurzen Intervallen noch was rausholen." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I also find it fascinating how they just keep going." text_de="Ich finde das auch faszinierend, wie die einfach so weitermachen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, and the best part is they do it effortlessly. Just for fun." text_de="Ja, und das Beste ist, sie machen es einfach so. Ohne Anstrengung, einfach nur Spaß." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="Hard to believe how much energy they have." text_de="Kaum zu glauben, wie viel Energie die haben."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Absolutely. And all without thinking. They just listen to their bodies." text_de="Absolut. Und das ganz ohne nachzudenken. Die hören einfach auf ihren Körper."/>
+  <entry id="20" previousId="19" speaker="player" text_en="If they keep this up, they will be worn out by tonight." text_de="Wenn die so weitermachen, sind die heute Abend platt."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Quite possible. But they recover quickly too. Kids handle it better than we do." text_de="Gut möglich. Aber die erholen sich auch schnell wieder. Kinder stecken das besser weg als wir." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="Maybe they can show us how to train properly." text_de="Vielleicht können die uns mal zeigen, wie man richtig trainiert."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That would be a funny approach. Just do what the body says without overthinking." text_de="Das wäre mal ein witziger Ansatz. Einfach machen, was der Körper vorgibt, ohne groß nachzudenken." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="I envy the kids for their energy." text_de="Ich beneide die Kinder um ihre Energie."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="We all do. But it reminds us that movement should be enjoyable above all." text_de="Das tun wir alle. Aber es erinnert einen daran, dass Bewegung vor allem Freude machen sollte." relationship="plus"/>
+</conversation>

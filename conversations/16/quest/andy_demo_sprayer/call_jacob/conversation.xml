@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Andy's demo sprayer is standing at your yard." text_de="Die Vorführspritze von Andy steht bei dir auf dem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I can see it already. It's standing free, isn't it?" text_de="Ich seh sie schon. Sie steht frei, oder?" />
+  <entry id="3" previousId="2" speaker="player" text_en="It's standing free, I unhitched it. You can hook it up straight away." text_de="Sie steht frei, ich hab sie abgekuppelt. Du kannst sie direkt anhängen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good, that's how I like it. Then I'll check the nozzles first before I hitch it up." text_de="Gut, so mag ich das. Dann schau ich mir zuerst die Düsen an, bevor ich sie anhänge." />
+  <entry id="5" previousId="4" speaker="player" text_en="Sounds sensible. Andy says you should give it all a proper try." text_de="Klingt vernünftig. Andy sagt, du sollst alles in Ruhe ausprobieren." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I will. If a nozzle isn't spraying cleanly, that's the quickest way to find it. Thanks." text_de="Das mach ich. Wenn eine Düse nicht sauber abspritzt, findet man das so am schnellsten. Danke dir." />
+</conversation>

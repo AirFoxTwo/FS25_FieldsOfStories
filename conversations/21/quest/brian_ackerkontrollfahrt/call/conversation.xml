@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It’s done. I’m calling to let you know." text_de="Erledigt. Ich rufe nur an, um dir Bescheid zu geben." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Understood. Thanks for getting it done." text_de="Verstanden. Danke fürs Erledigen." relationship="plus" />
+</conversation>

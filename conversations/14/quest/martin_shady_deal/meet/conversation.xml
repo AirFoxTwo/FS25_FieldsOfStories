@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. And alone, good." text_de="Da bist du ja. Und ganz allein, gut." />
+  <entry id="2" previousId="1" speaker="player" text_en="Where's the delivery?" text_de="Wo ist die Lieferung?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="It's at the yard, two parcels. Get them and bring them to the selling point. And call me afterwards." text_de="Steht beim Hof, zwei Pakete. Hol sie und bring sie zur Verkaufsstelle. Und danach rufst du mich an." />
+  <entry id="4" previousId="3" speaker="player" text_en="Understood. And not a word to anyone." text_de="Verstanden. Und kein Wort zu irgendwem." />
+  <entry id="5" previousId="4" speaker="npc" text_en="That's how I like it. Thank you." text_de="So mag ich das. Danke dir." relationship="plus" />
+</conversation>

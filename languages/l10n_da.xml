@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Vis relative kortmål"/>
+            <text name="input_IAMapNodeFocus" text="Fokusér næste mål"/>
+            <text name="input_IAMapNodeFocusBack" text="Fokusér forrige mål"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Fokusér næste mål med i3d-post"/>
             <text name="gui_dialog_title" text="Samtale med"/>
             <text name="gui_dialog_answerlabel" text="Dig:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Annuller"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Samtale / Telefon"/>
+            <text name="input_IAStartConversation" text="Tal / Åbn telefonen"/>
             <text name="input_IAUsePhone" text="Brug telefon"/>
             <text name="gui_hud_start_conversation" text="Start samtale"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Stemmepakke"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Nabo, Landmand)"/>
             <text name="fos_char_homebase_desc_21" text="Hjemsted for Brian Winter."/>
             <text name="gui_phone_message" text="Indgående opkald"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Besvar"/>
             <text name="gui_phone_decline" text="Afvis"/>
             <text name="gui_phone_close" text="Luk"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Møder og samtaler"/>
             <text name="gui_help_conversations_body" text="Naboerne er spredt rundt på kortet og lever deres liv. At møde dem og tale med dem er, sammen med de realistiske adfærdsmønstre, en central del af mod'et.&#10;&#10;Sådan starter du en samtale:&#10;1. Gå hen til en figur til fods. Når du er tæt nok på (ca. 5 meter), kan du udføre handlingen «Start samtale».&#10;2. Tryk på Shift+R for at begynde samtalen.&#10;3. Lyt til samtalen, eller læs underteksterne.&#10;4. Når flere svar vises, skal du vælge den replik, du vil sige. Dit valg former samtalen, og hvordan din relation ændrer sig.&#10;5. I fremtiden kan du både tale om hverdagsting og reelle handlinger (f.eks. at låne maskiner).&#10;&#10;Finde folk: figurer dukker op overalt på kortet. En landmand i et køretøj er som regel svær at nå, men hvis du nærmer dig til fods inden for ca. 20 meter, stopper han, slukker maskinen og stiger ud efter kort tid, så du kan tale med ham.&#10;&#10;Indtalte samtaler afspilles, når en stemmepakke er installeret; hvis ikke, kan du blot læse teksten."/>
             <text name="gui_help_controls_title" text="Styring"/>
-            <text name="gui_help_controls_body" text="Shift+R: Start en samtale med en person i nærheden. Hvis ingen er i nærheden, åbnes din telefon i stedet.&#10;Shift+F3: Åbn historie- og indstillingsmenuen for Fields of Stories.&#10;&#10;I byggemenuen (mens du placerer en Fields of Stories-markør):&#10;Shift+Q: Skift placeringsstørrelse.&#10;Shift+Delete: Fjern alle placeringer af den valgte type."/>
+            <text name="gui_help_controls_body" text="Shift+R: Start en samtale med en person i nærheden. Hvis ingen er i nærheden, åbnes din telefon i stedet.&#10;SHIFT+F3 åbner telefonen (appsene Telefon, Social, Indstillinger og Setup).&#10;&#10;I byggemenuen (mens du placerer en Fields of Stories-markør):&#10;Shift+Q: Skift placeringsstørrelse.&#10;Shift+Delete: Fjern alle placeringer af den valgte type."/>
             <text name="gui_help_relationships_title" text="Relationer"/>
             <text name="gui_help_relationships_body" text="Hver nabo husker, hvad de føler om dig. Gode møder opbygger tillid over tid; dårlige koster dig.&#10;&#10;Sådan fungerer det:&#10;- Hver figur har et relationsniveau (starter ved 1) og point, der fylder mod næste niveau.&#10;- En venlig samtale giver point (og en lille tilsvarende pengebelønning).&#10;- Når pointbjælken er fuld, stiger relationsniveauet, og pointene nulstilles til næste niveau. Højere niveauer kræver flere point, men giver også større bonusser, når du når niveauet.&#10;- Uforskammede eller afvisende svar kan koste point. Nogle gange kan selv et tilsyneladende venligt svar udløse en negativ følelse og forværre din relation. Point falder aldrig under nul og sænker aldrig et niveau, du allerede har nået.&#10;&#10;Markkontrakter tæller også: en fuldført kontrakt forbedrer din relation til den pågældende landmand, mens fejl, annullering eller udløb sænker den med samme mængde.&#10;&#10;Ved slutningen af en samtale vises beskeder som «Relation forbedret» eller «Relationsniveau øget»."/>
             <text name="gui_help_story_title" text="Fanebladet Historie"/>
             <text name="gui_help_story_body" text="Fanebladet Historie giver dig et hurtigt overblik over hver figur og din relation til dem. Åbn menuen med Shift+F3, og vælg fanebladet Historie.&#10;&#10;Til venstre er en rulleliste over alle naboer – klik på et navn for at vælge det. Til højre ser du den valgte figurs portræt, din aktuelle relation (som Kendt, Ven eller Familie), relationsniveauet og en fremskridtsbjælke, der viser, hvor mange relationspoint du har optjent mod næste niveau.&#10;&#10;Brug det til hurtigt at se, hvem du allerede kender godt, og hvem du bør besøge oftere. Se emnet Relationer for, hvordan point og niveauer optjenes og mistes."/>
-            <text name="gui_help_contracts_title" text="Markkontrakter og opkald"/>
+                        <text name="gui_help_quests_title" text="Opgaver"/>
+            <text name="gui_help_quests_body" text="Opgaver er personlige opgaver fra naboer og andre personer. Tilbud kommer via telefonopkald, når de er tilgængelige; nogle opgaver kan også begynde under en samtale. Acceptér eller afslå i samtalen. Tilbud afhænger af personen, dit forhold til vedkommende og opgavekravene, så ikke alle opgaver er tilgængelige hele tiden.&#10;&#10;Når du har accepteret, finder du opgaven i spillets kontrakt-/missionsliste. Følg det aktuelle mål og fremskridtet dér og på HUD’en. Trin kan omfatte markarbejde, leveringer, møder eller brug/returnering af lånt udstyr; følg målet for de præcise krav. Nogle opgaver har en tidsgrænse.&#10;&#10;Når du fuldfører en opgave, får du de angivne belønninger, som kan være penge, relationspoint, genstande eller køretøjer. Hvis du annullerer i kontraktlisten eller overskrider fristen, kan opgaven mislykkes, og forholdet til opdragsgiveren kan blive dårligere. Lånt eller reserveret udstyr returneres eller frigives."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 åbner telefonen (appsene Telefon, Social, Indstillinger og Setup). Ældre instruktioner nedenfor om at åbne menuen henviser til den klassiske menu: Åbn den via Indstillinger &gt; Åbn ældre menu. Social viser oplysninger om naboer, relationer og dagsplaner; Setup åbner byggemenuen."/>
+            <text name="gui_help_call_limits_note" text="I telefonens Indstillinger eller spilindstillingerne kan du indstille separate daglige grænser for opkald om markarbejde og tilbud om opgaver."/>
+<text name="gui_help_contracts_title" text="Markkontrakter og opkald"/>
             <text name="gui_help_contracts_body" text="Landmænd har nogle gange mere markarbejde, end de kan nå, og ringer til dig for at få hjælp. Disse tilbud er ægte, betalte opgaver på deres marker. De kan give dig en hel række marker at færdiggøre.&#10;&#10;Opkaldet:&#10;1. En landmand kan ringe til dig i løbet af dagen (omtrent mellem 08:00 og 15:00). Du hører en ringetone og ser en opkaldsmeddelelse.&#10;2. Åbn din telefon, og tryk på Besvar for at høre tilbuddet, eller Afvis / Esc for at afvise det.&#10;3. Den samme landmand kan prøve igen senere. Der er en daglig grænse for kontraktopkald (kan konfigureres i spilindstillingerne). Hvis du slet ikke besvarer et opkald, vil der være i alt tre yderligere forsøg på at ringe til dig.&#10;&#10;Vælge arbejdet: i telefonsamtalen kan du normalt acceptere hele markarealet eller kun den første halvdel, og du kan vælge, om du vil bruge dit eget udstyr eller låne naboens maskiner. Dette kræver, at landmanden kan undvære sine maskiner. Du kan selvfølgelig også blot afvise anmodningen.&#10;&#10;Uden lån: du fuldfører kontrakten med dine egne maskiner. Arbejdet betales pr. hektar og er udført, så snart marken når den krævede tilstand. Marken kontrolleres med målepunkter, og fuldførelsestærsklen kan konfigureres i spilindstillingerne.&#10;&#10;Disse kontrakter anmodes altid om telefonisk og bliver først synlige i den sædvanlige missionsmenu efter accept.&#10;&#10;Belønning og omdømme: en fuldført kontrakt udbetaler dig og forbedrer din relation til landmanden. Fejl, annullering eller udløb gør det modsatte."/>
             <text name="gui_help_contracts_body2" text="Med lån: naboen låner dig præcis de nødvendige redskaber (vægte og traktor udlånes dog ikke). Når det er nødvendigt, starter lånte maskiner allerede fyldt med såsæd, sprøjtemiddel, gødning, gylle eller husdyrgødning, som kan genopfyldes på naboens gård efter behov.&#10;At låne betyder lidt mindre løn end at bruge dit eget udstyr. Vigtigt: en kontrakt med lånt udstyr forbliver på 99 procent, indtil du kører hver lånt maskine tilbage til naboens gård og afkobler den der. Først da anses kontrakten for fuldført.&#10;&#10;Hvis du låner udstyret, finder du en markering på kortet, der viser, hvor maskinerne kan hentes. Der kan du genopfylde forbrugsstofferne (f.eks. gylle, såsæd eller herbicid) og ved kontraktens afslutning parkere maskinerne igen."/>
             <text name="gui_help_contracts_body3" text="Høst- og leveringskontrakter&#10;&#10;Nogle markarbejdskontrakter kræver også, at du leverer høsten:&#10;&#10;Høstlevering: høst en afgrøde (f.eks. majs, hvede, raps), og lever kornet til landmandens silo. Spillet registrerer, hvad din mejetærsker indsamler, og sammenligner det med det, du leverer. Du skal levere mindst 99 % af det, du har høstet.&#10;&#10;Levering af græsslåning: slå græs, og lever det (som baller eller løst) til landmandens silo.&#10;&#10;Afhentning og levering: høst eller slå afgrøden, og bring den til landmandens silo, som er markeret på kortet med en rød cirkel. Siloen er midlertidigt tilgængelig for dig i kontraktens varighed – at losse andre steder (f.eks. sælge afgrøden) tæller ikke.&#10;&#10;Forbrugsopgaver (kalk, gødning, gylle, sprøjtemiddel, såsæd, husdyrgødning): landmandens silo er fyldt med det nødvendige forbrugsstof, så du kan genopfylde dit redskab der i stedet for at købe det.&#10;&#10;Hvis flere leveringskontrakter deler samme silo og afgrødetype, fordeles leveringerne forholdsmæssigt mellem dem.&#10;&#10;Opgaveliste: missionsdetaljerne viser Markarbejde, Levering og (hvis du lånte maskiner) Returner udstyr som separate opgaver med den aktuelle leveringsfremgang.&#10;&#10;Gennemtving fuldførelse: en knap «Gennemtving fuldførelse» i kontraktmenuen afslutter en næsten fuldført kontrakt (over 70 %).&#10;&#10;Fremgangsvisning:&#10;0-80 % dækker markarbejdet, 80-99 % betyder, at markarbejdet er udført, men leveringen stadig afventer. Ved 100 % er begge færdige – hent kontrakten i missionsmenuen for at få din betaling.&#10;&#10;Ekstra leveringsbonus:&#10;landmanden forventer, at hele høsten leveres – behold intet for dig selv. Du kan fortsætte med at levere, efter at kontrakten har nået 100 %. Når du henter den, giver ethvert overskud ud over det, der var i siloen ved fuldførelsen, en relationsbonus på +50."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="Samtaler kan være fuldt indtalte. Den talte lyd kommer som en separat stemmepakke, så mod'et selv forbliver lille.&#10;&#10;Installere en stemmepakke: download stemmepakken (se mod'ets GitHub-side for den nøjagtige downloadplacering: AirFoxTwo/FS25_FieldsOfStories), og pak den ud, så dens «conversations»-mappe ligger i mod'ets modSettings-mappe (modSettings/FS25_FIELDS_OF_STORIES). Hvis pakken mangler eller er forældet, vises en advarselsdialog med knapperne «Tjek igen» og «Ignorer». Du kan fortsætte med at spille uden den; samtaler vil så stadig vise undertekster, blot uden talt lyd.&#10;&#10;Sprog: mod'et er fuldt oversat til engelsk og tysk. Den viste tekst følger automatisk dit spilssprog. Stemmepakker findes i matchende engelske og tyske versioner, og mod'et afspiller den lyd, der matcher den installerede pakke, ellers spilssproget.&#10;&#10;Samtalegenerering (avanceret): hver figur har individuelle samtaletekster med dig. I alt løber dette op i over 10.000 skrevne og indtalte samtaledele. Hver samtale er kontrolleret manuelt (i det mindste for plausibilitet). Formulerings- eller grammatikfejl kan dog ikke udelukkes.&#10;&#10;Stemmegenerering (avanceret): hver figur har sin egen stemme, genereret ud fra et text-to-speech stemmedesign. Disse stemmer optages derefter til alle samtaletekster via stemmekloning på en lokal NVIDIA RTX 5080. Planen er at forbedre kvaliteten gennem yderligere optimering eller endda rigtige stemmeskuespillere, hvilket dog indebærer betydelig indsats."/>
             <text name="gui_help_support_title" text="Support og feedback"/>
             <text name="gui_help_support_body" text="Fundet en fejl, eller har du en idé til at gøre mod'et bedre? Din feedback er meget velkommen.&#10;&#10;Feedback, fejlrapporter og funktionsønsker sendes bedst via mod'ets GitHub-side: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Ved rapportering af et problem hjælper det meget at inkludere:&#10;- en kort beskrivelse af, hvad der skete, og hvad du forventede,&#10;- trinene til at genskabe det,&#10;- det kort, du spiller på,&#10;- din logfil, hvis du kan vedhæfte den.&#10;&#10;Klare, detaljerede rapporter fremskynder rettelser enormt. Tak fordi du hjælper med at forbedre Fields of Stories."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive-ture"/>
+            <text name="gui_help_autodrive_body" text="Valgfrit: med AutoDrive-modden kører naboerne deres køretøjer på AutoDrive-netværket mellem deres aktiviteter i stedet for bare at dukke op på det næste sted.&#10;&#10;Krav:&#10;- AutoDrive-modden er installeret og aktiv.&#10;- Kortet har et AutoDrive-netværk med mindst 100 rutepunkter, der forbinder naboernes hjemmebaser med de steder, de besøger (værksted, butik, marker, ...). Lav dit eget netværk eller indlæs en færdig rutepakke i AutoDrive.&#10;- Indstillingen 'Maks. samtidige AutoDrive-ture' står ikke på 'Deaktiveret' (standard). Du finder den i telefonens Indstillinger-app og i spilindstillingerne.&#10;&#10;Når et spil er indlæst, fortæller en 'FoS:'-besked dig, om AutoDrive og et netværk blev fundet.&#10;&#10;Sådan fungerer det:&#10;- Når en nabos aktivitet slutter, og den næste foregår et andet sted, kører naboen derhen med AutoDrive.&#10;- Kræver den næste aktivitet en anden maskine eller et andet redskab, kører naboen først hjem, skifter udstyr på hjemmebasen og kører så videre til det nye sted.&#10;- 'Maks. samtidige AutoDrive-ture' begrænser, hvor mange naboer der er på vejen på samme tid. Højere værdier føles mere levende, men koster mere ydeevne.&#10;- Findes der ingen rute, eller sidder et køretøj fast, slutter turen, og naboen fortsætter blot på det næste sted."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Bemærk: Efter dette skal spillet gemmes."/>
             <text name="gui_mapinit_remove_mod" text="Fjern mod-data"/>
             <text name="gui_mapinit_open_construction_menu" text="Åbn byggemenu"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Afhentning af lånt udstyr"/>
             <text name="ia_mission_borrow_yard_marker" text="Lånt udstyr — afhentning og returnering"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Markarbejdsopkald pr. dag"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Dagligt antal markarbejdsopkald fra alle naboer."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Questopkald pr. dag"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Dagligt antal opkald med questtilbud fra alle naboer."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Maks. samtidige AutoDrive-ture"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Maksimalt antal samtidige AutoDrive-ture på tværs af alle NPC'er. Deaktiveret = ingen ture startes. Ubegrænset = ingen grænse."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Deaktiveret"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Ubegrænset"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Kontraktopkald pr. dag"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Maksimalt antal kontraktopkald pr. spildag på tværs af alle naboer."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Ingen"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Ubegrænset"/>
             <text name="ia_settings_missionOfferMode_title" text="Missionstilbud-tilstand"/>
-            <text name="ia_settings_missionOfferMode_info" text="Klassisk: vanilla-missioner forbliver på kortet, ingen kontraktopkald. Realistisk: kun nabokontraktopkald, vanilla-missioner fjernet."/>
+            <text name="ia_settings_missionOfferMode_info" text="Klassisk: standardmarkkontrakter forbliver på kortet. Realistisk: naboer ringer med tilbud om markarbejde; standardkontrakter deaktiveres."/>
             <text name="ia_settings_missionOfferMode_classic" text="Klassisk"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realistisk"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Kontraktmarker pr. nabo"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Utilgængelig)"/>
             <text name="gui_language" text="da"/>
+            <text name="gui_phone_settings_advanced" text="Åbn den gamle menu"/>
+            <text name="gui_phone_call_contact" text="Ring til %s"/>
+            <text name="gui_phone_quest_call_hint" text="Tryk på kontaktknappen for at ringe til %s nu."/>
+            <text name="gui_phone_contacts_heading" text="Kontakter"/>
+            <text name="gui_phone_missed_call" text="Ubesvaret opkald"/>
+            <text name="gui_phone_idle_greeting" text="Ingen opkald lige nu. Dine naboer er ude på markerne."/>
+            <text name="gui_phone_idle_contacts_empty" text="Ingen kontakter endnu. Mød først dine naboer på kortet."/>
+            <text name="gui_phone_contact_level" text="Niveau %s"/>
+            <text name="gui_phone_list_prev" text="Forrige"/>
+            <text name="gui_phone_list_next" text="Næste"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Forbinder opkald …"/>
+            <text name="gui_phone_no_answer" text="Intet svar"/>
+            <text name="gui_phone_hangup" text="Læg på"/>
+            <text name="gui_phone_menu_help" text="Hvordan kan jeg hjælpe?"/>
+            <text name="gui_phone_decline_offer" text="Det passer ikke lige nu"/>
+            <text name="gui_phone_decline_offer_reply" text="Selvfølgelig, intet problem. Måske en anden gang."/>
+            <text name="gui_phone_missed_callback_greeting" text="Hej, prøvede du at ringe til mig?"/>
+            <text name="gui_phone_app_back" text="Tilbage"/>
+            <text name="gui_phone_app_phone" text="Telefon"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="Indstillinger"/>
+            <text name="gui_phone_app_setup" text="Opsætning"/>
+            <text name="gui_phone_app_map" text="Kort"/>
+            <text name="gui_phone_map_place_size" text="Placeringsstørrelse"/>
+            <text name="gui_phone_map_character" text="Figur (hjemmebase)"/>
+            <text name="gui_phone_map_types_heading" text="Placeringstyper"/>
+            <text name="gui_phone_map_save" text="Gem placering"/>
+            <text name="gui_phone_map_save_fmt" text="Gem placering: %s"/>
+            <text name="gui_phone_map_generate" text="Generér placeringer"/>
+            <text name="gui_phone_map_nudge" text="Flyt køretøjet til venstre"/>
+            <text name="gui_phone_map_generated" text="Placeringsmarkører genereret."/>
+            <text name="gui_phone_map_nudged" text="Køretøjet flyttet 5 m til venstre."/>
+            <text name="gui_phone_map_unavailable" text="Kortværktøjer er ikke tilgængelige lige nu."/>
+            <text name="gui_phone_social_heading" text="Naboer"/>
+            <text name="gui_phone_social_empty" text="Ingen naboer fundet endnu."/>
+            <text name="gui_phone_social_relationship" text="Forhold"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Køretøjer"/>
+            <text name="gui_phone_social_situation" text="Nuværende situation"/>
+            <text name="gui_phone_social_schedule" text="Markarbejdsplan"/>
+            <text name="ia_quest_started" text="Opgave startet: %s"/>
+            <text name="ia_quest_title" text="Opgave"/>
+            <text name="ia_quest_exit_vehicle" text="stig ud"/>
+            <text name="ia_quest_completed" text="Opgave fuldført: %s"/>
+            <text name="ia_quest_failed" text="Opgave mislykkedes: %s"/>
+            <text name="ia_quest_reward" text="Opgavebelønning: %s"/>
+            <text name="ia_quest_mission_title" text="Opgave for %s"/>
+            <text name="ia_quest_character_fallback" text="Figur %s"/>
+            <text name="ia_quest_unknown_giver" text="Ukendt"/>
+            <text name="ia_quest_mission_not_acceptable" text="Denne kontrakt kan kun accepteres i samtalen med naboen."/>
+            <text name="ia_quest_loan_vehicle_label" text="Lånekøretøj"/>
+            <text name="ia_quest_loading_world_objects" text="Søger efter objekter …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="Kortet scannes i baggrunden — spillet fortsætter med at køre."/>
+            <text name="ia_quest_details_steps" text="Fremskridt"/>
+            <text name="ia_quest_details_task" text="Aktuel opgave"/>
+            <text name="ia_quest_details_relationship" text="Forhold"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive blev ikke registreret. Ingen AutoDrive-rute/et netværk er tilgængeligt."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive blev registreret. En rute/et netværk er tilgængeligt (%s rutepunkter)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive blev registreret, men ingen rute/et netværk er tilgængeligt."/>
 	</texts>
 </l10n>

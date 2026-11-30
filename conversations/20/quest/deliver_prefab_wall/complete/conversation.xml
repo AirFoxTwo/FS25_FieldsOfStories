@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The prefab wall is at the selling point, upright and undamaged." text_de="Die Fertigteilwand steht an der Verkaufsstelle, aufrecht und unbeschädigt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Upright and undamaged, really?" text_de="Aufrecht und unbeschädigt, wirklich?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Really, nothing happened on the way." text_de="Wirklich, unterwegs ist nichts passiert." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That was the one I was most worried about." text_de="Um die hatte ich am meisten Sorge." />
+  <entry id="5" previousId="4" speaker="player" text_en="Big piece of work, but it's standing." text_de="Großes Stück Arbeit, aber sie steht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

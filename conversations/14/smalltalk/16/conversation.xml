@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="In summer you're hard to pin down." text_de="Im Sommer hat man dich kaum zu fassen."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="In summer the dust rules. It sits on every form, and nobody has time to sign one." text_de="Im Sommer regiert der Staub. Er liegt auf jedem Formular, und niemand hat Zeit, es zu unterschreiben."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So everything gets pushed back until things calm down." text_de="Dann verschiebt sich alles, bis es wieder ruhiger wird."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And the applications have to wait regardless." text_de="Und die Anträge müssen trotzdem warten."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="And that's fine. Anyone standing in a field has a good reason not to be sitting in an office." text_de="Und das ist in Ordnung. Wer auf dem Feld steht, hat einen guten Grund, nicht im Amt zu sitzen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Nothing gets pushed back. I sit here and wait, and sooner or later everyone comes." text_de="Nichts verschiebt sich. Ich sitze hier und warte, und irgendwann kommt jeder." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I won't spread it around." text_de="Dann sage ich es keinem weiter."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you. A mayor lives on people who don't pass everything on." text_de="Danke. Ein Bürgermeister lebt von Leuten, die nicht alles weitererzählen." relationship="plus"/>
+</conversation>

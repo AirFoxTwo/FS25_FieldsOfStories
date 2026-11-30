@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello Joe. I was just thinking about the farm I visited recently. They had calves in group housing with automatic feeders. That got me thinking." text_de="Hallo Joe. Ich habe gerade an den Betrieb gedacht, den ich neulich besichtigt habe. Die hatten Kälber in Gruppenhaltung mit automatischer Tränke. Das hat mich ins Grübeln gebracht."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What exactly is on your mind about it?" text_de="Was genau beschäftigt dich daran?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Mainly whether the young calves really cope well in a group during the first weeks compared to my individual boxes. I'm wondering if the feeding machines stress the animals." text_de="Vor allem, ob die jungen Kälber in den ersten Wochen in der Gruppe wirklich so gut zurechtkommen wie in meinen Einzelboxen. Ich frage mich, ob die Tränkeautomaten die Tiere nicht stressen."/>
+  <entry id="4" previousId="1" speaker="player" text_en="Sounds like an interesting comparison. What are your biggest concerns?" text_de="Klingt nach einem spannenden Vergleich. Was sind deine größten Bedenken?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="That the weaker calves get lost in the group and don't get enough milk. In individual boxes, I can monitor each animal closely." text_de="Dass die schwächeren Kälber in der Gruppe untergehen und nicht genug Milch bekommen. In Einzelboxen kann ich jedes Tier genau kontrollieren."/>
+  <entry id="6" previousId="1" speaker="player" text_en="It sounds like you've been thinking about this for a long time." text_de="Hört sich an, als hättest du schon lange darüber nachgedacht."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Yes, I've been considering it for days. I don't want to rush into anything, but maybe I should take a closer look at the farm again." text_de="Ja, ich überlege schon seit Tagen. Ich will nichts überstürzen, aber vielleicht sollte ich mir den Betrieb noch einmal genauer ansehen."/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="You apologise a lot. Has anyone ever told you that?" text_de="Du entschuldigst dich oft. Hat dir das schon mal jemand gesagt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Sorry. Yes. I know, and I'm sorry about that too." text_de="Entschuldigung. Ja. Ich weiß, und das tut mir auch leid."/>
+  <entry id="3" previousId="2" speaker="player" text_en="It's not a crime, you know." text_de="Das ist ja kein Verbrechen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You don't have to apologise for existing." text_de="Du musst dich nicht dafür entschuldigen, dass es dich gibt."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="My father was the same. We Carters say sorry before we say hello." text_de="Mein Vater war genauso. Wir Carters sagen Entschuldigung, bevor wir hallo sagen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Now I'm apologising for apologising. That's worse, isn't it?" text_de="Jetzt entschuldige ich mich fürs Entschuldigen. Das ist schlimmer, oder?" relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Slightly. But it's also a bit charming." text_de="Ein bisschen. Aber es hat auch was Sympathisches."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then I'll keep it, and you keep telling me it's charming." text_de="Dann behalte ich es, und du sagst mir weiter, dass es sympathisch ist." relationship="plus"/>
+</conversation>

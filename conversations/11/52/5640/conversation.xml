@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I stopped for a moment and looked at something on my phone." text_de="Hey Joe, ich bin kurz stehen geblieben und hab mir was auf dem Handy angeschaut."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's exciting?" text_de="Was gibt's denn Spannendes?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="An exercise for the hip flexors. It's supposed to stress the lower back less than what I'm currently doing." text_de="Eine Übung für die Hüftbeuger. Die soll den unteren Rücken weniger stressen als das, was ich aktuell mache."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds reasonable. Have you had issues with your lower back often?" text_de="Klingt vernünftig. Hast du schon oft was am unteren Rücken gehabt?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Every now and then my back bothers me, yes. That's why I've become more cautious about it." text_de="Ab und zu meldet sich der Rücken, ja. Deswegen bin ich da vorsichtiger geworden." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="You and your warm-up, always tweaking." text_de="Du und dein Warm-up, immer am Feilen."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Better than waiting until something bothers me. I'll probably try the exercise out tomorrow." text_de="Besser als zu warten, bis was zwickt. Ich probier die Übung wahrscheinlich morgen mal aus." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Just give it a try since you have a break." text_de="Probier's doch einfach mal aus, wenn du eh gerade Pause hast."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Here by the roadside it's too silly for me, but I'll remember it." text_de="Hier am Straßenrand ist mir das zu blöd, aber ich merk sie mir." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Everything alright with you? You seem so deep in thought." text_de="Alles klar bei dir? Du wirkst so vertieft."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Sure, everything's fine. I'm just wondering if I should add a new exercise to my program." text_de="Klar, alles gut. Ich überleg nur, ob ich eine neue Übung ins Programm nehme."/>
+  <entry id="12" previousId="11" speaker="player" text_en="New exercise? Again from a video?" text_de="Neue Übung? Wieder aus einem Video?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Of course, where else? I always collect some from there." text_de="Klar, woher sonst? Ich sammel mir da immer was raus." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="What about your old exercise? Wasn't it good?" text_de="Was ist mit deiner alten Übung? War die nicht gut?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="It was okay, but this one is gentler on the lower back." text_de="Die war okay, aber die hier schont den unteren Rücken mehr." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="You seem like you've been here for hours." text_de="Du wirkst, als wärst du schon seit Stunden da."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="No, I've only been here for a short time. But I tend to watch longer than planned." text_de="Nee, bin erst kurz hier. Aber ich neige dann dazu, länger zu schauen als geplant." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="You and your videos, do you never find the right moment?" text_de="Du und deine Videos, findest du nie den richtigen Moment?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Hey, sometimes you have to take a good look at it. It wouldn't be smart while driving." text_de="Hey, manchmal muss man sich das in Ruhe anschauen. Am Steuer wär's nicht so schlau gewesen."/>
+  <entry id="20" previousId="19" speaker="player" text_en="That's fine, that's fine. I just wanted to tease you." text_de="Schon gut, schon gut. Ich wollte dich nur ärgern."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No problem. I'm just easily distracted when it comes to training." text_de="Kein Problem. Ich bin halt leicht abzulenken, wenn's ums Training geht." relationship="plus"/>
+  <entry id="22" previousId="19" speaker="player" text_en="It really wouldn't be a good idea while driving." text_de="Am Steuer wär's wirklich keine gute Idee."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Exactly. That's why I'm standing here and watching calmly." text_de="Eben. Deshalb steh ich ja hier und schau in Ruhe." relationship="plus"/>
+  <entry id="24" previousId="19" speaker="player" text_en="Was the video so captivating that you had to stop?" text_de="Hat dich das Video so gepackt, dass du extra anhalten musstest?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Captivating is an exaggeration, but I didn't want to see it only halfway." text_de="Gepackt ist übertrieben, aber ich wollte es nicht nur halb sehen." relationship="plus"/>
+</conversation>

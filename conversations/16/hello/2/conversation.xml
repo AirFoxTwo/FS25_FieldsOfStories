@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Andy." text_de="Andy."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Hi Andy, are you busy right now?" text_de="Hallo Andy, bist du gerade beschäftigt?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Half. It can wait. Go ahead." text_de="Halb. Das kann warten. Sag an."/>
+</conversation>

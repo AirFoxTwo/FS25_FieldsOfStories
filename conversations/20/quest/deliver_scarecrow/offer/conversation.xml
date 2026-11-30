@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I've ordered something new for my field and now it's in the way." text_de="Für mein Feld hab ich was Neues bestellt, und jetzt steht es im Weg." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The new scarecrow is standing at my farm and has to go to the selling point. It's light, just a bit awkward." text_de="Die neue Vogelscheuche steht bei mir am Hof und muss zur Verkaufsstelle. Sie ist leicht, nur etwas unhandlich." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll take it over." text_de="Ich bring sie rüber." startQuest="deliver_scarecrow" />
+  <entry id="4" previousId="2" speaker="player" text_en="I can't right now." text_de="Ich schaff das gerade nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! You can just carry it, it's not heavy." text_de="Danke dir! Du kannst sie einfach tragen, schwer ist sie nicht." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, then it waits." text_de="Alles gut, dann wartet sie." />
+</conversation>

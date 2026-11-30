@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Are you really as organised as everyone says?" text_de="Bist du wirklich so organisiert, wie alle behaupten?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I write lists. Then I lose the lists. And then I remember it anyway." text_de="Ich schreibe Listen. Dann verliere ich die Listen. Und dann weiß ich es trotzdem."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the lists are just for show." text_de="Die Listen sind also nur für die Optik."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd forget half of it." text_de="Ich würde die Hälfte davon vergessen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="That's what the list is for, sweetheart. It's a promise to myself, not a system." text_de="Dafür ist die Liste da, Schatz. Sie ist ein Versprechen an mich selbst, kein System." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't laugh. There's a whole farm in my head, it's allowed a few loose pages." text_de="Lach nicht. In meinem Kopf ist ein ganzer Hof, da dürfen ein paar Zettel lose sein." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll stop teasing and start writing lists too." text_de="Dann höre ich auf zu necken und schreibe auch Listen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Do that. And the important things go at the top, not on the back." text_de="Mach das. Und das Wichtige kommt nach oben, nicht auf die Rückseite." relationship="plus"/>
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Round's done. My legs disagree." text_de="Runde ist durch. Meine Beine sind anderer Meinung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Clean run. You kept up well." text_de="Sauber durchgezogen. Du hast gut mitgehalten." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Out of breath at the end, legs too." text_de="Puste war am Ende weg, die Beine auch." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That comes back. Your legs will remind you tomorrow, but that's exactly what I want to see." text_de="Das gibt sich wieder. Morgen melden sich die Beine, aber genau das will ich sehen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then I know what's coming." text_de="Dann weiß ich ja, was mich erwartet." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Exactly that. And your face was more honest than your pace at the end." text_de="Genau das. Und dein Gesicht war am Ende ehrlicher als dein Tempo." relationship="plus" />
+</conversation>

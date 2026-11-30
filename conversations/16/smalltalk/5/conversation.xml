@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you even find anything in your parts store?" text_de="Wie findest du in deinem Lager überhaupt noch etwas?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="I find everything. Just not the thing that's needed right now." text_de="Ich finde alles. Nur nicht das, was gerade gebraucht wird."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then you just search longer." text_de="Und dann suchst du eben länger."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Why don't you just sort it?" text_de="Warum sortierst du nicht einfach?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Exactly. And usually I find two parts I didn't know I had." text_de="Genau. Und meistens finde ich dabei zwei Teile, von denen ich nicht wusste, dass ich sie habe." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Because then I'd sell nothing for three days. Unsorted, I sell something every day." text_de="Weil ich dann drei Tage nichts verkaufe. Unsortiert verkaufe ich jeden Tag etwas." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then let me help you look." text_de="Dann lass mich mit suchen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Deal. You look, I sell." text_de="Abgemacht. Du suchst, ich verkaufe." relationship="plus"/>
+</conversation>

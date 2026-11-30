@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There are spare parts at my yard, one pallet." text_de="Es liegen Ersatzteile bei mir am Hof, eine Palette." />
+  <entry id="2" previousId="1" speaker="npc" text_en="They have to get to the selling point." text_de="Die müssen zur Verkaufsstelle." />
+  <entry id="3" previousId="2" speaker="player" text_en="Which parts are we talking about?" text_de="Um welche Teile geht es?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Wear parts, nothing unusual. They only need to be collected and delivered." text_de="Verschleißteile, nichts Außergewöhnliches. Sie müssen nur abgeholt und abgeliefert werden." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take care of it." text_de="Ich übernehme das." startQuest="interval_spare_parts" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't get to it at the moment." text_de="Im Moment komme ich nicht dazu." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll note it as taken care of." text_de="Danke. Ich notiere es als übernommen." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then the pallet stays where it is for now." text_de="Verstehe. Dann bleibt die Palette vorerst stehen." />
+</conversation>

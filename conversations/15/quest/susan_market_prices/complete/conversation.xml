@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The prices are noted, you have my numbers." text_de="Die Preise sind notiert, meine Zahlen haben Sie." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Keller. Thank you, I've evaluated them already." text_de="Keller. Danke, ich habe sie schon ausgewertet." />
+  <entry id="3" previousId="2" speaker="player" text_en="And what do they say?" text_de="Und was sagen sie?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="That the trip was worth it. The difference is bigger than I thought." text_de="Dass sich der Weg gelohnt hat. Der Unterschied ist größer, als ich dachte." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it was worth it." text_de="Dann hat es ja was gebracht." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you. Numbers like that don't come for free." text_de="Danke. Solche Zahlen bekommt man nicht geschenkt." relationship="plus" />
+</conversation>

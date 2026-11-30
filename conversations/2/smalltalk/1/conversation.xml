@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="weather" value="sunny"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="The sun's out again today." text_de="Heute scheint wieder die Sonne."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Good weather for the light jobs. The heavy work is better left to the machines." text_de="Gutes Wetter für die leichten Arbeiten. Das Schwere überlassen wir besser den Maschinen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="You still do your share, you know." text_de="Du machst deinen Teil, das weißt du."/>
+  <entry id="4" previousId="2" speaker="player" text_en="I wish I could do more, but my body just won't cooperate." text_de="Ich wünschte, ich könnte mehr schaffen, aber mein Körper spielt einfach nicht mit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I do. And it's not about how heavy the work is." text_de="Das tue ich. Und es kommt nicht darauf an, wie schwer die Arbeit ist." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Then don't. I know the feeling better than you think." text_de="Dann lass es. Ich kenne das Gefühl besser, als du denkst." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I mean it. You're a real help around here." text_de="Das ist mein Ernst. Du bist hier eine echte Hilfe."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thanks. That means more to me than you think." text_de="Danke. Das bedeutet mir mehr, als du denkst." relationship="plus"/>
+</conversation>

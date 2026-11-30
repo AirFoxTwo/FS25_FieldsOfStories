@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Sharon here. Have the documents arrived at the office?" text_de="Hier ist Sharon. Sind die Unterlagen im Amt angekommen?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Handed in, all three." text_de="Sind abgegeben, alle drei." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Very good. Then I can prepare the inspection tonight instead of working blind." text_de="Sehr gut. Dann kann ich die Prüfung heute Abend vorbereiten und muss nicht blind arbeiten." />
+  <entry id="4" previousId="3" speaker="player" text_en="It was all complete." text_de="War alles vollständig." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Thank you. I appreciate that, even if I rarely say so." text_de="Danke. Ich weiß das zu schätzen, auch wenn ich es selten so sage." relationship="plus" />
+</conversation>

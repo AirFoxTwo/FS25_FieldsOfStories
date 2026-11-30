@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is it time to get the seed in?" text_de="Ist es Zeit, die Saat in den Boden zu bringen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Close. The soil has to be warm enough, otherwise the seed just sits there and sulks." text_de="Fast. Der Boden muss warm genug sein, sonst sitzt die Saat nur da und schmollt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="How do you know when it's warm enough?" text_de="Woran merkst du, dass er warm genug ist?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't be sure, surely." text_de="Sicher sein kann man da doch nie."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="You put your hand in it, and then you trust twenty years of hands." text_de="Man steckt die Hand hinein, und dann vertraut man zwanzig Jahren Händen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="The calendar says one thing, the ground says another. I go with the ground." text_de="Der Kalender sagt das eine, der Boden sagt das andere. Ich richte mich nach dem Boden." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll keep my hands out of it and watch." text_de="Dann lasse ich meine Hände da raus und schaue zu."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Watch the drill instead. That's where the money goes wrong." text_de="Schau lieber auf die Drillmaschine. Da geht das Geld verloren." relationship="plus"/>
+</conversation>

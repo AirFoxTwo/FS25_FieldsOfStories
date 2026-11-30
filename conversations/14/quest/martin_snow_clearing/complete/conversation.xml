@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="All cleared, the village is passable again." text_de="Alles geräumt, im Ort geht's wieder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Ah, wonderful. Already? Then people can get through again." text_de="Ah, wunderbar. Jetzt schon? Dann kommen die Leute wieder durch." />
+  <entry id="3" previousId="2" speaker="player" text_en="It had to be done." text_de="Musste ja sein." />
+  <entry id="4" previousId="3" speaker="npc" text_en="It did. And now nobody's complaining." text_de="Musste es. Und jetzt beschwert sich keiner mehr." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it's fine." text_de="Dann ist ja gut." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you! You saved me a lot of trouble." text_de="Danke dir! Du hast mir eine Menge Ärger erspart." relationship="plus" />
+</conversation>

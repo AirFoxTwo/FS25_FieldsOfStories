@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="Mostrar alvos relativos no mapa"/>
+            <text name="input_IAMapNodeFocus" text="Focar próximo alvo"/>
+            <text name="input_IAMapNodeFocusBack" text="Focar alvo anterior"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="Focar próximo alvo com entrada i3d"/>
             <text name="gui_dialog_title" text="Conversa com"/>
             <text name="gui_dialog_answerlabel" text="Você:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="Cancelar"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="Conversa / Telefone"/>
+            <text name="input_IAStartConversation" text="Conversar / Abrir telefone"/>
             <text name="input_IAUsePhone" text="Usar o telemóvel"/>
             <text name="gui_hud_start_conversation" text="Iniciar conversa"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – Pacote de vozes"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="Brian Winter (Vizinho, Agricultor)"/>
             <text name="fos_char_homebase_desc_21" text="Casa de Brian Winter."/>
             <text name="gui_phone_message" text="Chamada a entrar"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="Atender"/>
             <text name="gui_phone_decline" text="Recusar"/>
             <text name="gui_phone_close" text="Fechar"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="Encontros e conversas"/>
             <text name="gui_help_conversations_body" text="Os vizinhos estão espalhados pelo mapa a viver as suas vidas. Encontrá-los e falar com eles é, a par dos padrões de comportamento realistas, uma parte central do mod.&#10;&#10;Como iniciar uma conversa:&#10;1. Aproxime-se de uma personagem a pé. Quando estiver perto o suficiente (cerca de 5 metros), pode realizar a ação «Iniciar conversa».&#10;2. Prima Shift+R para começar a conversa.&#10;3. Ouça a conversa ou leia as legendas.&#10;4. Quando aparecerem várias respostas, escolha a frase que quer dizer. A sua escolha molda a conversa e a forma como a relação muda.&#10;5. No futuro, poderá falar tanto de conversa fiada como de ações reais (ex.: pedir maquinaria emprestada).&#10;&#10;Encontrar pessoas: as personagens aparecem por todo o mapa. Um agricultor num veículo costuma ser difícil de alcançar, mas se se aproximar a pé a cerca de 20 metros, ele para, desliga a máquina e sai ao fim de pouco tempo para poder falar consigo.&#10;&#10;As conversas com voz são reproduzidas quando está instalado um pacote de vozes; se não, pode simplesmente ler o texto."/>
             <text name="gui_help_controls_title" text="Controlos"/>
-            <text name="gui_help_controls_body" text="Shift+R: Inicia uma conversa com uma pessoa próxima. Se não houver ninguém perto, abre-se o telemóvel.&#10;Shift+F3: Abre o menu de história e definições do Fields of Stories.&#10;&#10;No menu de construção (ao colocar um marcador do Fields of Stories):&#10;Shift+Q: Alterna o tamanho do local.&#10;Shift+Delete: Remove todos os locais do tipo selecionado."/>
+            <text name="gui_help_controls_body" text="Shift+R: Inicia uma conversa com uma pessoa próxima. Se não houver ninguém perto, abre-se o telemóvel.&#10;SHIFT+F3 abre o telefone (apps Telefone, Social, Configurações e Setup).&#10;&#10;No menu de construção (ao colocar um marcador do Fields of Stories):&#10;Shift+Q: Alterna o tamanho do local.&#10;Shift+Delete: Remove todos os locais do tipo selecionado."/>
             <text name="gui_help_relationships_title" text="Relações"/>
             <text name="gui_help_relationships_body" text="Cada vizinho lembra-se do que sente por si. Os bons encontros criam confiança com o tempo; os maus custam-lhe.&#10;&#10;Como funciona:&#10;- Cada personagem tem um nível de relação (começa em 1) e pontos que se enchem para o nível seguinte.&#10;- Uma conversa amigável dá pontos (e uma pequena recompensa em dinheiro equivalente).&#10;- Quando a barra de pontos está cheia, o nível de relação sobe e os pontos são repostos para o nível seguinte. Os níveis mais altos precisam de mais pontos, mas também concedem bónus maiores ao alcançá-los.&#10;- As respostas rudes ou desdenhosas podem custar pontos. Por vezes, até uma resposta aparentemente amigável pode desencadear um sentimento negativo e piorar a relação. Os pontos nunca descem abaixo de zero e nunca fazem descer um nível já alcançado.&#10;&#10;Os contratos de campo também contam: um contrato concluído melhora a sua relação com esse agricultor, enquanto falhar, cancelar ou deixar expirar a reduz na mesma medida.&#10;&#10;No fim de uma conversa, aparecem mensagens como «Relação melhorada» ou «Nível de relação aumentado»."/>
             <text name="gui_help_story_title" text="Separador História"/>
             <text name="gui_help_story_body" text="O separador História dá-lhe uma visão rápida de cada personagem e da sua relação com ela. Abra o menu com Shift+F3 e escolha o separador História.&#10;&#10;À esquerda está uma lista deslizante de todos os vizinhos — clique num nome para o selecionar. À direita vê o retrato da personagem selecionada, a sua relação atual (como Conhecido, Amigo ou Família), o nível de relação e uma barra de progresso que mostra quantos pontos ganhou para o nível seguinte.&#10;&#10;Use-a para ver de relance quem já conhece bem e quem deveria visitar mais vezes. Consulte o tópico Relações para saber como os pontos e níveis são ganhos e perdidos."/>
-            <text name="gui_help_contracts_title" text="Contratos de campo e chamadas"/>
+                        <text name="gui_help_quests_title" text="Missões"/>
+            <text name="gui_help_quests_body" text="Missões são tarefas pessoais dadas por vizinhos e outros personagens. As ofertas chegam por chamadas telefônicas quando estão disponíveis; algumas também começam durante uma conversa. Aceite ou recuse na conversa. As ofertas dependem do personagem, do seu relacionamento e dos requisitos da missão, então nem todas estão disponíveis o tempo todo.&#10;&#10;Após aceitar, encontre a missão na lista de Contratos/Missões do jogo. Acompanhe o objetivo atual e o progresso ali e no HUD. As etapas podem incluir trabalho no campo, entregas, encontros ou o uso/devolução de equipamentos emprestados; siga o objetivo para ver os requisitos exatos. Algumas missões têm limite de tempo.&#10;&#10;Concluir uma missão concede as recompensas indicadas, que podem incluir dinheiro, pontos de relacionamento, itens ou veículos. Cancelar pela lista de contratos ou perder o prazo pode fazer a missão falhar e reduzir o relacionamento com quem a ofereceu. Equipamentos emprestados ou reservados são devolvidos ou liberados."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 abre o telefone (apps Telefone, Social, Configurações e Setup). As instruções abaixo que mencionam abrir o menu referem-se ao menu clássico: acesse-o em Configurações &gt; Abrir menu legado. O app Social mostra informações dos vizinhos, relacionamentos e planos diários; o Setup abre o menu de construção."/>
+            <text name="gui_help_call_limits_note" text="Nas Configurações do telefone ou nas configurações do jogo, você pode definir limites diários separados para chamadas de trabalho no campo e ofertas de missões."/>
+<text name="gui_help_contracts_title" text="Contratos de campo e chamadas"/>
             <text name="gui_help_contracts_body" text="Por vezes os agricultores têm mais trabalho de campo do que conseguem fazer e ligam-lhe a pedir ajuda. Estas ofertas são trabalhos reais e pagos nos seus campos. Podem dar-lhe toda uma série de campos para concluir.&#10;&#10;A chamada:&#10;1. Um agricultor pode ligar-lhe durante o dia (sensivelmente entre as 08:00 e as 15:00). Ouve um toque e vê um aviso de chamada.&#10;2. Abra o telemóvel e prima Atender para ouvir a oferta, ou Recusar / Esc para a rejeitar.&#10;3. O mesmo agricultor pode tentar de novo mais tarde. Há um limite diário de chamadas de contrato (configurável nas definições do jogo). Se não atender de todo, haverá um total de três novas tentativas de lhe ligar.&#10;&#10;Escolher o trabalho: na conversa telefónica pode normalmente aceitar toda a área do campo ou apenas a primeira metade, e escolher se usa o seu próprio equipamento ou pede emprestadas as máquinas do vizinho. Isto requer que o agricultor possa dispensar as suas máquinas. Claro que também pode simplesmente recusar o pedido.&#10;&#10;Sem empréstimo: conclui o contrato com as suas próprias máquinas. O trabalho é pago por hectare e fica feito assim que o campo atinge o estado necessário. O campo é verificado com pontos de sondagem e o limiar de conclusão é configurável nas definições do jogo.&#10;&#10;Estes contratos são sempre pedidos por telefone e só ficam visíveis no menu de missões habitual depois de aceites.&#10;&#10;Recompensa e reputação: um contrato concluído paga-lhe e melhora a sua relação com o agricultor. Falhar, cancelar ou expirar faz o contrário."/>
             <text name="gui_help_contracts_body2" text="Com empréstimo: o vizinho empresta-lhe exatamente as alfaias necessárias (os lastros e o trator, porém, não são emprestados). Quando necessário, as máquinas emprestadas começam já cheias de semente, calda, fertilizante, estrume ou chorume, que pode reabastecer na quinta do vizinho quando for preciso.&#10;Emprestar significa um pagamento ligeiramente menor do que usar o seu próprio equipamento. Importante: um contrato com equipamento emprestado fica nos 99 por cento até levar cada máquina emprestada de volta à quinta do vizinho e a desengatar lá. Só então o contrato é considerado concluído.&#10;&#10;Se pedir o equipamento emprestado, encontrará um marcador no mapa a mostrar onde recolher as máquinas. Aí pode reabastecer os consumíveis (ex.: chorume, semente ou herbicida) e, no fim do contrato, estacionar de novo as máquinas."/>
             <text name="gui_help_contracts_body3" text="Contratos de colheita e entrega&#10;&#10;Alguns contratos de trabalho de campo também exigem entregar a colheita:&#10;&#10;Entrega de colheita: colha uma cultura (ex.: milho, trigo, colza) e entregue o grão no silo do agricultor. O jogo regista o que a sua ceifeira recolhe e compara com o que entrega. Deve entregar pelo menos 99 % do que colheu.&#10;&#10;Entrega de corte de erva: corte a erva e entregue-a (em fardos ou a granel) no silo do agricultor.&#10;&#10;Recolha e entrega: colha ou corte a cultura e leve-a ao silo do agricultor, marcado no mapa com um círculo vermelho. O silo fica temporariamente acessível durante o contrato — descarregar noutro lado (ex.: vender a colheita) não conta.&#10;&#10;Trabalhos de consumíveis (cal, fertilizante, chorume, calda, semente, estrume): o silo do agricultor está abastecido com o consumível necessário para poder reabastecer a sua alfaia ali em vez de o comprar.&#10;&#10;Se vários contratos de entrega partilharem o mesmo silo e tipo de cultura, as entregas são repartidas proporcionalmente entre eles.&#10;&#10;Lista de tarefas: os detalhes da missão mostram Trabalho de campo, Entrega e (se pediu máquinas emprestadas) Devolver equipamento como tarefas separadas com o progresso de entrega atual.&#10;&#10;Concluir à força: um botão «Concluir à força» no menu de contratos termina um contrato quase concluído (acima de 70 %).&#10;&#10;Visualização do progresso:&#10;0-80 % cobre o trabalho de campo, 80-99 % significa que o trabalho está feito mas a entrega ainda está pendente. A 100 % ambos estão concluídos — recolha o contrato no menu de missões para receber o pagamento.&#10;&#10;Bónus de entrega extra:&#10;o agricultor espera que toda a colheita seja entregue — não guarde nada para si. Pode continuar a entregar depois de o contrato atingir 100 %. Ao recolhê-lo, qualquer excedente para além do que estava no silo na conclusão rende um bónus de relação de +50."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="As conversas podem ser totalmente dobradas. O áudio falado vem num pacote de vozes separado para o mod se manter leve.&#10;&#10;Instalar um pacote de vozes: descarregue o pacote de vozes (veja a página do GitHub do mod para a localização exata: AirFoxTwo/FS25_FieldsOfStories) e descompacte-o de modo a que a sua pasta «conversations» fique na pasta modSettings do mod (modSettings/FS25_FIELDS_OF_STORIES). Se o pacote estiver em falta ou desatualizado, aparece um diálogo de aviso com os botões «Verificar novamente» e «Ignorar». Pode continuar a jogar sem ele; as conversas mostrarão as legendas na mesma, só que sem áudio falado.&#10;&#10;Idiomas: o mod está totalmente traduzido em inglês e alemão. O texto apresentado segue automaticamente o idioma do jogo. Os pacotes de vozes vêm em versões inglesa e alemã correspondentes, e o mod reproduz o áudio que corresponde ao pacote instalado, ou ao idioma do jogo caso contrário.&#10;&#10;Geração de conversas (avançado): cada personagem tem os seus próprios textos de conversa consigo. No total, isto soma mais de 10 000 partes escritas e dobradas. Cada conversa foi verificada manualmente (pelo menos quanto à plausibilidade). Não se podem, contudo, excluir erros de redação ou gramática.&#10;&#10;Geração de vozes (avançado): cada personagem tem a sua própria voz, gerada a partir de um desenho de voz por síntese. Estas vozes são depois gravadas para todos os textos de conversa através de clonagem de voz numa NVIDIA RTX 5080 local. O plano é melhorar a qualidade com mais otimização ou mesmo atores de voz reais, o que envolve, porém, um esforço considerável."/>
             <text name="gui_help_support_title" text="Suporte e comentários"/>
             <text name="gui_help_support_body" text="Encontrou um erro ou tem uma ideia para melhorar o mod? Os seus comentários são muito bem-vindos.&#10;&#10;Comentários, relatórios de erros e pedidos de funcionalidades devem ser enviados de preferência através da página do GitHub do mod: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;Ao reportar um problema, ajuda muito incluir:&#10;- uma breve descrição do que aconteceu e do que esperava,&#10;- os passos para o reproduzir,&#10;- o mapa em que está a jogar,&#10;- o seu ficheiro de registo se puder anexá-lo.&#10;&#10;Relatórios claros e detalhados aceleram enormemente as correções. Obrigado por ajudar a melhorar o Fields of Stories."/>
+            <text name="gui_help_autodrive_title" text="Viagens com AutoDrive"/>
+            <text name="gui_help_autodrive_body" text="Opcional: com o mod AutoDrive, os vizinhos dirigem seus veículos pela rede do AutoDrive entre suas atividades, em vez de simplesmente aparecerem no próximo local.&#10;&#10;Requisitos:&#10;- O mod AutoDrive está instalado e ativo.&#10;- O mapa tem uma rede do AutoDrive com pelo menos 100 pontos de passagem que liga as bases dos vizinhos aos locais que eles visitam (oficina, loja, campos, ...). Crie sua própria rede ou carregue no AutoDrive um pacote de rotas pronto.&#10;- A configuração “Máx. de viagens AutoDrive simultâneas” não está em “Desativado” (padrão). Você a encontra no app Configurações do celular e nas configurações do jogo.&#10;&#10;Depois de carregar um jogo salvo, uma notificação “FoS:” informa se o AutoDrive e uma rede foram detectados.&#10;&#10;Como funciona:&#10;- Quando a atividade de um vizinho termina e a próxima acontece em outro lugar, o vizinho dirige até lá com o AutoDrive.&#10;- Se a próxima atividade precisar de outra máquina ou implemento, o vizinho primeiro volta para casa, troca o equipamento na base e depois segue para o novo local.&#10;- “Máx. de viagens AutoDrive simultâneas” limita quantos vizinhos ficam na estrada ao mesmo tempo. Valores mais altos dão mais vida, mas exigem mais desempenho.&#10;- Se nenhuma rota for encontrada ou um veículo ficar preso, a viagem termina e o vizinho simplesmente continua no próximo local."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="Nota: depois disto, o jogo tem de ser guardado."/>
             <text name="gui_mapinit_remove_mod" text="Remover dados do mod"/>
             <text name="gui_mapinit_open_construction_menu" text="Abrir menu de construção"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="Recolha do equipamento emprestado"/>
             <text name="ia_mission_borrow_yard_marker" text="Equipamento emprestado — recolha e devolução"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="Chamadas de trabalho de campo por dia"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="Limite diário de chamadas de trabalho de campo entre todos os vizinhos."/>
+            <text name="ia_settings_questCallsPerDay_title" text="Chamadas de missão por dia"/>
+            <text name="ia_settings_questCallsPerDay_info" text="Limite diário de chamadas de oferta de missão entre todos os vizinhos."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="Máx. de viagens AutoDrive simultâneas"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="Número máximo de viagens AutoDrive simultâneas entre todos os NPCs. Desativado = nenhuma viagem é iniciada. Ilimitado = sem limite."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="Desativado"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="Ilimitado"/>
             <text name="ia_settings_contractCallsPerDay_title" text="Chamadas de contrato por dia"/>
             <text name="ia_settings_contractCallsPerDay_info" text="Número máximo de chamadas de contrato por dia de jogo entre todos os vizinhos."/>
             <text name="ia_settings_contractCallsPerDay_none" text="Nenhuma"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="Ilimitado"/>
             <text name="ia_settings_missionOfferMode_title" text="Modo de oferta de missões"/>
-            <text name="ia_settings_missionOfferMode_info" text="Clássico: as missões vanilla ficam no mapa, sem chamadas de contrato. Realista: apenas chamadas de contrato de vizinhos, missões vanilla removidas."/>
+            <text name="ia_settings_missionOfferMode_info" text="Clássico: os contratos de campo padrão continuam no mapa. Realista: os vizinhos ligam com ofertas de trabalho no campo; os contratos padrão são desativados."/>
             <text name="ia_settings_missionOfferMode_classic" text="Clássico"/>
             <text name="ia_settings_missionOfferMode_realistic" text="Realista"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="Campos de contrato por vizinho"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (Indisponível)"/>
             <text name="gui_language" text="br"/>
+            <text name="gui_phone_settings_advanced" text="Abrir menu antigo"/>
+            <text name="ia_quest_started" text="Missão iniciada: %s"/>
+            <text name="ia_quest_title" text="Missão"/>
+            <text name="ia_quest_exit_vehicle" text="sair"/>
+            <text name="ia_quest_completed" text="Missão concluída: %s"/>
+            <text name="ia_quest_failed" text="Missão falhou: %s"/>
+            <text name="ia_quest_reward" text="Recompensa da missão: %s"/>
+            <text name="ia_quest_mission_title" text="Missão para %s"/>
+            <text name="ia_quest_character_fallback" text="Personagem %s"/>
+            <text name="ia_quest_unknown_giver" text="Desconhecido"/>
+            <text name="ia_quest_mission_not_acceptable" text="Este contrato só pode ser aceito durante uma conversa com o vizinho."/>
+            <text name="ia_quest_loan_vehicle_label" text="Veículo emprestado"/>
+            <text name="ia_quest_loading_world_objects" text="Procurando objetos…"/>
+            <text name="ia_quest_loading_world_objects_hint" text="O mapa está sendo analisado em segundo plano — o jogo continua funcionando."/>
+            <text name="ia_quest_details_steps" text="Progresso"/>
+            <text name="ia_quest_details_task" text="Tarefa atual"/>
+            <text name="ia_quest_details_relationship" text="Relacionamento"/>
+            <text name="gui_phone_call_contact" text="Ligar para %s"/>
+            <text name="gui_phone_quest_call_hint" text="Pressione o botão do contato para ligar para %s agora."/>
+            <text name="gui_phone_contacts_heading" text="Contatos"/>
+            <text name="gui_phone_missed_call" text="Chamada perdida"/>
+            <text name="gui_phone_idle_greeting" text="Nenhuma chamada no momento. Seus vizinhos estão trabalhando no campo."/>
+            <text name="gui_phone_idle_contacts_empty" text="Ainda não há contatos. Primeiro, conheça seus vizinhos no mapa."/>
+            <text name="gui_phone_contact_level" text="Nível %s"/>
+            <text name="gui_phone_list_prev" text="Anterior"/>
+            <text name="gui_phone_list_next" text="Próximo"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="Conectando a chamada…"/>
+            <text name="gui_phone_no_answer" text="Sem resposta"/>
+            <text name="gui_phone_hangup" text="Desligar"/>
+            <text name="gui_phone_menu_help" text="Como posso ajudar?"/>
+            <text name="gui_phone_decline_offer" text="Agora não é um bom momento"/>
+            <text name="gui_phone_decline_offer_reply" text="Claro, sem problema. Talvez em outra hora."/>
+            <text name="gui_phone_missed_callback_greeting" text="Oi, você tentou me ligar?"/>
+            <text name="gui_phone_app_back" text="Voltar"/>
+            <text name="gui_phone_app_phone" text="Telefone"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="Configurações"/>
+            <text name="gui_phone_app_setup" text="Construção"/>
+            <text name="gui_phone_app_map" text="Mapa"/>
+            <text name="gui_phone_map_place_size" text="Tamanho do local"/>
+            <text name="gui_phone_map_character" text="Personagem (base)"/>
+            <text name="gui_phone_map_types_heading" text="Tipos de local"/>
+            <text name="gui_phone_map_save" text="Salvar local"/>
+            <text name="gui_phone_map_save_fmt" text="Salvar local: %s"/>
+            <text name="gui_phone_map_generate" text="Gerar locais"/>
+            <text name="gui_phone_map_nudge" text="Mover o veículo para a esquerda"/>
+            <text name="gui_phone_map_generated" text="Marcadores de locais gerados."/>
+            <text name="gui_phone_map_nudged" text="Veículo movido 5 m para a esquerda."/>
+            <text name="gui_phone_map_unavailable" text="As ferramentas do mapa não estão disponíveis agora."/>
+            <text name="gui_phone_social_heading" text="Vizinhos"/>
+            <text name="gui_phone_social_empty" text="Nenhum vizinho encontrado ainda."/>
+            <text name="gui_phone_social_relationship" text="Relacionamento"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="Veículos"/>
+            <text name="gui_phone_social_situation" text="Situação atual"/>
+            <text name="gui_phone_social_schedule" text="Plano de trabalho no campo"/>
+            <text name="ia_autodrive_startup_absent" text="O AutoDrive não foi detectado. Nenhuma rota/rede do AutoDrive está disponível."/>
+            <text name="ia_autodrive_startup_course" text="O AutoDrive foi detectado. Há uma rota/rede disponível (%s pontos de passagem)."/>
+            <text name="ia_autodrive_startup_no_course" text="O AutoDrive foi detectado, mas não há nenhuma rota/rede disponível."/>
 	</texts>
 </l10n>

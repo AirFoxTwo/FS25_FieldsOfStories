@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="상대 지도 대상 표시"/>
+            <text name="input_IAMapNodeFocus" text="다음 대상에 초점"/>
+            <text name="input_IAMapNodeFocusBack" text="이전 대상에 초점"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="i3d 항목이 있는 다음 대상에 초점"/>
             <text name="gui_dialog_title" text="대화 상대"/>
             <text name="gui_dialog_answerlabel" text="당신:"/>
             <text name="gui_dialog_button_ok" text="확인"/>
             <text name="gui_dialog_button_cancel" text="취소"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="대화 / 전화"/>
+            <text name="input_IAStartConversation" text="대화하기 / 전화 열기"/>
             <text name="input_IAUsePhone" text="전화 사용"/>
             <text name="gui_hud_start_conversation" text="대화 시작"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – 음성 팩"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="브라이언 윈터(이웃, 농부)"/>
             <text name="fos_char_homebase_desc_21" text="브라이언 윈터의 집."/>
             <text name="gui_phone_message" text="수신 전화"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="받기"/>
             <text name="gui_phone_decline" text="거절"/>
             <text name="gui_phone_close" text="닫기"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="만남과 대화"/>
             <text name="gui_help_conversations_body" text="이웃들은 지도 곳곳에 흩어져 삶을 살아갑니다. 그들을 만나고 대화하는 것은 현실적인 행동 패턴과 함께 모드의 핵심 부분입니다.&#10;&#10;대화 시작 방법:&#10;1. 캐릭터에게 걸어서 다가갑니다. 충분히 가까워지면(약 5미터) «대화 시작» 동작을 수행할 수 있습니다.&#10;2. Shift+R을 눌러 대화를 시작합니다.&#10;3. 대화를 듣거나 자막을 읽습니다.&#10;4. 여러 대사가 나타나면 말하고 싶은 것을 선택합니다. 선택이 대화와 관계 변화를 만듭니다.&#10;5. 앞으로는 잡담과 실제 행동(예: 기계 빌리기) 모두에 대해 이야기할 수 있게 됩니다.&#10;&#10;사람 찾기: 캐릭터는 지도 전역에 나타납니다. 차량에 탄 농부는 보통 다가가기 어렵지만, 걸어서 약 20미터까지 다가가면 멈춰서 시동을 끄고 잠시 후 내려 대화할 수 있습니다.&#10;&#10;음성 대화는 음성 팩이 설치되어 있을 때 재생됩니다. 없으면 텍스트를 읽으면 됩니다."/>
             <text name="gui_help_controls_title" text="조작"/>
-            <text name="gui_help_controls_body" text="Shift+R: 가까운 사람과 대화를 시작합니다. 근처에 아무도 없으면 대신 전화가 열립니다.&#10;Shift+F3: Fields of Stories 스토리 및 설정 메뉴를 엽니다.&#10;&#10;건설 메뉴에서(Fields of Stories 마커 배치 중):&#10;Shift+Q: 장소 크기를 변경합니다.&#10;Shift+Delete: 선택한 유형의 모든 장소를 제거합니다."/>
+            <text name="gui_help_controls_body" text="Shift+R: 가까운 사람과 대화를 시작합니다. 근처에 아무도 없으면 대신 전화가 열립니다.&#10;SHIFT+F3 키를 누르면 전화기(전화, Social, 설정, Setup 앱)가 열립니다.&#10;&#10;건설 메뉴에서(Fields of Stories 마커 배치 중):&#10;Shift+Q: 장소 크기를 변경합니다.&#10;Shift+Delete: 선택한 유형의 모든 장소를 제거합니다."/>
             <text name="gui_help_relationships_title" text="관계"/>
             <text name="gui_help_relationships_body" text="각 이웃은 당신에 대해 어떻게 느끼는지 기억합니다. 좋은 만남은 시간이 지나며 신뢰를 쌓고, 나쁜 만남은 당신에게 대가를 치르게 합니다.&#10;&#10;작동 방식:&#10;- 각 캐릭터는 관계 레벨(1에서 시작)과 다음 레벨로 채워지는 포인트가 있습니다.&#10;- 친근한 대화는 포인트를 얻습니다(그리고 그에 상응하는 작은 현금 보상).&#10;- 포인트 바가 가득 차면 관계 레벨이 오르고, 포인트는 다음 레벨을 위해 초기화됩니다. 더 높은 레벨은 더 많은 포인트가 필요하지만, 도달 시 더 큰 보너스도 줍니다.&#10;- 무례하거나 경멸적인 응답은 포인트를 잃을 수 있습니다. 때로는 겉보기에 친근한 응답도 부정적인 감정을 유발하고 관계를 악화시킬 수 있습니다. 포인트는 결코 0 아래로 떨어지지 않으며 이미 도달한 레벨을 낮추지도 않습니다.&#10;&#10;밭 계약도 포함됩니다: 완료된 계약은 그 농부와의 관계를 개선하고, 실패·취소·만료는 같은 양만큼 낮춥니다.&#10;&#10;대화가 끝나면 «관계가 개선되었습니다» 또는 «관계 레벨이 올랐습니다» 같은 메시지가 표시됩니다."/>
             <text name="gui_help_story_title" text="스토리 탭"/>
             <text name="gui_help_story_body" text="스토리 탭은 각 캐릭터와 그들과의 관계를 빠르게 살펴볼 수 있게 합니다. Shift+F3로 메뉴를 열고 스토리 탭을 선택합니다.&#10;&#10;왼쪽에는 모든 이웃의 스크롤 가능한 목록이 있으며 이름을 클릭하여 선택합니다. 오른쪽에는 선택한 캐릭터의 초상화, 현재 관계(지인, 친구, 가족 등), 관계 레벨, 그리고 다음 레벨까지 획득한 관계 포인트를 보여주는 진행 막대가 표시됩니다.&#10;&#10;누구를 이미 잘 알고 누구를 더 자주 방문해야 하는지 한눈에 파악하는 데 사용하세요. 포인트와 레벨이 어떻게 얻고 잃는지는 관계 항목을 참조하세요."/>
-            <text name="gui_help_contracts_title" text="밭 계약과 전화"/>
+                        <text name="gui_help_quests_title" text="퀘스트"/>
+            <text name="gui_help_quests_body" text="퀘스트는 이웃과 다른 캐릭터가 주는 개인 과제입니다. 가능한 경우 전화로 제안이 오며, 대화 중에 시작되는 퀘스트도 있습니다. 대화에서 수락하거나 거절하세요. 제안은 캐릭터, 관계, 퀘스트 조건에 따라 달라지므로 모든 퀘스트를 언제든 받을 수 있는 것은 아닙니다.&#10;&#10;수락한 퀘스트는 게임의 계약/임무 목록에서 확인할 수 있습니다. 목록과 HUD에서 현재 목표와 진행 상황을 확인하세요. 단계에는 밭 작업, 배달, 만남, 빌린 장비의 사용/반납 등이 포함될 수 있습니다. 정확한 요구 사항은 현재 목표를 따르세요. 일부 퀘스트에는 제한 시간이 있습니다.&#10;&#10;퀘스트를 완료하면 표시된 보상을 받습니다. 보상에는 돈, 관계 점수, 아이템 또는 차량이 포함될 수 있습니다. 계약 목록에서 취소하거나 기한을 넘기면 퀘스트가 실패하고 의뢰인과의 관계가 나빠질 수 있습니다. 빌리거나 예약한 장비는 반환되거나 사용 가능 상태로 해제됩니다."/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 키를 누르면 전화기(전화, Social, 설정, Setup 앱)가 열립니다. 아래의 이전 메뉴 열기 안내는 클래식 메뉴를 뜻합니다. 설정 &gt; 이전 메뉴 열기에서 열 수 있습니다. Social에서는 이웃 정보, 관계, 일정을 확인하고 Setup에서는 건설 메뉴를 엽니다."/>
+            <text name="gui_help_call_limits_note" text="전화기 설정 또는 게임 설정에서 밭 작업 전화와 퀘스트 제안의 일일 한도를 각각 설정할 수 있습니다."/>
+<text name="gui_help_contracts_title" text="밭 계약과 전화"/>
             <text name="gui_help_contracts_body" text="농부들은 때로 처리할 수 있는 것보다 더 많은 밭일이 있어서 도움을 청하기 위해 전화를 겁니다. 이러한 제안은 그들의 밭에서 하는 실제 유급 작업입니다. 완료해야 할 일련의 밭을 맡길 수도 있습니다.&#10;&#10;전화:&#10;1. 농부는 낮에(대략 08:00~15:00 사이) 전화할 수 있습니다. 벨소리가 들리고 전화 알림이 표시됩니다.&#10;2. 전화를 열고 받기를 눌러 제안을 듣거나, 거절 / Esc로 거절합니다.&#10;3. 같은 농부가 나중에 다시 시도할 수 있습니다. 계약 전화에는 일일 한도가 있습니다(게임 설정에서 구성 가능). 전혀 받지 않으면 총 세 번의 추가 전화 시도가 있습니다.&#10;&#10;작업 선택: 전화 대화에서 보통 밭의 전체 면적 또는 앞 절반만 수락하고, 자신의 장비를 사용할지 이웃의 기계를 빌릴지 선택할 수 있습니다. 이를 위해서는 농부가 자신의 기계를 비워줄 수 있어야 합니다. 물론 요청을 그냥 거절할 수도 있습니다.&#10;&#10;빌리지 않음: 자신의 기계로 계약을 수행합니다. 작업은 헥타르당 지급되며 밭이 필요한 상태에 도달하는 즉시 완료된 것으로 간주됩니다. 밭은 샘플링 지점으로 확인되며 완료 임계값은 게임 설정에서 구성할 수 있습니다.&#10;&#10;이 계약은 항상 전화로 요청되며 수락된 후에만 일반 미션 메뉴에 표시됩니다.&#10;&#10;보상과 평판: 완료된 계약은 보수를 지급하고 그 농부와의 관계를 개선합니다. 실패, 취소 또는 만료는 반대로 작용합니다."/>
             <text name="gui_help_contracts_body2" text="빌림: 이웃이 필요한 장비를 정확히 빌려줍니다(단, 웨이트와 트랙터는 빌려주지 않음). 필요한 경우 빌린 기계는 종자, 살포액, 비료, 퇴비 또는 슬러리로 채워진 상태로 시작하며 필요에 따라 이웃의 농장에서 보충할 수 있습니다.&#10;빌리는 것은 자신의 장비를 사용하는 것보다 약간 낮은 보수를 의미합니다. 중요: 빌린 장비로 한 계약은 빌린 각 기계를 이웃의 농장으로 되돌려 거기서 분리할 때까지 99%로 유지됩니다. 그제서야 계약이 완료된 것으로 간주됩니다.&#10;&#10;장비를 빌리면 지도에 기계를 어디서 수령할 수 있는지 보여주는 마커가 있습니다. 거기서 소모품(예: 슬러리, 종자 또는 제초제)을 보충하고 계약이 끝나면 기계를 다시 주차할 수 있습니다."/>
             <text name="gui_help_contracts_body3" text="수확 및 배송 계약&#10;&#10;일부 밭일 계약은 수확물 배송도 요구합니다:&#10;&#10;수확물 배송: 작물(예: 옥수수, 밀, 유채)을 수확하고 곡물을 농부의 사일로에 배송합니다. 게임은 콤바인이 수집한 것을 추적하고 배송한 것과 비교합니다. 수확한 양의 최소 99%를 배송해야 합니다.&#10;&#10;풀베기 배송: 풀을 베고 (베일 또는 벌크로) 농부의 사일로에 배송합니다.&#10;&#10;수령 및 배송: 작물을 수확하거나 베어 지도에서 빨간 원으로 표시된 농부의 사일로로 가져갑니다. 사일로는 계약 기간 동안 일시적으로 접근 가능합니다. 다른 곳에 내리는 것(예: 수확물 판매)은 계산되지 않습니다.&#10;&#10;소모품 작업(석회, 비료, 슬러리, 살포, 종자, 퇴비): 농부의 사일로는 필요한 소모품으로 채워져 있어 장비를 구매하는 대신 거기서 보충할 수 있습니다.&#10;&#10;여러 배송 계약이 같은 사일로와 작물 유형을 공유하면 배송은 그들 사이에 비례 배분됩니다.&#10;&#10;작업 목록: 미션 세부 정보는 밭일, 배송, 그리고 (기계를 빌린 경우) 장비 반환을 현재 배송 진행률과 함께 별도의 작업으로 표시합니다.&#10;&#10;강제 완료: 계약 메뉴의 «강제 완료» 버튼은 거의 완료된 계약(70% 초과)을 마감합니다.&#10;&#10;진행률 표시:&#10;0-80%는 밭일을, 80-99%는 밭일이 끝났지만 배송이 아직 대기 중임을 의미합니다. 100%에서는 둘 다 완료입니다. 보수를 받으려면 미션 메뉴에서 계약을 수령하세요.&#10;&#10;추가 배송 보너스:&#10;농부는 전체 수확물이 배송되기를 기대합니다. 자신을 위해 아무것도 남기지 마세요. 계약이 100%에 도달한 후에도 계속 배송할 수 있습니다. 수령 시 완료 시점에 사일로에 있던 양을 초과하는 잉여분은 +50 관계 보너스를 줍니다."/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="대화는 완전히 음성화될 수 있습니다. 음성은 별도의 음성 팩으로 제공되어 모드 자체를 작게 유지합니다.&#10;&#10;음성 팩 설치: 음성 팩을 다운로드하고(정확한 다운로드 위치는 모드의 GitHub 페이지 참조: AirFoxTwo/FS25_FieldsOfStories), 그 «conversations» 폴더가 모드의 modSettings 폴더(modSettings/FS25_FIELDS_OF_STORIES)에 들어가도록 압축을 풉니다. 팩이 없거나 오래된 경우 «다시 확인» 및 «무시» 버튼이 있는 경고 대화 상자가 나타납니다. 없이도 계속 플레이할 수 있습니다. 대화는 계속 자막을 표시하며 음성만 없습니다.&#10;&#10;언어: 모드는 영어와 독일어로 완전히 번역되었습니다. 표시되는 텍스트는 자동으로 게임 언어를 따릅니다. 음성 팩은 해당 영어 및 독일어 버전으로 제공되며, 모드는 설치된 팩과 일치하는 음성을 재생하고, 그렇지 않으면 게임 언어와 일치하는 음성을 재생합니다.&#10;&#10;대화 생성(고급): 각 캐릭터에는 당신과의 개별 대화 텍스트가 있습니다. 총합하면 10,000개가 넘는 서면 및 음성 대화 파트가 됩니다. 각 대화는 수동으로 확인되었습니다(적어도 타당성에 대해). 다만 표현이나 문법 오류를 배제할 수는 없습니다.&#10;&#10;음성 생성(고급): 각 캐릭터에는 텍스트 음성 변환 음성 설계에서 생성된 고유한 목소리가 있습니다. 이 목소리들은 로컬 NVIDIA RTX 5080에서 음성 복제를 통해 모든 대화 텍스트용으로 녹음됩니다. 계획은 추가 최적화 또는 실제 성우를 통해 품질을 개선하는 것이며, 이는 상당한 노력이 필요합니다."/>
             <text name="gui_help_support_title" text="지원 및 피드백"/>
             <text name="gui_help_support_body" text="버그를 찾았거나 모드를 개선할 아이디어가 있나요? 피드백을 환영합니다.&#10;&#10;피드백, 버그 보고, 기능 요청은 모드의 GitHub 페이지를 통해 보내는 것이 가장 좋습니다: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;문제를 보고할 때 다음을 포함하면 큰 도움이 됩니다:&#10;- 무슨 일이 있었고 무엇을 기대했는지에 대한 간단한 설명&#10;- 재현 단계&#10;- 플레이 중인 지도&#10;- 첨부할 수 있다면 로그 파일&#10;&#10;명확하고 상세한 보고는 수정 속도를 크게 높입니다. Fields of Stories 개선에 도움을 주셔서 감사합니다."/>
+            <text name="gui_help_autodrive_title" text="AutoDrive 주행"/>
+            <text name="gui_help_autodrive_body" text="선택 사항: AutoDrive 모드를 사용하면 이웃이 다음 장소에 갑자기 나타나는 대신 활동 사이에 AutoDrive 네트워크를 따라 차량을 운전합니다.&#10;&#10;요구 사항:&#10;- AutoDrive 모드가 설치되어 활성화되어 있어야 합니다.&#10;- 맵에 이웃의 거점과 방문하는 장소(작업장, 상점, 밭 등)를 연결하는 웨이포인트 100개 이상의 AutoDrive 네트워크가 있어야 합니다. 직접 네트워크를 만들거나 AutoDrive에서 준비된 경로 패키지를 불러오세요.&#10;- 'AutoDrive 동시 주행 최대 수' 설정이 '사용 안 함'(기본값)로 되어 있지 않아야 합니다. 이 설정은 휴대폰의 설정 앱과 게임 설정에 있습니다.&#10;&#10;저장 파일을 불러온 후 'FoS:' 알림이 AutoDrive와 네트워크가 감지되었는지 알려 줍니다.&#10;&#10;작동 방식:&#10;- 이웃의 활동이 끝나고 다음 활동이 다른 곳에서 진행되면 이웃은 AutoDrive로 그곳까지 운전합니다.&#10;- 다음 활동에 다른 기계나 작업기가 필요하면 이웃은 먼저 집으로 돌아가 거점에서 장비를 바꾼 뒤 새 장소로 이동합니다.&#10;- 'AutoDrive 동시 주행 최대 수'은(는) 동시에 도로 위에 있는 이웃 수를 제한합니다. 값이 높을수록 더 활기차지만 성능 부담이 커집니다.&#10;- 경로를 찾지 못하거나 차량이 끼이면 주행이 끝나고 이웃은 다음 장소에서 그대로 활동을 이어갑니다."/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="참고: 이후에는 게임을 저장해야 합니다."/>
             <text name="gui_mapinit_remove_mod" text="모드 데이터 제거"/>
             <text name="gui_mapinit_open_construction_menu" text="건설 메뉴 열기"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="빌린 장비 수령"/>
             <text name="ia_mission_borrow_yard_marker" text="빌린 장비 — 수령 및 반환"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="일일 밭일 전화"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="모든 이웃의 일일 밭일 전화 한도."/>
+            <text name="ia_settings_questCallsPerDay_title" text="일일 퀘스트 전화"/>
+            <text name="ia_settings_questCallsPerDay_info" text="모든 이웃의 일일 퀘스트 제안 전화 한도."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="AutoDrive 동시 주행 최대 수"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="모든 NPC에서 동시에 진행되는 AutoDrive 주행의 최대 수입니다. 사용 안 함 = 주행을 시작하지 않습니다. 무제한 = 제한 없음."/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="사용 안 함"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="무제한"/>
             <text name="ia_settings_contractCallsPerDay_title" text="일일 계약 전화"/>
             <text name="ia_settings_contractCallsPerDay_info" text="모든 이웃을 합쳐 게임 하루당 최대 계약 전화 수."/>
             <text name="ia_settings_contractCallsPerDay_none" text="없음"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="무제한"/>
             <text name="ia_settings_missionOfferMode_title" text="미션 제공 모드"/>
-            <text name="ia_settings_missionOfferMode_info" text="클래식: 바닐라 미션이 지도에 남고 계약 전화 없음. 현실: 이웃 계약 전화만, 바닐라 미션 제거됨."/>
+            <text name="ia_settings_missionOfferMode_info" text="클래식: 일반 밭일 계약이 지도에 유지됩니다. 현실적: 이웃이 밭일 제안을 전화로 전하며 일반 계약은 비활성화됩니다."/>
             <text name="ia_settings_missionOfferMode_classic" text="클래식"/>
             <text name="ia_settings_missionOfferMode_realistic" text="현실"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="이웃당 계약 밭"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" (이용 불가)"/>
             <text name="gui_language" text="kr"/>
+            <text name="gui_phone_settings_advanced" text="기존 메뉴 열기"/>
+            <text name="ia_quest_started" text="퀘스트 시작: %s"/>
+            <text name="ia_quest_title" text="퀘스트"/>
+            <text name="ia_quest_exit_vehicle" text="내리기"/>
+            <text name="ia_quest_completed" text="퀘스트 완료: %s"/>
+            <text name="ia_quest_failed" text="퀘스트 실패: %s"/>
+            <text name="ia_quest_reward" text="퀘스트 보상: %s"/>
+            <text name="ia_quest_mission_title" text="%s의 퀘스트"/>
+            <text name="ia_quest_character_fallback" text="캐릭터 %s"/>
+            <text name="ia_quest_unknown_giver" text="알 수 없음"/>
+            <text name="ia_quest_mission_not_acceptable" text="이 계약은 이웃과 대화할 때만 수락할 수 있습니다."/>
+            <text name="ia_quest_loan_vehicle_label" text="대여 차량"/>
+            <text name="ia_quest_loading_world_objects" text="물체 검색 중 …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="맵을 백그라운드에서 검색 중입니다 — 게임은 계속 진행됩니다."/>
+            <text name="ia_quest_details_steps" text="진행 상황"/>
+            <text name="ia_quest_details_task" text="현재 작업"/>
+            <text name="ia_quest_details_relationship" text="관계"/>
+            <text name="gui_phone_call_contact" text="%s에게 전화"/>
+            <text name="gui_phone_quest_call_hint" text="지금 %s에게 전화하려면 연락처 버튼을 누르세요."/>
+            <text name="gui_phone_contacts_heading" text="연락처"/>
+            <text name="gui_phone_missed_call" text="부재중 전화"/>
+            <text name="gui_phone_idle_greeting" text="지금은 전화가 없습니다. 이웃들은 들에 나가 있습니다."/>
+            <text name="gui_phone_idle_contacts_empty" text="아직 연락처가 없습니다. 먼저 지도에서 이웃을 만나 보세요."/>
+            <text name="gui_phone_contact_level" text="레벨 %s"/>
+            <text name="gui_phone_list_prev" text="이전"/>
+            <text name="gui_phone_list_next" text="다음"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="통화 연결 중 …"/>
+            <text name="gui_phone_no_answer" text="응답 없음"/>
+            <text name="gui_phone_hangup" text="전화 끊기"/>
+            <text name="gui_phone_menu_help" text="무엇을 도와드릴까요?"/>
+            <text name="gui_phone_decline_offer" text="지금은 어려워요"/>
+            <text name="gui_phone_decline_offer_reply" text="네, 괜찮아요. 다음에 다시 얘기해요."/>
+            <text name="gui_phone_missed_callback_greeting" text="안녕하세요, 전화하셨나요?"/>
+            <text name="gui_phone_app_back" text="뒤로"/>
+            <text name="gui_phone_app_phone" text="전화"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="설정"/>
+            <text name="gui_phone_app_setup" text="Setup"/>
+            <text name="gui_phone_app_map" text="지도"/>
+            <text name="gui_phone_map_place_size" text="장소 크기"/>
+            <text name="gui_phone_map_character" text="캐릭터 (거점)"/>
+            <text name="gui_phone_map_types_heading" text="장소 유형"/>
+            <text name="gui_phone_map_save" text="장소 저장"/>
+            <text name="gui_phone_map_save_fmt" text="장소 저장: %s"/>
+            <text name="gui_phone_map_generate" text="장소 생성"/>
+            <text name="gui_phone_map_nudge" text="차량을 왼쪽으로 이동"/>
+            <text name="gui_phone_map_generated" text="장소 표시를 생성했습니다."/>
+            <text name="gui_phone_map_nudged" text="차량을 왼쪽으로 5m 이동했습니다."/>
+            <text name="gui_phone_map_unavailable" text="지금은 지도 도구를 사용할 수 없습니다."/>
+            <text name="gui_phone_social_heading" text="이웃"/>
+            <text name="gui_phone_social_empty" text="아직 이웃을 찾지 못했습니다."/>
+            <text name="gui_phone_social_relationship" text="관계"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="차량"/>
+            <text name="gui_phone_social_situation" text="현재 상황"/>
+            <text name="gui_phone_social_schedule" text="농작업 계획"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDrive를 감지하지 못했습니다. 사용 가능한 AutoDrive 경로/네트워크가 없습니다."/>
+            <text name="ia_autodrive_startup_course" text="AutoDrive를 감지했습니다. 사용 가능한 경로/네트워크가 있습니다(경유지 %s개)."/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDrive를 감지했지만 사용 가능한 경로/네트워크가 없습니다."/>
 	</texts>
 </l10n>

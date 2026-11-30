@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I have a problem with the harvest." text_de="Ich hab ein Problem mit der Ernte." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I don't have a combine of my own. For the field I've organised a loaned machine with header and trailer at the dealer." text_de="Ich hab keinen eigenen Mähdrescher. Für das Feld hab ich beim Händler eine Leihmaschine mit Mähwerk und Anhänger organisiert." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the machine goes back afterwards?" text_de="Und die Maschine geht hinterher zurück?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Back to the dealer, yes. Field, grain and return, that's three things too many for me today." text_de="Zurück zum Händler, ja. Feld, Korn und Rückgabe, das sind heute drei Sachen zu viel für mich." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll harvest the field and take the machine back." text_de="Ich ernte das Feld und bring die Maschine zurück." startQuest="emma_harvest_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you! The grain has to come off the field, that's the part that matters most to me." text_de="Danke dir! Das Korn muss vom Feld, das ist mir das Wichtigste." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then the grain stays standing." text_de="Verstehe. Dann bleibt das Korn stehen." />
+</conversation>

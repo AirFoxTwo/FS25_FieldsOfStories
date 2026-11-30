@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Did anyone teach you this way of working?" text_de="Hat dir jemand diese Arbeitsweise beigebracht?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="My father kept a notebook. Every field, every year, in pencil. I typed it all in." text_de="Mein Vater führte ein Heft. Jedes Feld, jedes Jahr, mit Bleistift. Ich habe alles abgetippt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the data has a history." text_de="Die Daten haben also eine Geschichte."/>
+  <entry id="4" previousId="2" speaker="player" text_en="A notebook and a computer aren't the same thing." text_de="Ein Heft und ein Rechner sind nicht dasselbe."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They are, if you're honest. He measured, he wrote it down, he compared years." text_de="Sind sie, ehrlich gesagt. Er hat gemessen, aufgeschrieben und Jahre verglichen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="No. But his notebook is why I trust the numbers at all." text_de="Nein. Aber wegen seines Heftes vertraue ich den Zahlen überhaupt." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Do you still write anything by hand?" text_de="Schreibst du noch was mit der Hand?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The things I don't want to lose. It's a short list." text_de="Das, was ich nicht verlieren will. Die Liste ist kurz." relationship="plus"/>
+</conversation>

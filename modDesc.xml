@@ -1,141 +1,107 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
-<modDesc descVersion="111">
-    <version>1.0.0.5</version>
+<modDesc descVersion="116">
+    <version>1.1.0.0</version>
 	<author>AirFoxTwo</author>
 	<title>
 		<de>Fields Of Stories - Rollenspiel</de>
 		<en>Fields Of Stories - Roleplay</en>
 	</title>
 
-    <description>
-        <en><![CDATA[Fields of Stories – Living Characters in Farming Simulator
+   <description>
+        <en><![CDATA[Fields of Stories – Living Characters (NPCs) in Farming Simulator
 
-Fields of Stories expands Farming Simulator with a dynamic neighborhood of currently 13 virtual characters who live and work independently in your world and interact with you.
+Fields of Stories expands Farming Simulator with a dynamic neighborhood of 13 virtual characters (NPCs) who live, work, and interact with you independently in your world.
 Each character has an individual daily routine and tasks.
-You meet characters randomly at the gas station, in the field, at the dealer, or anywhere across the map.
-Have conversations, build relationships, and support them when they need help.
+You encounter characters at random at the gas station, in the fields, at the dealership, or elsewhere across the map.
+Talk to them, build relationships, and support them when they need help.
+Quests and field contracts are delivered to you personally or via phone, bringing many new tasks and challenges to your gameplay.
 
 BETA note: Please check the roadmap and the features that are still planned. Report bugs and feature requests via GitHub.
 GitHub: https://github.com/AirFoxTwo/FS25_FieldsOfStories
 
 Features:
-- Up to 13 characters, including farmers, family members, mayor, contractor, grain trader, civilians, machinery dealer / mechanic.
-- 4 independently working farmers: work their own fields and use different machinery fleets. They have a cultivation plan and a daily schedule with priorities that they follow for every day.
-- Dynamic daily routines: each character has unique or irregular events, but also routines such as sleeping, working, shopping, and refueling.
-- Random encounters in the game world: characters move freely around the map, either at public places like the gas station, the park, the industrial area, or out in the field. (Roadmap: AutoDrive Compatibility)
-- Spoken, natural conversations: German & English, with individual voices, choice options, and random conversation topics. (Voice packs must be downloaded manually from the Fields of Stories Website.)
-- Phone calls: You receive phone calls from the farmers when they need help. You can answer the call and help them or decline the call.
-- Field contracts based on Farmers workload: The farmers need your help for specific tasks in their daily schedule. Sometimes, they can take care of it but if not, they will try to call you for help.
-- Borrowing machines: You can borrow a machine from the farmers yard, if you don´t have the right equipment for the contract. You need to pickup and return them.
+- 13 characters, including farmers, family members, the mayor, a contractor, a grain trader, civilians, and a machinery dealer/mechanic.
+- 4 independently working farmers: They work their own fields and use different machinery fleets. They have a crop rotation plan and a daily schedule with priorities that they follow every day.
+- Dynamic daily routines: Each character has unique or irregular events as well as routines such as sleeping, working, shopping, and refueling.
+- Random encounters in the game world: NPCs move freely around the map, visiting public places such as the gas station, park, and industrial area, as well as fields.
+- NPCs drive around the map using AutoDrive: Whether driving a car, combine harvester, or seeder, they can follow AutoDrive routes to reach their destinations.
+- Spoken, natural conversations: German and English, with individual voices, choices, and random conversation topics tailored to the character, current location, or your relationship with them. (Voice packs must be downloaded manually from the Fields of Stories website.)
+- Phone: Call NPCs or receive calls from farmers and other NPCs when they need help or would like to meet you.
+- Field contracts based on the farmers' workload: Farmers need your help with specific tasks in their daily schedule. Sometimes they can handle the work themselves; otherwise, they will try to call you for help.
+- Borrowing machines: You can borrow a machine from a farmer's farm if you don't have the right equipment for a contract. You need to pick it up and return it.
+- Quests: In addition to field contracts, there are 170 special tasks and stories you can complete for NPCs. These quests offer additional challenges and rewards.
 
-Characters:
-
-Farmers: 4 farmers work their fields independently. They plow, cultivate, seed, fertilize, and harvest. Each has a different, realistic machinery fleet.
-For farmers, that means getting up early. Machines are prepared early in the morning at their own farm and, depending on the month, are used until late in the evening.
-After that, routine tasks like maintenance, appointments, and shopping still need doing. Sometimes there’s also time for a bit of free time.
-Depending on the workload, they will try to call you for help.
-All their machines have defined parking spots at the farm. Visit your fellow farmers regularly. You might occasionally be allowed to borrow a machine or they will help you for free (see roadmap).
-Contractor: supports during peak periods and with special jobs such as harvesting potatoes, sugar beets, or specialty crops (see roadmap).
-Forester: takes care of the forests and forest paths. In summer, he pays special attention to the risk of wildfires (see roadmap).
-Mayor: is often out and about in public places. A good relationship with the mayor helps you expand your farm in the long run. He is a good contact for field areas and the local economy (see roadmap).
-Grain trader: travels the region and buys grain from the farmers (see roadmap).
-Family: helps you with routine tasks on the farm and in the fields (see roadmap).
-Machinery dealer: responsible for maintenance, repair, and the sale of machines (see roadmap).
+Farmers:
+4 farmers work their fields independently. They plow, cultivate, sow, fertilize, and harvest. Each has their own realistic machinery fleet.
+For farmers, the day starts early. Their machines are prepared at their own farms early in the morning and, depending on the month, are used until late in the evening.
+After that, routine tasks such as maintenance, appointments, and shopping still need to be taken care of. Sometimes there's also time for a little leisure.
+Depending on their workload, they will try to call you for help.
 
 Roadmap:
-Individual small talk for each character with positive and negative relationship development.
-Farmer gameplay features (taking over or helping with field and farm work, borrowing machines, etc.).
-Communication with characters by phone (jobs, meetings, small talk).
-Assign farm and field tasks to helpers (via phone and in person).
-Driving around the map on supported maps.
-Movement of characters within the situation.
-Contractor gameplay features (assigning contracts).
+Borrowing and lending machines depending on your relationship.
+Assigning contracts to the contractor.
+Hiring helpers and assigning farm and field tasks (by phone and in person).
+Character movement and animations within situations.
 Forester gameplay features (forest maintenance, etc.).
 Mayor gameplay features (subsidy programs, land purchases, municipal services, etc.).
-Machinery dealer / mechanic gameplay features (maintenance, repair, sale, etc.).
+Machinery dealer/mechanic gameplay features (maintenance, repairs, sales, etc.).
 Grain trader gameplay features (buying, selling, stock, prices, etc.).
-Small missions & random events.
 Story mode with long-term story arcs.
-Free-form communication.
+Free-form communication with an external GPT integration.
 
 Supported maps:
 All GIANTS standard maps (Riverbend Springs, Hutan Pantai, and Zielonka are already optimized).
-All mod maps (locations are created automatically and may need to be added or removed. Finished map configurations can be uploaded/downloaded via fields-of-stories.com).
+Many mod maps (locations are created automatically and may need to be added or removed. Finished map configurations can be uploaded or downloaded via the Fields of Stories website).
 
 Controls:
-SHIFT + R: Start conversation.
-SHIFT + F3: Fields of Stories menu.
-Construction menu: Create map places in the "Fields of Stories" category. SHIFT + Q switches the place size, SHIFT + DELETE removes all places of the selected type.
-Story tab: Overview of all characters with relationship, relationship level, and relationship points.
-Map locations: Place encounter locations (on foot, with a vehicle, or with a vehicle + implement) of various categories on the map.
-Character settings: Individual characters can be reset or removed, and their home locations can be removed.
-Mod settings: Function to remove all mod contents (reset is possible by saving the game and reloading).
-Game Settings: Adjust the number of contract calls per day. Activate realistic contract assignment or classic contract list.
+SHIFT + R: Start a conversation / open the phone.
+SHIFT + F3: Open the phone (construction menu, settings, social, and calls).
+Construction menu: Create map locations in the "Fields of Stories" category. SHIFT + Q changes the location size, and SHIFT + DELETE removes all locations of the selected type.
+
+Phone:
+Social app: Overview of all characters, including relationship status, relationship level, and relationship points.
+Settings: Adjust your gameplay experience and remove all mod content (to reset, save the game and reload it).
+Advanced menu (character settings): Reset or remove individual characters and remove their home locations.
+Setup: Place different types of event locations on the map (on foot, with a vehicle, or with a vehicle and implement).
 
 Optimize maps:
-Generator (only for unknown maps): On the first start of the mod on a map without a stored configuration, a location generator will detect known objects on the map and automatically create locations.
-Home locations: Move the home locations for the characters if the houses don’t fit the character. Create additional parking spots and implement/tool spots for the 4 farmers so their machines and implements can be parked.
-Field paths: Drive the field paths once and add parking spots in suitable places, because these cannot be detected automatically.
-Cleanup: Remove faulty locations where a character cannot be placed safely or sensibly (e.g., sideways across a parking space).
-Misc: You can add various other location types to create a more varied gameplay experience (e.g., industry, leisure locations).
-Release: If you want to publish/share the map configuration, you can upload the map via fields-of-stories.com.
+Generator (unknown maps only): The first time the mod starts on a map without a saved configuration, a location generator detects known objects and automatically creates locations.
+Home locations: Move characters' home locations if the houses don't suit them. Create additional parking spaces and implement/tool locations for the 4 farmers so their machines and implements can be parked.
+Field paths: Drive along the field paths once and add parking spaces in suitable locations, as these cannot be detected automatically.
+Cleanup: Remove faulty locations where a character cannot be placed safely or sensibly (e.g. across a parking space).
+Other: Add various types of locations to create a more varied gameplay experience (e.g. industrial or leisure locations).
+Sharing: To publish or share a map configuration, upload the map via fields-of-stories.com.
 
 Other:
-Relationships: Relationships are measured with points and levels. Each conversation gives points for the character’s relationship strength. The relationship points and levels are also credited to you in the form of money.
-Conversations: Conversations are based on the current situation and the characters behavior (e.g. suspicious, friendly, etc.). They have real vehicle and work informations in it, like regular outages of Skoda cars, hydraulic parts of a tractor, etc.
-Voices: All conversations are voiced in German and English. Language and voice are determined automatically by the downloaded voice pack.
-Missions: In later versions, the current conversations will be expanded with missions that you can accept as a player. There are already conversations hinting at this, but they currently don’t trigger any missions yet.
+Relationships: Relationships are measured in points and levels. Each conversation awards points toward a character's relationship. Your relationship points and levels are also credited to you as money.
+Conversations: Conversations are based on the current situation and the characters' behavior (e.g. suspicious, friendly, etc.). They include real vehicle and work-related details, such as recurring issues with Skoda cars or hydraulic parts for a specific tractor.
+Voices: All conversations are voiced in German and English. The language and voice are determined automatically by the downloaded voice pack.
 
 -------- Changelog --------
 
-1.0.0.1:
-- Bugfix: Recently acquired fields are no longer used by the NPC
-- Bugfix: Fields are not longer adjusted to NPC-supported crops.
-- Bugfix: 10% Threshold for Fieldwork Missions completion.
+1.0.0.1 - 1.0.0.4 (summary):
+- Bug fixes: Various fixes and optimizations from versions 1.0.0.1 through 1.0.0.4.
 
-1.0.0.3:
-- Bugfix: Vehicles with attached implements no longer appear at vehicle-only locations.
-- Bugfix: Added safeguards for NPC behavior at high time scales (> 360) to ensure every situation remains active for at least 2 minutes.
-- Bugfix: NPC calls now occur even at higher time scales (> 100).
-- Bugfix: Added an option to switch field jobs between the classic format and the realistic (phone-based) format.
-- Bugfix: Removed locations on standard maps that were outside the accessible area.
-- Bugfix: "unavailable" no longer appears on the map for working characters.
-- Bugfix: NPCs now take actual playtime into account alongside in-game duration when performing their activities.
-- Bugfix: Removing outdated vehicles now happens automatically and when clicking the "Remove Mod Data" button.
-- Bugfix: Added a configurable limit for fields in contract calls to keep the contract list manageable.
-- Bugfix: Field ownership now displays the correct character (especially in the mission tab).
-- Bugfix: Fixed an issue where characters were not visually visible, yet conversations could still be initiated.
-- Bugfix: Added an adjustable threshold for field missions so it can be lowered in special cases.
-- Bugfix: Added compatibility with manual attach mod.
-- Bugfix: Fixed performances issues in combination with courseplay.
-- Added missing translations.
+1.0.0.5 (summary):
+- New: Create map locations directly in the construction menu (the "Fields of Stories" category with "General Locations" and "Home Locations" tabs). Placing a marker turns it into a real location and removes the temporary marker.
+- New: Place, mark, and manage locations, including home bases and silos; silos serve as delivery and refill points.
+- New: Harvesting and grass-mowing contracts with delivery tracking; nearly completed contracts can exceptionally be completed.
+- New: Adjustable voice volume and additional translations.
+- Bug fixes/performance: Improved daily planning and field checks.
 
-1.0.0.4:
-- Bugfix: Ensured that vehicles do not remain on fields the following day if fieldwork was only recently started (real-time timer).
-- Bugfix: Corrected roadside spawns on Zielonka.
+1.1:
+- New: Quest system with 170 quests.
+- New: Redesigned and expanded phone, including calling and missed calls.
+- New: AutoDrive integration lets you watch characters (NPCs) drive around the map.
 
-1.0.0.5:
-- New: Create map places directly in the construction menu ("Fields of Stories" category with "General Places" and "Character Home" tabs). Placing a marker converts it into a real place and removes the temporary marker again.
-- New: Live placement preview with a green outline and an on-screen setup HUD showing the selected tool, the place size and required vs. existing places.
-- New: SHIFT + Q switches the place size while placing; SHIFT + DELETE removes all places of the selected type (with confirmation).
-- New: "Remove Place" item in the construction menu deletes the nearest place within 5 m, including farmer silos.
-- New: Character homebases and farmer silos can be placed via the construction menu. The silo spawns at a dedicated place size and serves as delivery and refill point.
-- New: Harvest and grass-mowing contracts are now available and require delivering the crop to the farmer's silo (pickup from the field, delivery to the marked silo). Mission details show Fieldwork, Delivery and Return equipment as separate tasks with the remaining delivery amount.
-- New: "Force Complete" button in the contracts menu finishes a nearly completed (over 70 %) Fields of Stories contract. This should only be used when contract cannot be fully completed.
-- New: The farmer's silo is topped up with lime, fertilizer, slurry, spray, seed and manure so borrowed equipment can be refilled there.
-- New: Map hotspot at the delivery/refill silo.
-- New: Voice volume setting added.
-- New: Added Translations.
-- Bugfix: Farmers now auto-complete their scheduled fieldwork at day end, including fast-forwarding fields to the seeded state when the seed month is reached.
-- Bugfix: Fixed the daily schedule rebuild so all fields are captured across day changes.
-- Performance: Optimized field probing for missions.
 ]]></en>
-		<de><![CDATA[Fields of Stories – Lebendige Charaktere im Landwirtschafts-Simulator
+		<de><![CDATA[Fields of Stories – Lebendige Charaktere (NPCs) im Landwirtschafts-Simulator
 
-Fields of Stories erweitert den Landwirtschafts-Simulator um eine dynamische Nachbarschaft mit aktuell 13 virtuellen Charakteren, die eigenständig in deiner Welt leben, arbeiten und mit dir interagieren.
+Fields of Stories erweitert den Landwirtschafts-Simulator um eine dynamische Nachbarschaft mit 13 virtuellen Charakteren (NPCs), die eigenständig in deiner Welt leben, arbeiten und mit dir interagieren.
 Jeder Charakter hat einen individuellen Tagesablauf und Aufgaben.
 Du begegnest Charakteren zufällig an der Tankstelle, auf dem Feld, beim Händler oder überall verteilt auf der Karte.
 Führe Gespräche, baue Beziehungen auf und unterstütze sie, wenn sie Hilfe benötigen.
+Quests und Feldaufträge werden dir persönlich oder per Telefon übermittelt und bringen viele neue Aufgaben und Herausforderungen in deinen Spielalltag.
 
 BETA-Hinweis: Beachte bitte die Roadmap und die Features, die noch geplant sind. Melde Fehler und Feature-Wünsche über GitHub.
 GitHub: https://github.com/AirFoxTwo/FS25_FieldsOfStories
@@ -144,55 +110,46 @@ Features:
 - Bis zu 13 Charaktere, darunter Landwirte, Familienmitglieder, Bürgermeister, Lohnunternehmer, Getreidehändler, Zivilisten, Maschinenhändler bzw. Mechaniker.
 - 4 selbstständig arbeitende Landwirte: Sie bearbeiten ihre eigenen Felder und nutzen unterschiedliche Maschinenparks. Sie haben einen Anbauplan und einen Tagesablauf mit Prioritäten, denen sie an jedem Tag folgen.
 - Dynamischer Tagesablauf: Jeder Charakter hat einmalige oder unregelmäßige Ereignisse, aber auch Routinen wie Schlafen, Arbeiten, Einkaufen und Tanken.
-- Zufällige Begegnungen in der Spielwelt: Charaktere sind frei auf der Karte unterwegs, entweder an öffentlichen Orten wie der Tankstelle, dem Park, im Industriegebiet oder auf dem Feld. (Roadmap: AutoDrive-Kompatibilität)
-- Gesprochene, natürliche Konversationen: Deutsch & Englisch, mit individuellen Stimmen, Auswahlmöglichkeiten und zufälligen Gesprächsthemen. (Sprachpakete müssen manuell von der Fields of Stories Webseite heruntergeladen werden.)
-- Telefonanrufe: Du erhältst Anrufe von den Landwirten, wenn sie Hilfe benötigen. Du kannst den Anruf annehmen und ihnen helfen oder ihn ablehnen.
+- Zufällige Begegnungen in der Spielwelt: NPCs sind frei auf der Karte unterwegs, entweder an öffentlichen Orten wie der Tankstelle, dem Park, im Industriegebiet oder auf dem Feld.
+- NPCs fahren mit AutoDrive über die Karte: Egal ob Auto, Mähdrescher oder mit Sämaschinen, sie können den AutoDrive Kurs nutzen, um ihre Ziele zu erreichen.
+- Gesprochene, natürliche Konversationen: Deutsch & Englisch, mit individuellen Stimmen, Auswahlmöglichkeiten und zufälligen Gesprächsthemen die auf den Charakter, den aktuellen Ort oder die eigene Beziehung zugeschnitten sind. (Sprachpakete müssen manuell von der Fields of Stories Webseite heruntergeladen werden.)
+- Telefon: Rufe NPCs an oder erhalte Anrufe von Landwirten und anderen NPCs, wenn sie Hilfe benötigen oder sich mit dir treffen möchten.
 - Feldaufträge basierend auf der Auslastung der Landwirte: Die Landwirte benötigen deine Hilfe für bestimmte Aufgaben in ihrem Tagesablauf. Manchmal schaffen sie es selbst, wenn nicht, versuchen sie dich für Hilfe anzurufen.
 - Maschinen ausleihen: Du kannst dir eine Maschine vom Hof der Landwirte ausleihen, wenn du nicht das richtige Gerät für den Auftrag hast. Du musst sie dort abholen und zurückbringen.
+- Quests: Neben Feldaufträgen gibt es auch 170 spezielle Aufgaben und Geschichten, die du für die NPCs erledigen kannst. Diese Quests bieten zusätzliche Herausforderungen und Belohnungen.
 
-Charaktere:
-
-Landwirte: 4 Landwirte bearbeiten ihre Felder selbstständig. Sie pflügen, grubbern, säen, düngen und ernten. Jeder verfügt über einen anderen, realistischen Maschinenpark.
+Landwirte:
+4 Landwirte bearbeiten ihre Felder selbstständig. Sie pflügen, grubbern, säen, düngen und ernten. Jeder verfügt über einen eigenen, realistischen Maschinenpark.
 Für Landwirte heißt es früh aufstehen. Die Maschinen werden früh morgens auf dem eigenen Hof vorbereitet und je nach Monat bis spät abends eingesetzt.
 Danach sind noch Routineaufgaben wie Wartung, Termine und Einkäufe zu erledigen. Manchmal ist auch Zeit für ein bisschen Freizeit.
 Je nach Auslastung versuchen sie dich anzurufen, um dich nach Unterstützung zu fragen.
-Alle ihre Maschinen haben definierte Parkplätze auf dem Hof. Besuche deine Mitstreiter regelmäßig. Vielleicht darfst du dir gelegentlich eine Maschine ausleihen oder sie helfen dir kostenlos (siehe Roadmap).
-Lohnunternehmer: Unterstützt in Stoßzeiten und bei speziellen Aufgaben wie der Ernte von Kartoffeln, Zuckerrüben oder Sonderkulturen (siehe Roadmap).
-Förster: Übernimmt die Pflege der Wälder und Waldwege. Im Sommer achtet er besonders auf die Gefahr von Waldbränden (siehe Roadmap).
-Bürgermeister: Ist vor allem viel an öffentlichen Orten unterwegs. Eine gute Beziehung zum Bürgermeister hilft dir langfristig, deinen Hof auszubauen. Er ist ein guter Ansprechpartner für Feldflächen und die lokale Wirtschaft (siehe Roadmap).
-Getreidehändler: Ist in der Region unterwegs und kauft Getreide von den Landwirten (siehe Roadmap).
-Familie: Hilft dir bei den Routineaufgaben auf dem Hof und auf den Feldern (siehe Roadmap).
-Maschinenhändler: Zuständig für Wartung, Reparatur und Verkauf von Maschinen (siehe Roadmap).
 
 Roadmap:
-Individueller Smalltalk für jeden Charakter mit positiver und negativer Beziehungsentwicklung.
-Gameplay-Funktionen der Landwirte (Übernahme oder Hilfe bei Feld- und Hofarbeiten, Maschinen ausleihen, etc.).
-Kommunikation mit Charakteren über das Telefon (Aufträge, Treffen, Smalltalk).
-Hof- und Feld-Aufgaben an Helfer vergeben (via Telefon und persönlich).
-Fahrten über die Karte bei unterstützten Karten.
-Bewegung der Charaktere innerhalb der Situation.
-Gameplay-Funktionen des Lohnunternehmers (Aufträge vergeben).
+Maschinen ausleihen und verleihen in Abhängigkeit zur Beziehung.
+Aufträge an den Lohnunternehmer vergeben.
+Aushilfen anstellen und Hof- und Feld-Aufgaben vergeben (via Telefon und persönlich).
+Bewegung und Animationen der Charaktere innerhalb der Situation.
 Gameplay-Funktionen des Försters (Waldpflege, etc.).
 Gameplay-Funktionen des Bürgermeisters (Subventionsprogramme, Flächenkäufe, kommunale Dienstleistungen, etc.).
 Gameplay-Funktionen des Maschinenhändlers bzw. Mechanikers (Wartung, Reparatur, Verkauf, etc.).
 Gameplay-Funktionen der Getreidehändlerin (Kaufen, Verkaufen, Lagerbestand, Preise, etc.).
-Kleine Missionen & Zufällige Ereignisse.
 Story-Modus mit langfristigen Handlungssträngen.
-Freie Kommunikation.
+Freie Kommunikation mit externer GPT Anbindung.
 
 Unterstützte Karten:
 Alle Standardkarten von GIANTS (Riverbend Springs, Hutan Pantai und Zielonka sind bereits optimiert).
-Alle Mod-Karten (Orte werden automatisch erstellt und müssen ggf. ergänzt oder entfernt werden. Fertige Karten-Konfigurationen können über die FieldsWebseite hoch- und heruntergeladen werden).
+Viele Mod-Karten (Orte werden automatisch erstellt und müssen ggf. ergänzt oder entfernt werden. Fertige Karten-Konfigurationen können über die FieldsWebseite hoch- und heruntergeladen werden).
 
 Steuerung:
-SHIFT + R: Gespräch starten.
-SHIFT + F3: Einrichtungs-Menü.
+SHIFT + R: Gespräch starten / Telefon öffnen.
+SHIFT + F3: Telefon öffnen (Einrichtungs-Menü, Einstellungen, Social, Anrufe).
 Baumenü: Karten-Orte in der Kategorie "Fields of Stories" erstellen. SHIFT + Q wechselt die Ortsgröße, SHIFT + ENTF entfernt alle Orte des gewählten Typs.
-Story-Tab: Übersicht aller Charaktere mit Beziehung, Beziehungsstufe und Beziehungspunkten.
-Karten-Orte: Platzieren von Ereignis-Orten (zu Fuß, mit Fahrzeug oder Fahrzeug mit Anbaugerät) verschiedener Kategorien auf der Karte.
-Charakter-Einstellungen: Einzelne Charaktere können zurückgesetzt oder entfernt werden, sowie dessen Heimat-Orte entfernt werden.
-Mod-Einstellungen: Funktion zum Entfernen aller Mod-Inhalte (Zurücksetzen möglich, indem das Spiel gespeichert und neu geladen wird).
-Spiel-Einstellungen: Anpassen der Anzahl der Auftragsanrufe pro Tag. Aktivierung der realistischen Auftragsvergabe oder klassischer Auftragsliste.
+
+Telefon:
+Social App: Übersicht aller Charaktere mit Beziehung, Beziehungsstufe und Beziehungspunkten.
+Einstellungen: Anpassen des Spielerlebnisses und Funktion zum Entfernen aller Mod-Inhalte (Zurücksetzen möglich, indem das Spiel gespeichert und neu geladen wird).
+Erweitertes Menü (Charakter-Einstellungen): Einzelne Charaktere können zurückgesetzt oder entfernt werden, sowie dessen Heimat-Orte entfernt werden.
+Setup: Platzieren von Ereignis-Orten (zu Fuß, mit Fahrzeug oder Fahrzeug mit Anbaugerät) verschiedener Kategorien auf der Karte.
 
 Karten optimieren:
 Generator (nur bei unbekannten Karten): Beim ersten Starten der Mod auf einer Karte ohne hinterlegte Konfiguration wird ein Orts-Generator bekannte Objekte auf der Karte erkennen und automatisch Orte erstellen.
@@ -203,58 +160,30 @@ Sonstige: Du kannst noch diverse Ortstypen hinzufügen, um ein abwechslungsreich
 Freigabe: Wenn du die Karten-Konfiguration veröffentlichen/teilen möchtest, kannst du die Karte über fields-of-stories.com hochladen.
 
 Sonstiges:
-Beziehungen: Beziehungen werden mit Punkten und Leveln gemessen. Jedes Gespräch gibt Punkte für die Beziehungsstärke des Charakters. Die Beziehungspunkte und Level werden dir in Form von Geld gutgeschrieben.
+Beziehungen: Beziehungen werden mit Punkten und Leveln gemessen. Jedes Gespräch gibt Punkte für die Beziehungsstärke des Charakters. Die Beziehungspunkte und Level werden dir auch in Form von Geld gutgeschrieben.
 Gespräche: Gespräche basieren auf der aktuellen Situation und dem Verhalten der Charaktere (z.B. misstrauisch, freundlich, etc.). Sie enthalten echte Fahrzeug- und Arbeitsinformationen, wie regelmäßige Ausfälle von Skoda-Fahrzeugen, Hydraulikteile eines bestimmten Traktors, etc.
 Stimmen: Alle Gespräche sind in Deutsch und Englisch vertont. Sprache und Stimme ergeben sich automatisch aus dem heruntergeladenen Sprachpaket.
-Missionen: In späteren Versionen werden die bisherigen Gespräche um Missionen erweitert, die du als Spieler annehmen kannst. Es gibt bereits Gespräche, die darauf hindeuten, aber aktuell lösen sie noch keine Missionen aus.
-
-
 
 -------- Changelog --------
 
-1.0.0.1:
-- Bugfix: Kürzlich erworbene Felder werden nun nicht mehr vom NPC verwendet
-- Bugfix: Felder werden nicht mehr an die vom NPC unterstützten Kulturen angepasst.
-- Bugfix: 10% Schwelle für die Fertigstellung von Feldarbeits-Missionen.
+1.0.0.1 - 1.0.0.4 (Zusammengefasst):
+- Bugfixes: Diverse Fehlerbehebungen und Optimierungen aus den Versionen 1.0.0.1 bis 1.0.0.4.
 
-1.0.0.3:
-- Bugfix: Fahrzeuge mit Anbaugerät erscheinen nun nicht mehr auf Nur-Fahrzeug-Orten
-- Bugfix: Sicherungen beim NPC-Verhalten bei hohen Zeitskalen (> 360), sodass jede Situation mindestens 2min aktiv bleibt.
-- Bugfix: NPC-Anrufe kommen nun auch bei höheren Zeitskalen (> 100)
-- Bugfix: Einstellungsmöglichkeit ergänzt, um die Feldaufträge zwischen klassischem- und realistischen (Telefon) Auftrag umzustellen.
-- Bugfix: Orte auf Standardkarten außerhalb des betretbaren Bereichs entfernt
-- Bugfix: Bei Feldarbeit steht auf der Karte nun nicht mehr "nicht verfügbar".
-- Bugfix: NPCs haben neben der Weltzeit auch die reale Spieldauer im Blick bei ihrer Aufenthaltsdauer.
-- Bugfix: Entfernen von veralteten Fahrzeugen passiert nun automatisch und bei Klick auf den "Mod Daten entfernen" Button
-- Bugfix: Einstellbares Limit für Felder bei Auftragsanrufen, damit Auftragsliste übersichtlich bleibt.
-- Bugfix: Feldbesitz zeigt nun den korrekten Charakter an (insbesondere in dem Missionsreiter)
-- Bugfix: Fehler behoben, bei denen Charaktere nicht visuell sichtbar waren, jedoch ein Gespräch geführt werden konnte.
-- Bugfix: Einstellbarer Schwellwert für Feldmissionen, damit dieser in Sonderfällen herabgesetzt werden kann.
-- Bugfix: Kompatibilität mit Manual Attach Mod ergänzt.
-- Bugfix: Performanceprobleme in Kombination mit Courseplay gelöst.
-- Fehlende Übersetzungen ergänzt.
-
-1.0.0.4:
-- Bugfix: Absicherung, dass Geräte nicht am Folgetag auf den Feldern stehen, wenn die Feldarbeit erst kurz vorher begonnen wurde. (Realzeit-Timer)
-- Bugfix: Straßenrand-Spawns auf Zielonka korrigiert.
-
-1.0.0.5:
+1.0.0.5 (Zusammengefasst):
 - Neu: Karten-Orte direkt im Baumenü erstellen (Kategorie "Fields of Stories" mit den Tabs "Allgemeine Orte" und "Heimatorte"). Das Platzieren einer Markierung wandelt sie in einen echten Ort um und entfernt die temporäre Markierung wieder.
-- Neu: Live-Platzierungsvorschau mit grünem Umriss und Setup-HUD, das das gewählte Werkzeug, die Ortsgröße sowie benötigte vs. vorhandene Orte anzeigt.
-- Neu: SHIFT + Q wechselt beim Platzieren die Ortsgröße; SHIFT + ENTF entfernt alle Orte des gewählten Typs (mit Bestätigung).
-- Neu: Werkzeug "Ort entfernen" im Baumenü löscht den nächstgelegenen Ort innerhalb von 5 m, inklusive Landwirt-Silos.
-- Neu: Charakter-Heimatbasen und Landwirt-Silos können über das Baumenü platziert werden. Das Silo entsteht auf der Ortsgröße "Silo" und dient als Liefer- und Nachfüllpunkt.
-- Neu: Ernte- und Grasmäh-Aufträge sind nun verfügbar und verlangen die Lieferung der Ernte zum Silo des Landwirts (vom Feld abholen, zum markierten Silo liefern). Die Auftragsdetails zeigen Feldarbeit, Ablieferung und Geräterückgabe als getrennte Aufgaben mit der verbleibenden Liefermenge.
-- Neu: Schaltfläche "Abschluss erzwingen" im Auftragsmenü schließt einen fast fertigen (über 70 %) Fields-of-Stories-Auftrag ab. Die Verwendung soll nur für Ausnahmefälle erfolgen, in dem die Liefermenge nicht erreicht werden kann.
-- Neu: Das Silo des Landwirts wird mit Kalk, Dünger, Gülle, Spritzmittel, Saatgut und Mist aufgefüllt, damit geliehene Geräte dort nachgefüllt werden können.
-- Neu: Karten-Markierung am Liefer-/Nachfüll-Silo.
-- Neu: Lautstärke für Stimmen einstellbar.
-- Neu: Übersetzungen hinzugefügt.
-- Bugfix: Landwirte schließen ihre geplante Feldarbeit am Tagesende automatisch ab, inklusive des Vorziehens von Feldern in den gesäten Zustand, wenn der Saatmonat erreicht ist.
-- Bugfix: Neuaufbau des Tagesplans, damit alle Felder über Tageswechsel hinweg erfasst werden.
-- Performance: Feldabfrage optimiert für Missionen.
+- Neu: Orte inklusive Heimatbasen und Silos platzieren, markieren und verwalten; Silos dienen als Liefer- und Nachfüllpunkte.
+- Neu: Ernte- und Grasmäh-Aufträge mit Lieferstatus; fast fertige Aufträge können ausnahmsweise abgeschlossen werden.
+- Neu: Stimmenlautstärke einstellbar; Übersetzungen ergänzt.
+- Bugfix/Performance: Tagesplanung und Feldabfragen verbessert.
+
+1.1:
+- Neu: Einführung des Quest-Systems mit 170 Quests.
+- Neu: Umgestaltung und Erweiterung des Telefons inkl. Anruf-Funktion und verpasste Anrufe.
+- Neu: AutoDrive Integration, um Charaktere (NPCs) über die Karte fahren zu sehen.
+
 ]]></de>
 	</description>
+
 	<iconFilename>icon_FieldsOfStories.dds</iconFilename>
 	<placeableSpecializations>
 		<specialization name="placeableFOSTool" className="PlaceableFOSTool" filename="placeables/PlaceableFOSTool.lua" />
@@ -543,6 +472,14 @@ Missionen: In späteren Versionen werden die bisherigen Gespräche um Missionen 
         <actionBinding action="IAPlaceBulkRemove">
             <binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_delete" />
         </actionBinding>
+        <!-- R21 (2026-10-27, user request): the Shift+B world-object keybind is deactivated.
+             IANeighbours.ENABLE_WORLD_OBJECT_KEYBIND == false means the action event is never
+             registered, so this binding is removed as well — the Controls menu lists no binding.
+             Restore this block (and flip the flag) to re-enable dismantle / install.
+        <actionBinding action="IAWorldObjectAction">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_b" />
+        </actionBinding>
+        -->
     </inputBinding>
 
     <actions>
@@ -550,5 +487,6 @@ Missionen: In späteren Versionen werden die bisherigen Gespräche um Missionen 
         <action name="IAMapInitDialog" />
         <action name="IAPlaceSizeSelect" />
         <action name="IAPlaceBulkRemove" />
+        <action name="IAWorldObjectAction" />
     </actions>
 </modDesc>

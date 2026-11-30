@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="It's back with you, and the brakes are done." text_de="Es steht wieder bei dir, und die Bremse ist gemacht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I've been looking out of the window already. How did it feel on the way back?" text_de="Ich hab schon aus dem Fenster geschaut. Wie hat es sich auf dem Rückweg angefühlt?" relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Like a car. The pedal bites straight away." text_de="Wie ein Auto. Das Pedal kommt sofort." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. The bill is lying here, we won't talk about that. But for that price the pedal had better last." text_de="Gut. Die Rechnung liegt hier, über die reden wir nicht. Aber für den Preis darf das Pedal jetzt auch halten." />
+  <entry id="5" previousId="4" speaker="player" text_en="It will." text_de="Es wird halten." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Then I'll go for a drive later, just to feel that it's normal again." text_de="Dann fahr ich nachher eine Runde, nur um zu merken, dass es sich wieder normal anfühlt." relationship="plus" />
+</conversation>

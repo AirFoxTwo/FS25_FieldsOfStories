@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Do your cows have names?" text_de="Haben deine Kühe Namen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Most of them. The ones that cause trouble always get one first." text_de="Die meisten. Die, die Ärger machen, kriegen immer zuerst einen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Makes sense. Trouble is memorable." text_de="Logisch. Ärger bleibt hängen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Names or numbers, they're livestock either way." text_de="Name oder Nummer, es bleibt Vieh."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Maybe. But I know which one kicks the bucket over before she does it." text_de="Vielleicht. Aber ich weiß, welche den Eimer umkippt, bevor sie es tut." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A name makes them easier to look after. That's not sentiment, that's practical." text_de="Ein Name macht sie leichter zu versorgen. Das ist keine Sentimentalität, das ist Praxis." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Which one is the troublemaker?" text_de="Welche ist die Unruhige?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The one looking at you like she's already planning something." text_de="Die, die dich anschaut, als würde sie schon was planen." relationship="plus"/>
+</conversation>

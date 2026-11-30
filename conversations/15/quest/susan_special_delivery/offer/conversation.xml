@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I have an order that has to go out today." text_de="Ich habe einen Auftrag, der heute raus muss." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Three pallets of grain are at my yard. A customer is waiting for them and I can't drive myself." text_de="Drei Paletten Getreide stehen bei mir am Hof. Ein Kunde wartet darauf, und ich kann nicht selbst fahren." />
+  <entry id="3" previousId="2" speaker="player" text_en="Why not?" text_de="Warum nicht?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Because I'm needed here. You load them up and deliver them, that's all." text_de="Weil ich hier gebraucht werde. Sie laden auf und liefern ab, das ist alles." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the delivery." text_de="Ich übernehme die Lieferung." startQuest="susan_special_delivery" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. The three pallets, nothing else." text_de="Danke. Die drei Paletten, nichts anderes." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="That's inconvenient. But I understand." text_de="Das ist ungünstig. Aber ich verstehe es." />
+</conversation>

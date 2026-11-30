@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The barley is unloaded at the official station, and the loan truck and semi-trailer are back at your yard." text_de="Die Gerste ist an der offiziellen Annahmestelle abgeladen, und Leih-LKW und Sattelauflieger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That's a relief. I wanted the whole delivery handled properly." text_de="Da bin ich erleichtert. Mir war wichtig, dass die ganze Lieferung ordentlich ankommt." />
+  <entry id="3" previousId="2" speaker="player" text_en="It is all unloaded, and the rig is back where you keep it." text_de="Alles ist abgeladen, und das Gespann steht wieder an seinem Platz." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. The sale stays on my account, and I'll settle your time separately. Thank you." text_de="Gut. Der Verkauf läuft über meine Abrechnung, deine Zeit rechne ich getrennt ab. Danke dir." relationship="plus" />
+</conversation>

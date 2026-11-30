@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two pallets of seed are waiting for me at the shop." text_de="Zwei Paletten Saatgut stehen im Laden für mich bereit." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd fetch them myself, but I'm tied up here." text_de="Ich würde sie selbst holen, aber ich häng hier fest." />
+  <entry id="3" previousId="2" speaker="player" text_en="I'll pick them up at the shop and bring them to your farm." text_de="Ich hol sie im Laden und bring sie dir auf den Hof." startQuest="emma_seed_pickup" />
+  <entry id="4" previousId="2" speaker="player" text_en="Today doesn't work for me." text_de="Heute passt das nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you! The pallets are stacked, just take them as they are." text_de="Danke dir! Die Paletten sind gestapelt, nimm sie einfach so, wie sie sind." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="No problem, then it waits until tomorrow." text_de="Kein Problem, dann wartet es bis morgen." />
+</conversation>

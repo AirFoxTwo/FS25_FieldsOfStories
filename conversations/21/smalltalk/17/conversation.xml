@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="10,11"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="What do you do with a season once it's over?" text_de="Was machst du mit einer Saison, wenn sie vorbei ist?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Compare it. Yield against inputs, field by field. That's where next year is decided." text_de="Vergleichen. Ertrag gegen Aufwand, Feld für Feld. Da entscheidet sich das nächste Jahr."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So the season gets judged afterwards." text_de="Die Saison wird also hinterher bewertet."/>
+  <entry id="4" previousId="2" speaker="player" text_en="By then it's too late to change anything." text_de="Dann ist es zu spät, um noch was zu ändern."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Too late for this year. Exactly the right moment for the next one." text_de="Zu spät für dieses Jahr. Genau der richtige Moment für das nächste." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not judging. It's the only honest record I'll get." text_de="Es ist keine Bewertung. Es ist die einzige ehrliche Aufzeichnung, die ich habe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="And if the numbers look bad?" text_de="Und wenn die Zahlen schlecht aussehen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then I find the field that did well and ask what it did differently." text_de="Dann suche ich das Feld, das gut war, und frage, was es anders gemacht hat." relationship="plus"/>
+</conversation>

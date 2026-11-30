@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My car is standing at my yard practically empty — will you pick it up and fill it?" text_de="Mein Wagen steht bei mir am Hof und ist so gut wie leer — holst du ihn und tankst ihn voll?" />
+  <entry id="2" previousId="1" speaker="npc" text_en="Between training and everything else I never get to a fuel station, and I've been running on reserve for three days." text_de="Ich komm vor lauter Training nicht zur Tankstelle, und seit drei Tagen fahre ich auf Reserve." />
+  <entry id="3" previousId="2" speaker="player" text_en="By when do you need it?" text_de="Bis wann brauchst du ihn?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Tonight would be good, and put it back in its spot — then I'll find it tomorrow morning. I'm paying for the fuel anyway, plus something for the trip." text_de="Heute Abend wäre gut, und stell ihn wieder an seinen Platz, dann finde ich ihn morgen früh. Das Tanken zahl ich dir sowieso, plus was für den Weg." />
+  <entry id="5" previousId="4" speaker="player" text_en="All right. But only because you beg so nicely." text_de="In Ordnung. Aber nur, weil du so nett bettelst." startQuest="kyle_car_pickup_refuel" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't get away today." text_de="Ich komm heute nicht los." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Good. And when the needle's up, you're owed one." text_de="Gut. Und wenn die Nadel oben steht, hast du bei mir was gut." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Fine. Then I'll push it to the pump." text_de="Schon gut. Dann schiebe ich ihn eben bis zur Zapfsäule." />
+</conversation>

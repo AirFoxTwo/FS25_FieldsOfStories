@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="My tractor is waiting on one of my fields." text_de="Mein Traktor steht noch auf einem meiner Felder." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Would you take it, give it a wash and drive it back to my homebase? Please park it there." text_de="Kannst du ihn nehmen, waschen und zu meiner Homebase zurückfahren? Stell ihn dort bitte ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="Sure, I can do that." text_de="Klar, das mache ich." startQuest="emma_tractor_wash_return" />
+  <entry id="4" previousId="2" speaker="player" text_en="I won't be able to today." text_de="Heute wird das bei mir nichts." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Thank you, that is a big help." text_de="Danke, das hilft mir sehr." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="That's all right. It can stay for now." text_de="Das ist schon okay. Er kann erst mal dort bleiben." />
+</conversation>

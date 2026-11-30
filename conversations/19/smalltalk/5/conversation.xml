@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Why do you check the fences twice?" text_de="Warum kontrollierst du die Zäune zweimal?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Because the one time I didn't, the whole lot were in the neighbour's wheat." text_de="Weil beim einzigen Mal, als ich es nicht tat, die ganze Herde im Weizen des Nachbarn stand."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That must have been a long afternoon." text_de="Das war sicher ein langer Nachmittag."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Twice seems like a waste of time." text_de="Zweimal wirkt wie verlorene Zeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="An afternoon of chasing beats a week of it. The second walk is cheap." text_de="Ein Nachmittag Treiben ist besser als eine Woche. Der zweite Rundgang ist billig." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's not a waste. It's the reason I sleep." text_de="Es ist keine verlorene Zeit. Es ist der Grund, warum ich schlafe." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll check my side of the boundary too." text_de="Ich schaue auch nach meiner Seite der Grenze."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Thank you. That helps more than you'd think." text_de="Danke. Das hilft mehr, als du denkst." relationship="plus"/>
+</conversation>

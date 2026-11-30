@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Who's really behind the village festival?" text_de="Wer steckt eigentlich wirklich hinter dem Dorffest?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Officially a committee. In practice, whoever is holding the clipboard." text_de="Offiziell ein Ausschuss. Praktisch derjenige, der die Klemmtafel hält."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And that's you." text_de="Und das bist du."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like a lot of unpaid work." text_de="Das klingt nach viel unbezahlter Arbeit."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It's unpaid, it's endless, and it's the only time people thank me without a form." text_de="Sie ist unbezahlt, sie ist endlos, und es ist die einzige Gelegenheit, bei der mir jemand ohne Formular dankt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Careful. If you sound too sympathetic, I'll put you on the list." text_de="Vorsicht. Wenn du zu verständnisvoll klingst, setze ich dich auf die Liste." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Put me on the list. I can carry tables." text_de="Setz mich auf die Liste. Ich kann Tische tragen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Excellent. Tables first, opinions afterwards." text_de="Ausgezeichnet. Erst die Tische, danach die Meinungen." relationship="plus"/>
+</conversation>

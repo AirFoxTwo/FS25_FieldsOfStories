@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's next on your list to modernise?" text_de="Was steht als Nächstes auf deiner Modernisierungsliste?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="A spreader that doses by the metre instead of by the field." text_de="Ein Streuer, der nach Metern dosiert statt nach Feld."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That would pay for itself in fertiliser." text_de="Das würde sich über den Dünger bezahlen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds like an expensive toy." text_de="Das klingt nach einem teuren Spielzeug."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is expensive. It's also the difference between feeding the crop and feeding the ditch." text_de="Es ist teuer. Es ist auch der Unterschied, ob die Pflanze oder der Graben gedüngt wird." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A toy that saves a few tonnes a year isn't a toy." text_de="Ein Spielzeug, das ein paar Tonnen im Jahr spart, ist kein Spielzeug." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Would you buy it this year?" text_de="Würdest du ihn dieses Jahr kaufen?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="If the numbers hold. I don't buy anything on a hunch." text_de="Wenn die Zahlen halten. Ich kaufe nichts aus dem Bauch heraus." relationship="plus"/>
+</conversation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The slurry tank is washed out and back on its spot, unhitched." text_de="Das Güllefass ist ausgewaschen und steht wieder abgehängt auf seinem Platz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Inside too, not just outside?" text_de="Innen auch, nicht nur außen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Inside and out, completely." text_de="Innen und außen, komplett." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good. Then the next load can go in. Thank you." text_de="Gut. Dann kann die nächste Fuhre rein. Danke." relationship="plus" />
+</conversation>

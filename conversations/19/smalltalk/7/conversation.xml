@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What's the hardest part of keeping cattle?" text_de="Was ist das Schwierigste an der Rinderhaltung?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="They can't tell you what's wrong. You have to see it before it's obvious." text_de="Sie können nicht sagen, was fehlt. Du musst es sehen, bevor es offensichtlich ist."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you watch them a lot." text_de="Du schaust ihnen also viel zu."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You can't watch them all anyway." text_de="Du kannst sowieso nicht alle im Blick haben."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="The vet comes when I say something is off. Finding that out is my job." text_de="Der Tierarzt kommt, wenn ich sage, dass etwas nicht stimmt. Das herauszufinden ist meine Arbeit." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="A vet sees them for a few minutes. I see them every day." text_de="Der Tierarzt sieht sie ein paar Minuten. Ich sehe sie jeden Tag." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="What do you look for?" text_de="Worauf achtest du?"/>
+  <entry id="8" previousId="7" speaker="npc" text_en="The one standing apart. They always stand apart first." text_de="Auf die, die abseits steht. Sie steht immer zuerst abseits." relationship="plus"/>
+</conversation>

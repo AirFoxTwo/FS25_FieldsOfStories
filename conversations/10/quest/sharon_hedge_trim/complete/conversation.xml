@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The area is mowed, the edges too." text_de="Die Fläche ist gemäht, auch an den Rändern." />
+  <entry id="2" previousId="1" speaker="npc" text_en="You're calling already? Then this cut is done." text_de="Du rufst jetzt schon an? Dann ist dieser Schnitt erledigt." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It's all down." text_de="Ist alles runter." />
+  <entry id="4" previousId="3" speaker="npc" text_en="You can tell at the edges who works carefully. Good work." text_de="An den Rändern sieht man, wer sorgfältig arbeitet. Gute Arbeit." />
+  <entry id="5" previousId="4" speaker="player" text_en="Glad it suits you." text_de="Freut mich, dass es passt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It does. Thank you." text_de="Es passt. Danke." relationship="plus" />
+</conversation>

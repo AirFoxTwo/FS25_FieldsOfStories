@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe. I'm just refueling. With gas prices like these, you think twice about it." text_de="Joe. Ich tanke gerade auf. Bei den Spritpreisen überlegt man sich das zweimal."/>
+  <entry id="2" previousId="1" speaker="player" text_en="The prices are really not cheap." text_de="Die Preise sind echt nicht ohne."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Yeah, you get used to it. But I factor that into my routes." text_de="Ja, man gewöhnt sich dran. Aber ich rechne das in meine Touren ein."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Every kilometer counts for you." text_de="Bei dir zählt ja jeder Kilometer."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Exactly. The routes consume gas, but you can't go without it." text_de="Genau. Die Touren fressen Sprit, aber ohne geht's nicht." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Hopefully the price will drop again." text_de="Hoffentlich fällt der Preis wieder."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="We'll see. I'd rather plan with what's there." text_de="Abwarten. Ich plane lieber mit dem, was ist." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="Sometimes a detour to the cheaper gas station is worth it." text_de="Manchmal lohnt sich ja ein Umweg zur günstigeren Tanke."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Detours also cost time. I'll stick to my usual route." text_de="Umwege kosten auch Zeit. Ich bleib bei der gewohnten Route." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="How's it going in the grain business?" text_de="Wie läuft's im Getreidegeschäft?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="It's going. The prices fluctuate as always. But you know that." text_de="Läuft. Die Preise schwanken wie immer. Aber das weißt du ja."/>
+  <entry id="12" previousId="11" speaker="player" text_en="At least you have an overview." text_de="Immerhin hast du den Überblick."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="You need that in this business. Otherwise, you lose quickly." text_de="Den braucht man in dem Geschäft. Sonst verlierst du schnell." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="You have to stay updated constantly." text_de="Da muss man ständig auf dem Laufenden sein."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's right. The markets don't wait." text_de="Stimmt. Die Märkte warten nicht." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I heard the yields were good lately." text_de="Ich hab gehört, die Erträge waren zuletzt gut."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It depends on the region. I rely on my numbers." text_de="Kommt auf die Region an. Ich verlasse mich auf meine Zahlen."/>
+  <entry id="18" previousId="17" speaker="player" text_en="Exactly, numbers don't lie." text_de="Genau, Zahlen lügen nicht."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Correct. I can calculate with that." text_de="Richtig. Damit kann ich kalkulieren." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="And the quality? You have to be careful there." text_de="Und die Qualität? Da muss man doch aufpassen."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="I check quality on site. There are no surprises." text_de="Qualität prüfe ich vor Ort. Da gibt's keine Überraschungen." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Have you already planned deliveries for the next season?" text_de="Hast du schon Lieferungen für die nächste Saison geplant?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Contracts are running. I won't reveal more." text_de="Verträge laufen. Mehr verrate ich nicht." relationship="minus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Your pickup looks like it means business." text_de="Dein Pickup sieht nach Arbeit aus."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="It does what it should. I don't expect more." text_de="Er tut, was er soll. Mehr erwarte ich nicht."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Does it keep you reliably on the road?" text_de="Hält er dich zuverlässig auf der Straße?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="So far, no breakdowns. Maintenance pays off." text_de="Bisher keine Ausfälle. Wartung zahlt sich aus." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="For the area, a pickup like that is practical." text_de="Für die Gegend ist so ein Pickup praktisch."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Practical yes, but also expensive to maintain." text_de="Praktisch ja, aber auch teuer im Unterhalt." relationship="plus"/>
+  <entry id="30" previousId="25" speaker="player" text_en="Does it run on diesel or gasoline?" text_de="Läuft er mit Diesel oder Benzin?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Diesel. The better choice for my tours." text_de="Diesel. Für meine Touren die bessere Wahl."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Diesel is more expensive, but lasts longer." text_de="Diesel ist zwar teurer, aber hält länger."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="The consumption balances out. I drive a lot." text_de="Im Verbrauch gleicht sich das aus. Ich fahre viel." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="Watch out for the filter, it often causes trouble." text_de="Achte auf den Filter, der macht oft Ärger."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Maintenance is done. I don't rely on luck." text_de="Wartung wird gemacht. Ich verlasse mich nicht auf Glück." relationship="minus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Have you ever thought about a hybrid?" text_de="Hast du schon mal über einen Hybrid nachgedacht?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Not sensible for my work. I need a loading area." text_de="Für meine Arbeit nicht sinnvoll. Ich brauch Ladefläche." relationship="plus"/>
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I want to offer you a delivery contract." text_de="Ich möchte Ihnen einen Liefervertrag anbieten." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I'd rather discuss the terms in person. I'll send you the meeting place: my farm, at 10 a.m." text_de="Die Konditionen bespreche ich lieber persönlich. Ich schicke Ihnen den Treffpunkt: mein Hof, um 10 Uhr." />
+  <entry id="3" previousId="2" speaker="player" text_en="What would the arrangement cover?" text_de="Was würde die Vereinbarung umfassen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="How we coordinate deliveries and keep the terms clear for both sides. We'll go through the draft together." text_de="Wie wir die Lieferungen abstimmen und die Konditionen für beide Seiten klar halten. Den Entwurf gehen wir gemeinsam durch." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll be at your farm at 10 a.m." text_de="Ich komme um 10 Uhr zu Ihnen auf den Hof." startQuest="susan_contract_talk" />
+  <entry id="6" previousId="4" speaker="player" text_en="I don't have time for a talk right now." text_de="Für ein Gespräch habe ich gerade keine Zeit." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. I'll expect you at 10 a.m." text_de="Danke. Ich erwarte Sie um 10 Uhr." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. The offer stands." text_de="Verstehe. Das Angebot bleibt bestehen." />
+</conversation>

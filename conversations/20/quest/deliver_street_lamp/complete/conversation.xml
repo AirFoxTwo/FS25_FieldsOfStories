@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The lamp is delivered." text_de="Die Laterne ist abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Carried carefully?" text_de="Vorsichtig getragen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Carefully, top first." text_de="Vorsichtig, oben zuerst." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Now the yard is clear again." text_de="Jetzt ist der Hof wieder frei." />
+  <entry id="5" previousId="4" speaker="player" text_en="Looks different straight away." text_de="Sieht gleich anders aus." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

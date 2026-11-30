@@ -2,12 +2,16 @@
 <l10n>
 	<translationContributors/>
 	<texts>
+            <text name="input_IAMapNodesDebug" text="相対マップターゲットを表示"/>
+            <text name="input_IAMapNodeFocus" text="次のターゲットにフォーカス"/>
+            <text name="input_IAMapNodeFocusBack" text="前のターゲットにフォーカス"/>
+            <text name="input_IAMapNodeFocusNextI3D" text="i3d エントリがある次のターゲットにフォーカス"/>
             <text name="gui_dialog_title" text="会話:"/>
             <text name="gui_dialog_answerlabel" text="あなた:"/>
             <text name="gui_dialog_button_ok" text="OK"/>
             <text name="gui_dialog_button_cancel" text="キャンセル"/>
             <text name="ui_ingameMenuFieldsOfStories" text="Fields of Stories"/>
-            <text name="input_IAStartConversation" text="会話 / 電話"/>
+            <text name="input_IAStartConversation" text="話す / 電話を開く"/>
             <text name="input_IAUsePhone" text="電話を使う"/>
             <text name="gui_hud_start_conversation" text="会話を始める"/>
             <text name="gui_voice_pack_warn_title" text="Fields of Stories – ボイスパック"/>
@@ -61,6 +65,7 @@
             <text name="fos_char_homebase_name_21" text="ブライアン・ウィンター（隣人、農家）"/>
             <text name="fos_char_homebase_desc_21" text="ブライアン・ウィンターの家。"/>
             <text name="gui_phone_message" text="着信中"/>
+            <text name="gui_phone_calling" text="Calling %s…"/>
             <text name="gui_phone_answer" text="応答"/>
             <text name="gui_phone_decline" text="拒否"/>
             <text name="gui_phone_close" text="閉じる"/>
@@ -137,12 +142,16 @@
             <text name="gui_help_conversations_title" text="出会いと会話"/>
             <text name="gui_help_conversations_body" text="隣人はマップのあちこちに散らばって生活しています。彼らと出会い、話すことは、リアルな行動パターンと並んで、この MOD の中心的な部分です。&#10;&#10;会話の始め方:&#10;1. キャラクターに徒歩で近づきます。十分近づくと（約 5 メートル）、「会話を始める」アクションを実行できます。&#10;2. Shift+R を押して会話を始めます。&#10;3. 会話を聞くか、字幕を読みます。&#10;4. 複数のセリフが表示されたら、自分が言いたいものを選びます。選択によって会話と関係の変化が形作られます。&#10;5. 将来的には、雑談と実際の行動（例: 機械を借りる）の両方について話せるようになります。&#10;&#10;人を探す: キャラクターはマップ全体に現れます。車両に乗った農家には通常近づきにくいですが、徒歩で約 20 メートルまで近づくと、停止してエンジンを切り、しばらくして降りてくるので話すことができます。&#10;&#10;音声付き会話は、ボイスパックがインストールされているときに再生されます。ない場合は、テキストを読むだけで済みます。"/>
             <text name="gui_help_controls_title" text="操作"/>
-            <text name="gui_help_controls_body" text="Shift+R: 近くの人と会話を始めます。近くに誰もいない場合は、代わりに電話が開きます。&#10;Shift+F3: Fields of Stories のストーリーと設定メニューを開きます。&#10;&#10;建設メニュー内（Fields of Stories のマーカーを配置中）:&#10;Shift+Q: 地点サイズを変更します。&#10;Shift+Delete: 選択した種類の地点をすべて削除します。"/>
+            <text name="gui_help_controls_body" text="Shift+R: 近くの人と会話を始めます。近くに誰もいない場合は、代わりに電話が開きます。&#10;SHIFT+F3 で電話（電話、Social、設定、Setup アプリ）を開きます。&#10;&#10;建設メニュー内（Fields of Stories のマーカーを配置中）:&#10;Shift+Q: 地点サイズを変更します。&#10;Shift+Delete: 選択した種類の地点をすべて削除します。"/>
             <text name="gui_help_relationships_title" text="関係"/>
             <text name="gui_help_relationships_body" text="各隣人は、あなたについてどう感じているかを覚えています。良い出会いは時間とともに信頼を築き、悪い出会いはあなたに代償をもたらします。&#10;&#10;仕組み:&#10;- 各キャラクターには関係レベル（1 から開始）と、次のレベルへ向けて貯まるポイントがあります。&#10;- 友好的な会話はポイントを獲得します（そしてそれに見合う小さな現金報酬）。&#10;- ポイントバーが満杯になると関係レベルが上がり、ポイントは次のレベルのためにリセットされます。より高いレベルはより多くのポイントを必要としますが、到達時にはより大きなボーナスも与えられます。&#10;- 失礼または軽蔑的な返答はポイントを失うことがあります。時には、一見友好的な返答でも否定的な感情を引き起こし、関係を悪化させることがあります。ポイントは決して 0 未満にはならず、すでに到達したレベルを下げることもありません。&#10;&#10;圃場契約も関係します: 完了した契約はその農家との関係を改善し、失敗・キャンセル・期限切れは同じ量だけ低下させます。&#10;&#10;会話の終わりには、「関係が改善されました」や「関係レベルが上がりました」などのメッセージが表示されます。"/>
             <text name="gui_help_story_title" text="ストーリータブ"/>
             <text name="gui_help_story_body" text="ストーリータブでは、各キャラクターと彼らとの関係をすばやく確認できます。Shift+F3 でメニューを開き、ストーリータブを選択します。&#10;&#10;左側には全隣人のスクロール可能なリストがあり、名前をクリックして選択します。右側には、選択したキャラクターのポートレート、現在の関係（知人、友人、家族など）、関係レベル、次のレベルまでに獲得した関係ポイントを示す進行バーが表示されます。&#10;&#10;すでに誰と仲が良く、誰をもっと頻繁に訪ねるべきかを一目で把握するために使います。ポイントとレベルの獲得・喪失の仕組みについては「関係」トピックをご覧ください。"/>
-            <text name="gui_help_contracts_title" text="圃場契約と電話"/>
+                        <text name="gui_help_quests_title" text="クエスト"/>
+            <text name="gui_help_quests_body" text="クエストは、近隣住民や他のキャラクターから依頼される個人タスクです。依頼がある場合は電話で届きます。会話中に始まるクエストもあります。会話で受諾または辞退してください。依頼はキャラクターとの関係やクエスト条件によって決まるため、いつでもすべてのクエストを受けられるわけではありません。&#10;&#10;受諾後、ゲーム内の契約/ミッション一覧でクエストを確認できます。一覧と HUD で現在の目標と進行状況を確認してください。手順には、農作業、配達、面会、借りた機材の使用/返却などがあります。正確な条件は現在の目標に表示されます。制限時間のあるクエストもあります。&#10;&#10;完了すると、表示された報酬（お金、関係ポイント、アイテム、車両など）を獲得できます。契約一覧からキャンセルしたり期限を過ぎたりすると、クエストが失敗し、依頼主との関係が悪化する場合があります。借りた機材や予約した機材は返却または解放されます。"/>
+            <text name="gui_help_phone_navigation_note" text="SHIFT+F3 で電話（電話、Social、設定、Setup アプリ）を開きます。以下の古い説明で「メニューを開く」とある場合はクラシックメニューを指します。設定 &gt; クラシックメニューを開く、から開いてください。Social では近隣住民の情報、関係、日程を確認でき、Setup から建設メニューを開けます。"/>
+            <text name="gui_help_call_limits_note" text="電話の設定またはゲーム設定で、農作業の電話とクエスト依頼の1日あたりの上限を個別に設定できます。"/>
+<text name="gui_help_contracts_title" text="圃場契約と電話"/>
             <text name="gui_help_contracts_body" text="農家は時に、処理できる以上の農作業を抱えており、助けを求めて電話してきます。これらの申し出は、彼らの畑での実際の有償作業です。完了すべき一連の畑を任せてくれることもあります。&#10;&#10;電話:&#10;1. 農家は日中（おおよそ 08:00 から 15:00 の間）に電話してくることがあります。着信音が聞こえ、着信通知が表示されます。&#10;2. 電話を開いて「応答」を押すと申し出を聞けます。「拒否」/ Esc で断ります。&#10;3. 同じ農家が後で再試行することがあります。契約電話には 1 日の上限があります（ゲーム設定で設定可能）。まったく応答しない場合、合計 3 回の追加の電話試行があります。&#10;&#10;仕事の選択: 電話の会話では、通常、畑の全面積または前半分だけを受け入れ、自分の装備を使うか隣人の機械を借りるかを選べます。これには農家が自分の機械を手放せる必要があります。もちろん、単に依頼を断ることもできます。&#10;&#10;借りない場合: 自分の機械で契約を遂行します。仕事はヘクタール単位で支払われ、畑が必要な状態に達した時点で完了と見なされます。畑はサンプリングポイントで確認され、完了しきい値はゲーム設定で設定できます。&#10;&#10;これらの契約は常に電話で依頼され、承諾後にのみ通常のミッションメニューに表示されます。&#10;&#10;報酬と評判: 完了した契約は報酬を支払い、その農家との関係を改善します。失敗、キャンセル、期限切れはその逆です。"/>
             <text name="gui_help_contracts_body2" text="借りる場合: 隣人は必要な装備を正確に貸してくれます（ただしウェイトとトラクターは貸し出されません）。必要な場合、借りた機械は種子、散布液、肥料、堆肥、スラリーで満たされた状態で開始され、必要に応じて隣人の農場で補充できます。&#10;借りることは、自分の装備を使うよりもわずかに低い報酬を意味します。重要: 借りた装備での契約は、借りた各機械を隣人の農場へ戻してそこで切り離すまで 99 パーセントのままです。そのとき初めて契約は完了と見なされます。&#10;&#10;装備を借りる場合、マップ上に機械をどこで受け取れるかを示すマーカーがあります。そこで消耗品（スラリー、種子、除草剤など）を補充し、契約の最後に機械を再び駐車できます。"/>
             <text name="gui_help_contracts_body3" text="収穫と納入の契約&#10;&#10;一部の農作業契約では、収穫物の納入も必要です:&#10;&#10;収穫物の納入: 作物（トウモロコシ、小麦、菜種など）を収穫し、穀物を農家のサイロへ納入します。ゲームはコンバインが集めたものを追跡し、納入したものと比較します。収穫した量の少なくとも 99 % を納入する必要があります。&#10;&#10;草刈りの納入: 草を刈り、（ベールまたはばらで）農家のサイロへ納入します。&#10;&#10;受け取りと納入: 作物を収穫または刈り取り、マップ上で赤い円で示された農家のサイロへ運びます。サイロは契約期間中、一時的にアクセス可能です。別の場所への排出（例: 作物の販売）はカウントされません。&#10;&#10;消耗品の作業（石灰、肥料、スラリー、散布、種子、堆肥）: 農家のサイロには必要な消耗品が満たされているので、購入する代わりにそこで装備を補充できます。&#10;&#10;複数の納入契約が同じサイロと作物タイプを共有する場合、納入はそれらの間で比例配分されます。&#10;&#10;タスクリスト: ミッション詳細には、農作業、納入、（機械を借りた場合は）装備の返却が、現在の納入進捗とともに別々のタスクとして表示されます。&#10;&#10;強制完了: 契約メニューの「強制完了」ボタンは、ほぼ完了した契約（70 % 超）を締めます。&#10;&#10;進捗表示:&#10;0-80 % は農作業をカバーし、80-99 % は農作業が完了したが納入がまだ保留中であることを意味します。100 % で両方が完了です。支払いを受け取るにはミッションメニューで契約を回収してください。&#10;&#10;納入ボーナス:&#10;農家は収穫物がすべて納入されることを期待しています。自分のために何も残さないでください。契約が 100 % に達した後も納入を続けられます。回収時に、完了時点でサイロにあった量を超える余剰は +50 の関係ボーナスを与えます。"/>
@@ -165,6 +174,8 @@
             <text name="gui_help_voices_body" text="会話は完全に音声化できます。音声は別のボイスパックとして提供され、MOD 自体を小さく保てます。&#10;&#10;ボイスパックのインストール: ボイスパックをダウンロードし（正確なダウンロード場所は MOD の GitHub ページをご覧ください: AirFoxTwo/FS25_FieldsOfStories）、その「conversations」フォルダーが MOD の modSettings フォルダー（modSettings/FS25_FIELDS_OF_STORIES）に入るように展開します。パックがないか古い場合は、「再確認」と「無視」ボタン付きの警告ダイアログが表示されます。なくてもプレイを続けられます。会話は引き続き字幕を表示します。音声がないだけです。&#10;&#10;言語: MOD は英語とドイツ語に完全に翻訳されています。表示テキストは自動的にゲームの言語に従います。ボイスパックは対応する英語版とドイツ語版があり、MOD はインストールされたパックに一致する音声を再生し、そうでない場合はゲーム言語に一致する音声を再生します。&#10;&#10;会話の生成（上級）: 各キャラクターには、あなたとの独自の会話テキストがあります。合計すると、1 万を超える書き起こし・音声化された会話パートになります。各会話は手動で確認されています（少なくとも妥当性について）。ただし、表現や文法の誤りを完全に排除することはできません。&#10;&#10;音声の生成（上級）: 各キャラクターには、テキスト読み上げの音声設計から生成された独自の声があります。これらの声は、ローカルの NVIDIA RTX 5080 で音声クローンによってすべての会話テキスト用に録音されます。計画では、さらなる最適化、あるいは本物の声優によって品質を向上させる予定ですが、それには多大な労力が必要です。"/>
             <text name="gui_help_support_title" text="サポートとフィードバック"/>
             <text name="gui_help_support_body" text="バグを見つけましたか、それとも MOD を改善するアイデアがありますか? フィードバックは大歓迎です。&#10;&#10;フィードバック、バグ報告、機能リクエストは、MOD の GitHub ページから送るのが最適です: AirFoxTwo/FS25_FieldsOfStories&#10;&#10;問題を報告する際は、以下を含めると非常に助かります:&#10;- 何が起き、何を期待していたかの簡単な説明&#10;- 再現手順&#10;- プレイしているマップ&#10;- 添付できるならログファイル&#10;&#10;明確で詳細な報告は修正を大幅に加速します。Fields of Stories の改善にご協力いただきありがとうございます。"/>
+            <text name="gui_help_autodrive_title" text="AutoDriveでの移動"/>
+            <text name="gui_help_autodrive_body" text="オプション：AutoDrive MODを導入すると、隣人は次の場所に突然現れるのではなく、活動の合間にAutoDriveのネットワーク上を車両で移動します。&#10;&#10;必要条件：&#10;- AutoDrive MODがインストールされ、有効になっていること。&#10;- マップに、隣人の拠点と訪れる場所（作業場、店、畑など）を結ぶ100以上のウェイポイントを持つAutoDriveネットワークがあること。自分でネットワークを作成するか、AutoDriveで既成のルートパッケージを読み込んでください。&#10;- 設定「AutoDrive同時走行の上限」が「無効」（初期値）になっていないこと。この設定はスマートフォンの設定アプリとゲーム設定にあります。&#10;&#10;セーブデータの読み込み後、「FoS:」通知でAutoDriveとネットワークが検出されたかどうかが表示されます。&#10;&#10;仕組み：&#10;- 隣人の活動が終わり、次の活動が別の場所で行われる場合、隣人はAutoDriveでそこへ移動します。&#10;- 次の活動に別の機械や作業機が必要な場合、隣人はまず帰宅し、拠点で装備を交換してから新しい場所へ向かいます。&#10;- 「AutoDrive同時走行の上限」は同時に道路を走る隣人の数を制限します。値を大きくすると賑やかになりますが、より多くの処理負荷がかかります。&#10;- ルートが見つからない、または車両が動けなくなった場合、移動は終了し、隣人はそのまま次の場所で活動を続けます。"/>
             <text name="gui_mapinit_remove_mod_disclaimer" text="注意: この後、ゲームを保存する必要があります。"/>
             <text name="gui_mapinit_remove_mod" text="MOD データを削除"/>
             <text name="gui_mapinit_open_construction_menu" text="建設メニューを開く"/>
@@ -345,6 +356,24 @@
             <text name="ia_mission_borrow_pickup_marker" text="借りた装備の受け取り"/>
             <text name="ia_mission_borrow_yard_marker" text="借りた装備 — 受け取りと返却"/>
             <text name="ia_settings_section_title" text="Fields of Stories"/>
+            <text name="ia_settings_fieldworkCallsPerDay_title" text="1 日あたりの農作業電話"/>
+            <text name="ia_settings_fieldworkCallsPerDay_info" text="全隣人からの農作業電話の 1 日あたりの上限。"/>
+            <text name="ia_settings_questCallsPerDay_title" text="1 日あたりのクエスト電話"/>
+            <text name="ia_settings_questCallsPerDay_info" text="全隣人からのクエスト依頼電話の 1 日あたりの上限。"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_title" text="AutoDrive同時走行の上限"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_info" text="全NPCで同時に実行できるAutoDrive走行の最大数。無効 = 走行は開始されません。無制限 = 上限なし。"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_disabled" text="無効"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_1" text="1"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_2" text="2"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_3" text="3"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_4" text="4"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_5" text="5"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_6" text="6"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_7" text="7"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_8" text="8"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_9" text="9"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_10" text="10"/>
+            <text name="ia_settings_maxParallelAutoDriveDrives_unlimited" text="無制限"/>
             <text name="ia_settings_contractCallsPerDay_title" text="1 日あたりの契約電話"/>
             <text name="ia_settings_contractCallsPerDay_info" text="全隣人を合わせた、ゲーム内 1 日あたりの契約電話の最大数。"/>
             <text name="ia_settings_contractCallsPerDay_none" text="なし"/>
@@ -354,7 +383,7 @@
             <text name="ia_settings_contractCallsPerDay_4" text="4"/>
             <text name="ia_settings_contractCallsPerDay_unlimited" text="無制限"/>
             <text name="ia_settings_missionOfferMode_title" text="ミッション提供モード"/>
-            <text name="ia_settings_missionOfferMode_info" text="クラシック: バニラミッションはマップ上に残り、契約電話はありません。リアル: 隣人からの契約電話のみで、バニラミッションは削除されます。"/>
+            <text name="ia_settings_missionOfferMode_info" text="クラシック：標準の畑仕事契約がマップに残ります。リアル：近隣住民から畑仕事の依頼電話があり、標準契約は無効になります。"/>
             <text name="ia_settings_missionOfferMode_classic" text="クラシック"/>
             <text name="ia_settings_missionOfferMode_realistic" text="リアル"/>
             <text name="ia_settings_contractMaxFieldsPerNeighbour_title" text="隣人ごとの契約畑"/>
@@ -390,5 +419,65 @@
             <text name="ia_settings_voiceVolume_100" text="100 %"/>
             <text name="ia_npc_unavailable" text=" （利用不可）"/>
             <text name="gui_language" text="jp"/>
+            <text name="gui_phone_settings_advanced" text="旧メニューを開く"/>
+            <text name="ia_quest_started" text="クエスト開始：%s"/>
+            <text name="ia_quest_title" text="クエスト"/>
+            <text name="ia_quest_exit_vehicle" text="降車"/>
+            <text name="ia_quest_completed" text="クエスト完了：%s"/>
+            <text name="ia_quest_failed" text="クエスト失敗：%s"/>
+            <text name="ia_quest_reward" text="クエスト報酬：%s"/>
+            <text name="ia_quest_mission_title" text="%sへのクエスト"/>
+            <text name="ia_quest_character_fallback" text="キャラクター %s"/>
+            <text name="ia_quest_unknown_giver" text="不明"/>
+            <text name="ia_quest_mission_not_acceptable" text="この契約は近隣住民との会話中にのみ受注できます。"/>
+            <text name="ia_quest_loan_vehicle_label" text="貸出車両"/>
+            <text name="ia_quest_loading_world_objects" text="オブジェクトを検索中 …"/>
+            <text name="ia_quest_loading_world_objects_hint" text="マップをバックグラウンドでスキャンしています — ゲームはそのまま続行できます。"/>
+            <text name="ia_quest_details_steps" text="進行状況"/>
+            <text name="ia_quest_details_task" text="現在のタスク"/>
+            <text name="ia_quest_details_relationship" text="関係"/>
+            <text name="gui_phone_call_contact" text="%sに電話"/>
+            <text name="gui_phone_quest_call_hint" text="今すぐ%sに電話するには、連絡先ボタンを押してください。"/>
+            <text name="gui_phone_contacts_heading" text="連絡先"/>
+            <text name="gui_phone_missed_call" text="不在着信"/>
+            <text name="gui_phone_idle_greeting" text="現在、着信はありません。近隣住民は畑に出ています。"/>
+            <text name="gui_phone_idle_contacts_empty" text="連絡先はまだありません。まずマップで近隣住民に会いましょう。"/>
+            <text name="gui_phone_contact_level" text="レベル %s"/>
+            <text name="gui_phone_list_prev" text="前へ"/>
+            <text name="gui_phone_list_next" text="次へ"/>
+            <text name="gui_phone_page_indicator" text="%s / %s"/>
+            <text name="gui_phone_connecting" text="通話を接続中 …"/>
+            <text name="gui_phone_no_answer" text="応答なし"/>
+            <text name="gui_phone_hangup" text="通話を終了"/>
+            <text name="gui_phone_menu_help" text="どのようなご用件ですか？"/>
+            <text name="gui_phone_decline_offer" text="今は都合がつきません"/>
+            <text name="gui_phone_decline_offer_reply" text="もちろん、大丈夫です。また今度にしましょう。"/>
+            <text name="gui_phone_missed_callback_greeting" text="もしもし、電話をくれた？"/>
+            <text name="gui_phone_app_back" text="戻る"/>
+            <text name="gui_phone_app_phone" text="電話"/>
+            <text name="gui_phone_app_social" text="Social"/>
+            <text name="gui_phone_app_settings" text="設定"/>
+            <text name="gui_phone_app_setup" text="Setup"/>
+            <text name="gui_phone_app_map" text="マップ"/>
+            <text name="gui_phone_map_place_size" text="地点サイズ"/>
+            <text name="gui_phone_map_character" text="キャラクター（拠点）"/>
+            <text name="gui_phone_map_types_heading" text="地点の種類"/>
+            <text name="gui_phone_map_save" text="地点を保存"/>
+            <text name="gui_phone_map_save_fmt" text="地点を保存：%s"/>
+            <text name="gui_phone_map_generate" text="地点を生成"/>
+            <text name="gui_phone_map_nudge" text="車両を左に移動"/>
+            <text name="gui_phone_map_generated" text="地点マーカーを生成しました。"/>
+            <text name="gui_phone_map_nudged" text="車両を左に5 m移動しました。"/>
+            <text name="gui_phone_map_unavailable" text="現在、マップツールは利用できません。"/>
+            <text name="gui_phone_social_heading" text="近隣住民"/>
+            <text name="gui_phone_social_empty" text="近隣住民はまだ見つかりません。"/>
+            <text name="gui_phone_social_relationship" text="関係"/>
+            <text name="gui_phone_social_points_fmt" text="%s / %s"/>
+            <text name="gui_phone_social_vehicles" text="車両"/>
+            <text name="gui_phone_social_situation" text="現在の状況"/>
+            <text name="gui_phone_social_schedule" text="畑仕事の予定"/>
+            <text name="ia_autodrive_startup_absent" text="AutoDriveが検出されませんでした。利用可能なAutoDriveのコース／ネットワークがありません。"/>
+            <text name="ia_autodrive_startup_course" text="AutoDriveを検出しました。コース／ネットワークを利用できます（ウェイポイント数：%s）。"/>
+            <text name="ia_autodrive_startup_no_course" text="AutoDriveを検出しましたが、利用可能なコース／ネットワークがありません。"/>
 	</texts>
 </l10n>

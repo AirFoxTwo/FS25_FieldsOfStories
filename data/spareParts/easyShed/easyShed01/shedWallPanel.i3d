@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="shedWallPanel" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="3" filename="../../../../textures/props/shed/shed_panel_diffuse.dds"/>
+    <File fileId="4" filename="../../../../textures/props/shed/shed_panel_normal.dds"/>
+    <File fileId="5" filename="../../../../textures/props/shed/shed_panel_specular.dds"/>
+    <File fileId="6" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="lambert_col" materialId="1" diffuseColor="0.8 0.8 0.8 1" specularColor="0.501961 1 0">
+    </Material>
+    <Material name="Shed_WallPanel" materialId="2" customShaderId="6">
+      <Texture fileId="3"/>
+      <Normalmap fileId="4"/>
+      <Glossmap fileId="5"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="shedWallPanel.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="shedWallPanel_col" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x4003c" collisionFilterMask="0xfffffbff" restitution="0.1" staticFriction="1.3" dynamicFriction="1.1" density="0.0512673" nodeId="6" castsShadows="true" receiveShadows="true" nonRenderable="true" materialIds="1">
+      <Shape name="shedWallPanel" shapeId="2" nodeId="7" castsShadows="true" receiveShadows="true" materialIds="2"/>
+    </Shape>
+  </Scene>
+
+</i3D>

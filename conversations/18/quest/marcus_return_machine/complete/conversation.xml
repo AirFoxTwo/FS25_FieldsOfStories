@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The tractor is back in your yard." text_de="Der Traktor steht wieder in deinem Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Right where he belongs?" text_de="Genau da, wo er hin soll?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Parked and ready for tomorrow." text_de="Abgestellt und bereit für morgen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Good, then I don't have to go out again tonight." text_de="Gut, dann muss ich heute Abend nicht noch mal raus." />
+  <entry id="5" previousId="4" speaker="player" text_en="One point less on the list." text_de="Ein Punkt weniger auf der Liste." />
+  <entry id="6" previousId="5" speaker="npc" text_en="One thing less to think about. Thanks." text_de="Eine Sache weniger, an die ich denken muss. Danke." relationship="plus" />
+</conversation>

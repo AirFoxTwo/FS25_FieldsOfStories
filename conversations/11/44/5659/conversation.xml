@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I just stumbled upon a breathing technique that's really simple." text_de="Hey Joe, ich bin hier grad über 'ne Atemtechnik gestolpert, die ist echt simpel."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What kind of technique?" text_de="Was für 'ne Technik?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Long exhalation, just breathe out and calm the body down. No equipment, no frills." text_de="Langes Ausatmen, einfach ausatmen und den Körper runterfahren. Kein Gerät, kein Schnickschnack."/>
+  <entry id="4" previousId="3" speaker="player" text_en="So just breathing out slowly?" text_de="Also einfach nur langsam ausatmen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yes, just consciously exhale longer than you inhale. It calms the nervous system." text_de="Ja, einfach bewusst länger ausatmen als einatmen. Das beruhigt das Nervensystem."/>
+  <entry id="6" previousId="5" speaker="player" text_en="That sounds like something I should try." text_de="Das klingt nach was, das ich mal ausprobieren sollte."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="You could test it, maybe just take a few breaths after the next session." text_de="Kannst du ja mal testen, vielleicht nach der nächsten Einheit einfach ein paar Atemzüge." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="And that's really enough, just exhaling longer?" text_de="Und das reicht wirklich, nur länger ausatmen?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Yes, indeed. The body reacts to long exhalation, that's the trick." text_de="Ja, tatsächlich. Der Körper reagiert auf das lange Ausatmen, das ist der Trick." relationship="plus"/>
+  <entry id="10" previousId="3" speaker="player" text_en="Sounds almost too easy to be effective." text_de="Klingt fast zu easy, um was zu bringen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Don't underestimate it, the effect is really noticeable when you do it a few times." text_de="Unterschätz das nicht, die Wirkung ist echt spürbar, wenn man's ein paar Mal macht."/>
+  <entry id="12" previousId="11" speaker="player" text_en="How often do you do that a day?" text_de="Wie oft machst du das am Tag?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Once after training is usually enough, but I sometimes do it in between as well." text_de="Einmal nach dem Training reicht meistens, ich mach's aber auch manchmal zwischendurch." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Hmm, I'm more the type for intense things." text_de="Hmm, ich bin eher der Typ für intensive Sachen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="I understand, but these calming things can also contribute to performance." text_de="Versteh ich, aber diese ruhigen Sachen können auch was für die Leistung tun." relationship="plus"/>
+  <entry id="16" previousId="3" speaker="player" text_en="Do you do this after every training?" text_de="Machst du das nach jedem Training?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Yes, usually right after training, as a conclusion." text_de="Ja, meistens direkt nach dem Training, so als Abschluss."/>
+  <entry id="18" previousId="17" speaker="player" text_en="I should also incorporate that into my routine." text_de="Ich sollte das auch mal in meine Routine einbauen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, just keep at it, then it becomes a habit." text_de="Ja, einfach dranbleiben, dann wird's zur Gewohnheit." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Does that also help against muscle soreness?" text_de="Hilft das auch gegen Muskelkater?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Can help, because it promotes blood circulation and relaxes the body." text_de="Kann helfen, weil es die Durchblutung fördert und den Körper entspannt." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="You and reading? I thought you were just at the gym." text_de="Du und lesen? Dachte, du bist nur im Gym."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Yeah, sometimes I need a break from lifting. Reading keeps the mind sharp." text_de="Ja, manchmal brauch ich auch mal 'ne Pause vom Eisen. Lesen hält den Kopf fit."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Is the book good?" text_de="Ist das Buch gut?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="So far I find it good, easy to read and no complicated concepts." text_de="Bisher find ich's gut, leicht zu lesen und keine komplizierten Konzepte."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Can you lend me the book?" text_de="Kannst du mir das Buch mal leihen?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Sure, when I'm done, you can have it." text_de="Klar, wenn ich durch bin, kannst du's haben." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Are there more exercises in it?" text_de="Gibt's da noch mehr Übungen drin?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="A few, but I found the breathing technique the simplest." text_de="Ein paar, aber die Atemtechnik fand ich am simpelsten." relationship="plus"/>
+  <entry id="30" previousId="23" speaker="player" text_en="You seem so calm while doing it." text_de="Du wirkst so ruhig dabei."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Reading has a meditative quality, I can only recommend it to you." text_de="Lesen hat schon was Meditatives, kann ich dir nur empfehlen." relationship="plus"/>
+  <entry id="32" previousId="23" speaker="player" text_en="I didn't even know you read." text_de="Wusste gar nicht, dass du liest."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I read now and then, mostly when I want to unwind." text_de="Ich les halt ab und zu, meistens wenn ich runterfahren will." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="I thought regeneration was just sleeping and eating." text_de="Ich dachte, Regeneration wär nur Schlafen und Essen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Sure, but active recovery makes a difference. This exercise is basically designed for that." text_de="Klar, aber die aktive Erholung macht 'nen Unterschied. Die Übung hier ist quasi dafür gemacht."/>
+  <entry id="36" previousId="35" speaker="player" text_en="What exactly does it bring?" text_de="Was bringt das genau?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Above all, it helps to lower the pulse faster and to relax." text_de="Vor allem hilft's, den Puls schneller zu senken und locker zu werden." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="So right after the last set?" text_de="Also direkt nach dem letzten Satz?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Exactly, take a deep breath and switch your body to rest." text_de="Genau, einmal tief durchatmen und den Körper auf Ruhe umstellen." relationship="plus"/>
+  <entry id="40" previousId="35" speaker="player" text_en="I'm always too worn out for something like that after training." text_de="Ich bin nach dem Training immer zu platt für sowas."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="I can understand that, but the exercise really doesn't require any energy, just conscious breathing." text_de="Kann ich verstehen, aber die Übung braucht echt keine Energie, nur bewusstes Atmen." relationship="plus"/>
+</conversation>

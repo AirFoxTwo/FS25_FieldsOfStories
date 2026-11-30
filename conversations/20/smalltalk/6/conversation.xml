@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How is the village project coming along?" text_de="Wie läuft das Dorfprojekt?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Slowly. Everyone agrees it should happen and nobody agrees where the bench goes." text_de="Langsam. Alle finden, es soll passieren, und keiner weiß, wohin die Bank soll."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's how these things always go." text_de="So läuft das immer."/>
+  <entry id="4" previousId="2" speaker="player" text_en="A bench is hardly worth all those meetings." text_de="Eine Bank ist die vielen Sitzungen kaum wert."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is. People sit down and start talking. That's the whole point." text_de="Ist sie. Leute setzen sich hin und fangen an zu reden. Das ist der ganze Sinn." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="It's a bench. It'll still be a bench after the third meeting." text_de="Es ist eine Bank. Sie bleibt eine Bank, auch nach der dritten Sitzung." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd lend a hand if you needed one." text_de="Ich würde mit anpacken, wenn du jemanden brauchst."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="I'll remember that. Bring gloves, we'll need them." text_de="Ich merke mir das. Bring Handschuhe mit, wir brauchen sie." relationship="plus"/>
+</conversation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your cultivator is clean and back at your homebase." text_de="Dein Kultivator ist sauber und wieder bei deiner Homebase." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Thank you. It is a relief to know it is taken care of." text_de="Danke. Es ist eine Erleichterung, dass das erledigt ist." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="No problem. I'm glad it worked out." text_de="Gern. Schön, dass es geklappt hat." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Me too. I appreciate it." text_de="Das finde ich auch. Danke dir." />
+</conversation>

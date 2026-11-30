@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The wood beams are delivered." text_de="Die Holzträger sind abgeliefert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="All in place?" text_de="Alles an Ort und Stelle?" />
+  <entry id="3" previousId="2" speaker="player" text_en="All there, nothing slipped." text_de="Alles da, nichts verrutscht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="One pallet less for me to drive around." text_de="Eine Palette weniger, um die ich rumrangieren muss." />
+  <entry id="5" previousId="4" speaker="player" text_en="The yard thanks you." text_de="Der Hof dankt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thank you!" text_de="Danke dir!" relationship="plus" />
+</conversation>

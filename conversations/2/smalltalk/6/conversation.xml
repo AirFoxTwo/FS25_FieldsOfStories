@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Where do you actually keep your receipts?" text_de="Wo bewahrst du deine Belege eigentlich auf?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="In a shoebox. In the office. Under another shoebox, I think." text_de="In einem Schuhkarton. Im Büro. Unter einem anderen Schuhkarton, glaube ich."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And the tax office accepts that?" text_de="Und das Finanzamt akzeptiert das?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="You should let someone sort that out." text_de="Das sollte mal jemand ordentlich sortieren."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They accept it because somewhere in there is the one paper that matters. I just have to find it." text_de="Die akzeptieren es, weil irgendwo darin der eine Beleg steckt, auf den es ankommt. Ich muss ihn nur finden." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't offer to sort it. I'd never find anything again." text_de="Biete nicht an, das zu sortieren. Dann finde ich nie wieder etwas." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'd only put it in order." text_de="Ich würde es nur in Ordnung bringen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Order is a lovely idea. Let's keep it a lovely idea for now." text_de="Ordnung ist eine schöne Idee. Bleiben wir erst mal bei der schönen Idee." relationship="plus"/>
+</conversation>

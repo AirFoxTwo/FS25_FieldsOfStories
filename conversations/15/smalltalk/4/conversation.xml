@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="What matters most to you in a deal?" text_de="Was ist dir bei einem Geschäft eigentlich am wichtigsten?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="That the goods keep what they promised. Price can be negotiated, quality can't." text_de="Dass die Ware hält, was sie versprochen hat. Der Preis lässt sich verhandeln, die Qualität nicht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Every dealer says that." text_de="Das sagen alle Händler."/>
+  <entry id="4" previousId="2" speaker="player" text_en="So you take every sample yourself?" text_de="Also ziehst du jede Probe selbst?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="They all say it, I do it. Twice a week, with the measuring cup in my hand." text_de="Alle sagen es, ich mache es. Zweimal in der Woche, mit dem Messbecher in der Hand." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I don't say it to look good. I say it because I do it." text_de="Ich sage es nicht, um gut dazustehen. Ich sage es, weil ich es tue." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll trust your measuring cup." text_de="Dann verlasse ich mich auf deinen Messbecher."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's the most sensible decision you could have made." text_de="Das ist die vernünftigste Entscheidung, die du treffen konntest." relationship="plus"/>
+</conversation>

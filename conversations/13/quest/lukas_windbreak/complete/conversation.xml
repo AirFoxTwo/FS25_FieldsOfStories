@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The windbreak is cleared, all of it hauled away." text_de="Der Windbruch ist weg, alles abtransportiert." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Then I can get through with the trailer again in the morning." text_de="Jetzt schon? Dann komm ich morgen früh wieder mit dem Hänger durch." />
+  <entry id="3" previousId="2" speaker="player" text_en="Six logs, all of them over there." text_de="Sechs Stämme, alle drüben." />
+  <entry id="4" previousId="3" speaker="npc" text_en="And not one of them left in the way. Good." text_de="Und keiner mehr im Weg. Gut." />
+  <entry id="5" previousId="4" speaker="player" text_en="Glad to hear it." text_de="Freut mich." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Thanks. That was no small thing." text_de="Danke dir. Das war keine Kleinigkeit." relationship="plus" />
+</conversation>

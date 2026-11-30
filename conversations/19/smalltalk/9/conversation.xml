@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Would you modernise the milking parlour?" text_de="Würdest du den Melkstand modernisieren?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The pipes, yes. The controls, I'm not sure. I like hearing what the machine is doing." text_de="Die Leitungen, ja. Bei der Steuerung bin ich nicht sicher. Ich höre gern, was die Maschine macht."/>
+  <entry id="3" previousId="2" speaker="player" text_en="New controls would save you time." text_de="Neue Steuerung würde dir Zeit sparen."/>
+  <entry id="4" previousId="2" speaker="player" text_en="You sound like the salesman who came by." text_de="Du klingst wie der Vertreter, der neulich da war."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="He had a nice folder. He didn't have to milk with it." text_de="Er hatte eine schöne Mappe. Melken musste er damit nicht." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I'm not against it. I just want to understand it first." text_de="Ich bin nicht dagegen. Ich will es nur zuerst verstehen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair. Understanding first is usually right." text_de="Gut. Erst verstehen ist meistens richtig."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Usually. With cows it usually is." text_de="Meistens. Bei Kühen fast immer." relationship="plus"/>
+</conversation>

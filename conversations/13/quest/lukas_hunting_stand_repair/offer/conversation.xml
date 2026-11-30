@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The hunting stand is done for." text_de="Der Jagdhochsitz ist hinüber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The braces are rotten and the roof doesn't hold anymore. I need it taken down and put back up in one piece." text_de="Die Streben sind morsch und das Dach hält nicht mehr richtig. Ich brauch ihn abgebaut und wieder neu eingesetzt." />
+  <entry id="3" previousId="2" speaker="player" text_en="All the way down? Isn't a repair enough?" text_de="Ganz ab? Reicht nicht eine Reparatur?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="It has to come off, otherwise you can't get at the beams. Down, clean it up, put it back." text_de="Der muss runter, sonst kommt man an die Balken nicht ran. Ab, saubermachen, wieder hinstellen." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take it down and put it back up." text_de="Ich bau ihn ab und setz ihn wieder ein." startQuest="lukas_hunting_stand_repair" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me today." text_de="Das ist mir heute zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. That'd be lovely." text_de="Danke dir. Das wär fein." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. Then I'll leave it standing the way it is." text_de="Verstehe. Dann lass ich ihn noch stehen, so wie er ist." />
+</conversation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Good evening, Walker here. Can you spare a minute?" text_de="Guten Abend, Walker hier. Hast du eine Minute?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, I can." text_de="Ja, die habe ich."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Then I'll come straight to my request." text_de="Dann komme ich gleich zu meinem Anliegen."/>
+</conversation>

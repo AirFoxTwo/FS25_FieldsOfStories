@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The fertiliser spreader has to go to the workshop for repair." text_de="Der Düngerstreuer muss zur Werkstatt; eine Reparatur steht an." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Go to the fertiliser spreader, collect it, hitch it up and take it to the workshop for repair. Wash it afterwards, return it to my yard and unhitch it there." text_de="Fahr zum Düngerstreuer, nimm ihn mit und kupple ihn an und bring ihn zur Werkstatt. Lass ihn reparieren, wasch ihn danach und stell ihn auf meinem Hof ab; dort kuppelst du ihn ab." />
+  <entry id="3" previousId="2" speaker="player" text_en="All right, I will take care of the fertiliser spreader." text_de="Gut, den Düngerstreuer nehme ich mir vor." startQuest="paul_fertilizer_spreader_workshop" />
+  <entry id="4" previousId="2" speaker="player" text_en="I cannot fit in the fertiliser spreader today." text_de="Heute schaffe ich den Düngerstreuer nicht." />
+  <entry id="5" previousId="3" speaker="npc" text_en="Good. Then the fertiliser spreader is being handled." text_de="Gut. Dann ist den Düngerstreuer in Arbeit." relationship="plus" />
+  <entry id="6" previousId="4" speaker="npc" text_en="All right, the fertiliser spreader will have to wait for now." text_de="Alles klar, dann bleibt der Düngerstreuer erst einmal offen." />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is hunting really about shooting?" text_de="Beim Jagen geht es wirklich ums Schießen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="No. It's about sitting still until you're part of the furniture." text_de="Nein. Es geht darum, still zu sitzen, bis man zur Einrichtung gehört."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And then what?" text_de="Und was dann?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="I'd be bored out of my mind." text_de="Mir wäre sterbenslangweilig."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then it's quiet, and something happens, and you're ready. Most of the work is the quiet." text_de="Dann ist es still, und es passiert etwas, und man ist bereit. Die meiste Arbeit ist die Stille." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Bored is a choice. I've come home with nothing and still counted it a good day." text_de="Langweilig ist eine Entscheidung. Ich bin mit leerer Tasche heimgekommen und fand den Tag trotzdem gut." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'll try the sitting still part." text_de="Ich probiere das Stillsitzen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Start with an hour. Then we'll talk about the rest." text_de="Fang mit einer Stunde an. Über den Rest reden wir dann." relationship="plus"/>
+</conversation>

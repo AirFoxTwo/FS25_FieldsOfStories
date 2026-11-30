@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Everything is standing in your yard, nothing tipped over." text_de="Alles steht bei dir im Hof, nichts umgefallen." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I kept looking at the yard entrance the whole time, picturing how it would go wrong." text_de="Ich hab die ganze Zeit zum Hofeingang geschaut und mir ausgemalt, wie es schiefgeht." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="It didn't. Even the eggs are intact." text_de="Es ist nicht schiefgegangen. Sogar die Eier sind ganz." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then I can do what I actually meant to do: go through the clothes and take half of them back." text_de="Dann kann ich jetzt das machen, was ich eigentlich vorhatte: die Kleidung durchgehen und die Hälfte zurückbringen." />
+  <entry id="5" previousId="4" speaker="player" text_en="And there I was thinking you'd keep all of it." text_de="Und ich dachte, du behältst alles." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Only what I'll actually wear. And you get to see the first piece of it, whether you want to or not." text_de="Nur, was ich auch wirklich anziehe. Und das erste Stück davon siehst du, ob du willst oder nicht." relationship="plus" />
+</conversation>

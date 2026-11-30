@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="It's Brian. Is this a convenient moment?" text_de="Hier ist Brian. Ist es gerade gelegen?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="Yes, tell me." text_de="Ja, sag an."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Good. It's a short matter, but it needs settling." text_de="Gut. Eine kurze Sache, die aber geklärt werden muss."/>
+</conversation>

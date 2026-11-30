@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The canola is unloaded at the official station, and the loan truck and semi-trailer are back at your yard." text_de="Der Raps ist an der offiziellen Annahmestelle abgeladen, und Leih-LKW und Sattelauflieger stehen wieder bei dir am Hof." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Good. That leaves me free to finish the sale from my end." text_de="Gut. So kann ich den Verkauf von meiner Seite aus abschließen." />
+  <entry id="3" previousId="2" speaker="player" text_en="The whole load is there, and the trailer is unhitched." text_de="Die ganze Ladung ist dort, und der Anhänger ist abgehängt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Thank you. I'll keep the sale on my account and pay you for your time." text_de="Danke dir. Der Verkauf läuft über meine Abrechnung, und deine Zeit bezahle ich." relationship="plus" />
+</conversation>

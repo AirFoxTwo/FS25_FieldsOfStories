@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="You must have a rule in the workshop." text_de="Du hast doch bestimmt eine Regel in der Werkstatt."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Every tool back in its place. Not because I'm tidy, but because otherwise I search." text_de="Jedes Werkzeug zurück an seinen Platz. Nicht weil ich ordentlich bin, sondern weil ich sonst suche."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And when someone borrows something?" text_de="Und wenn sich jemand was leiht?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That sounds strict." text_de="Das klingt streng."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It comes back, or he doesn't come back. I lend generously, but I count." text_de="Es kommt zurück, oder er kommt nicht wieder. Ich leihe großzügig, aber ich zähle nach." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Strict is someone who doesn't lend at all. I lend, I just want it back." text_de="Streng ist nur, wer nichts verleiht. Ich verleihe, ich will es nur wiederhaben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I'll bring your spanner back." text_de="Dann bringe ich deinen Schraubenschlüssel zurück."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then from now on you're my favourite customer." text_de="Dann bist du ab jetzt mein Lieblingskunde." relationship="plus"/>
+</conversation>

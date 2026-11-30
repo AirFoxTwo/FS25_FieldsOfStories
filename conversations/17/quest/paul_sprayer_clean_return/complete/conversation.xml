@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The sprayer is clean and standing at the workshop." text_de="Die Spritze ist sauber und steht in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Inside as well?" text_de="Auch innen?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Inside as well. That stuff really sticks." text_de="Auch innen. Das Zeug klebt wirklich." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Takes a while, but then it's done right." text_de="Dauert, aber dann ist es ordentlich." />
+  <entry id="5" previousId="4" speaker="player" text_en="It took a while, yes." text_de="Hat gedauert, ja." />
+  <entry id="6" previousId="5" speaker="npc" text_en="That's how I want to find it. That works." text_de="So will ich das vorfinden. Das passt so." relationship="plus" />
+</conversation>

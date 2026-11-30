@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The barley is ready, and my combine is in the workshop." text_de="Die Gerste ist reif, und mein Drescher steht in der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="At the dealer there's a loaned machine with header and trailer for that field." text_de="Beim Händler steht eine Leihmaschine samt Mähwerk und Anhänger für das Feld." />
+  <entry id="3" previousId="2" speaker="player" text_en="And the trip back?" text_de="Und die Rückfahrt?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Back to the dealer after the harvest, that's part of the deal. Field, grain and return, I can't do all three." text_de="Nach der Ernte zurück zum Händler, das gehört dazu. Feld, Korn und Rückgabe, alle drei schaffe ich nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll get the loaned machine and bring the barley in." text_de="Ich hol die Leihmaschine und fahre die Gerste ein." startQuest="brian_barley_harvest" />
+  <entry id="6" previousId="4" speaker="player" text_en="That's too much for me right now." text_de="Das ist mir gerade zu viel." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thanks. The grain goes to my farm, and the machine back to the dealer." text_de="Danke. Das Korn geht zu meinem Hof, und die Maschine zurück zum Händler." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. Then the barley keeps standing." text_de="Verstanden. Dann bleibt die Gerste stehen." />
+</conversation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Car's back in its spot. I even got the corners behind the mirrors." text_de="Wagen steht wieder auf seinem Platz. Ich hab sogar die Ecken hinter den Spiegeln erwischt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The corners. Buddy, I'm standing here and hardly dare touch it." text_de="Die Ecken. Kumpel, ich steh hier und trau mich kaum, ihn anzufassen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Then wait with the touching until the wax is on." text_de="Dann warte mit dem Anfassen, bis das Wachs drauf ist." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's exactly what I'll do. Today, promise." text_de="Genau so mach ich das. Heute noch, versprochen." relationship="plus" />
+</conversation>

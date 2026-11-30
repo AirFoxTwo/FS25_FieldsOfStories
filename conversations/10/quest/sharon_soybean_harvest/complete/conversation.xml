@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The soybean field is harvested and the combine is back where I got it." text_de="Das Sojafeld ist abgeerntet und der Drescher ist zurückgebracht." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Already? Then I can put the field down as harvested in my report." text_de="Jetzt schon? Dann kann ich das Feld in meinem Bericht als abgeerntet führen." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Not a strip left standing." text_de="Kein Streifen steht mehr." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Then it's exactly as I pictured it. That happens rarely." text_de="Dann ist es genau so, wie ich es mir vorgestellt habe. Das kommt selten vor." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it fits." text_de="Dann passt es ja." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It fits. Thank you for taking that on." text_de="Es passt. Danke, dass du das übernommen hast." relationship="plus" />
+</conversation>

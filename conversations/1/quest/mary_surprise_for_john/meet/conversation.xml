@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. Come closer, I don't want to shout this across the whole yard." text_de="Da bist du ja. Komm näher, ich will das nicht über den halben Hof rufen." />
+  <entry id="2" previousId="1" speaker="player" text_en="Is this about the package?" text_de="Geht's um das Paket?" />
+  <entry id="3" previousId="2" speaker="npc" text_en="Yes. It's standing behind the shed, it's not heavy. Take it over to John and put it down where he'll see it right away." text_de="Ja. Es steht hinter der Scheune, es ist nicht schwer. Bring es zu John rüber und stell es da ab, wo er es gleich sieht." />
+  <entry id="4" previousId="3" speaker="player" text_en="And I don't say anything?" text_de="Und ich sage nichts?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Not a word. And thank you for playing along." text_de="Kein Wort. Und danke, dass du mitmachst." relationship="plus" />
+</conversation>

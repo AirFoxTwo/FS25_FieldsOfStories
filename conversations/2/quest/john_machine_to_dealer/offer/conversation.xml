@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="The tractor has to go to the dealer, and I don't drive it there myself any more." text_de="Der Traktor muss zum Händler, und ich fahre ihn nicht mehr selbst hin." />
+  <entry id="2" previousId="1" speaker="npc" text_en="It's the drive, not the machine. On the road I just don't see properly any more, and I won't risk that." text_de="Es ist die Fahrt, nicht die Maschine. Auf der Straße sehe ich einfach nichts mehr richtig, und das riskiere ich nicht." />
+  <entry id="3" previousId="2" speaker="player" text_en="So you want me to take it over?" text_de="Also soll ich ihn rüberfahren?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Yes, please. It's standing at our yard. Bring it to the dealer and park it where they expect it." text_de="Ja, bitte. Er steht bei uns am Hof. Bring ihn zum Händler und stell ihn dort ab, wo sie ihn erwarten." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive it over." text_de="Ich fahre ihn hin." startQuest="john_machine_to_dealer" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't make that today." text_de="Das schaffe ich heute nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Many thanks. I've been thinking about it for three nights now." text_de="Hab vielen Dank. Ich hab schon drei Nächte darüber nachgedacht." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="I understand. It was quite a lot to ask." text_de="Ich verstehe das. Es war auch einiges verlangt." />
+</conversation>

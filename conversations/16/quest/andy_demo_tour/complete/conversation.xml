@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The machine is back on the dealer lot." text_de="Die Maschine steht wieder auf dem Händlerplatz." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Perfect. And? How did the two of them like it?" text_de="Perfekt. Und? Wie fanden die beiden sie?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Brian was taken with it. Paul did his sums first, but he didn't have anything bad to say." text_de="Brian war angetan. Paul hat erst mal gerechnet, aber schlecht geredet hat er nicht." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's something, then. Two honest opinions, that's all I wanted." text_de="Das ist doch was. Zwei ehrliche Meinungen, mehr wollte ich nicht." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then the tour was worth it." text_de="Dann hat sich die Tour gelohnt." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Definitely. Thanks, that was strong of you." text_de="Auf jeden Fall. Danke dir, das war stark." relationship="plus" />
+</conversation>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is John always this stubborn about repairs?" text_de="Ist John bei Reparaturen immer so stur?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Always. He'd rather patch a fence with wire and hope than ask anyone for a hand." text_de="Immer. Er flickt lieber einen Zaun mit Draht und Hoffnung, als jemanden um Hilfe zu bitten."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you let him?" text_de="Und du lässt ihn?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That would drive me mad." text_de="Mich würde das wahnsinnig machen."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I let him try first. Then I fetch the proper tools and we do it together." text_de="Ich lasse ihn erst probieren. Dann hole ich das richtige Werkzeug, und wir machen es zusammen." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Careful. He's my husband, I'm allowed to say that. You're not." text_de="Vorsichtig. Er ist mein Mann, ich darf das sagen. Du nicht." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Fair enough. I'll only say it about my own fences." text_de="In Ordnung. Ich sage es nur über meine eigenen Zäune."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Good. And if you ever need a hand with yours, he'll be there before you've finished asking." text_de="Gut. Und wenn du bei deinen Hilfe brauchst, ist er da, bevor du ausgeredet hast." relationship="plus"/>
+</conversation>

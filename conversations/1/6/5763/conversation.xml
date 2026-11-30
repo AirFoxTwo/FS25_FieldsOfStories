@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Joe, do you hear that too? There was a weird clicking noise just now, but it's gone now." text_de="Joe, hörst du das auch? Da war eben so ein komisches Klackern, aber jetzt ist es weg."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What kind of clicking?" text_de="Was für ein Klackern?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It came from the front left, a metallic sound. But only briefly." text_de="Es kam von vorne links, so ein metallisches Geräusch. Aber nur kurz."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Should we take a quick look?" text_de="Sollen wir mal kurz nachsehen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="I was about to open the hood, but it's awkward here on the roadside. I'll check again when we get home." text_de="Ich wollte gerade die Motorhaube aufmachen, aber hier am Straßenrand ist es blöd. Ich schau gleich nochmal, wenn wir zu Hause sind."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Should I take a look when you check at home?" text_de="Soll ich mit reinschauen, wenn du zu Hause schaust?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Sure, four eyes see more than two. But first, let's wait and see if it happens again." text_de="Klar, vier Augen sehen mehr als zwei. Aber erstmal abwarten, ob es nochmal auftritt." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Do you think there's something wrong with the suspension?" text_de="Glaubst du, es ist etwas mit dem Fahrwerk?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Could be, it sometimes clicks while driving. But I also had something in the trunk that was rattling." text_de="Könnte sein, das klackert manchmal beim Fahren. Aber ich hatte auch schon mal was im Kofferraum, das rumgeschlagen ist." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="Oh, it probably won't be anything serious." text_de="Ach, das wird schon nichts Großes sein."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Hopefully not. I don't want to break down again." text_de="Hoffentlich nicht. Ich will nicht schon wieder liegen bleiben." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe it's just a loose part." text_de="Vielleicht ist es nur ein loses Teil."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It could be a loose fender. Quite the opposite of the chickens this morning - they were so quiet." text_de="Das könnte ein loses Schutzblech sein. Ganz anders als die Hühner heute Morgen - die waren so still."/>
+  <entry id="14" previousId="13" speaker="player" text_en="That's true, they were strangely quiet. Maybe they're brooding?" text_de="Stimmt, die waren schon merkwürdig ruhig. Vielleicht brüten sie?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Brooding? That would be nice, but most of them are still young. They probably just felt the weather." text_de="Brüten? Das wäre ja schön, aber die meisten sind ja noch jung. Eher haben sie das Wetter gespürt." relationship="plus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Let's check on them later." text_de="Lass uns nachher mal nach ihnen schauen."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="We will, I want to go to the barn anyway. But first, let's sort this out." text_de="Das machen wir, ich will sowieso nochmal in den Stall. Aber erst das hier klären." relationship="plus"/>
+  <entry id="18" previousId="13" speaker="player" text_en="Maybe they saw a fox." text_de="Vielleicht haben sie einen Fuchs gesehen."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="A fox? Hopefully not. I checked the fence just last week." text_de="Ein Fuchs? Hoffentlich nicht. Ich habe den Zaun erst letzte Woche kontrolliert." relationship="plus"/>
+  <entry id="20" previousId="3" speaker="player" text_en="The car is still new, nothing should be rattling." text_de="Das Auto ist noch neu, da sollte nichts klappern."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Yeah, it's only a few months old. Everything should be tight." text_de="Ja, das ist ja erst ein paar Monate alt. Da sollte eigentlich alles fest sitzen." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="Maybe it was just a branch or something." text_de="Vielleicht war's nur ein Ast oder so."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Could be, but it sounded like it was coming from the car. Not like a branch." text_de="Könnte sein, aber es hat sich nach dem Auto angehört. Nicht wie ein Ast."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then let's take a look to see if anything is loose." text_de="Dann lass uns mal schauen, ob was lose ist."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="In a moment, I just want to listen for a second to see if it comes back. If not, we'll go home and I'll take a closer look." text_de="Gleich, ich will nur kurz horchen, ob es wiederkommt. Wenn nicht, fahren wir heim und dann schau ich mir das genauer an." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="Maybe it was a stone on the road." text_de="Vielleicht war's ein Stein auf der Straße."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="It didn't sound like that, more like a clicking from below. But it's not impossible." text_de="So hat es sich nicht angehört, eher so ein Klickern von unten. Aber ausgeschlossen ist es nicht." relationship="plus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="I've heard that electric cars sometimes make noises." text_de="Ich hab schon mal gehört, dass Elektroautos manchmal Geräusche machen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="That's true, they're usually so quiet that you notice every sound. But this was something different." text_de="Stimmt, die sind sonst so leise, dass einem jedes Geräusch auffällt. Aber das hier war was anderes." relationship="plus"/>
+  <entry id="30" previousId="1" speaker="player" text_en="I've also heard that the car sounds strange." text_de="Ich hab auch schon gehört, dass der Wagen komisch klingt."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Oh, you noticed that too? At least I'm not imagining it." text_de="Ach, dir ist das auch aufgefallen? Dann bilde ich mir das wenigstens nicht ein."/>
+  <entry id="32" previousId="31" speaker="player" text_en="Yes, for a few days now." text_de="Ja, schon seit ein paar Tagen."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Really? Why didn't you say anything? We really need to take a look at this." text_de="Echt? Warum hast du nichts gesagt? Dann müssen wir das echt mal anschauen." relationship="plus"/>
+  <entry id="34" previousId="31" speaker="player" text_en="I thought I was just imagining it." text_de="Ich dachte, ich hätte mir das eingebildet."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="I thought I was going crazy at first too. But now that you hear it, it must be something." text_de="Ich dachte auch erst, ich spinne. Aber jetzt, wo du es auch hörst, ist es sicher was." relationship="plus"/>
+  <entry id="36" previousId="31" speaker="player" text_en="Maybe we should go to the workshop." text_de="Vielleicht sollten wir mal in die Werkstatt."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Let's take a look ourselves first, maybe it's just a little thing. We can always go to the workshop later." text_de="Lass uns erstmal selbst schauen, vielleicht ist es nur eine Kleinigkeit. Werkstatt können wir immer noch."/>
+  <entry id="38" previousId="37" speaker="player" text_en="I could take off the wheel covers tomorrow." text_de="Ich könnte morgen mal die Radabdeckungen abnehmen."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="That's a good idea. Maybe a branch is just stuck between the spokes." text_de="Das ist eine gute Idee. Vielleicht steckt da nur ein Ast zwischen den Speichen." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="Or we could ask the workshop what it might be." text_de="Oder wir fragen mal bei der Werkstatt an, was das sein könnte."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="Sure, calling doesn't cost anything. But I want to check it myself first, otherwise they'll just tell you some nonsense." text_de="Klar, anrufen kostet nichts. Aber ich will erstmal selbst gucken, sonst erzählen die dir was vom Pferd." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="Have you checked the manual?" text_de="Hast du schon mal im Handbuch nachgesehen?"/>
+  <entry id="43" previousId="42" speaker="npc" text_en="The manual probably doesn't say anything about rattling. But I could check online to see if others have had this too." text_de="Im Handbuch steht sicher nichts über Klackern. Aber ich könnte mal im Internet schauen, ob andere das auch hatten." relationship="plus"/>
+</conversation>

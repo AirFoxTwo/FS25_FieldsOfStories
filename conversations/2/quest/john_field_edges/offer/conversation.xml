@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Two spots at the field edges worry me — I don't trust myself with the car over there anymore." text_de="Zwei Stellen am Wegrand machen mir Sorgen, da trau ich mich mit dem Auto nicht mehr drüber." />
+  <entry id="2" previousId="1" speaker="npc" text_en="One by the road, one at the trees. Have a look and tell me what you see." text_de="Eine am Weg, eine am Waldstück. Sieh sie dir an und sag mir, was du siehst." />
+  <entry id="3" previousId="2" speaker="player" text_en="What should I look at exactly?" text_de="Was soll ich mir genau ansehen?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Whether the edge still holds or whether something has already slipped off. Two spots, that's done quickly." text_de="Ob der Rand noch hält oder ob schon was abgerutscht ist. Zwei Stellen, das ist schnell gemacht." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll drive both spots and get back to you." text_de="Ich fahre beide Stellen ab und melde mich bei dir." startQuest="john_field_edges" />
+  <entry id="6" previousId="4" speaker="player" text_en="I won't get to it today." text_de="Heute komme ich nicht dazu." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That calms me down already." text_de="Danke, das beruhigt mich jetzt schon." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="It's alright. I don't want to push anything on you." text_de="Schon gut, ich will dir nichts aufdrängen." />
+</conversation>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="The tractor is washed and standing at the workshop." text_de="Der Traktor ist gewaschen und steht an der Werkstatt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="That was quick. And it's shining again?" text_de="Das ging schnell. Und er glänzt wieder?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Not a trace of the dirt left on it, I hosed it down properly." text_de="Keine Spur mehr von dem Dreck, ich hab ihn ordentlich abgespritzt." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Perfect. Now it looks like a demo machine again and not like a week in the field." text_de="Perfekt. So sieht er wieder aus wie eine Vorführmaschine und nicht wie nach einer Woche Feld." />
+  <entry id="5" previousId="4" speaker="player" text_en="Then it worked out." text_de="Dann hat's ja gepasst." />
+  <entry id="6" previousId="5" speaker="npc" text_en="It worked out. Great of you." text_de="Gepasst. Stark von dir." relationship="plus" />
+</conversation>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I recently started organizing my books by color. Now I'm wondering if that was really such a smart idea." text_de="Ich hab letztens angefangen, meine Bücher nach Farben zu ordnen. Jetzt frag ich mich, ob das wirklich so schlau war."/>
+  <entry id="2" previousId="1" speaker="player" text_en="By color? That must look great, but can you still find anything?" text_de="Nach Farben? Das sieht bestimmt gut aus, aber findest du da noch was?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="It looks calmer, yes. But when I'm searching, I sometimes stand there clueless." text_de="Sieht ruhiger aus, ja. Aber beim Suchen steh ich manchmal ratlos davor."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Then just reorganize it if it annoys you." text_de="Dann sortier doch einfach um, wenn es dich nervt."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Maybe I'll do that. But right now, it's not that bad." text_de="Vielleicht mach ich das. Aber im Moment ist es noch nicht so schlimm." relationship="plus"/>
+  <entry id="6" previousId="3" speaker="player" text_en="Maybe a mix: by genre and then by color?" text_de="Vielleicht eine Mischung: nach Genre und dann Farbe?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That would be an idea, but then I have to first separate all the genres. Sounds like work." text_de="Das wäre eine Idee, aber dann muss ich erst alle Genres auseinanderhalten. Klingt nach Arbeit." relationship="plus"/>
+  <entry id="8" previousId="3" speaker="player" text_en="The main thing is that you find your way. It's your shelf, after all." text_de="Hauptsache, du findest dich zurecht. Ist doch dein Regal."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="You're right. I really shouldn't care what others think." text_de="Da hast du recht. Eigentlich sollte es mir egal sein, was andere denken." relationship="plus"/>
+  <entry id="10" previousId="1" speaker="player" text_en="Colors? That's impractical when you're looking for a specific book." text_de="Farben? Das ist doch unpraktisch, wenn du ein bestimmtes Buch suchst."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, I'm realizing that now. Maybe alphabetical would have been better after all." text_de="Ja, das merke ich jetzt. Vielleicht wäre alphabetisch doch besser gewesen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="Alphabetical is more relaxed in the long run, I think." text_de="Alphabetisch ist auf Dauer entspannter, glaub ich."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Probably. But reorganizing takes time again." text_de="Wahrscheinlich. Aber das Umsortieren dauert auch wieder." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Colors are more for the eye, not for searching." text_de="Farben sind eher was fürs Auge, nicht zum Suchen."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="That's true. But the eye also wants something." text_de="Stimmt. Aber das Auge will auch was." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="You could do both: first genre, then color." text_de="Du könntest ja beides machen: erst Genre, dann Farbe."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Genre? That makes it even more complicated. I'll maybe leave it like this for now." text_de="Genre? Da wird's noch komplizierter. Ich lasse es vielleicht erstmal so." relationship="plus"/>
+  <entry id="18" previousId="1" speaker="player" text_en="And I thought you sorted by the principle of 'as long as it's a shelf'." text_de="Und ich dachte, du sortierst nach dem Prinzip 'Hauptsache Regal'."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="I'm usually not that messy. But the play of colors has its charm." text_de="So unordentlich bin ich normalerweise nicht. Aber das Farbenspiel hat irgendwie was."/>
+  <entry id="20" previousId="19" speaker="player" text_en="I can understand the play of colors, but it's just impractical." text_de="Das Farbenspiel kann ich verstehen, aber es ist halt unpraktisch."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="Impractical, yes. But sometimes such an order clears the mind." text_de="Unpraktisch, ja. Aber manchmal macht so eine Ordnung den Kopf frei."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Clear mind? For me that would be chaos in my head if I can't find anything." text_de="Kopf frei? Für mich wäre das Chaos im Kopf, wenn ich nichts finde."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Maybe it's different for everyone. I'll try it for a while." text_de="Vielleicht ist das bei jedem anders. Ich probier's noch eine Weile." relationship="plus"/>
+  <entry id="24" previousId="21" speaker="player" text_en="If it helps you, why not. But you will curse while searching." text_de="Wenn's dir hilft, warum nicht. Aber beim Suchen wirst du fluchen."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="I already do that from time to time. But for now, it's still manageable." text_de="Das tu ich jetzt schon ab und zu. Aber noch hält sich's in Grenzen." relationship="plus"/>
+  <entry id="26" previousId="21" speaker="player" text_en="Order on the shelf, order in the mind - sounds like a saying." text_de="Ordnung im Regal, Ordnung im Kopf - klingt nach einem Spruch."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Maybe it is. But you have to believe in something, right?" text_de="Vielleicht ist es einer. Aber irgendwas muss man ja glauben." relationship="plus"/>
+  <entry id="28" previousId="19" speaker="player" text_en="Order is also a matter of mood." text_de="Ordnung ist ja auch eine Frage der Stimmung."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="You make a point. Maybe I should just rearrange more often, depending on my mood." text_de="Da sagst du was. Vielleicht sollte ich einfach öfter umräumen, je nach Laune."/>
+  <entry id="30" previousId="29" speaker="player" text_en="Then you'll have something to do all the time." text_de="Dann hast du ja ständig was zu tun."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Keeping busy doesn't hurt. And it's better than brooding." text_de="Beschäftigung schadet nicht. Und es ist besser als Grübeln." relationship="plus"/>
+  <entry id="32" previousId="29" speaker="player" text_en="As long as you don't clean up around me, I don't care." text_de="Solange du nicht bei mir aufräumst, ist mir das egal."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Don't worry, I'm not touching your mess." text_de="Keine Sorge, dein Chaos fass ich nicht an." relationship="plus"/>
+  <entry id="34" previousId="29" speaker="player" text_en="Rearranging as a hobby? Some knit, you sort books." text_de="Umräumen als Hobby? Manche stricken, du sortierst Bücher."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Knitting would be something too. But I'll stick with books." text_de="Stricken wäre auch mal was. Aber ich bleib bei Büchern." relationship="plus"/>
+  <entry id="36" previousId="19" speaker="player" text_en="Maybe it's just a phase, and next week you'll rearrange again." text_de="Vielleicht ist es einfach nur eine Phase, und nächste Woche sortierst du wieder um."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Quite possible. I can be a bit indecisive at times." text_de="Gut möglich. Ich bin da manchmal etwas unentschlossen."/>
+  <entry id="38" previousId="37" speaker="player" text_en="Indecisive? At work you seem so clear." text_de="Unentschlossen? Bei der Arbeit wirkst du immer so klar."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Work is something different. There are rules." text_de="Arbeit ist was anderes. Da gibt's Regeln." relationship="plus"/>
+  <entry id="40" previousId="37" speaker="player" text_en="The main thing is that you find a system that works for you." text_de="Hauptsache, du findest ein System, das für dich passt."/>
+  <entry id="41" previousId="40" speaker="npc" text_en="You're right. I'll think it over." text_de="Da hast du recht. Ich lass es mir noch durch den Kopf gehen." relationship="plus"/>
+  <entry id="42" previousId="37" speaker="player" text_en="Maybe you should just roll a die to decide which order to go with." text_de="Vielleicht solltest du einfach würfeln, welche Ordnung du nimmst."/>
+  <entry id="43" previousId="42" speaker="npc" text_en="Rolling a die is also a method. Maybe I'll do that." text_de="Würfeln ist auch eine Methode. Vielleicht mach ich das." relationship="plus"/>
+</conversation>

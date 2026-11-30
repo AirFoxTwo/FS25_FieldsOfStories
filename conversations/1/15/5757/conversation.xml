@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe, I'm parking right now. Do you need anything from the store?" text_de="Hey Joe, ich park gerade. Brauchst du was aus dem Laden?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="No, I just wanted to check on you for a bit." text_de="Nee, ich wollt nur kurz nach dir schauen."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, that's nice. I'll be done soon, then we can drive home together." text_de="Ach so, das ist lieb. Ich bin gleich durch, dann können wir zusammen heimfahren."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds good. Do you need help carrying?" text_de="Klingt gut. Brauchst du Hilfe beim Tragen?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, it's fine. I only have a few small things. But if you want, you can help me load the trunk." text_de="Nee, passt schon. Ich hab nur ein paar Kleinigkeiten. Aber wenn du magst, kannst du mir helfen, den Kofferraum zu beladen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Sure, I'll take the heavy stuff off you." text_de="Klar, ich nehm dir die schweren Sachen ab."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Thanks, Joe. I knew I could count on you." text_de="Danke, Joe. Ich wusste, auf dich ist Verlass." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="I was actually thinking more about the car. Does the Enyaq charge quickly at home?" text_de="Ich hätte eher an das Auto gedacht. Lädt der Enyaq zu Hause eigentlich schnell?"/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It charges well, but sometimes the charging flap is a bit finicky. Luckily, there's a manual release." text_de="Der lädt gut, aber manchmal ist die Ladeklappe etwas hakelig. Zum Glück gibt's die Notentriegelung." relationship="plus"/>
+  <entry id="10" previousId="3" speaker="player" text_en="I wanted to ask you if you're going to the yard today." text_de="Ich wollte dich fragen, ob du heute noch zum Hof fährst."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Yes, I was planning to go to the yard later for the new delivery. Why do you ask?" text_de="Ja, ich wollte nachher nochmal zum Hof, wegen der neuen Lieferung. Warum fragst du?"/>
+  <entry id="12" previousId="11" speaker="player" text_en="Then please bring the toolbox with you if you're going there anyway." text_de="Dann bring doch bitte die Werkzeugkiste mit, wenn du eh hinfährst."/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Will do, no problem. I'll make sure to load everything." text_de="Mach ich, kein Problem. Ich schau, dass ich alles einlade." relationship="plus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="Oh, just like that. I thought you might stay longer in the store." text_de="Ach, nur so. Ich dachte, du bleibst vielleicht länger im Laden."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="No, I'm hurrying. The car is almost empty, I don't want to be late coming back." text_de="Nein, ich beeil mich. Der Wagen ist fast leer, ich will nicht zu spät zurück." relationship="plus"/>
+  <entry id="16" previousId="3" speaker="player" text_en="Why are you actually parking so far from the entrance?" text_de="Warum parkst du eigentlich so weit weg vom Eingang?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Because there's more space here and I don't want to maneuver for ages. Plus, the car is a bit wider than the old one." text_de="Weil hier mehr Platz ist und ich nicht ewig rangieren will. Außerdem ist der Wagen etwas breiter als der alte."/>
+  <entry id="18" previousId="17" speaker="player" text_en="That's true, the Enyaq has gotten quite big." text_de="Stimmt, der Enyaq ist ganz schön groß geworden."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yes, it's quite a bit bigger than the old Fiesta. You get used to it." text_de="Ja, das ist ein ganzes Stück größer als der alte Fiesta. Man gewöhnt sich dran." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="Should I park it again while you shop?" text_de="Soll ich ihn umparken, wenn du einkaufst?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No, leave it. I'm almost done anyway." text_de="Nein, lass mal. Ich bin ja gleich fertig." relationship="plus"/>
+  <entry id="22" previousId="1" speaker="player" text_en="Yes, please bring me some eggs, too." text_de="Ja, bring mir doch bitte noch ein paar Eier mit."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="No problem, eggs are on the list. Anything else?" text_de="Kein Ding, Eier stehen auf der Liste. Sonst noch was?"/>
+  <entry id="24" previousId="23" speaker="player" text_en="Yes, if you want, some milk as well." text_de="Ja, wenn du magst, noch etwas Milch."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Milk, sure. I prefer to get that fresh from the vending machine. I'll write it down." text_de="Milch, klar. Die nehm ich auch lieber frisch vom Automaten. Ich schreib's dazu."/>
+  <entry id="26" previousId="25" speaker="player" text_en="But the vending machine is sometimes empty, right?" text_de="Der Automat ist aber manchmal leer, oder?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, that's true. I'll see what's there, otherwise I'll just take long-life." text_de="Ja, das stimmt. Ich schau mal, was noch da ist, sonst nehm ich halt länger haltbare." relationship="plus"/>
+  <entry id="28" previousId="25" speaker="player" text_en="Good, then I'll also pick up the remaining stuff from the farm shop later." text_de="Gut, dann hol ich nachher noch die restlichen Sachen vom Hofladen."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Yes, that would be good. Then we don't have to carry everything." text_de="Ja, das wäre gut. Dann müssen wir nicht alles mitschleppen." relationship="plus"/>
+  <entry id="30" previousId="23" speaker="player" text_en="No, that's enough. But check if the eggs are from the region." text_de="Nein, das reicht. Aber schau, ob die Eier aus der Region sind."/>
+  <entry id="31" previousId="30" speaker="npc" text_en="I'll do that. The ones from the farm next door are usually there too, they're good." text_de="Mach ich. Die vom Hof nebenan sind meist auch da, die sind gut." relationship="plus"/>
+  <entry id="32" previousId="23" speaker="player" text_en="I'm not sure if we still have enough bread." text_de="Ich bin mir nicht sicher, ob wir noch genug Brot haben."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="I'll check. If necessary, I'll quickly bake some in the morning." text_de="Ich schau mal nach. Zur Not back ich morgen früh schnell." relationship="plus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="Is the car running well? I've heard the Enyaq can be a bit finicky sometimes." text_de="Läuft das Auto gut? Ich hab gehört, der Enyaq macht manchmal Zicken."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="It drives great, but occasionally the charging flap acts up. That's not a big deal." text_de="Der fährt super, aber ab und zu spinnt die Ladeklappe. Das ist aber kein Drama."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Should we have that checked in the workshop?" text_de="Sollen wir das mal in der Werkstatt checken lassen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="No, that's not urgent. I read that it's often just the software." text_de="Nee, das hat Zeit. Ich hab gelesen, das ist oft nur die Software." relationship="plus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="In winter, the range isn't that great either." text_de="Im Winter ist die Reichweite ja auch nicht so toll."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Yes, you have to charge more often, but it's more than enough for here." text_de="Ja, da muss man öfter laden, aber für hier reicht's allemal." relationship="plus"/>
+</conversation>

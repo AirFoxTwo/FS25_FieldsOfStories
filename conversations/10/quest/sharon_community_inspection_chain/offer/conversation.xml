@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="I'm preparing a community inspection and I need support with it." text_de="Ich bereite eine Gemeindeprüfung vor, und ich brauche dafür Unterstützung." />
+  <entry id="2" previousId="1" speaker="npc" text_en="The documents are at my farm, three of them. They have to go to the office, and I need to know they arrived." text_de="Die Unterlagen liegen bei mir am Hof, drei Stück. Sie müssen zum Amt, und ich muss wissen, dass sie angekommen sind." />
+  <entry id="3" previousId="2" speaker="player" text_en="And I take them there?" text_de="Und ich fahre sie hin?" />
+  <entry id="4" previousId="3" speaker="npc" text_en="Exactly. Collect them, bring them to the office, and afterwards I'll get in touch. Without confirmation I can't carry on working." text_de="Genau. Abholen, ins Amt bringen, und danach melde ich mich bei dir. Ohne Bestätigung kann ich nicht weiterarbeiten." />
+  <entry id="5" previousId="4" speaker="player" text_en="I'll take the documents to the office." text_de="Ich fahre die Unterlagen ins Amt." startQuest="sharon_community_inspection_chain" />
+  <entry id="6" previousId="4" speaker="player" text_en="I can't manage that today." text_de="Heute schaffe ich das nicht." />
+  <entry id="7" previousId="5" speaker="npc" text_en="Thank you. That moves the inspection a good step forward." text_de="Danke. Damit ist die Prüfung einen großen Schritt weiter." relationship="plus" />
+  <entry id="8" previousId="6" speaker="npc" text_en="Understood. But the inspection has a date, and I'm telling you that openly." text_de="Verstanden. Aber die Prüfung hat einen Termin, das sag ich dir offen." />
+</conversation>

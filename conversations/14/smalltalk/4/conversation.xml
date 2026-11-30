@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="How do you keep track of all that paperwork?" text_de="Wie hältst du bei dem Papierkram den Überblick?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Order. Two cabinets, everything alphabetical, and a system only I understand." text_de="Ordnung. Zwei Schränke, alles alphabetisch, und ein System, das nur ich verstehe."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And what if you're not around someday?" text_de="Und wenn du mal nicht da bist?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="Sounds more like controlled chaos." text_de="Klingt eher nach kontrolliertem Chaos."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Then nobody will find anything, and honestly that's my best retirement plan." text_de="Dann findet niemand etwas, und das ist ehrlich gesagt mein bester Rentenplan." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Chaos is for people who have nothing to answer for." text_de="Chaos ist etwas für Leute, die nichts zu verantworten haben." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then I hope you'll be around for a long time." text_de="Dann hoffe ich, du bleibst uns noch lange erhalten."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="So do I. Otherwise I'd have to tidy up." text_de="Das hoffe ich auch. Sonst müsste ich ja aufräumen." relationship="plus"/>
+</conversation>

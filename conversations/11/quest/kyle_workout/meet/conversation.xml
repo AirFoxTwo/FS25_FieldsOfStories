@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="You're here already. I've just been tying my shoes, give me a minute." text_de="Du bist schon da. Ich hab mir gerade noch die Schuhe zugebunden, gib mir eine Minute." />
+  <entry id="2" previousId="1" speaker="player" text_en="You look like you've done this a hundred times." text_de="Du siehst aus, als hättest du das schon hundertmal gemacht." />
+  <entry id="3" previousId="2" speaker="npc" text_en="I have. And every time I ask myself in the first minute why I do this to myself on purpose." text_de="Hab ich. Und jedes Mal frage ich mich in der ersten Minute, warum ich mir das freiwillig antue." />
+  <entry id="4" previousId="3" speaker="player" text_en="And then?" text_de="Und dann?" />
+  <entry id="5" previousId="4" speaker="npc" text_en="Then the questions stop. But I don't want to expect too much right at the start — tell me honestly how it feels to you." text_de="Dann hört das Fragen auf. Aber ich will nicht gleich am Anfang zu viel erwarten — sag mir ehrlich, wie sich das für dich anfühlt." />
+  <entry id="6" previousId="5" speaker="player" text_en="If we start easy, I'll manage it." text_de="Wenn wir locker anfangen, kriege ich das hin." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Then we keep it easy. And if it gets too much for you, just say something." text_de="Dann bleiben wir locker. Und wenn es dir zu viel wird, sagst du einfach was." />
+  <entry id="8" previousId="7" speaker="player" text_en="I will. And you'll hold back a bit too?" text_de="Mach ich. Und du hältst dich auch zurück?" />
+  <entry id="9" previousId="8" speaker="npc" text_en="Promise, I'll run next to you and not off ahead." text_de="Versprochen, ich laufe neben dir und nicht vor dir weg." relationship="plus" />
+</conversation>

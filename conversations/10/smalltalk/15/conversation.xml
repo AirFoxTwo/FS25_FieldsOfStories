@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="6"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the village ready for summer?" text_de="Ist das Dorf bereit für den Sommer?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="The village is ready. The verges are not. The mower is booked and the grass is winning." text_de="Das Dorf ist bereit. Die Bankette nicht. Der Mäher ist bestellt, und das Gras gewinnt."/>
+  <entry id="3" previousId="2" speaker="player" text_en="Do people complain about the grass?" text_de="Beschweren sich die Leute über das Gras?"/>
+  <entry id="4" previousId="2" speaker="player" text_en="That seems like a strange thing to complain about." text_de="Das scheint mir eine seltsame Beschwerde."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="Three complaints about tall grass, one about cut grass. That's the balance of a village." text_de="Drei Beschwerden über hohes Gras, eine über gemähtes. Das ist die Balance eines Dorfes." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Strange or not, it's on the list and the list doesn't care about opinions." text_de="Seltsam oder nicht, es steht auf der Liste, und die Liste interessiert keine Meinung." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then here's one fewer complaint from me." text_de="Dann hast du eine Beschwerde weniger von mir."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Noted, dated, and filed. Thank you." text_de="Notiert, datiert und abgelegt. Danke." relationship="plus"/>
+</conversation>

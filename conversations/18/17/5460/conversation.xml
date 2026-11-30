@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Morning, Joe. I'm wondering if I should keep going." text_de="Moin, Joe. Bin am Grübeln, ob ich weitermachen soll."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's going on? Is the cultivator not working properly?" text_de="Was ist los? Läuft der Grubber nicht richtig?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Oh, the cultivator is running. But the soil is sticking to the tines like it's clay." text_de="Ach, der Grubber läuft. Aber der Boden klebt an den Zinken, als wär's Lehm."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Sounds like you'd be better off stopping." text_de="Klingt, als wärst du besser dran, wenn du aufhörst."/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Yeah, but tomorrow it might already be too dry. Hard to say." text_de="Ja, aber morgen könnte es schon zu trocken sein. Schwer zu sagen."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Then you'll just have to weigh what's riskier." text_de="Dann musst du halt abwägen, was riskanter ist."/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Weighing it is easy to say. In the end, I'll still do it wrong." text_de="Abwägen ist leicht gesagt. Am Ende mach ich's eh falsch." relationship="minus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Maybe it will dry out overnight." text_de="Vielleicht trocknet es über Nacht ab."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="Could be, but I don't want to wait until tomorrow. The time pressure is there." text_de="Kann sein, aber ich will nicht bis morgen warten. Der Zeitdruck ist da." relationship="minus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I'd take the risk." text_de="Ich würd's drauf ankommen lassen."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="You have it easy. But I'll probably just keep going." text_de="Du hast gut reden. Aber wahrscheinlich mach ich's einfach weiter." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="Maybe it helps if you drive shallower?" text_de="Vielleicht hilft es, wenn du flacher fährst?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="Shallower doesn't help if the moisture is down there." text_de="Flacher bringt nichts, wenn die Feuchtigkeit unten sitzt."/>
+  <entry id="14" previousId="13" speaker="player" text_en="Have you ever tried cultivating in the afternoon?" text_de="Hast du schon mal versucht, nachmittags zu grubbern?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Afternoon is often too dry, then the soil breaks too coarsely." text_de="Nachmittags ist oft zu trocken, dann bricht der Boden zu grob." relationship="minus"/>
+  <entry id="16" previousId="13" speaker="player" text_en="Then just leave it for today." text_de="Dann lass es doch für heute."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="Let's leave it at that, yes. But it won't get better tomorrow." text_de="Lass es gut sein, ja. Aber morgen wird's nicht besser." relationship="minus"/>
+  <entry id="18" previousId="3" speaker="player" text_en="I know what it's like when the soil is so greasy." text_de="Ich kenn das, wenn der Boden so schmiert."/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Yeah, then you know how it is. It's just a hassle." text_de="Ja, dann weißt du ja, wie das ist. Ist einfach ein Krampf." relationship="plus"/>
+  <entry id="20" previousId="1" speaker="player" text_en="It doesn't look that bad at all." text_de="Sieht doch gar nicht so schlecht aus."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No, that's deceptive. It's still way too wet underneath." text_de="Nee, das täuscht. Unten ist es noch viel zu nass."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Maybe you should wait until it dries out." text_de="Vielleicht solltest du warten, bis es abgetrocknet ist."/>
+  <entry id="23" previousId="22" speaker="npc" text_en="Waiting is always a tricky thing. You miss the right moment." text_de="Warten ist immer so eine Sache. Man verpasst den richtigen Moment."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Then you just have to start early tomorrow before the sun gets too strong." text_de="Dann musst du eben morgen früh ran, bevor die Sonne zu stark wird."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Tomorrow morning is no guarantee either, but maybe." text_de="Morgen früh ist auch keine Garantie, aber vielleicht." relationship="plus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="I could help you later if you want." text_de="Ich könnte dir später helfen, wenn du willst."/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Helping is well meant, but I have to get this under control myself." text_de="Helfen ist gut gemeint, aber ich muss das selbst in den Griff kriegen." relationship="minus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="Oh, the soil doesn't take it so seriously." text_de="Ach, so genau nimmt das der Boden nicht."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="You know your stuff? Then you do it." text_de="Du kennst dich aus? Dann mach du's doch." relationship="minus"/>
+  <entry id="30" previousId="21" speaker="player" text_en="The cultivator is pulling through cleanly though, isn't it?" text_de="Der Grubber zieht aber noch sauber durch, oder?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="The cultivator is pulling, but the tines are getting stuck. This won't work." text_de="Der Grubber zieht, aber die Zinken setzen sich zu. Das wird nichts." relationship="minus"/>
+  <entry id="32" previousId="21" speaker="player" text_en="It's the same every year with the moisture." text_de="Ist doch jedes Jahr dasselbe mit der Feuchtigkeit."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Yes, and yet I never catch the right moment." text_de="Ja, und trotzdem erwisch ich den richtigen Zeitpunkt nie." relationship="minus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="I don't want to disturb you, but I wanted to drop by." text_de="Ich will dich nicht stören, aber wollte mal vorbeischauen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="You're not disturbing me, but the moisture is driving me crazy." text_de="Stören tust du nicht, aber die Feuchtigkeit macht mich fertig."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Can't you just drive slower?" text_de="Kannst du nicht einfach langsamer fahren?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Driving slower just makes it worse, then it smears even more." text_de="Langsamer macht's nur schlimmer, dann schmiert es noch mehr." relationship="minus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="I'll leave you alone for now." text_de="Ich lass dich dann mal in Ruhe."/>
+  <entry id="39" previousId="38" speaker="npc" text_en="Yes, I have to either continue or stop anyway." text_de="Ja, ich muss eh weitermachen oder aufhören." relationship="plus"/>
+</conversation>

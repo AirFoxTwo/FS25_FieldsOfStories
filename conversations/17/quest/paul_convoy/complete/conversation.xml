@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Tractor and trailer are both at the workshop, side by side." text_de="Traktor und Anhänger stehen beide in der Werkstatt, nebeneinander." />
+  <entry id="2" previousId="1" speaker="npc" text_en="Side by side, you say?" text_de="Nebeneinander, sagst du?" />
+  <entry id="3" previousId="2" speaker="player" text_en="Fitted exactly, I didn't have to move anything." text_de="Passte genau, ich musste nichts umstellen." />
+  <entry id="4" previousId="3" speaker="npc" text_en="That's how I like it. One trip, one spot, nothing left lying around." text_de="So mag ich das. Eine Fahrt, ein Platz, nichts bleibt liegen." />
+  <entry id="5" previousId="4" speaker="player" text_en="Wasn't much of a job." text_de="War auch kein Kunststück." />
+  <entry id="6" previousId="5" speaker="npc" text_en="Still. That works." text_de="Trotzdem. Das passt so." relationship="plus" />
+</conversation>

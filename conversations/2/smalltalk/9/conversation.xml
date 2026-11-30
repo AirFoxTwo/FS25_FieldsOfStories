@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Is the farm doing all right?" text_de="Läuft der Hof einigermaßen?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="It's doing. One bad year though, and it's not doing any more." text_de="Er läuft. Aber ein schlechtes Jahr, und dann läuft er nicht mehr."/>
+  <entry id="3" previousId="2" speaker="player" text_en="That's a lot on your shoulders." text_de="Das ist eine Menge auf deinen Schultern."/>
+  <entry id="4" previousId="2" speaker="player" text_en="Does Mary know how tight it is?" text_de="Weiß Mary, wie knapp es ist?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="It is. But I'd rather carry it than hand it to someone else." text_de="Das ist es. Aber ich trage es lieber selbst, als es jemand anderem zu geben." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="She knows. She counts better than I do, and she doesn't say it out loud, which is her way of helping." text_de="Sie weiß es. Sie rechnet besser als ich, und sie spricht es nicht aus, und das ist ihre Art zu helfen." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then let me carry a piece of it." text_de="Dann lass mich ein Stück davon tragen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="That's kind. I might take you up on it, and I won't pretend I won't." text_de="Das ist nett. Vielleicht komme ich darauf zurück, und ich tue nicht so, als würde ich nicht." relationship="plus"/>
+</conversation>

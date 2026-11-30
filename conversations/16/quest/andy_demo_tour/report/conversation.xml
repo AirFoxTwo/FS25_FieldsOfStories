@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="There you are. So, how did it come through the tour?" text_de="Da bist du ja. Und, wie hat er die Runde überstanden?" />
+  <entry id="2" previousId="1" speaker="player" text_en="Well. I wrote down the working hours and went over everything once." text_de="Gut. Ich hab die Arbeitsstunden aufgeschrieben und alles einmal durchgeschaut." />
+  <entry id="3" previousId="2" speaker="npc" text_en="Nice. And how much did it add up to?" text_de="Sauber. Und wie viel ist zusammengekommen?" />
+  <entry id="4" previousId="3" speaker="player" text_en="A fair amount. I noted all of it down, I'll read it out to you right here." text_de="Eine ganze Menge. Ich hab alles mitgeschrieben, ich les dir das gleich hier vor." />
+  <entry id="5" previousId="4" speaker="npc" text_en="Good. And did anything break on the way?" text_de="Gut. Und ist unterwegs irgendwas kaputtgegangen?" />
+  <entry id="6" previousId="5" speaker="player" text_en="Just scratches, nothing serious. It runs the way it should." text_de="Nur Kratzer, nichts Ernstes. Er läuft, wie er soll." />
+  <entry id="7" previousId="6" speaker="npc" text_en="Scratches on a tour like that are part of it. Thank you, that was a strong job." text_de="Kratzer bei so einer Tour, das gehört dazu. Danke dir, das war stark gemacht." relationship="plus" />
+</conversation>

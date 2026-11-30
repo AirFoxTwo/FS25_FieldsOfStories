@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="7,8,9"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Does the combine ever stop during harvest?" text_de="Hält der Mähdrescher während der Ernte überhaupt mal an?"/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Only when it breaks or when the grain is too wet. Otherwise it runs." text_de="Nur wenn er kaputtgeht oder das Korn zu feucht ist. Sonst läuft er."/>
+  <entry id="3" previousId="2" speaker="player" text_en="And you with it." text_de="Und du mit ihm."/>
+  <entry id="4" previousId="2" speaker="player" text_en="That can't be good for you." text_de="Das kann dir nicht guttun."/>
+  <entry id="5" previousId="3" speaker="npc" text_en="I sleep in the trailer if I have to. The grain doesn't wait for a tired man." text_de="Ich schlafe im Anhänger, wenn es sein muss. Das Korn wartet nicht auf einen müden Mann." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="Don't start. Everyone in the village is doing the same, and nobody complains." text_de="Fang nicht an. Im Dorf machen es alle genauso, und keiner beschwert sich." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="I'm not complaining, I'm impressed." text_de="Ich beschwere mich nicht, ich bin beeindruckt."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Then be impressed quietly and hand me the spanner." text_de="Dann sei still beeindruckt und reich mir den Schraubenschlüssel." relationship="plus"/>
+</conversation>

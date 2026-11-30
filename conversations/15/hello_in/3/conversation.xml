@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hello, Keller calling. Is now convenient?" text_de="Hallo, Keller am Apparat. Ist es gerade gelegen?"/>
+  <entry id="2" previousId="1" speaker="player" text_en="It is. What is it?" text_de="Ja. Was gibt's?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="A short matter, but an important one." text_de="Eine kurze Angelegenheit, aber eine wichtige."/>
+</conversation>

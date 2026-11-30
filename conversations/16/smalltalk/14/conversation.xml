@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <conditions>
+    <condition type="month" value="3,4,5"/>
+  </conditions>
+  <entry id="1" previousId="0" speaker="player" text_en="Spring must be chaos for you." text_de="Im Frühling brennt bei dir bestimmt die Hütte."/>
+  <entry id="2" previousId="1" speaker="npc" text_en="Everyone wants their machine at the same time. And they all ordered in winter and forgot in winter." text_de="Jeder will seine Maschine gleichzeitig. Und alle haben sie im Winter bestellt und im Winter vergessen."/>
+  <entry id="3" previousId="2" speaker="player" text_en="So you deliver one after another." text_de="Dann lieferst du eben nacheinander."/>
+  <entry id="4" previousId="2" speaker="player" text_en="And who goes first?" text_de="Und wer zuerst?"/>
+  <entry id="5" previousId="3" speaker="npc" text_en="One after another, yes. Whoever ordered in winter goes first. That's the only rule here." text_de="Nacheinander, ja. Wer im Winter bestellt hat, steht vorne. Das ist die einzige Regel, die hier gilt." relationship="plus"/>
+  <entry id="6" previousId="4" speaker="npc" text_en="I deliver in order, not by volume. And in this season they're all loud." text_de="Ich liefere nach Reihenfolge, nicht nach Lautstärke. Und laut sind in dieser Zeit alle." relationship="minus"/>
+  <entry id="7" previousId="5" speaker="player" text_en="Then it was worth ordering in winter." text_de="Dann war es gut, im Winter zu bestellen."/>
+  <entry id="8" previousId="7" speaker="npc" text_en="Exactly. Remember that, and you'll never have a stressful spring." text_de="Genau so. Merk dir das, und du hast nie Stress im Frühling." relationship="plus"/>
+</conversation>

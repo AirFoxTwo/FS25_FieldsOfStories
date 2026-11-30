@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="player" text_en="Your pallets are in the yard. Nothing broken." text_de="Deine Paletten stehen im Hof. Nichts kaputt." />
+  <entry id="2" previousId="1" speaker="npc" text_en="I had the receipt lying on the table all day. Two pallets, and I couldn't even remember what was on them." text_de="Ich hab den Beleg die ganze Zeit auf dem Tisch liegen. Zwei Paletten, und ich wusste nicht mal mehr, was drauf ist." relationship="plus" />
+  <entry id="3" previousId="2" speaker="player" text_en="Vegetables. Now you know." text_de="Gemüse. Jetzt weißt du es." />
+  <entry id="4" previousId="3" speaker="npc" text_en="Vegetables, then. And all day I kept thinking this would land on you again." text_de="Gemüse, also. Und ich hab den ganzen Tag gedacht, das bleibt wieder an dir hängen." />
+  <entry id="5" previousId="4" speaker="player" text_en="It doesn't. Stop counting it." text_de="Hängt es nicht. Hör auf, das zu zählen." />
+  <entry id="6" previousId="5" speaker="npc" text_en="I'll still count it. But I'll stop telling you about it." text_de="Ich zähl es trotzdem. Aber ich hör auf, es dir zu sagen." relationship="plus" />
+</conversation>

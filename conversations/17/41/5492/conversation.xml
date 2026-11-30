@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Well, here too? The combine harvester needs inspection, and I'm already thinking about the next fields." text_de="Na, auch hier? Der Mähdrescher muss zur Inspektion, und ich überleg schon die nächsten Schläge."/>
+  <entry id="2" previousId="1" speaker="player" text_en="Seems like you're back in full swing? You look stressed." text_de="Läuft wohl wieder auf Hochtouren? Du siehst gestresst aus."/>
+  <entry id="3" previousId="2" speaker="npc" text_en="Stressed? I call it time pressure. But the machine has to go out, and I don't have time for long breaks." text_de="Gestresst? Ich nenn's Termindruck. Aber die Kiste muss raus, und ich hab keine Zeit für lange Pausen."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Can I do something? Or am I just in the way?" text_de="Kann ich irgendwas machen? Oder steh ich nur im Weg?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="Help? Coffee wouldn't be bad. But otherwise, you're more in the way." text_de="Helfen? Kaffee wär nicht schlecht. Aber sonst stehst du eher im Weg."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Should I get you one?" text_de="Soll ich dir einen holen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="That wouldn't be bad. But hurry up, the inspection won't last forever." text_de="Wär nicht schlecht. Aber beeil dich, die Inspektion dauert nicht ewig." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="No problem, I don't want to disturb." text_de="Kein Problem, ich will nicht stören."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="It's alright. I have to get going anyway when the inspector arrives." text_de="Passt schon. Ich muss eh gleich ran, wenn der Prüfer kommt." relationship="minus"/>
+  <entry id="10" previousId="3" speaker="player" text_en="Harvest season is always tough, right?" text_de="Erntezeit ist immer hart, oder?"/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Tough is mild. If the weather cooperates, it has to run." text_de="Hart ist harmlos. Wenn das Wetter mitspielt, muss es laufen."/>
+  <entry id="12" previousId="11" speaker="player" text_en="When do you want to start with the rapeseed?" text_de="Wann willst du mit dem Raps anfangen?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="As soon as the machine is ready. Not a minute later." text_de="Sobald die Maschine fertig ist. Keine Minute später." relationship="minus"/>
+  <entry id="14" previousId="11" speaker="player" text_en="You still need the small screens, right?" text_de="Du brauchst sicher noch die kleinen Siebe, oder?"/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Yes, I still have to order them. And the cutting unit. But first the inspection." text_de="Ja, die muss ich noch ordern. Und das Schneidwerk. Aber erst die Inspektion." relationship="plus"/>
+  <entry id="16" previousId="11" speaker="player" text_en="I'll leave you be, you have enough to do." text_de="Ich lass dich mal, du hast ja genug zu tun."/>
+  <entry id="17" previousId="16" speaker="npc" text_en="It's about time. But feel free to ask if it's important." text_de="Wird auch Zeit. Aber frag ruhig, wenn's wichtig ist." relationship="plus"/>
+  <entry id="18" previousId="3" speaker="player" text_en="At least the combine harvester is still running, right?" text_de="Immerhin läuft der Mähdrescher noch, oder?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="So far. Hopefully, the inspection doesn't uncover anything new." text_de="Bis jetzt. Hoffentlich bringt die Inspektion nichts Neues ans Licht." relationship="minus"/>
+  <entry id="20" previousId="1" speaker="player" text_en="What's on the agenda, just inspection or are you already planning the rapeseed harvest?" text_de="Was steht an, nur Inspektion oder plant ihr schon Rapsernte?"/>
+  <entry id="21" previousId="20" speaker="npc" text_en="The inspection is due anyway, but I'm already wondering if I should order the screens and cutting unit at the same time. Saves time." text_de="Die Inspektion ist eh fällig, aber ich überleg schon, ob ich die Siebe und das Schneidwerk gleich mitbestelle. Spart Zeit."/>
+  <entry id="22" previousId="21" speaker="player" text_en="Can't you pick up the parts directly from the dealer while the inspection is going on?" text_de="Kannst du die Teile nicht direkt beim Händler holen, während die Inspektion läuft?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That's the plan. They should fix the parts in advance." text_de="Das ist ja der Plan. Die sollen die Teile schon mal richten."/>
+  <entry id="24" previousId="23" speaker="player" text_en="Have you talked to the dealer yet?" text_de="Hast du schon mit dem Händler gesprochen?"/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Not yet. I'll do that when I'm here. First, the inspector has to take a look." text_de="Noch nicht. Ich mach das, wenn ich hier bin. Erst muss der Prüfer ran." relationship="minus"/>
+  <entry id="26" previousId="23" speaker="player" text_en="Do you need anything else?" text_de="Brauchst du noch was anderes?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="I'll think of something else. But not today." text_de="Fällt mir schon noch ein. Aber nicht heute." relationship="minus"/>
+  <entry id="28" previousId="23" speaker="player" text_en="I hope they have the parts in stock." text_de="Ich hoffe, die haben die Teile auf Lager."/>
+  <entry id="29" previousId="28" speaker="npc" text_en="If not, they'll have to get them. But then it gets tight." text_de="Wenn nicht, müssen sie's besorgen. Aber dann wird's eng." relationship="minus"/>
+  <entry id="30" previousId="21" speaker="player" text_en="What exactly do you need for the rapeseed?" text_de="Was brauchst du denn genau für Raps?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Smaller screens, and the cutting tool needs to be adjusted. Nothing wild, but it has to fit." text_de="Kleinere Siebe, und das Schneidwerk muss angepasst werden. Nichts Wildes, aber es muss passen." relationship="minus"/>
+  <entry id="32" previousId="21" speaker="player" text_en="Sounds like a plan. If it works, you'll save time." text_de="Klingt nach einem Plan. Wenn's klappt, sparst du Zeit."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="Hopefully. If not, I'll look stupid." text_de="Hoffentlich. Wenn nicht, steh ich blöd da." relationship="minus"/>
+  <entry id="34" previousId="1" speaker="player" text_en="Is the machine running well so far? Or is there something to complain about?" text_de="Passt die Maschine soweit? Oder gibt's was zu meckern?"/>
+  <entry id="35" previousId="34" speaker="npc" text_en="There's always something to complain about. But the runner hasn't made any fuss yet, hopefully it stays that way." text_de="Meckern gibt's immer. Aber der Läufer hat noch keine Mucken gemacht, hoffentlich bleibt das so."/>
+  <entry id="36" previousId="35" speaker="player" text_en="Hopefully they don't find anything serious." text_de="Hoffentlich finden sie nichts Schlimmes."/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Hopefully. Every day of standstill costs." text_de="Hoffentlich. Jeder Tag Stillstand kostet." relationship="minus"/>
+  <entry id="38" previousId="35" speaker="player" text_en="How long does the inspection take?" text_de="Wie lang dauert die Inspektion denn?"/>
+  <entry id="39" previousId="38" speaker="npc" text_en="No idea, they are thorough. But I'm not here just for fun." text_de="Keine Ahnung, die sind gründlich. Aber ich bin auch nicht zum Spaß hier." relationship="minus"/>
+</conversation>

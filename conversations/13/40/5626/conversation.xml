@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<conversation>
+  <entry id="1" previousId="0" speaker="npc" text_en="Hey Joe. I just wanted to quickly ask about the pickup truck's cargo area." text_de="Hey Joe. Ich wollte nur kurz wegen der Ladefläche vom Pickup fragen."/>
+  <entry id="2" previousId="1" speaker="player" text_en="What's wrong with the cargo area?" text_de="Was ist denn mit der Ladefläche?"/>
+  <entry id="3" previousId="2" speaker="npc" text_en="I'm thinking about having the side walls raised a bit. Then the tools won't slip around so easily." text_de="Ich überleg, ob ich die Seitenwände etwas erhöhen lasse. Dann verrutscht das Werkzeug nicht mehr so leicht."/>
+  <entry id="4" previousId="3" speaker="player" text_en="Have you done this often?" text_de="Hast du das schon öfter gemacht?"/>
+  <entry id="5" previousId="4" speaker="npc" text_en="No, this is the first time. I've just researched what holds up best." text_de="Nee, das ist das erste Mal. Ich hab mich vorher nur informiert, was am besten hält."/>
+  <entry id="6" previousId="5" speaker="player" text_en="Do you already have an idea of how high the walls should be?" text_de="Hast du schon eine Idee, wie hoch die Wände werden sollen?"/>
+  <entry id="7" previousId="6" speaker="npc" text_en="Not too high, just about ten to fifteen centimeters. That's enough for most things." text_de="Nicht zu hoch, nur so zehn bis fünfzehn Zentimeter. Das reicht für die meisten Sachen." relationship="plus"/>
+  <entry id="8" previousId="5" speaker="player" text_en="Hopefully, it will still fit in the garage." text_de="Hoffentlich passt das dann noch in die Garage."/>
+  <entry id="9" previousId="8" speaker="npc" text_en="I haven't thought about that yet. But it should fit; the pickup isn't too tall." text_de="Daran hab ich noch nicht gedacht. Sollte aber passen, der Pickup ist nicht so hoch." relationship="plus"/>
+  <entry id="10" previousId="5" speaker="player" text_en="I know someone who does this cheaply." text_de="Ich kenn da jemanden, der sowas günstig macht."/>
+  <entry id="11" previousId="10" speaker="npc" text_en="Thanks, but I'll stick with the workshop here for now. They know the vehicle." text_de="Danke, aber ich bleib erstmal bei der Werkstatt hier. Die kennen das Fahrzeug." relationship="plus"/>
+  <entry id="12" previousId="3" speaker="player" text_en="But that will be expensive, right?" text_de="Das wird aber teuer, oder?"/>
+  <entry id="13" previousId="12" speaker="npc" text_en="It only gets expensive if you make it complicated. I'll first ask about the simple options." text_de="Teuer wird's nur, wenn man es aufwändig macht. Ich frag erstmal nach den einfachen Varianten." relationship="plus"/>
+  <entry id="14" previousId="3" speaker="player" text_en="I could help you if you want." text_de="Ich könnte dir helfen, wenn du willst."/>
+  <entry id="15" previousId="14" speaker="npc" text_en="Thanks, but I first want to hear what the workshop suggests. Maybe it's just a small thing." text_de="Danke, aber ich will erst mal hören, was die Werkstatt vorschlägt. Vielleicht ist es nur eine Kleinigkeit." relationship="plus"/>
+  <entry id="16" previousId="1" speaker="player" text_en="Something wrong with the pickup again?" text_de="Schon wieder was am Pickup?"/>
+  <entry id="17" previousId="16" speaker="npc" text_en="The pickup is running well, but a little adjustment can't hurt." text_de="Der Pickup läuft gut, aber ein bisschen Anpassung kann nicht schaden."/>
+  <entry id="18" previousId="17" speaker="player" text_en="What exactly do you want to change?" text_de="Was willst du denn genau ändern?"/>
+  <entry id="19" previousId="18" speaker="npc" text_en="Just the cargo area, as I said. I want to raise the side walls a bit so nothing falls out." text_de="Nur die Ladefläche, wie gesagt. Ich will die Seitenwände etwas erhöhen, damit nichts rausfällt." relationship="plus"/>
+  <entry id="20" previousId="17" speaker="player" text_en="As long as it's not a new radio." text_de="Solange es kein neues Radio ist."/>
+  <entry id="21" previousId="20" speaker="npc" text_en="No, not a radio. I'd rather spend the money on sensible things." text_de="Nein, kein Radio. Ich brauch das Geld lieber für sinnvolle Dinge." relationship="plus"/>
+  <entry id="22" previousId="17" speaker="player" text_en="Didn't you just do something with the pickup recently?" text_de="Hast du nicht neulich erst was am Pickup machen lassen?"/>
+  <entry id="23" previousId="22" speaker="npc" text_en="That was just the inspection. This time it's about the cargo area." text_de="Das war nur die Inspektion. Diesmal geht's um die Ladefläche." relationship="plus"/>
+  <entry id="24" previousId="1" speaker="player" text_en="Before we get to the pickup - I saw the young oaks recently; they look really good." text_de="Bevor wir zum Pickup kommen - ich hab neulich die jungen Eichen gesehen, die sehen echt gut aus."/>
+  <entry id="25" previousId="24" speaker="npc" text_en="Yes, the shoots are really strong this year. I was just there yesterday and checked them out." text_de="Ja, die Triebe sind dieses Jahr wirklich kräftig. Ich war gestern erst dort und hab sie mir angesehen."/>
+  <entry id="26" previousId="25" speaker="player" text_en="Is that good for the forest?" text_de="Ist das gut für den Wald?"/>
+  <entry id="27" previousId="26" speaker="npc" text_en="Yes, the strong shoots show that the soil is good. But you have to be careful that they don't stand too close together." text_de="Ja, die kräftigen Triebe zeigen, dass der Boden gut passt. Aber man muss aufpassen, dass sie nicht zu dicht stehen."/>
+  <entry id="28" previousId="27" speaker="player" text_en="Did you plant the oaks yourself?" text_de="Hast du die Eichen selbst gepflanzt?"/>
+  <entry id="29" previousId="28" speaker="npc" text_en="Partially. The older ones are from an earlier planting. I co-planned the new ones." text_de="Teilweise. Die älteren sind aus einer früheren Pflanzung. Die neuen hab ich mitgeplant." relationship="plus"/>
+  <entry id="30" previousId="27" speaker="player" text_en="What if they stand too close together?" text_de="Was ist, wenn die zu dicht stehen?"/>
+  <entry id="31" previousId="30" speaker="npc" text_en="Then you have to intervene, otherwise the trees won't get enough light." text_de="Dann muss man eingreifen, sonst haben die Bäume nicht genug Licht." relationship="plus"/>
+  <entry id="32" previousId="27" speaker="player" text_en="You have quite a lot to do in the area." text_de="Da hast du ja einiges zu tun im Revier."/>
+  <entry id="33" previousId="32" speaker="npc" text_en="It's okay, the forest gives back a lot. You just have to be attentive." text_de="Es geht, der Wald gibt einem viel zurück. Man muss nur aufmerksam sein." relationship="plus"/>
+  <entry id="34" previousId="25" speaker="player" text_en="Then you had a nice day outside." text_de="Dann hattest du ja einen schönen Tag draußen."/>
+  <entry id="35" previousId="34" speaker="npc" text_en="Yes, it was a good day for work." text_de="Ja, es war ein guter Tag für die Arbeit." relationship="plus"/>
+  <entry id="36" previousId="25" speaker="player" text_en="Shouldn't they be thinned out at some point?" text_de="Sollte man die nicht irgendwann ausdünnen?"/>
+  <entry id="37" previousId="36" speaker="npc" text_en="Exactly, the young oaks will need more space at some point. But that still has time." text_de="Genau, die jungen Eichen brauchen irgendwann mehr Platz. Aber das hat noch Zeit." relationship="plus"/>
+</conversation>
